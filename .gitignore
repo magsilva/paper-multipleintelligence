@@ -1,0 +1,3 @@
+artigos/*.pdf
+node_modules/
+.env
