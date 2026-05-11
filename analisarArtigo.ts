@@ -5,175 +5,252 @@ import { GoogleGenerativeAI } from '@google/generative-ai';
 
 dotenv.config({ quiet: true });
 
+// ============================================================================
+// SERVIÇO DE MANIPULAÇÃO DO BIBTEX
+// ============================================================================
 export class BibtexService {
-  /**
-   * Verifica se a chave BibTeX já possui a string "**Análise PICO" dentro dela.
-   */
-  public static verificarSeRevisado(caminhoBibtex: string, chaveBibtex: string): boolean {
-    if (!fs.existsSync(caminhoBibtex)) return false;
-
-    const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
-    // Busca o bloco da chave específica (ex: @Article{Anastasiou2024, ... })
-    const regexBlock = new RegExp(`@[a-zA-Z]+\\{${chaveBibtex},[\\s\\S]*?\\n\\}`, 'im');
-    const match = conteudo.match(regexBlock);
-
-    if (match) {
-      return match[0].includes('**Análise PICO');
-    }
-    return false;
+  
+  public static normalizarDoi(doi: string): string {
+    if (!doi) return '';
+    return doi.replace(/https?:\/\/(dx\.)?doi\.org\//i, '').trim().toLowerCase();
   }
 
-  /**
-   * Encontra a chave no arquivo e injeta ou atualiza o campo 'comment'
-   */
-  public static salvarComentario(caminhoBibtex: string, chaveBibtex: string, comentarioIA: string): void {
-    if (!fs.existsSync(caminhoBibtex)) {
-      console.error(`[Erro] Arquivo .bib não encontrado no caminho: ${caminhoBibtex}`);
-      return;
-    }
+  public static verificarSeRevisadoPorArquivo(caminhoBibtex: string, nomeArquivo: string): boolean {
+    if (!fs.existsSync(caminhoBibtex)) return false;
+    const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
+    return conteudo.includes(`% FILE: ${nomeArquivo}`);
+  }
 
+  public static extrairDoiDaResposta(resposta: string): string | null {
+    const regexDoi = /\*\*DOI:\*\*\s*(10\.\d{4,9}\/[-._;()/:A-Z0-9]+)/i;
+    const match = resposta.match(regexDoi);
+    return match && match[1] ? this.normalizarDoi(match[1]) : null;
+  }
+
+  public static extrairGrupoDaResposta(resposta: string): string {
+    const regexVeredito = /\*\*VEREDITO FINAL:\*\*\s*\[?(INCLUIR|EXCLUIR)/i;
+    const match = resposta.match(regexVeredito);
+    
+    if (match && match[1].toUpperCase().includes('INCLUIR')) {
+      return 'Incluídos na Revisão';
+    }
+    return 'Excluídos da Revisão';
+  }
+
+  public static encontrarChavePorDoi(caminhoBibtex: string, doiBuscado: string): string | null {
+    if (!fs.existsSync(caminhoBibtex) || !doiBuscado) return null;
+    
+    const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
+    const doiLimpo = this.normalizarDoi(doiBuscado);
+    
+    const regexEntradas = /@[a-zA-Z]+\{([^,]+),([\s\S]*?)(^\})/gim;
+    let match;
+
+    while ((match = regexEntradas.exec(conteudo)) !== null) {
+      const chave = match[1];
+      const miolo = match[2];
+      
+      const matchDoiInterno = miolo.match(/doi\s*=\s*[{"]([^}"]+)[}"]/i);
+      if (matchDoiInterno && matchDoiInterno[1]) {
+        const doiDaChave = this.normalizarDoi(matchDoiInterno[1]);
+        if (doiDaChave === doiLimpo) {
+          return chave.trim();
+        }
+      }
+    }
+    return null;
+  }
+
+  // ATUALIZADO: Agora recebe o parâmetro 'grupo' para injetar
+  public static salvarComentarioEGrupo(caminhoBibtex: string, chaveBibtex: string, comentarioIA: string, nomeArquivo: string, grupo: string): void {
     const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
 
-    // Captura três partes: (1) O Cabeçalho da chave, (2) O miolo, (3) A chave de fechamento '}'
-    const regexBlock = new RegExp(`(@[a-zA-Z]+\\{${chaveBibtex},)([\\s\\S]*?)(^\\})`, 'im');
+    // CORREÇÃO 3: Escapa caracteres especiais da chave que vieram sujos do Scopus (ex: pontos, espaços)
+    const chaveEscapada = chaveBibtex.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regexBlock = new RegExp(`(@[a-zA-Z]+\\{${chaveEscapada},)([\\s\\S]*?)(^\\})`, 'im');
     const match = conteudo.match(regexBlock);
 
-    if (!match) {
-      console.error(`[Erro] A chave '${chaveBibtex}' não foi encontrada no arquivo referências.bib!`);
-      return;
-    }
+    if (!match) return;
 
+    const cabecalho = match[1]; // @Article{Chave,
     let blocoInterno = match[2];
-    const formatacaoComment = `comment = {${comentarioIA.trim()}}`;
+    const fechamento = match[3]; // }
 
-    // Se já existe um 'comment = {...}', nós o substituímos
+    // CORREÇÃO 2: Limpa chaves {} acidentais geradas pela IA trocando-as por colchetes []
+    const comentarioSeguro = comentarioIA.replace(/\{/g, '[').replace(/\}/g, ']');
+
+    const formatacaoComment = `comment = {${comentarioSeguro.trim()}}`;
+    const formatacaoGroup = `groups = {${grupo}}`;
+
+    // Substitui ou cria o campo comment
     if (/comment\s*=\s*\{/i.test(blocoInterno)) {
       blocoInterno = blocoInterno.replace(/comment\s*=\s*\{[\s\S]*?\}(?=\s*[,}])/i, formatacaoComment);
     } else {
-      // Se não existe, nós adicionamos antes da última chave
       blocoInterno = blocoInterno.trimEnd();
-      if (!blocoInterno.endsWith(',')) {
-        blocoInterno += ','; // Garante que a linha anterior tenha vírgula
-      }
-      blocoInterno += `\n  ${formatacaoComment},\n`;
+      if (!blocoInterno.endsWith(',')) blocoInterno += ',';
+      blocoInterno += `\n  ${formatacaoComment},`;
     }
 
-    // Remonta o arquivo e salva
-    const novoConteudo = conteudo.replace(regexBlock, `$1${blocoInterno}$3`);
+    // Substitui ou cria o campo groups
+    if (/groups\s*=\s*\{/i.test(blocoInterno)) {
+      blocoInterno = blocoInterno.replace(/groups\s*=\s*\{[\s\S]*?\}(?=\s*[,}])/i, formatacaoGroup);
+    } else {
+      blocoInterno = blocoInterno.trimEnd();
+      if (!blocoInterno.endsWith(',')) blocoInterno += ',';
+      blocoInterno += `\n  ${formatacaoGroup},`;
+    }
+
+    // CORREÇÃO 1: Adiciona o Recibo (% FILE) DO LADO DE FORA da entrada BibTeX, e não mais no miolo
+    let tagArquivo = '';
+    if (!conteudo.includes(`% FILE: ${nomeArquivo}`)) {
+      tagArquivo = `% FILE: ${nomeArquivo}\n`;
+    }
+
+    // Remonta: Tag(Fora) + Cabeçalho + Bloco(Campos) + Fechamento
+    const novoConteudo = conteudo.replace(regexBlock, `${tagArquivo}${cabecalho}${blocoInterno}\n${fechamento}`);
     fs.writeFileSync(caminhoBibtex, novoConteudo, 'utf8');
-    console.log(`[Sucesso] Análise PICO injetada com sucesso na chave '${chaveBibtex}'.`);
+    console.log(`[Sucesso] Análise PICO salva! Arquivo enviado para o grupo: '${grupo}'.`);
   }
 
-  /**
-   * Verifica se a chave de citação (Ex: 'Anastasiou2024') existe no arquivo .bib.
-   */
-  public static verificarChaveExiste(caminhoBibtex: string, chaveBibtex: string): boolean {
-    if (!fs.existsSync(caminhoBibtex)) return false;
-
-    const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
-
-    // Procura exatamente pelo padrão de abertura do BibTeX ignorando maiúsculas/minúsculas. 
-    // Vai achar: @Article{Anastasiou2024, ou @Inproceedings{Anastasiou2024, etc.
-    const regexChave = new RegExp(`@[a-zA-Z]+\\{${chaveBibtex},`, 'i');
-
-    return regexChave.test(conteudo);
+  public static limparChavesEPdfs(diretorioArtigos: string, caminhoBibtex: string): void {
+    if (!fs.existsSync(caminhoBibtex)) return;
+    
+    let conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
+    let alteracoes = 0;
+  
+    // Busca todas as linhas de abertura de chave, ex: @Article{la Cruz 2026,
+    const regexAbertura = /(@[a-zA-Z]+\{)([^,]+)(,)/g;
+  
+    const novoConteudo = conteudo.replace(regexAbertura, (match, tagAbertura, chaveSuja, virgula) => {
+      // Verifica se a chave tem espaços ou caracteres que não sejam letras e números
+      if (/[^a-zA-Z0-9]/.test(chaveSuja)) {
+        
+        // Remove TUDO que não for letra ou número (Tira espaços, pontos, hífens)
+        const chaveLimpa = chaveSuja.replace(/[^a-zA-Z0-9]/g, '');
+        
+        // Tenta encontrar o PDF com o nome sujo para renomear
+        const pdfAntigo = path.join(diretorioArtigos, `${chaveSuja}.pdf`);
+        const pdfNovo = path.join(diretorioArtigos, `${chaveLimpa}.pdf`);
+  
+        if (fs.existsSync(pdfAntigo)) {
+          fs.renameSync(pdfAntigo, pdfNovo);
+          console.log(`[Faxina Automática] Renomeado: '${chaveSuja}.pdf' -> '${chaveLimpa}.pdf'`);
+        }
+  
+        alteracoes++;
+        return `${tagAbertura}${chaveLimpa}${virgula}`;
+      }
+      return match; // Se a chave já for limpa, não faz nada
+    });
+  
+    // Se encontrou sujeira, salva o arquivo .bib corrigido
+    if (alteracoes > 0) {
+      fs.writeFileSync(caminhoBibtex, novoConteudo, 'utf8');
+      console.log(`[Faxina Automática] ${alteracoes} chaves corrompidas foram consertadas no referencias.bib!\n`);
+    }
   }
 }
 
-async function analisarArtigo() {
+
+// ============================================================================
+// ORQUESTRADOR DE LOTE
+// ============================================================================
+
+const delay = (ms: number) => new Promise(res => setTimeout(res, ms));
+
+async function processarPastaArtigos() {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
-    console.error("Erro: A variável GEMINI_API_KEY não foi encontrada.");
+    console.error("Erro: A variável GEMINI_API_KEY não foi encontrada no .env.");
     return;
   }
 
-  const chaveBibtex = 'Edor2025283';
-  const nomeDoPdf = 'Adapting-Language-Curriculum-for-Diverse-Learners.pdf';
-
   const diretorioArtigos = path.join(process.cwd(), 'artigos');
-  const artigoPath = path.join(diretorioArtigos, nomeDoPdf);
   const bibtexPath = path.join(diretorioArtigos, 'referencias.bib');
   const promptPath = path.join(process.cwd(), 'PromptLerArtigo.txt');
 
-  if (!BibtexService.verificarChaveExiste(bibtexPath, chaveBibtex)) {
-    console.log(`\n[ALERTA] A chave '${chaveBibtex}' NÃO FOI ENCONTRADA no arquivo .bib!`);
-    console.log(`Verifique se você digitou a chave corretamente ou se esqueceu de exportar a referência do Scopus/Zotero.`);
+  if (!fs.existsSync(bibtexPath)) {
+    console.error(`[Erro Crítico] O arquivo referencias.bib não foi encontrado na pasta 'artigos'.`);
     return;
   }
 
-  console.log(`Verificando o status de '${chaveBibtex}' no arquivo .bib...`);
-  if (BibtexService.verificarSeRevisado(bibtexPath, chaveBibtex)) {
-    console.log(`\n[Aviso] O artigo '${chaveBibtex}' já contém uma Análise PICO. Processo cancelado.`);
-    return;
-  }
+  // === ADICIONE ESTA LINHA AQUI ===
+  console.log("Iniciando faxina de chaves corrompidas do Scopus...");
+  BibtexService.limparChavesEPdfs(diretorioArtigos, bibtexPath);
+  // ================================
+
+  // Lê a pasta e filtra ESTRITAMENTE por arquivos .pdf (agora com nomes limpos!)
+  const arquivosNaPasta = fs.readdirSync(diretorioArtigos);
+
+  const pdfs = arquivosNaPasta.filter(arquivo => arquivo.toLowerCase().endsWith('.pdf'));
+
+  console.log(`\n====================================================`);
+  console.log(`Iniciando triagem. ${pdfs.length} arquivo(s) PDF encontrado(s).`);
+  console.log(`====================================================\n`);
 
   const genAI = new GoogleGenerativeAI(apiKey);
-  const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" });
+  const model = genAI.getGenerativeModel({ model: "gemini-2.5-flash" }); 
+  const promptTexto = fs.readFileSync(promptPath, 'utf8');
 
-  try {
-    const promptTexto = fs.readFileSync(promptPath, 'utf8');
-    const pdfBuffer = fs.readFileSync(artigoPath);
+  for (let i = 0; i < pdfs.length; i++) {
+    const nomeDoPdf = pdfs[i];
+    console.log(`\n[${i + 1}/${pdfs.length}] Processando arquivo: ${nomeDoPdf}`);
 
-    const artigoAnexo = {
-      inlineData: {
-        data: pdfBuffer.toString('base64'),
-        mimeType: "application/pdf"
+    if (BibtexService.verificarSeRevisadoPorArquivo(bibtexPath, nomeDoPdf)) {
+      console.log(`[Aviso] PDF já analisado anteriormente (Recibo encontrado). Pulando...`);
+      continue;
+    }
+
+    try {
+      const artigoPath = path.join(diretorioArtigos, nomeDoPdf);
+      const pdfBuffer = fs.readFileSync(artigoPath);
+      
+      const artigoAnexo = {
+        inlineData: {
+          data: pdfBuffer.toString('base64'),
+          mimeType: "application/pdf"
+        }
+      };
+
+      console.log(`Enviando para a IA para extração de Metadados e PICO...`);
+      const result = await model.generateContent([promptTexto, artigoAnexo]);
+      const respostaIA = result.response.text();
+
+      const doiExtraido = BibtexService.extrairDoiDaResposta(respostaIA);
+      
+      if (!doiExtraido) {
+        console.log(`[ALERTA] A IA não conseguiu identificar um DOI válido na resposta. Arquivo pulado.`);
+        continue;
       }
-    };
 
-    console.log(`Enviando o PDF para a IA... Aguarde a leitura.`);
-    const result = await model.generateContent([promptTexto, artigoAnexo]);
-    const respostaIA = await result.response.text();
+      console.log(`DOI identificado: ${doiExtraido}. Buscando correspondência no Scopus (.bib)...`);
+      const chaveCorrespondente = BibtexService.encontrarChavePorDoi(bibtexPath, doiExtraido);
 
-    console.log("\n================ RESPOSTA DO GEMINI ================\n");
-    console.log(respostaIA);
-    console.log("\n====================================================");
+      if (!chaveCorrespondente) {
+        console.log(`[ALERTA] O DOI '${doiExtraido}' NÃO existe no seu arquivo referencias.bib.`);
+        continue;
+      }
 
-    // 4. ATUALIZAÇÃO DO ARQUIVO LOCAL
-    console.log(`Injetando resposta no arquivo referências.bib...`);
-    BibtexService.salvarComentario(bibtexPath, chaveBibtex, respostaIA);
+      // NOVO: Extrai o veredito e define o grupo
+      const grupoAtribuido = BibtexService.extrairGrupoDaResposta(respostaIA);
+      console.log(`Correspondência exata! (Chave: ${chaveCorrespondente}). Veredito: ${grupoAtribuido}`);
+      
+      // Passa o grupoAtribuido para a função salvar
+      BibtexService.salvarComentarioEGrupo(bibtexPath, chaveCorrespondente, respostaIA, nomeDoPdf, grupoAtribuido);
 
-  } catch (error: any) {
-    if (error.code === 'ENOENT') {
-      console.error(`Erro: Arquivo não encontrado - ${error.path}`);
-    } else {
-      console.error("Erro na API do Gemini:", error.message || error);
-    }
-  }
-}
-
-async function listarModelos() {
-  const apiKey = process.env.GEMINI_API_KEY;
-
-  if (!apiKey) {
-    console.error("Chave da API não encontrada no .env");
-    return;
-  }
-
-  try {
-    console.log("Buscando modelos disponíveis no Google AI Studio...\n");
-
-    // Fazendo uma requisição GET direta para a API do Google
-    const response = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${apiKey}`);
-    const data = await response.json() as any;
-
-    if (!response.ok) {
-      console.error("Erro na API:", data);
-      return;
+    } catch (error: any) {
+      console.error(`[Erro API] Falha ao processar '${nomeDoPdf}':`, error.message || error);
     }
 
-    console.log("================ MODELOS DISPONÍVEIS ================");
-    // Filtra e exibe apenas o nome e a descrição dos modelos
-    data.models.forEach((modelo: any) => {
-      console.log(`Nome para usar no código: ${modelo.name.replace('models/', '')}`);
-      console.log(`Descrição: ${modelo.description}`);
-      console.log("-----------------------------------------------------");
-    });
-
-  } catch (error) {
-    console.error("Erro de conexão:", error);
+    if (i < pdfs.length - 1) {
+      console.log(`Aguardando 35 segundos para respeitar a cota gratuita do Google...`);
+      await delay(35000);
+    }
   }
+
+  console.log(`\n====================================================`);
+  console.log(`Processamento em lote finalizado!`);
+  console.log(`====================================================\n`);
 }
 
-analisarArtigo();
-//listarModelos();
+processarPastaArtigos();
