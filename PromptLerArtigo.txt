@@ -44,6 +44,7 @@
 
   <expected_output_format>
     **DOI:** [Insira apenas o número do DOI aqui, ex: 10.1234/abc.123]
+    **Título:** [Insira o título completo do artigo exatamente como está no PDF]
 
     **Análise PICO - Triagem de Artigo**
     * **P (População):** [Status] - [Justificativa]

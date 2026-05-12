@@ -21,6 +21,49 @@ export class BibtexService {
     return conteudo.includes(`% FILE: ${nomeArquivo}`);
   }
 
+  public static normalizarTextoPesado(texto: string): string {
+    if (!texto) return '';
+    return texto
+      .normalize("NFD") // Separa os acentos das letras
+      .replace(/[\u0300-\u036f]/g, "") // Remove os acentos isolados
+      .replace(/[^a-zA-Z0-9]/g, '') // Remove TUDO que não for letra ou número
+      .toLowerCase();
+  }
+
+  public static extrairTituloDaResposta(resposta: string): string | null {
+    // Busca a linha do título e captura o resto
+    const regexTitulo = /\*\*T[íi]tulo:\*\*\s*(.+)/i;
+    const match = resposta.match(regexTitulo);
+    return match && match[1] ? match[1].trim() : null;
+  }
+
+  public static encontrarChavePorTitulo(caminhoBibtex: string, tituloBuscado: string): string | null {
+    if (!fs.existsSync(caminhoBibtex) || !tituloBuscado) return null;
+    
+    const conteudo = fs.readFileSync(caminhoBibtex, 'utf8');
+    const tituloLimpoBuscado = this.normalizarTextoPesado(tituloBuscado);
+    
+    const regexEntradas = /@[a-zA-Z]+\{([^,]+),([\s\S]*?)(^\})/gim;
+    let match;
+
+    while ((match = regexEntradas.exec(conteudo)) !== null) {
+      const chave = match[1];
+      const miolo = match[2];
+      
+      // Captura o campo title = { ... } lidando com possíveis quebras de linha dentro das chaves
+      const matchTituloInterno = miolo.match(/title\s*=\s*[{"]([\s\S]*?)[}"]/i);
+      if (matchTituloInterno && matchTituloInterno[1]) {
+        const tituloDaChaveLimpo = this.normalizarTextoPesado(matchTituloInterno[1]);
+        
+        // Se a string super limpa do bibtex for igual ou contiver a string da IA, é match!
+        if (tituloDaChaveLimpo === tituloLimpoBuscado || tituloDaChaveLimpo.includes(tituloLimpoBuscado)) {
+          return chave.trim();
+        }
+      }
+    }
+    return null;
+  }
+
   public static extrairDoiDaResposta(resposta: string): string | null {
     const regexDoi = /\*\*DOI:\*\*\s*(10\.\d{4,9}\/[-._;()/:A-Z0-9]+)/i;
     const match = resposta.match(regexDoi);
@@ -216,26 +259,51 @@ async function processarPastaArtigos() {
       const result = await model.generateContent([promptTexto, artigoAnexo]);
       const respostaIA = result.response.text();
 
+      // ... (código acima se mantém igual: const respostaIA = result.response.text();)
+
       const doiExtraido = BibtexService.extrairDoiDaResposta(respostaIA);
+      const tituloExtraido = BibtexService.extrairTituloDaResposta(respostaIA);
       
-      if (!doiExtraido) {
-        console.log(`[ALERTA] A IA não conseguiu identificar um DOI válido na resposta. Arquivo pulado.`);
-        continue;
+      let chaveCorrespondente: string | null = null;
+      let metodoDeMatch = "";
+
+      // TENTATIVA 1: Busca pelo DOI
+      if (doiExtraido && doiExtraido !== 'NÃO ENCONTRADO') {
+        chaveCorrespondente = BibtexService.encontrarChavePorDoi(bibtexPath, doiExtraido);
+        if (chaveCorrespondente) metodoDeMatch = "DOI";
       }
 
-      console.log(`DOI identificado: ${doiExtraido}. Buscando correspondência no Scopus (.bib)...`);
-      const chaveCorrespondente = BibtexService.encontrarChavePorDoi(bibtexPath, doiExtraido);
+      // TENTATIVA 2: Busca pelo Título Normalizado (O nosso Fallback!)
+      if (!chaveCorrespondente && tituloExtraido) {
+        console.log(`DOI falhou ou ausente. Tentando localizar pelo título: "${tituloExtraido.substring(0, 40)}..."`);
+        chaveCorrespondente = BibtexService.encontrarChavePorTitulo(bibtexPath, tituloExtraido);
+        if (chaveCorrespondente) metodoDeMatch = "TÍTULO";
+      }
 
+      // TENTATIVA 3: Busca pelo Nome do Arquivo (A Salvação Manual)
       if (!chaveCorrespondente) {
-        console.log(`[ALERTA] O DOI '${doiExtraido}' NÃO existe no seu arquivo referencias.bib.`);
+        const possivelChavePeloNome = nomeDoPdf.replace('.pdf', '').replace('.PDF', '');
+        // Verifica se o nome do arquivo existe como chave no .bib
+        const conteudoBib = fs.readFileSync(bibtexPath, 'utf8');
+        const regexChave = new RegExp(`@[a-zA-Z]+\\{${possivelChavePeloNome},`, 'i');
+        
+        if (regexChave.test(conteudoBib)) {
+          chaveCorrespondente = possivelChavePeloNome;
+          metodoDeMatch = "NOME DO ARQUIVO";
+        }
+      }
+
+      // RESULTADO DA BUSCA
+      if (!chaveCorrespondente) {
+        console.log(`\n[ALERTA CRÍTICO] O artigo '${nomeDoPdf}' NÃO FOI ENCONTRADO no referencias.bib!`);
+        console.log(`Nenhum match para DOI, Título ou Nome do Arquivo. O artigo foi processado pela IA, mas não há onde salvar.`);
+        console.log(`--> Ação Manual Sugerida: Descubra a chave dele no JabRef e renomeie este PDF para 'ChaveDoArtigo.pdf'.\n`);
         continue;
       }
 
-      // NOVO: Extrai o veredito e define o grupo
       const grupoAtribuido = BibtexService.extrairGrupoDaResposta(respostaIA);
-      console.log(`Correspondência exata! (Chave: ${chaveCorrespondente}). Veredito: ${grupoAtribuido}`);
+      console.log(`Sucesso! Encontrado por [${metodoDeMatch}] (Chave: ${chaveCorrespondente}). Veredito: ${grupoAtribuido}`);
       
-      // Passa o grupoAtribuido para a função salvar
       BibtexService.salvarComentarioEGrupo(bibtexPath, chaveCorrespondente, respostaIA, nomeDoPdf, grupoAtribuido);
 
     } catch (error: any) {
