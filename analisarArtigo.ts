@@ -217,10 +217,8 @@ async function processarPastaArtigos() {
     return;
   }
 
-  // === ADICIONE ESTA LINHA AQUI ===
   console.log("Iniciando faxina de chaves corrompidas do Scopus...");
   BibtexService.limparChavesEPdfs(diretorioArtigos, bibtexPath);
-  // ================================
 
   // Lê a pasta e filtra ESTRITAMENTE por arquivos .pdf (agora com nomes limpos!)
   const arquivosNaPasta = fs.readdirSync(diretorioArtigos);
