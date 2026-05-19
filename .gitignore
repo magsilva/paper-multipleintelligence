@@ -1,0 +1,4 @@
+artigos/*
+node_modules/
+.env
+log.txt
