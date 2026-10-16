@@ -1,5 +1,11 @@
 {
+  "name": "leitor-artigo",
+  "version": "1.0.0",
   "type": "module",
+  "scripts": {
+    "start": "node leitorArtigo.ts",
+    "analisar": "node leitorArtigo.ts"
+  },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",
     "dotenv": "^17.4.2"

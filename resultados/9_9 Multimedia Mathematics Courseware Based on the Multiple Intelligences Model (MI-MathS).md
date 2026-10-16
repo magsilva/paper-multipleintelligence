@@ -1,0 +1,5 @@
+# Artigo ID 9 - 9 Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS).pdf
+
+| ID | Arquivo | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1 (Métricas/Logs) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| 9 | 9 Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS).pdf | Aprovado | Sim | Sim | Sim | Sim | Sim | Não | Não | Não | Resultados de um "multiple intelligences diagnostic test (MIT)". Não há menção de extração de logs de interação para modelar perfis de MI. | Os resultados do MIT são usados para adaptar os materiais de aprendizagem (estratégias de apresentação) às inteligências preferidas (linguística verbal, lógico-matemática, visual-espacial). Também há adaptação baseada em testes de prontidão (módulos de revisão ou exploração). | **Benefícios:** Melhor ganho de aprendizado, maior retenção e aplicação do conhecimento, atitude mais positiva dos alunos quando o estilo de instrução corresponde à MI. **Desafios:** Não abordados. | Não abordado |
