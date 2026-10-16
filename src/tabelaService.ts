@@ -21,13 +21,29 @@ export class TabelaService {
       .map(l => l.trim())
       .filter(l => l.startsWith('|') && l.endsWith('|'));
 
-    // Filtra cabeçalhos e separadores da resposta
-    const linhasDados = linhas.filter(l => {
+    // Localiza a linha separadora padrão de markdown (ex: |---|---|...)
+    const idxSeparador = linhas.findIndex(l => {
       const semPipes = l.replace(/\|/g, '').trim();
-      const isSeparador = /^[-:\s]+$/.test(semPipes);
-      const isCabecalho = /Veredito\s*Final/i.test(l) || /Métricas\/Logs/i.test(l) || /I01/i.test(l);
-      return !isSeparador && !isCabecalho;
+      return semPipes.length > 0 && /^[-:\s]+$/.test(semPipes);
     });
+
+    let linhasDados: string[] = [];
+
+    if (idxSeparador !== -1 && idxSeparador + 1 < linhas.length) {
+      // Todas as linhas após o separador são linhas de dados
+      linhasDados = linhas.slice(idxSeparador + 1);
+    } else {
+      // Fallback: se não achar o separador explícito, filtra apenas o cabeçalho pelas primeiras células
+      linhasDados = linhas.filter(l => {
+        const celulas = l.split('|').slice(1, -1).map(c => c.trim().toLowerCase());
+        const primeira = celulas[0] || '';
+        const segunda = celulas[1] || '';
+        const isCabecalho = primeira === 'id' || primeira === 'veredito final' || segunda === 'arquivo';
+        const semPipes = l.replace(/\|/g, '').trim();
+        const isSeparador = /^[-:\s]+$/.test(semPipes);
+        return !isCabecalho && !isSeparador;
+      });
+    }
 
     let dadosBrutos: string[] = [];
 
