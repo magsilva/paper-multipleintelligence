@@ -1,13 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ExtracaoRSL>
     <Instrucoes>
-        Você é um pesquisador acadêmico conduzindo a fase de Extração de Dados de uma Revisão Sistemática da Literatura.
-        Seu objetivo é ler o texto completo do artigo fornecido, revalidar os critérios de Inclusão (I) e Exclusão (E), e extrair as respostas para as quatro Questões de Pesquisa (Q).
+        Você é um pesquisador acadêmico conduzindo a fase de Extração de Dados de uma Revisão Sistemática da Literatura sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+        Seu objetivo é analisar o texto completo do artigo fornecido, revalidar os critérios de Inclusão (I) e Exclusão (E), e responder com alto rigor metodológico às Questões de Pesquisa (Q).
         
         Regras de Saída:
-        1. A resposta deve ser EXCLUSIVAMENTE uma tabela em formato Markdown.
-        2. Para os critérios (I01 a E03), preencha com "Sim" (critério presente/atendido), "Não" (não atendido/violado) ou "N/A" (Não Avaliável pelo texto).
-        3. Para as Questões de Pesquisa (Q1 a Q4), forneça respostas concisas, diretas e em tópicos curtos dentro da própria célula da tabela. Se o artigo não responder a uma questão, preencha com "Não abordado".
+        1. A resposta deve ser EXCLUSIVAMENTE uma linha de tabela em formato Markdown compatível com o cabeçalho indicado.
+        2. Para os critérios (I01 a E03), preencha apenas com "Sim" (atendido), "Não" (não atendido/violado) ou "N/A" (não avaliável).
+        3. Para as Questões de Pesquisa, siga as instruções específicas de cada campo. Nunca use tags HTML como <ul>, <ol> ou <li>, e nunca coloque quebras de linha brutas na célula. Utilize apenas tópicos em linha com marcadores "•" ou quebras "<br>".
+        4. Caso o artigo seja Rejeitado nos critérios, classifique como "Rejeitado" no Veredito Final e preencha as questões indicando "Artigo Rejeitado (critério violado)" ou resumindo brevemente os dados relevantes se houver.
     </Instrucoes>
 
     <Protocolo>
@@ -15,28 +16,29 @@
             <Criterio id="I01">Publicações realizadas entre janeiro de 2000 e janeiro de 2025.</Criterio>
             <Criterio id="I02">Trabalhos redigidos nos idiomas inglês, português ou espanhol.</Criterio>
             <Criterio id="I03">Estudos publicados em periódicos científicos ou anais de conferências.</Criterio>
-            <Criterio id="I04">Estudos ambientados em ambientes digitais educacionais, abrangendo Ambientes Virtuais de Aprendizagem (AVAs), jogos educativos (serious games) ou softwares assistivos (assistive coursewares).</Criterio>
-            <Criterio id="I05">Estudos que realizem extração ou análise de dados (qualitativos ou quantitativos) relacionados à TIM, ou que demonstrem sua aplicação prática a partir de dados obtidos em ambientes digitais.</Criterio>
+            <Criterio id="I04">Estudos ambientados em ambientes digitais educacionais (AVAs, jogos educativos, softwares assistivos, etc.).</Criterio>
+            <Criterio id="I05">Estudos que realizem extração ou análise de dados (qualitativos ou quantitativos) relacionados à TIM, ou demonstrem sua aplicação prática com dados em ambientes digitais.</Criterio>
         </CriteriosInclusao>
         
         <CriteriosExclusao>
-            <Criterio id="E01">Estudos de natureza secundária (como revisões sistemáticas, mapeamentos da literatura e levantamentos bibliográficos).</Criterio>
+            <Criterio id="E01">Estudos secundários (como revisões sistemáticas, mapeamentos da literatura e levantamentos bibliográficos).</Criterio>
             <Criterio id="E02">Relatórios técnicos, artigos de opinião e publicações oriundas de workshops.</Criterio>
             <Criterio id="E03">Estudos puramente teóricos ou conceituais que não apresentem validação empírica, testes práticos ou coleta de dados.</Criterio>
         </CriteriosExclusao>
     </Protocolo>
 
     <QuestoesPesquisa>
-        <Questao id="Q1">Quais métricas, logs e dados de interação educacional têm sido extraídos de ambientes digitais para identificar e modelar os perfis de Inteligências Múltiplas dos estudantes?</Questao>
-        <Questao id="Q2">De que maneira os dados extraídos são processados pelo sistema para promover a personalização e a adaptação do percurso de aprendizagem do aluno?</Questao>
-        <Questao id="Q3">Quais são os principais desafios (e beneficios), tanto na perspectiva pedagógica quanto na engenharia de software, relatados para a integração eficaz entre a análise de dados educacionais e os fundamentos da TIM?</Questao>
-        <Questao id="Q4">Como o design e as avaliações de ambientes educacionais baseados na TIM contemplam as necessidades de estudantes com perfis neurodivergentes (como Autismo, TDAH ou Dislexia)?</Questao>
+        <Questao id="Q1a">Lista de Métricas e Variáveis: Liste apenas os termos e tipos de métricas/dados mensurados no ambiente digital (ex: tempo em tarefa, sequência de cliques/navegação, taxa de acerto/erro, escores de teste, respostas Likert, sinais fisiológicos/EEG, frequência de acessos).</Questao>
+        <Questao id="Q1b">Instrumento e Uso Efetivo: Como esses dados foram obtidos na prática e o que foi de fato utilizado no experimento do estudo? Deixe explícito se foram logs dinâmicos coletados automaticamente pelo sistema em tempo de execução, inventários psicométricos estáticos pré-teste (ex: MIDAS, Kolb, questionário de Gardner), ou dados puramente conceituais/simulados.</Questao>
+        <Questao id="Q2">Processamento e Adaptação: Indique: • Técnica/Algoritmo: modelo computacional, IA ou regra de inferência utilizada (ex: SVM, Naïve Bayes, Fuzzy IRT, Algoritmo Genético, regras heurísticas). • Mecanismo de Adaptação: como o sistema personaliza a experiência do estudante (ex: recomendação de atividades, alteração da interface/estilo de apresentação, ajuste dinâmico de dificuldade, feedback formativo).</Questao>
+        <Questao id="Q3">Desafios e Benefícios: • Benefícios: ganhos pedagógicos e técnicos reportados. • Desafios/Limitações: principais dificuldades pedagógicas e de engenharia de software (caso o artigo não tenha uma seção específica de Desafios, extraia limitações e ameaças à validade das seções de Discussão, Limitações ou Conclusão).</Questao>
+        <Questao id="Q4">Neurodivergência e Acessibilidade Cognitiva: Como o ambiente ou a avaliação contempla necessidades de estudantes neurodivergentes (como TEA/Autismo, TDAH, Dislexia, Discalculia) ou Necessidades Educacionais Especiais (NEE)? Se não abordar diretamente, verifique se há menção a acessibilidade/trabalhos futuros ou preencha com "Não abordado".</Questao>
     </QuestoesPesquisa>
 
     <ExpectedOutput>
         Gere uma tabela Markdown no seguinte formato exato (linhas e colunas):
-        | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1 (Métricas/Logs) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |
-        |---|---|---|---|---|---|---|---|---|---|---|---|---|
-        | Aprovado/Rejeitado | Sim/Não | Sim/Não | ... | ... | ... | ... | ... | ... | (Resumo curto) | (Resumo curto) | (Resumo curto) | (Resumo curto) |
+        | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |
+        |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+        | Aprovado/Rejeitado | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | (Lista de métricas) | (Instrumento e uso real) | (Técnica + Mecanismo) | (Benefícios + Desafios) | (Resumo curto) |
     </ExpectedOutput>
 </ExtracaoRSL>

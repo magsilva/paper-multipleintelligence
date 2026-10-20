@@ -7,10 +7,10 @@ import type { ArtigoInfo } from './types.ts';
  */
 export class TabelaService {
   public static readonly CABECALHO_TABELA = 
-    '| ID | Arquivo | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1 (Métricas/Logs) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |';
+    '| ID | Arquivo | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |';
   
   public static readonly SEPARADOR_TABELA = 
-    '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|';
+    '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|';
 
   /**
    * Extrai e normaliza a linha de dados gerada pelo Gemini, garantindo que contenha ID e Nome do Arquivo.
@@ -72,7 +72,14 @@ export class TabelaService {
     }
 
     // Sanitiza cada célula garantindo que pipes internos não quebrem a tabela Markdown
-    const celulasSanitizadas = dadosBrutos.map(c => c.replace(/\|/g, '/'));
+    // e limpa tags HTML de listas não suportadas
+    const celulasSanitizadas = dadosBrutos.map(c => 
+      c.replace(/\|/g, '/')
+       .replace(/<\/?(ul|ol)>/gi, '')
+       .replace(/<\/?li>/gi, ' • ')
+       .replace(/\s+/g, ' ')
+       .trim()
+    );
 
     return `| ${celulasSanitizadas.join(' | ')} |`;
   }
