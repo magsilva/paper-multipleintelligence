@@ -10,7 +10,8 @@
         3. Para as Questões de Pesquisa, NUNCA use tags HTML (como <br>, <ul>, <ol>, <li>) e NUNCA use caracteres de marcadores/bullets (como •, -, *).
         4. Para listas de itens (Q1a), separe os termos estritamente por ponto e vírgula seguido de espaço ("; ").
         5. Para campos compostos (Q1b, Q2, Q3), separe as partes usando duas barras (" // ") e seus respectivos rótulos (ex: "Técnica: ... // Mecanismo: ...").
-        6. Caso o artigo seja Rejeitado nos critérios, classifique como "Rejeitado" no Veredito Final e preencha as questões indicando "Artigo Rejeitado" ou resumindo brevemente os dados relevantes se houver.
+        6. Regra de Veredito: Para um artigo ser Aprovado, TODOS os critérios inclusivos (I01 a I05) DEVEM ser "Sim" E TODOS os critérios exclusivos (E01 a E04) DEVEM ser "Não". Se qualquer inclusivo for "Não" ou qualquer exclusivo for "Sim", classifique obrigatoriamente como "Rejeitado" no Veredito Final.
+        7. Caso o artigo seja Rejeitado nos critérios, preencha as questões indicando "Artigo Rejeitado" ou resumindo brevemente os dados relevantes se houver.
     </Instrucoes>
 
     <Protocolo>
@@ -26,6 +27,7 @@
             <Criterio id="E01">Estudos secundários (como revisões sistemáticas, mapeamentos da literatura e levantamentos bibliográficos).</Criterio>
             <Criterio id="E02">Relatórios técnicos, artigos de opinião e publicações oriundas de workshops.</Criterio>
             <Criterio id="E03">Estudos puramente teóricos ou conceituais que não apresentem validação empírica, testes práticos ou coleta de dados.</Criterio>
+            <Criterio id="E04">Artigos retraídos ou não aceitos pelos pares (artigos despublicados, retratados ou sem processo formal de peer-review).</Criterio>
         </CriteriosExclusao>
     </Protocolo>
 
@@ -39,8 +41,8 @@
 
     <ExpectedOutput>
         Gere uma tabela Markdown no seguinte formato exato (linhas e colunas):
-        | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |
-        |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-        | Aprovado/Rejeitado | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | (Métrica 1; Métrica 2; Métrica 3) | Instrumento: (...) // Uso Efetivo: (...) | Técnica: (...) // Mecanismo: (...) | Benefícios: (...) // Desafios/Limitações: (...) | (Não abordado ou resumo curto) |
+        | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | E04 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |
+        |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+        | Aprovado/Rejeitado | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | Sim/Não | (Métrica 1; Métrica 2) | Instrumento: (...) // Uso Efetivo: (...) | Técnica: (...) // Mecanismo: (...) | Benefícios: (...) // Desafios/Limitações: (...) | (Não abordado ou resumo curto) |
     </ExpectedOutput>
 </ExtracaoRSL>

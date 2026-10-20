@@ -31,7 +31,7 @@ export class GeminiService {
         IMPORTANTE: Na tabela Markdown de saída, as duas primeiras colunas DEVEM ser:
         1ª coluna: ID (preencher com "${artigo.id}")
         2ª coluna: Arquivo (preencher com "${artigo.nomeArquivo}")
-        Em seguida, preencha as colunas: Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1 | Q2 | Q3 | Q4
+        Em seguida, preencha as colunas: Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | E04 | Q1a | Q1b | Q2 | Q3 | Q4
     </InstrucaoColunas>
 </ContextoArtigoAtual>
 `;

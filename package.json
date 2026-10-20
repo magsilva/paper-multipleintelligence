@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "start": "node leitorArtigo.ts",
-    "analisar": "node leitorArtigo.ts"
+    "analisar": "node leitorArtigo.ts",
+    "reprocessar": "node leitorArtigo.ts --reprocessar-tabela"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

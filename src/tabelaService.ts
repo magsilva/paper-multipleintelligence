@@ -7,10 +7,37 @@ import type { ArtigoInfo } from './types.ts';
  */
 export class TabelaService {
   public static readonly CABECALHO_TABELA = 
-    '| ID | Arquivo | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |';
+    '| ID | Arquivo | Veredito Final | I01 | I02 | I03 | I04 | I05 | E01 | E02 | E03 | E04 | Q1a (Métricas/Variáveis) | Q1b (Instrumento/Uso Real) | Q2 (Processamento/Adaptação) | Q3 (Desafios/Benefícios) | Q4 (Neurodivergência) |';
   
   public static readonly SEPARADOR_TABELA = 
-    '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|';
+    '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|';
+
+  /**
+   * Avalia programaticamente o veredito final com base estrita nos critérios da RSL:
+   * Aprovado se e somente se:
+   * - TODOS os critérios inclusivos (I01..I05) forem "Sim"
+   * - TODOS os critérios exclusivos (E01..E04) forem "Não"
+   */
+  public static calcularVeredito(celulas: string[]): string {
+    const isSim = (val?: string) => {
+      if (!val) return false;
+      const v = val.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return v === 'sim' || v === 'yes' || v === 'true' || v === 's';
+    };
+
+    const isNao = (val?: string) => {
+      if (!val) return false;
+      const v = val.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return v === 'nao' || v === 'no' || v === 'false' || v === 'n';
+    };
+
+    // Índices em celulas:
+    // 0: ID, 1: Arquivo, 2: Veredito, 3: I01, 4: I02, 5: I03, 6: I04, 7: I05, 8: E01, 9: E02, 10: E03, 11: E04
+    const inclusivosOk = [3, 4, 5, 6, 7].every(i => isSim(celulas[i]));
+    const exclusivosOk = [8, 9, 10, 11].every(i => isNao(celulas[i]));
+
+    return inclusivosOk && exclusivosOk ? 'Aprovado' : 'Rejeitado';
+  }
 
   /**
    * Extrai e normaliza a linha de dados gerada pelo Gemini, garantindo que contenha ID e Nome do Arquivo.
@@ -64,6 +91,16 @@ export class TabelaService {
       } else {
         // Se a IA gerou a partir de 'Veredito Final', prefixamos ID e Arquivo
         dadosBrutos = [artigo.id, artigo.nomeArquivo, ...celulas];
+      }
+
+      // Se a IA gerou no formato com 16 colunas (sem E04), insere 'Não' para E04
+      if (dadosBrutos.length === 16) {
+        dadosBrutos.splice(11, 0, 'Não');
+      }
+
+      // Validação estrita por lógica programática do Veredito Final
+      if (dadosBrutos.length >= 12) {
+        dadosBrutos[2] = this.calcularVeredito(dadosBrutos);
       }
     } else {
       // Fallback de contingência caso a IA não tenha formatado como tabela
@@ -158,5 +195,64 @@ export class TabelaService {
     }
 
     fs.writeFileSync(caminhoCsv, '\uFEFF' + linhasCsv.join('\n'), 'utf8'); // BOM UTF-8 para Excel
+  }
+
+  /**
+   * Atualiza a tabela Markdown existente e o CSV, adicionando a coluna E04 se ausente
+   * e recalculando o Veredito Final com base estrita na lógica de inclusão/exclusão.
+   */
+  public static reprocessarTabelaExistente(caminhoTabelaMd: string, caminhoCsv: string): { total: number; corrigidos: number } {
+    if (!fs.existsSync(caminhoTabelaMd)) {
+      return { total: 0, corrigidos: 0 };
+    }
+
+    const conteudo = fs.readFileSync(caminhoTabelaMd, 'utf8');
+    const linhas = conteudo
+      .split('\n')
+      .map(l => l.trim())
+      .filter(l => l.startsWith('|') && l.endsWith('|'));
+
+    if (linhas.length <= 2) {
+      return { total: 0, corrigidos: 0 };
+    }
+
+    let corrigidos = 0;
+    const novasLinhasDados: string[] = [];
+
+    for (let i = 2; i < linhas.length; i++) {
+      const linha = linhas[i];
+      const semPipes = linha.replace(/\|/g, '').trim();
+      if (/^[-:\s]+$/.test(semPipes)) continue;
+
+      const celulas = linha
+        .split('|')
+        .slice(1, -1)
+        .map(c => c.trim());
+
+      if (celulas.length < 12) {
+        novasLinhasDados.push(linha);
+        continue;
+      }
+
+      // Se não tinha E04 (tinha 16 colunas), insere 'Não' para E04
+      if (celulas.length === 16) {
+        celulas.splice(11, 0, 'Não');
+      }
+
+      const vereditoAnterior = celulas[2];
+      const vereditoCalculado = this.calcularVeredito(celulas);
+      if (vereditoAnterior !== vereditoCalculado) {
+        corrigidos++;
+      }
+      celulas[2] = vereditoCalculado;
+
+      novasLinhasDados.push(`| ${celulas.join(' | ')} |`);
+    }
+
+    const novoMd = `${this.CABECALHO_TABELA}\n${this.SEPARADOR_TABELA}\n${novasLinhasDados.join('\n')}\n`;
+    fs.writeFileSync(caminhoTabelaMd, novoMd, 'utf8');
+    this.sincronizarComCsv(caminhoTabelaMd, caminhoCsv);
+
+    return { total: novasLinhasDados.length, corrigidos };
   }
 }

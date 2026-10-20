@@ -48,6 +48,13 @@ async function main() {
   let artigosParaProcessar: ArtigoInfo[] = [];
   const argumentoArquivo = process.argv[2];
 
+  if (argumentoArquivo === '--reprocessar-tabela' || argumentoArquivo === '--sincronizar') {
+    console.log(`[Modo] Reprocessando cabeçalhos e aplicando validação lógica na tabela existente...`);
+    const { total, corrigidos } = TabelaService.reprocessarTabelaExistente(caminhoTabelaMd, caminhoTabelaCsv);
+    console.log(`[OK] Tabela reprocessada: ${total} linha(s) analisada(s), ${corrigidos} veredito(s) corrigido(s) com sucesso.`);
+    return;
+  }
+
   if (argumentoArquivo && !argumentoArquivo.startsWith('--')) {
     // Modo arquivo único
     const caminhoCompleto = path.isAbsolute(argumentoArquivo)
