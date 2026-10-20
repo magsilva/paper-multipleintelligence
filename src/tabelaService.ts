@@ -71,14 +71,23 @@ export class TabelaService {
       dadosBrutos = [artigo.id, artigo.nomeArquivo, 'Erro de Formato', textoLimpo];
     }
 
-    // Sanitiza cada célula garantindo que pipes internos não quebrem a tabela Markdown
-    // e limpa tags HTML de listas não suportadas
+    // Sanitiza cada célula garantindo compatibilidade total com Pandas/CSV/Markdown:
+    // 1. Substitui pipes internos por '/' para não quebrar a tabela Markdown
+    // 2. Converte quebras HTML (<br>) em ' // '
+    // 3. Remove tags HTML de listas não suportadas
+    // 4. Remove caracteres de marcadores (bullets •, etc.)
+    // 5. Normaliza espaços e separadores
     const celulasSanitizadas = dadosBrutos.map(c => 
       c.replace(/\|/g, '/')
+       .replace(/<br\s*\/?>/gi, ' // ')
        .replace(/<\/?(ul|ol)>/gi, '')
-       .replace(/<\/?li>/gi, ' • ')
+       .replace(/<\/?li>/gi, '; ')
+       .replace(/[\u2022\u2023\u25E6\u2043\u2219]/g, '')
        .replace(/\s+/g, ' ')
+       .replace(/\s*;\s*;/g, '; ')
+       .replace(/\/\/\s*\/\//g, '// ')
        .trim()
+       .replace(/^[-•*;\s]+/, '')
     );
 
     return `| ${celulasSanitizadas.join(' | ')} |`;
