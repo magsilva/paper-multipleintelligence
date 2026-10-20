@@ -40,6 +40,48 @@ export class TabelaService {
   }
 
   /**
+   * Normaliza um conjunto de células para garantir exatamente as 17 colunas esperadas:
+   * 1. Detecta se E04 foi omitido (se a coluna 11 não for um valor booleano/critério)
+   * 2. Detecta se Q1a e Q1b vieram mesclados em uma única célula e desmembra
+   * 3. Recalcula o Veredito Final estritamente por lógica
+   */
+  public static normalizarColunas(celulas: string[]): string[] {
+    const isSimOuNao = (val?: string) => {
+      if (!val) return false;
+      const v = val.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return ['sim', 'nao', 'yes', 'no', 'true', 'false', 'n/a', 'na'].includes(v);
+    };
+
+    const res = [...celulas];
+
+    // Se o índice 11 não for um critério (Sim/Não/N/A), E04 foi omitido antes das perguntas
+    if (res.length >= 11 && !isSimOuNao(res[11])) {
+      res.splice(11, 0, 'Não');
+    }
+
+    // Se após inserir E04 ainda tiver 16 colunas porque Q1a e Q1b vieram agrupados em uma única célula
+    if (res.length === 16 && res[12] && res[12].includes('// Instrumento:')) {
+      const partesQ1 = res[12].split(/\s*\/\/\s*(?=Instrumento:)/i);
+      if (partesQ1.length >= 2) {
+        res[12] = partesQ1[0].trim();
+        res.splice(13, 0, partesQ1.slice(1).join(' // ').trim());
+      }
+    }
+
+    // Garante preenchimento de colunas mínimas caso a IA tenha truncado
+    while (res.length < 17) {
+      res.push('-');
+    }
+
+    // Recalcula o Veredito Final estritamente por lógica
+    if (res.length >= 12) {
+      res[2] = this.calcularVeredito(res);
+    }
+
+    return res;
+  }
+
+  /**
    * Extrai e normaliza a linha de dados gerada pelo Gemini, garantindo que contenha ID e Nome do Arquivo.
    */
   public static extrairLinhaFormatada(respostaIa: string, artigo: ArtigoInfo): string {
@@ -93,15 +135,7 @@ export class TabelaService {
         dadosBrutos = [artigo.id, artigo.nomeArquivo, ...celulas];
       }
 
-      // Se a IA gerou no formato com 16 colunas (sem E04), insere 'Não' para E04
-      if (dadosBrutos.length === 16) {
-        dadosBrutos.splice(11, 0, 'Não');
-      }
-
-      // Validação estrita por lógica programática do Veredito Final
-      if (dadosBrutos.length >= 12) {
-        dadosBrutos[2] = this.calcularVeredito(dadosBrutos);
-      }
+      dadosBrutos = this.normalizarColunas(dadosBrutos);
     } else {
       // Fallback de contingência caso a IA não tenha formatado como tabela
       const textoLimpo = respostaIa.replace(/\r?\n/g, ' ').substring(0, 100);
@@ -234,19 +268,14 @@ export class TabelaService {
         continue;
       }
 
-      // Se não tinha E04 (tinha 16 colunas), insere 'Não' para E04
-      if (celulas.length === 16) {
-        celulas.splice(11, 0, 'Não');
-      }
-
+      const celulasNormalizadas = this.normalizarColunas(celulas);
       const vereditoAnterior = celulas[2];
-      const vereditoCalculado = this.calcularVeredito(celulas);
+      const vereditoCalculado = celulasNormalizadas[2];
       if (vereditoAnterior !== vereditoCalculado) {
         corrigidos++;
       }
-      celulas[2] = vereditoCalculado;
 
-      novasLinhasDados.push(`| ${celulas.join(' | ')} |`);
+      novasLinhasDados.push(`| ${celulasNormalizadas.join(' | ')} |`);
     }
 
     const novoMd = `${this.CABECALHO_TABELA}\n${this.SEPARADOR_TABELA}\n${novasLinhasDados.join('\n')}\n`;
