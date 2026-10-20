@@ -2,4 +2,5 @@ artigos/*
 node_modules/
 .env
 log.txt
-resultados/*
+resultados/
+.~lock*
