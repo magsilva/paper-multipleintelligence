@@ -53,8 +53,10 @@ function limparResultados() {
         }
       }
     }
-    fs.mkdirSync(path.join(pastaResultados, 'dados'), { recursive: true });
-    console.log(`[OK] Pasta 'resultados' limpa e reinicializada.`);
+    ['tabelas', 'relatorios', 'dossies', 'dados'].forEach(sub => {
+      fs.mkdirSync(path.join(pastaResultados, sub), { recursive: true });
+    });
+    console.log(`[OK] Subpastas de 'resultados/' (tabelas, relatorios, dossies, dados) reinicializadas.`);
   } catch (err: any) {
     console.error(`[Erro] Falha ao limpar conteúdo de resultados:`, err.message);
   }

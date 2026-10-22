@@ -188,49 +188,40 @@ export class TabelaService {
   }
 
   /**
-   * Salva todas as 3 tabelas consolidadas (Markdown e CSV) tanto na raiz quanto dentro da pasta resultados/.
+   * Salva todas as 3 tabelas consolidadas (Markdown e CSV) organizadas na pasta resultados/tabelas/.
    */
-  public static salvarTodasTabelas(pastaRaiz: string, pastaResultados: string, dossies: DossieArtigo[]): void {
-    const destinos = [
-      {
-        mdMestre: path.join(pastaRaiz, 'tabela_revisao_sistematica.md'),
-        csvMestre: path.join(pastaRaiz, 'tabela_revisao_sistematica.csv'),
-        mdQualidade: path.join(pastaRaiz, 'tabela_qualidade.md'),
-        csvQualidade: path.join(pastaRaiz, 'tabela_qualidade.csv'),
-        mdMetricas: path.join(pastaRaiz, 'tabela_metricas_tim.md'),
-        csvMetricas: path.join(pastaRaiz, 'tabela_metricas_tim.csv'),
-      },
-      {
-        mdMestre: path.join(pastaResultados, 'tabela_revisao_sistematica.md'),
-        csvMestre: path.join(pastaResultados, 'tabela_revisao_sistematica.csv'),
-        mdQualidade: path.join(pastaResultados, 'tabela_qualidade.md'),
-        csvQualidade: path.join(pastaResultados, 'tabela_qualidade.csv'),
-        mdMetricas: path.join(pastaResultados, 'tabela_metricas_tim.md'),
-        csvMetricas: path.join(pastaResultados, 'tabela_metricas_tim.csv'),
-      }
-    ];
-
-    for (const d of destinos) {
-      this.atualizarTabelaMestre(d.mdMestre, d.csvMestre, dossies);
-      this.atualizarTabelaQualidade(d.mdQualidade, d.csvQualidade, dossies);
-      this.atualizarTabelaMetricasTim(d.mdMetricas, d.csvMetricas, dossies);
+  public static salvarTodasTabelas(pastaResultados: string, dossies: DossieArtigo[]): void {
+    const pastaTabelas = path.join(pastaResultados, 'tabelas');
+    if (!fs.existsSync(pastaTabelas)) {
+      fs.mkdirSync(pastaTabelas, { recursive: true });
     }
+
+    const mdMestre = path.join(pastaTabelas, 'tabela_revisao_sistematica.md');
+    const csvMestre = path.join(pastaTabelas, 'tabela_revisao_sistematica.csv');
+    const mdQualidade = path.join(pastaTabelas, 'tabela_qualidade.md');
+    const csvQualidade = path.join(pastaTabelas, 'tabela_qualidade.csv');
+    const mdMetricas = path.join(pastaTabelas, 'tabela_metricas_tim.md');
+    const csvMetricas = path.join(pastaTabelas, 'tabela_metricas_tim.csv');
+
+    this.atualizarTabelaMestre(mdMestre, csvMestre, dossies);
+    this.atualizarTabelaQualidade(mdQualidade, csvQualidade, dossies);
+    this.atualizarTabelaMetricasTim(mdMetricas, csvMetricas, dossies);
   }
 
   /**
-   * Salva o dossiê individual completo em Markdown na pasta resultados/.
+   * Salva o dossiê individual do artigo em Markdown na pasta resultados/dossies/
+   * e os dados estruturados em resultados/dados/.
    */
   public static salvarDossieIndividual(pastaResultados: string, dossie: DossieArtigo): void {
-    if (!fs.existsSync(pastaResultados)) {
-      fs.mkdirSync(pastaResultados, { recursive: true });
-    }
+    const pastaDossies = path.join(pastaResultados, 'dossies');
+    const pastaDados = path.join(pastaResultados, 'dados');
+
+    [pastaDossies, pastaDados].forEach(dir => {
+      if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+    });
 
     const nomeBase = `${dossie.id}_${dossie.nomeArquivo.replace(/\.pdf$/i, '')}`;
-    const caminhoMd = path.join(pastaResultados, `${nomeBase}.md`);
-    const pastaDados = path.join(pastaResultados, 'dados');
-    if (!fs.existsSync(pastaDados)) {
-      fs.mkdirSync(pastaDados, { recursive: true });
-    }
+    const caminhoMd = path.join(pastaDossies, `${nomeBase}.md`);
     const caminhoJson = path.join(pastaDados, `${nomeBase}.json`);
 
     // 1. Salva o JSON estruturado para persistência e reprocessamento

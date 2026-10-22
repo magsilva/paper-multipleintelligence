@@ -159,9 +159,14 @@ function executarComparacao() {
   const caminhoGabaritoFallback = path.join(process.cwd(), 'gabarito_danilo.csv');
   const caminhoAlvoGabarito = fs.existsSync(caminhoGabarito) ? caminhoGabarito : caminhoGabaritoFallback;
 
-  const caminhoResultados = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
+  const caminhoResultadosTabelas = path.join(process.cwd(), 'resultados', 'tabelas', 'tabela_revisao_sistematica.csv');
+  const caminhoResultadosRaiz = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
   const caminhoResultadosAlt = path.join(process.cwd(), 'resultados', 'tabela_revisao_sistematica.csv');
-  const caminhoAlvoResultados = fs.existsSync(caminhoResultados) ? caminhoResultados : caminhoResultadosAlt;
+
+  let caminhoAlvoResultados = caminhoResultadosTabelas;
+  if (!fs.existsSync(caminhoAlvoResultados)) {
+    caminhoAlvoResultados = fs.existsSync(caminhoResultadosAlt) ? caminhoResultadosAlt : caminhoResultadosRaiz;
+  }
 
   console.log(`========================================================================`);
   console.log(`  ALGORITMO DE COMPARAÇÃO COM GABARITO (AVALIAÇÃO DE CONCORDÂNCIA)`);
@@ -291,9 +296,14 @@ function executarComparacao() {
     console.log(`[Perfeito] Concordância de 100% em todos os artigos comparados!`);
   }
 
-  // Gera o relatório em Markdown
-  const caminhoRelatorioMd = path.join(process.cwd(), 'relatorio_comparacao_gabarito.md');
-  const caminhoRelatorioCsv = path.join(process.cwd(), 'relatorio_comparacao_gabarito.csv');
+  // Gera o relatório em Markdown e CSV na pasta resultados/relatorios/
+  const pastaRelatorios = path.join(process.cwd(), 'resultados', 'relatorios');
+  if (!fs.existsSync(pastaRelatorios)) {
+    fs.mkdirSync(pastaRelatorios, { recursive: true });
+  }
+
+  const caminhoRelatorioMd = path.join(pastaRelatorios, 'relatorio_comparacao_gabarito.md');
+  const caminhoRelatorioCsv = path.join(pastaRelatorios, 'relatorio_comparacao_gabarito.csv');
 
   let md = `# Relatório de Comparação: Gabarito Danilo vs. Sistema RSL\n\n`;
   md += `* **Data da Comparação:** ${new Date().toLocaleString('pt-BR')}\n`;

@@ -20,18 +20,15 @@ async function main() {
   const pastaArtigos = path.join(process.cwd(), 'artigos');
   const pastaPrompts = path.join(process.cwd(), 'prompts');
   const pastaResultados = path.join(process.cwd(), 'resultados');
-  const pastaDadosResultados = path.join(pastaResultados, 'dados');
+  const pastaTabelas = path.join(pastaResultados, 'tabelas');
+  const pastaDossies = path.join(pastaResultados, 'dossies');
+  const pastaDados = path.join(pastaResultados, 'dados');
+  const pastaRelatorios = path.join(pastaResultados, 'relatorios');
 
   const caminhoAjustesManuais = path.join(process.cwd(), 'ajustes_manuais.json');
-  const caminhoTabelaMestreMd = path.join(process.cwd(), 'tabela_revisao_sistematica.md');
-  const caminhoTabelaMestreCsv = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
-  const caminhoTabelaQualidadeMd = path.join(process.cwd(), 'tabela_qualidade.md');
-  const caminhoTabelaQualidadeCsv = path.join(process.cwd(), 'tabela_qualidade.csv');
-  const caminhoTabelaMetricasMd = path.join(process.cwd(), 'tabela_metricas_tim.md');
-  const caminhoTabelaMetricasCsv = path.join(process.cwd(), 'tabela_metricas_tim.csv');
 
   // Garante que os diretórios necessários existem
-  [pastaResultados, pastaDadosResultados].forEach(dir => {
+  [pastaResultados, pastaTabelas, pastaDossies, pastaDados, pastaRelatorios].forEach(dir => {
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
   });
 
@@ -64,7 +61,7 @@ async function main() {
       TabelaService.salvarDossieIndividual(pastaResultados, d);
     }
 
-    TabelaService.salvarTodasTabelas(process.cwd(), pastaResultados, dossiesSalvos);
+    TabelaService.salvarTodasTabelas(pastaResultados, dossiesSalvos);
 
     console.log(`[Sucesso] ${dossiesSalvos.length} artigo(s) recalculados e sincronizados com sucesso.`);
     return;
@@ -250,15 +247,16 @@ async function main() {
     return a.nomeArquivo.localeCompare(b.nomeArquivo);
   });
 
-  TabelaService.salvarTodasTabelas(process.cwd(), pastaResultados, listaConsolidada);
+  TabelaService.salvarTodasTabelas(pastaResultados, listaConsolidada);
 
   console.log(`========================================================================`);
   console.log(`Pipeline concluído com sucesso!`);
-  console.log(`1. Tabela Mestre da RSL:     tabela_revisao_sistematica.md / .csv`);
-  console.log(`2. Tabela de Qualidade (CQ):  tabela_qualidade.md / .csv`);
-  console.log(`3. Tabela Métricas x TIM:     tabela_metricas_tim.md / .csv`);
-  console.log(`(Tabelas exportadas tanto na raiz quanto na pasta 'resultados/')`);
-  console.log(`4. Dossiês Detalhados:        ${pastaResultados}`);
+  console.log(`* Tabelas Consolidadas da RSL: resultados/tabelas/`);
+  console.log(`  - tabela_revisao_sistematica.md / .csv`);
+  console.log(`  - tabela_qualidade.md / .csv`);
+  console.log(`  - tabela_metricas_tim.md / .csv`);
+  console.log(`* Dossiês Detalhados por Artigo: resultados/dossies/`);
+  console.log(`* Dados JSON Estruturados:      resultados/dados/`);
   console.log(`========================================================================\n`);
 }
 

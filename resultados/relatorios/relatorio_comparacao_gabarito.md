@@ -1,6 +1,6 @@
 # Relatório de Comparação: Gabarito Danilo vs. Sistema RSL
 
-* **Data da Comparação:** 22/10/2026, 14:08:34
+* **Data da Comparação:** 22/10/2026, 14:30:03
 * **Gabarito Utilizado:** `referencia/gabarito_danilo.csv`
 * **Resultados Analisados:** `tabela_revisao_sistematica.csv`
 * **Total de Artigos Comparados:** 16
