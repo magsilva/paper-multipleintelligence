@@ -9,6 +9,9 @@ node_modules/
 artigos/*
 !artigos/.gitkeep
 
+# Backups locais
+resultados_backup/
+
 # Arquivos temporários de editores e planilhas
 .~lock*
 log.txt

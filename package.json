@@ -5,6 +5,9 @@
   "scripts": {
     "start": "node leitorArtigo.ts",
     "analisar": "node leitorArtigo.ts",
+    "limpar": "node scripts/limparResultados.ts",
+    "resetar": "node scripts/limparResultados.ts",
+    "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
     "sincronizar": "node leitorArtigo.ts --sincronizar",
     "reprocessar": "node leitorArtigo.ts --sincronizar"
   },
