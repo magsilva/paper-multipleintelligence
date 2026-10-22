@@ -5,6 +5,8 @@
   "scripts": {
     "start": "node leitorArtigo.ts",
     "analisar": "node leitorArtigo.ts",
+    "comparar": "node scripts/compararGabarito.ts",
+    "validar": "node scripts/compararGabarito.ts",
     "limpar": "node scripts/limparResultados.ts",
     "resetar": "node scripts/limparResultados.ts",
     "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
