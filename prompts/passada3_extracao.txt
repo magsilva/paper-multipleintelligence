@@ -1,63 +1,72 @@
-Você é um pesquisador acadêmico especialista conduzindo a fase de Extração de Dados Profunda de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtracaoRSL>
+    <Instrucoes>
+        Você é um pesquisador acadêmico conduzindo a fase de Extração de Dados Profunda (Passada 3) de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+        Seu objetivo é analisar minuciosamente o texto completo do artigo fornecido e responder com alto rigor acadêmico às questões de pesquisa (Q), extraindo métricas, mapeamentos com a TIM e os processos de adaptação.
+    </Instrucoes>
 
-Seu objetivo nesta ETAPA 3 (EXTRAÇÃO DE DADOS) é ler o texto completo do artigo em anexo e extrair minuciosamente as informações solicitadas.
+    <QuestoesPesquisa>
+        <Metadados>
+            Identifique o título oficial e completo do artigo exatamente como aparece na primeira página, bem como autores e ano de publicação.
+        </Metadados>
+        
+        <Questao id="InventarioMetricas">
+            Liste as métricas, variáveis e indicadores mensurados no ambiente digital. Para cada métrica, descreva brevemente seu conceito e cite como ela foi utilizada/coletada na prática no estudo (logs de sistema, questionários psicométricos, testes de conhecimento, sensores).
+        </Questao>
 
-Requisitos de extração:
-1. Título Oficial do Artigo: Extraia o título original completo exatamente como aparece na primeira página do artigo.
-2. Autores e Ano: Lista de autores e ano de publicação.
-3. Inventário de Métricas e Variáveis:
-   - Identifique todas as métricas, variáveis ou indicadores mensurados no estudo (ex: tempo em tarefa, sequência de navegação, taxa de acertos, frequência de acessos, escores de teste, respostas Likert, sinais fisiológicos/EEG, etc.).
-   - Para cada métrica: nome exato, breve descrição conceitual (o que mede) e como foi utilizada/obtida na prática no estudo (instrumento: log de LMS, questionário, sensor, teste).
-4. Tabela de Métricas x Inteligências Múltiplas (Q1):
-   - Mapeie a relação de cada métrica com as Inteligências Múltiplas de Howard Gardner (Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista).
-   - Explique como essa métrica se relaciona com a inteligência correspondente no contexto do ambiente digital.
-5. Processo de Adaptação Orientado a Métricas (Q2):
-   - Mapeie como o processo de adaptação do sistema usou essas métricas.
-   - Para cada relação, identifique:
-     * Metrica(s) utilizada(s) como entrada;
-     * Técnica computacional / Algoritmo / Modelo de inferência (ex: SVM, Naïve Bayes, Fuzzy IRT, regras baseadas em limiares, etc.);
-     * Mecanismo de adaptação / personalização gerado no ambiente (ex: recomendação de atividade, ajuste dinâmico de dificuldade, reordenação de conteúdo, alteração de interface).
-6. Melhores Adaptações Identificadas:
-   - Dentro do contexto do artigo, quais foram as adaptações mais eficazes ou bem-sucedidas segundo os autores? Quais trouxeram maiores ganhos de aprendizagem, engajamento ou motivação?
-7. Benefícios e Desafios:
-   - Principais benefícios pedagógicos e técnicos reportados.
-   - Principais desafios e limitações reportadas.
-8. Neurodivergência e Acessibilidade Cognitiva:
-   - Como o sistema contempla alunos neurodivergentes (TEA, TDAH, Dislexia, Discalculia) ou NEE? Caso não aborde, declare explicitamente "Não abordado".
+        <Questao id="Q1">
+            Tabela das Métricas com Inteligências Múltiplas: Como essas métricas estão relacionadas às inteligências múltiplas de Howard Gardner? Mapeie cada métrica às inteligências correspondentes (Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista) e explique como se relacionam.
+        </Questao>
 
-A saída DEVE ser estritamente um JSON no seguinte formato (sem texto antes ou depois, sem markdown adicional):
-{
-  "titulo_artigo": "Título completo e exato do artigo",
-  "autores": ["Autor 1", "Autor 2"],
-  "ano": 2022,
-  "inventario_metricas": [
-    {
-      "nome": "Nome da métrica",
-      "descricao": "Breve descrição do que a métrica mede",
-      "como_foi_utilizada": "Instrumento e forma de coleta/mensuração prática no experimento"
-    }
-  ],
-  "relacao_metricas_tim": [
-    {
-      "metrica": "Nome da métrica",
-      "inteligencias_relacionadas": ["Lógico-Matemática", "Espacial/Visual"],
-      "como_se_relaciona": "Explicação concisa e acadêmica de como a métrica mensura ou estimula tais inteligências no ambiente"
-    }
-  ],
-  "processo_adaptacao": [
-    {
-      "metricas_usadas": ["Métrica A", "Métrica B"],
-      "tecnica_computacional": "Técnica, algoritmo de IA ou regra de decisão utilizada",
-      "mecanismo_adaptacao": "Como o ambiente adapta a experiência do estudante com base nessas métricas"
-    }
-  ],
-  "melhores_adaptacoes": [
-    {
-      "adaptacao": "Nome/Tipo da adaptação realizada",
-      "evidencia_ou_resultado": "Evidência empírica ou resultado reportado pelos autores demonstrando sua eficácia"
-    }
-  ],
-  "beneficios": "Ganhos pedagógicos e técnicos comprovados ou observados",
-  "desafios_limitacoes": "Principais limitações técnicas, metodológicas ou de implementação reportadas",
-  "neurodivergencia_acessibilidade": "Detalhamento de suporte a neurodivergência ou 'Não abordado'"
-}
+        <Questao id="Q2">
+            Processo de Adaptação Orientado a Métricas: Como o processo de adaptação do sistema usou as métricas? Mapeie em formato de tabela o fluxo: [Métrica(s) de entrada] -> [Técnica computacional / algoritmo de IA ou regra de decisão] -> [Mecanismo de adaptação / personalização gerado no ambiente].
+        </Questao>
+
+        <Questao id="MelhoresAdaptacoes">
+            Dentro do contexto do artigo, quais são as melhores adaptações identificadas? Quais estratégias ou adaptações trouxeram os maiores ganhos comprovados de aprendizagem, engajamento ou desempenho segundo os autores?
+        </Questao>
+
+        <Questao id="SinteseComplementar">
+            Resuma os principais benefícios pedagógicos e técnicos reportados, os desafios/limitações encontrados e a abordagem sobre neurodivergência ou acessibilidade cognitiva (TEA, TDAH, Dislexia, etc. ou "Não abordado").
+        </Questao>
+    </QuestoesPesquisa>
+
+    <ExpectedOutput>
+        A resposta DEVE ser estritamente um JSON no seguinte formato (sem texto antes ou depois, sem tags de markdown):
+        {
+          "titulo_artigo": "Título oficial e completo do artigo",
+          "autores": ["Autor 1", "Autor 2"],
+          "ano": 2022,
+          "inventario_metricas": [
+            {
+              "nome": "Nome da métrica",
+              "descricao": "Breve descrição conceitual da métrica",
+              "como_foi_utilizada": "Instrumento de coleta e uso prático no experimento"
+            }
+          ],
+          "relacao_metricas_tim": [
+            {
+              "metrica": "Nome da métrica",
+              "inteligencias_relacionadas": ["Lógico-Matemática", "Espacial/Visual"],
+              "como_se_relaciona": "Explicação acadêmica da relação com a TIM no ambiente"
+            }
+          ],
+          "processo_adaptacao": [
+            {
+              "metricas_usadas": ["Métrica 1", "Métrica 2"],
+              "tecnica_computacional": "Técnica, algoritmo de IA ou regra de inferência",
+              "mecanismo_adaptacao": "Mecanismo concreto de personalização no ambiente digital"
+            }
+          ],
+          "melhores_adaptacoes": [
+            {
+              "adaptacao": "Identificação da melhor adaptação",
+              "evidencia_ou_resultado": "Ganhos empíricos ou resultados destacados pelos autores"
+            }
+          ],
+          "beneficios": "Ganhos pedagógicos e técnicos reportados",
+          "desafios_limitacoes": "Principais limitações reportadas",
+          "neurodivergencia_acessibilidade": "Abordagem sobre neurodivergência ou 'Não abordado'"
+        }
+    </ExpectedOutput>
+</ExtracaoRSL>

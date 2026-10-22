@@ -11,6 +11,22 @@ import type {
  */
 export class RegrasService {
   /**
+   * Extrai com segurança o valor booleano de um critério, tolerando variações de chaves (ex: atende, atenda, atendido)
+   * e conversão de strings ('true', 'sim', 'yes').
+   */
+  public static extrairBooleanoCriterio(criterio: any): boolean {
+    if (!criterio) return false;
+    const valor = criterio.atende ?? criterio.atenda ?? criterio.atendido ?? criterio.meets ?? criterio.valor ?? criterio.valido;
+    if (typeof valor === 'boolean') return valor;
+    if (typeof valor === 'string') {
+      const v = valor.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+      return v === 'true' || v === 'sim' || v === 'yes' || v === 's' || v === '1';
+    }
+    if (typeof valor === 'number') return valor === 1;
+    return false;
+  }
+
+  /**
    * Avalia programaticamente o veredito de inclusão e exclusão de um artigo com base estrita na álgebra booleana.
    * Regra RSL:
    * Aprovado = (I01 AND I02 AND I03 AND I04 AND I05) AND (NOT E01 AND NOT E02 AND NOT E03 AND NOT E04)
@@ -21,6 +37,14 @@ export class RegrasService {
   ): TriagemResultado {
     const inc = { ...triagem.criterios_inclusao };
     const exc = { ...triagem.criterios_exclusao };
+
+    // Normaliza os objetos para garantir a chave 'atende' padronizada
+    for (const [k, v] of Object.entries(inc)) {
+      if (v) inc[k] = { ...v, atende: this.extrairBooleanoCriterio(v) };
+    }
+    for (const [k, v] of Object.entries(exc)) {
+      if (v) exc[k] = { ...v, atende: this.extrairBooleanoCriterio(v) };
+    }
 
     // Aplica overrides manuais se houver
     if (ajuste?.overrides?.criterios_inclusao) {
@@ -40,7 +64,8 @@ export class RegrasService {
     const inclusivosObrigatorios = ['I01', 'I02', 'I03', 'I04', 'I05'];
     for (const cod of inclusivosObrigatorios) {
       const criterio = inc[cod];
-      if (!criterio || criterio.atende !== true) {
+      const atende = this.extrairBooleanoCriterio(criterio);
+      if (!atende) {
         motivos.push(`Não atendeu ao critério inclusivo ${cod}`);
       }
     }
@@ -49,7 +74,8 @@ export class RegrasService {
     const exclusivosProibidos = ['E01', 'E02', 'E03', 'E04'];
     for (const cod of exclusivosProibidos) {
       const criterio = exc[cod];
-      if (criterio && criterio.atende === true) {
+      const atende = this.extrairBooleanoCriterio(criterio);
+      if (atende) {
         motivos.push(`Violou critério exclusivo ${cod}`);
       }
     }
@@ -83,12 +109,18 @@ export class RegrasService {
     notaCorte = 5.0,
     ajuste?: AjusteManualArtigo
   ): QualidadeResultado {
-    // Normaliza os graus (0.0 a 1.0)
-    let g1 = Number(qualidade.CQ1?.grau ?? 0);
-    let g2 = Number(qualidade.CQ2?.grau ?? 0);
-    let g3 = Number(qualidade.CQ3?.grau ?? 0);
-    let g4 = Number(qualidade.CQ4?.grau ?? 0);
-    let g5 = Number(qualidade.CQ5?.grau ?? 0);
+    // Normaliza os graus (0.0 a 1.0) tolerando variações de chaves da IA
+    const extrairGrau = (obj: any) => {
+      const val = obj?.grau ?? obj?.score ?? obj?.nota ?? obj?.grade ?? obj?.valor ?? 0;
+      const num = Number(val);
+      return isNaN(num) ? 0 : Math.max(0, Math.min(1.0, num));
+    };
+
+    let g1 = extrairGrau(qualidade.CQ1);
+    let g2 = extrairGrau(qualidade.CQ2);
+    let g3 = extrairGrau(qualidade.CQ3);
+    let g4 = extrairGrau(qualidade.CQ4);
+    let g5 = extrairGrau(qualidade.CQ5);
 
     // Aplica overrides manuais se fornecidos pelo pesquisador
     if (ajuste?.overrides?.cq1_grau !== undefined) g1 = ajuste.overrides.cq1_grau;
