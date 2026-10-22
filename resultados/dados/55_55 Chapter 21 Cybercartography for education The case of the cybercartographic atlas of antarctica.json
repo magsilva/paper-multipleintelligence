@@ -1,0 +1,54 @@
+{
+  "id": "55",
+  "nomeArquivo": "55 Chapter 21 Cybercartography for education The case of the cybercartographic atlas of antarctica.pdf",
+  "titulo": "Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica",
+  "triagem": {
+    "titulo_identificado": "Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica",
+    "ano_publicacao": 2005,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Capítulo de Livro",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Dormann, C., J-P. Fiset, S. Caquard, B. Woods, A. Hadziomerovic, E. Whitworth, A. Hayes and R. Biddle (2005) Computer Games as Homework: How to Delight and Instruct..."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "This chapter examines the educational design of the Cybercartographic Atlas of Antarctica for high school students."
+      },
+      "I03": {
+        "atende": false,
+        "evidencia": "CHAPTER 21 Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "This chapter examines the educational design of the Cybercartographic Atlas of Antarctica for high school students."
+      },
+      "I05": {
+        "atende": false,
+        "evidencia": "This is an early discussion of preliminary conceptual and functional design of the Atlas."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This chapter describes a prototype learning module, based on climate change, and a prototype gaming component for the Atlas."
+      },
+      "E02": {
+        "atende": true,
+        "evidencia": "CHAPTER 21 Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica"
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This is an early discussion of preliminary conceptual and functional design of the Atlas. However, before building and testing of the Atlas occurs..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Published as a book chapter (peer-reviewed volume)."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I03; Não atendeu ao critério inclusivo I05; Violou critério exclusivo E02; Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-10-22T14:18:21.329Z"
+}

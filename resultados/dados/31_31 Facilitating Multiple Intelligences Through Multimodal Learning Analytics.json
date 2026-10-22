@@ -1,0 +1,54 @@
+{
+  "id": "31",
+  "nomeArquivo": "31 Facilitating Multiple Intelligences Through Multimodal Learning Analytics.pdf",
+  "titulo": "FACILITATING MULTIPLE INTELLIGENCES THROUGH MULTIMODAL LEARNING ANALYTICS",
+  "triagem": {
+    "titulo_identificado": "FACILITATING MULTIPLE INTELLIGENCES THROUGH MULTIMODAL LEARNING ANALYTICS",
+    "ano_publicacao": 2018,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico científico (journal)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Turkish Online Journal of Distance Education-TOJDE January 2018 ISSN 1302-6488 Volume: 19 Number: 1 Article 2"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Turkish Online Journal of Distance Education-TOJDE"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "This paper develops a theoretical framework for employing learning analytics in online education to trace multiple learning variations of online students..."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "The study develops a theoretical framework which first establishes online education’s potential to facilitate multiple intelligences and then traces the possibility of tracking and cultivating multiple intelligences through the use of MMLA."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O estudo desenvolve um arcabouço teórico próprio integrando MMLA e a Teoria das Inteligências Múltiplas, não consistindo em uma revisão sistemática ou mapeamento."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico formal (Turkish Online Journal of Distance Education) com ISSN e revisão por pares."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "The study develops a theoretical framework which first establishes online education’s potential to facilitate multiple intelligences and then traces the possibility of tracking and cultivating multiple intelligences through the use of MMLA."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico revisado por pares, sem indicação de retração."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-10-22T14:11:26.517Z"
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "artigo_id": "EXEMPLO_ID",
+    "overrides": {
+      "veredito": "Aprovado",
+      "criterios_inclusao": {
+        "I04": true
+      },
+      "criterios_exclusao": {
+        "E03": false
+      },
+      "cq1_grau": 1.0,
+      "cq2_grau": 1.0,
+      "cq3_grau": 1.0,
+      "cq4_grau": 1.0,
+      "cq5_grau": 1.0,
+      "nota_manual": "Artigo verificado manualmente pelo orientador: possui validação empírica sólida e uso no Moodle."
+    }
+  }
+]

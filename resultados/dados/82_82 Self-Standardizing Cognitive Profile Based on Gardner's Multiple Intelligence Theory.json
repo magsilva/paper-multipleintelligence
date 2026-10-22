@@ -1,0 +1,167 @@
+{
+  "id": "82",
+  "nomeArquivo": "82 Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory.pdf",
+  "titulo": "Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory",
+  "triagem": {
+    "titulo_identificado": "Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência (Conference Proceedings)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "7th IEEE International Conference on Cognitive Infocommunications (CogInfoCom 2016) • October 16-18, 2016"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "7th IEEE International Conference on Cognitive Infocommunications (CogInfoCom 2016)"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "In this paper we present an automatic cognitive profiling system with the help of smart devices and AdaptEd - an adaptive educational gaming framework."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "For measuring multiple intelligence, we use web-based games adapted to mobile platform. These games were developed in collaboration with psychology experts, and are designed to numerically measure the intelligence fields."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo apresenta uma proposta original de sistema e framework próprio (AdaptEd), não sendo uma revisão sistemática ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo completo publicado em anais de conferência internacional com revisão por pares da IEEE."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo detalha a implementação de um sistema prático com jogos educacionais e sensores de biofeedback para mensuração de inteligências múltiplas (AdaptEd)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais da IEEE (Authorized licensed use limited to: Universidade Tecnologica Federal do Parana)."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:20:12.709Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza concretamente a Teoria das Inteligências Múltiplas (TIM) por meio de um framework adaptativo de jogos educativos móveis (AdaptEd) integrando sensores de biofeedback. Ele mede e mapeia quatro dimensões específicas da TIM (lógico-matemática, verbal-linguística, visual-espacial e musical-rhythmic) em parâmetros funcionais e tarefas de software."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica baseia-se solidamente na literatura de Howard Gardner sobre Inteligências Múltiplas. O artigo define claramente as inteligências analisadas, discute a diferenciação em modalidades inter-correlacionadas e aborda a modelagem da carga mental e do esforço cognitivo através de métricas fisiológicas (EEG, HRV)."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O artigo apresenta a arquitetura do sistema, os jogos desenvolvidos e os parâmetros de entrada e saída, mas carece de uma avaliação empírica formal com participantes reais, testes estatísticos de validação e descrição detalhada de uma amostra experimental, configurando-se primordialmente como uma proposta arquitetural e prova de conceito."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "Embora o sistema utilize jogos educacionais móveis em plataforma web projetados para o contexto de ensino, o artigo não relata a condução de um experimento prático ou teste de campo com estudantes reais em uma sala de aula ou ambiente educacional autêntico."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema proposto realiza personalização ativa da experiência por meio de um loop de feedback com sensores de biofeedback. A dificuldade do jogo e os parâmetros de entrada são ajustados dinamicamente com base no perfil cognitivo do aluno e em seu esforço mental em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory",
+    "autores": [
+      "Krisztián Pomázi",
+      "László Gazdi",
+      "Bertalan Radostyán",
+      "Máté Szabó",
+      "Luca Szegletes",
+      "Bertalan Forstner"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Sinais EEG",
+        "descricao": "Mede ondas cerebrais (alfa, beta e teta) para fornecer informações diretas sobre a carga de trabalho mental, desempenho cognitivo e atenção.",
+        "como_foi_utilizada": "Coletado via sensores de biofeedback integrados ao framework AdaptEd durante a execução dos jogos educativos."
+      },
+      {
+        "nome": "Variabilidade da Frequência Cardíaca (HRV)",
+        "descricao": "Mede o esforço mental e a carga de trabalho através da flutuação na banda de média frequência (MF, 0.07-0.15 Hz), onde o aumento da carga causa diminuição na potência.",
+        "como_foi_utilizada": "Monitoramento contínuo por sensores de biofeedback conectados ao sistema móvel durante a resolução de tarefas."
+      },
+      {
+        "nome": "Tamanho da Pupila",
+        "descricao": "Utilizado para capturar reações fisiológicas associadas ao esforço cognitivo e engajamento.",
+        "como_foi_utilizada": "Monitorado por sensores de biofeedback integrados na plataforma."
+      },
+      {
+        "nome": "Eventos de Jogo (Toques, Deslizes, Respostas)",
+        "descricao": "Registra ações do usuário na interface, exatidão das respostas e progresso nos problemas propostos.",
+        "como_foi_utilizada": "Coletado em tempo real por meio de eventos dinâmicos gerados pelos componentes de jogos educativos adaptados."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Eventos de Jogo em N-back com números, Pin Code e Counting",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede a habilidade com números, abstrações, lógica e pensamento crítico por meio de tarefas de memorização numérica e resolução de problemas aritméticos."
+      },
+      {
+        "metrica": "Eventos de Jogo em N-back com caracteres, Master Mind, Cypher e Anagram",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Avalia a facilidade com palavras, decodificação de símbolos textuais e manipulação de caracteres e linguagem."
+      },
+      {
+        "metrica": "Eventos de Jogo em N-back com formas, Picture Memory, Short-term 2D visual memory e Space Plane Relation",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Mensura o julgamento espacial, a capacidade de visualizar objetos tridimensionais e a memória visual de curto prazo por meio de formas e posições espaciais."
+      },
+      {
+        "metrica": "Eventos de Jogo em N-back com sons e Simon says",
+        "inteligencias_relacionadas": [
+          "Musical-Rhythmic"
+        ],
+        "como_se_relaciona": "Avalia a sensibilidade a sons, tons e ritmos através da repetição e reconhecimento de sequências auditivas."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Sinais EEG",
+          "Variabilidade da Frequência Cardíaca (HRV)",
+          "Tamanho da Pupila",
+          "Desempenho em Jogos"
+        ],
+        "tecnica_computacional": "SVM linear (Support Vector Machine) e loops de feedback baseados em regras e parâmetros de entrada/saída.",
+        "mecanismo_adaptacao": "O framework ajusta dinamicamente a dificuldade e o nível dos jogos educativos, parametrizando elementos como duração, número de elementos exibidos e dicas visuais com base no esforço cognitivo e desempenho do aluno."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Perfil Cognitivo Auto-estatizante (Self-Standardizing Cognitive Profile)",
+        "evidencia_ou_resultado": "Permite comparar o desempenho de um aluno (por exemplo, uma criança com discalculia) com pares de características semelhantes em vez da média geral, contextualizando adequadamente as habilidades nas inteligências múltiplas."
+      }
+    ],
+    "beneficios": "Automatização da avaliação de inteligências múltiplas em ambientes móveis; eliminação de fatores subjetivos ou trapaças por meio do monitoramento fisiológico (biofeedback); personalização da experiência de aprendizagem alinhada aos talentos individuais.",
+    "desafios_limitacoes": "A necessidade de validação e calibração de modelos complexos de aprendizado de máquina para cada usuário individual; dependência de sensores de biofeedback que podem ser intrusivos em ambientes de sala de aula tradicionais.",
+    "neurodivergencia_acessibilidade": "O sistema contempla explicitamente NEE e condições específicas ao permitir a criação de perfis e padrões customizados para subgrupos de usuários, exemplificado no texto pela comparação de um aluno de 8 anos com discalculia com outros com habilidades similares."
+  }
+}

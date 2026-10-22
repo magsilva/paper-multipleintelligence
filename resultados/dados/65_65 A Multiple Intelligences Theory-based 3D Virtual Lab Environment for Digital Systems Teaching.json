@@ -1,0 +1,133 @@
+{
+  "id": "65",
+  "nomeArquivo": "65 A Multiple Intelligences Theory-based 3D Virtual Lab Environment for Digital Systems Teaching.pdf",
+  "titulo": "A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching",
+  "triagem": {
+    "titulo_identificado": "A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência (Conference Proceedings - Procedia Computer Science / ICCS 2014)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Volume 29, 2014, Pages 1413–1422 - ICCS 2014. 14th International Conference on Computational Science"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O trabalho está inteiramente redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Procedia Computer Science, Volume 29, 2014, Pages 1413–1422, ICCS 2014. 14th International Conference on Computational Science"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "This paper describes a 3D virtual lab environment that was developed using OpenSim software integrated into Moodle."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "The laboratory has been tested with computer science students at UNESP's Rio Preto campus... Besides participating in some activities the attendees were asked to answer a questionaire whose data is presented in Section 6.1."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo relata o desenvolvimento e testes de um laboratório virtual próprio (Labvirsd), configurando estudo primário e não revisão secundária."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Selection and peer-review under responsibility of the Scientific Programme Committee of ICCS 2014"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The laboratory has been tested with computer science students at UNESP's Rio Preto campus. Students that took part in the test are enrolled between the second and eighth semesters of this course."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Selection and peer-review under responsibility of the Scientific Programme Committee of ICCS 2014"
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:18:37.286Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza concretamente a Teoria das Inteligências Múltiplas (TIM) no ambiente 3D (OpenSim integrado ao Moodle via Sloodle). Na seção 5 ('Didactic proposal'), os autores mapeiam explicitamente as inteligências de Gardner em atividades de software: linguística (fóruns, chats, leituras), lógico-matemática e corporal-kinestésica (construção de circuitos e uso do mouse), musical (vídeos e chat de voz), visual-espacial (criação de objetos e navegação 3D como caminhar/voar) e interpessoal/intrapersonal (atividades em grupo)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, baseando-se explicitamente nas obras clássicas de Howard Gardner (1995, 1998, 1999). O artigo define o conceito de inteligência proposto por Gardner, menciona as nove inteligências e detalha na proposta didática como as sete inteligências inicialmente definidas são contempladas e modeladas no ambiente virtual."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "A avaliação metodológica é preliminar. Embora o laboratório tenha sido testado com estudantes de ciência da computação por cerca de 30 minutos e aplicado um questionário de 6 questões (dividido em 2 conjuntos cujos resultados aparecem em gráficos nas Figuras 3 e 4), o estudo carece de um desenho experimental rigoroso com grupo de controle, pré/pós-teste ou testes estatísticos formais, caracterizando uma avaliação exploratória de usabilidade e aceitação."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O experimento foi conduzido em um contexto educacional real, utilizando estudantes universitários regularmente matriculados no curso de Ciência da Computação da UNESP (campus de Rio Preto), englobando alunos do 2º ao 8º semestres, que utilizaram o laboratório virtual 3D integrado ao Moodle em uma aula de teste."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O sistema propõe uma abordagem didática alinhada à TIM onde diferentes atividades estimulam diferentes perfis e o ambiente pode ser configurado conforme o perfil da atividade, mas o artigo não demonstra claramente um algoritmo de adaptação dinâmica automatizada em tempo de execução baseada no perfil individual de inteligências de cada aluno em particular."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching",
+    "autores": [
+      "Toni Amorim",
+      "Leandro Tapparo",
+      "Norian Marranghello",
+      "Alexandre C.R. Silva",
+      "Aledir S. Pereira"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Questionário online de aceitação e facilidade de aprendizagem",
+        "descricao": "Mede a percepção dos estudantes quanto ao uso do ambiente virtual, estrutura, locomoção, atividades e facilidade de aprendizagem no uso de tecnologias 3D.",
+        "como_foi_utilizada": "Questionário online aplicado aos estudantes contendo 6 perguntas divididas em dois conjuntos, avaliando o ambiente e a aprendizagem por meio de gráficos de desempenho."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Questionário online de aceitação e facilidade de aprendizagem",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "O questionário avalia a experiência global do estudante no laboratório virtual que foi metodologicamente estruturado para estimular as sete inteligências de Gardner por meio de chats, construção de circuitos, navegação espacial, uso de áudio/vídeo e colaboração em grupo."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Questionário online de aceitação e facilidade de aprendizagem"
+        ],
+        "tecnica_computacional": "Análise estatística descritiva baseada em respostas de questionários online estruturados em conjuntos de perguntas.",
+        "mecanismo_adaptacao": "Identificação de pontos de melhoria estrutural e de usabilidade para futuras fases de desenvolvimento e ajustes planejados no ambiente virtual OpenSim/Moodle."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integração do OpenSim com Moodle via plugin Sloodle para suporte a atividades baseadas nas Inteligências Múltiplas",
+        "evidencia_ou_resultado": "A aceitação dos estudantes em relação ao uso do laboratório foi majoritariamente boa (71% avaliaram como 'Good'), demonstrando que a estrutura espacial, a locomoção e as atividades práticas virtuais são geralmente satisfatórias."
+      }
+    ],
+    "beneficios": "Uso bem-sucedido de mundos virtuais 3D (OpenSim) integrados a LMS (Moodle) para criar um ambiente imersivo de ensino de sistemas digitais alinhado à Teoria das Inteligências Múltiplas, engajando estudantes e permitindo experimentação segura e colaborativa.",
+    "desafios_limitacoes": "Divisão na percepção dos alunos quanto à facilidade de aprender no ambiente 3D, atribuída à fase inicial da pesquisa onde nem todas as ferramentas pedagógicas planejado estavam totalmente implementadas; limitações técnicas do OpenSim em comparação ao Second Life.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

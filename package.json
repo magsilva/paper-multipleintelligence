@@ -1,11 +1,12 @@
 {
   "name": "leitor-artigo",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "type": "module",
   "scripts": {
     "start": "node leitorArtigo.ts",
     "analisar": "node leitorArtigo.ts",
-    "reprocessar": "node leitorArtigo.ts --reprocessar-tabela"
+    "sincronizar": "node leitorArtigo.ts --sincronizar",
+    "reprocessar": "node leitorArtigo.ts --sincronizar"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

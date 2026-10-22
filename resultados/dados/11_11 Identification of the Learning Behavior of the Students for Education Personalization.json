@@ -1,0 +1,178 @@
+{
+  "id": "11",
+  "nomeArquivo": "11 Identification of the Learning Behavior of the Students for Education Personalization.pdf",
+  "titulo": "Identification of the Learning Behavior of the Students for Education Personalization",
+  "triagem": {
+    "titulo_identificado": "Identification of the Learning Behavior of the Students for Education Personalization",
+    "ano_publicacao": 2017,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência (Conference Proceedings)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC 2017) ©2017 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International conference on I-SMAC (IoT in Social, Mobile, Analytics and Cloud) (I-SMAC 2017)"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "From 120 of student sample, selected from the population mentioned above, the dynamic learning behaviors are extracted with LMS logging profiles... through an e learning environment such as Moodle."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "For dynamic behaviors of learning analysis, 120 Nos. of students group is selected from the above mentioned population to observe their behaviors in the LMS... Questionnaire consists of 10 multiple choice questions."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper presents a model of identifying the dynamic and the static learning behavior of the students to personalize the learning environment..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência revisados por pares (IEEE 978-1-5090-3243-3/17/$31.00 ©2017 IEEE)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "120 number of same students sample is selected from the students who are following an external degree program. Selected subjects are Data Structures and Algorithms, Control Systems Engineering and Management and information systems."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 05,2026 at 14:18:33 UTC from IEEE Xplore. Restrictions apply."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:06:31.900Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo utiliza a Teoria das Inteligências Múltiplas juntamente com outros modelos (Kolb, VAK, Felder-Silverman) por meio de um questionário estático para capturar preferências, sem uma integração profunda ou operacionalização em tempo de execução no software, servindo principalmente para mapeamento e categorização inicial."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "A fundamentação teórica menciona Howard Gardner e as Inteligências Múltiplas, mas aprofunda-se de forma limitada e superficial nas dimensões específicas da teoria, focando primariamente em combinar múltiplos modelos de estilos de aprendizagem."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "A avaliação metodológica é preliminar, focando na extração de dados e aplicação de regras e matrizes em uma amostra de 120 estudantes, mas sem conduzir um experimento controlado com grupos de controle/experimental ou testes estatísticos formais de validação de aprendizado."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O estudo foi aplicado em um contexto educacional real, utilizando dados de um LMS com uma amostra de 120 estudantes reais matriculados em um programa de graduação externa cursando disciplinas como Estruturas de Dados e Algoritmos, Sistemas de Controle e MIS."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O modelo proposto visa identificar perfis de aprendizagem e preferências para futuras personalizações, mas o artigo descreve o framework conceitual e a extração de comportamento, ficando a adaptação ativa da experiência de aprendizagem proposta principalmente para trabalhos futuros."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 5.75,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Identification of the Learning Behavior of the Students for Education Personalization",
+    "autores": [
+      "Gunathilaka T. M. A. U.",
+      "Fernando M. S. D.",
+      "Pasqual H."
+    ],
+    "ano": 2017,
+    "inventario_metricas": [
+      {
+        "nome": "Frequência de participação em atividades",
+        "descricao": "Mede o número de vezes que o aluno interage ou participa de componentes específicos do LMS (fóruns, atribuições, práticos, questionários, notas de aula, recursos web).",
+        "como_foi_utilizada": "Coletada através dos arquivos de log (logging information profiles) do ambiente Moodle."
+      },
+      {
+        "nome": "Precedência de acesso às atividades",
+        "descricao": "Mede a ordem sequencial em que o aluno escolhe acessar diferentes materiais de aprendizagem.",
+        "como_foi_utilizada": "Obtida por meio dos registros de log do LMS para determinar padrões de navegação sequencial ou global."
+      },
+      {
+        "nome": "Tempo gasto em cada atividade",
+        "descricao": "Mede a duração da permanência do aluno em tarefas ou recursos educacionais específicos.",
+        "como_foi_utilizada": "Registrada automaticamente pelos logs de acesso do LMS."
+      },
+      {
+        "nome": "Número de saltos (skips) de atividades",
+        "descricao": "Mede a frequência com que o estudante ignora determinados conteúdos ou seções de aprendizagem.",
+        "como_foi_utilizada": "Extraída dos logs do LMS com base em limiares de comportamento."
+      },
+      {
+        "nome": "Média de postagens em fóruns",
+        "descricao": "Mede o engajamento e a contribuição comunicativa do estudante em discussões em grupo.",
+        "como_foi_utilizada": "Computada a partir dos dados de participação nos fóruns do LMS."
+      },
+      {
+        "nome": "Notas obtidas e trabalhos submetidos",
+        "descricao": "Mede o desempenho acadêmico quantitativo em avaliações e tarefas práticas.",
+        "como_foi_utilizada": "Extraída dos registros de notas do LMS."
+      },
+      {
+        "nome": "Taxa de acesso e frequência de login",
+        "descricao": "Mede a assiduidade e a regularidade com que o estudante entra no ambiente virtual de aprendizagem.",
+        "como_foi_utilizada": "Calculada com base nos registros de data e hora de login do LMS."
+      },
+      {
+        "nome": "Preferência de representação de conhecimento (VAK/Gardner)",
+        "descricao": "Mede a preferência do aluno por modalidades visuais, auditivas ou cinestésicas e áreas de interesse.",
+        "como_foi_utilizada": "Coletada por meio de questionário estruturado com questões de múltipla escolha baseado nos modelos VAK, Kolb, Felder-Silverman e Inteligências Múltiplas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Média de postagens em fóruns e participação em trabalhos em grupo",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O alto engajamento em discussões de fóruns e trabalhos colaborativos reflete a preferência por interações sociais e expressão verbal escrita, caracterizando perfis com forte inclinação interpessoal e linguística."
+      },
+      {
+        "metrica": "Taxa de acertos e participação em questionários e práticas numéricas",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "O desempenho e a frequência em quizzes e atividades de resolução de problemas lógicos mensuram a habilidade de raciocínio abstrato e numérico."
+      },
+      {
+        "metrica": "Preferência por recursos visuais e notas de aula detalhadas",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "A preferência explícita por diagramas, gráficos e materiais visuais indica o alinhamento com a inteligência espacial/visual na representação de conceitos."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Frequência de participação",
+          "Precedência de acesso",
+          "Tempo gasto",
+          "Respostas do questionário de estilos de aprendizagem"
+        ],
+        "tecnica_computacional": "Modelo híbrido combinando regras baseadas em limiares (threshold-based rules) aplicadas aos logs do LMS e cálculo de pontuação ponderada (rating matrices) cruzando os dados do questionário com os modelos pedagógicos (Kolb, VAK, Felder-Silverman e Inteligências Múltiplas).",
+        "mecanismo_adaptacao": "Identificação do estilo de aprendizagem dominante e mapeamento das preferências de atividades para personalizar a entrega de objetos de aprendizagem (LO) de acordo com os interesses e necessidades do estudante."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Combinação de dados dinâmicos do LMS com dados estáticos de questionários",
+        "evidencia_ou_resultado": "Os autores demonstraram que a sobreposição dos resultados de ambas as fontes de dados permitiu identificar com maior precisão o perfil do aluno (maioria identificada com estilo acomodador, processamento reflexivo e compreensão global), mitigando falhas quando uma das fontes era insuficiente."
+      }
+    ],
+    "beneficios": "Capacidade de extrair comportamentos estáticos e dinâmicos de aprendizagem em ambientes de ensino a distância (EaD), permitindo mapear perfis individuais e estruturar bases para a personalização automatizada de conteúdos educacionais.",
+    "desafios_limitacoes": "Dificuldade de extrair diretamente certas preferências cognitivas e de apresentação de materiais apenas por logs de LMS, exigindo o uso complementar de questionários; necessidade de lidar com a heterogeneidade e dispersão de alunos em cursos externos.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

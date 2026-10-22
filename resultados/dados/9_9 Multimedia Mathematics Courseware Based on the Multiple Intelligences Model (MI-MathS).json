@@ -1,0 +1,151 @@
+{
+  "id": "9",
+  "nomeArquivo": "9 Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS).pdf",
+  "titulo": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+  "triagem": {
+    "titulo_identificado": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+    "ano_publicacao": 2008,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "978-1-4244-2328-6/08/$25.00 © 2008 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "978-1-4244-2328-6/08/$25.00 © 2008 IEEE"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "MI-MathS is a tutorial courseware that is designed to teach trigonometry for form 4, secondary school students. MI-MathS provides a learning environment where students are adapted to the learning material that matches to their preferred intelligences."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "The study adopted a quasi-experimental design approach, involving 3 groups: VL, VS and LM. The experimental group (n= 30) was exposed to multimedia instruction that matched their intelligences, while the control group (n= 29) was exposed to a multimedia instruction that did not match their intelligences."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "The study adopted a quasi-experimental design approach, involving 3 groups... The experimental group (n= 30) was exposed to multimedia instruction..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "978-1-4244-2328-6/08/$25.00 © 2008 IEEE"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "A case study method was conducted in a local secondary school in Selangor, Malaysia. The samples comprised of 59 students involved in using the courseware."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on September 21,2026 at 21:22:08 UTC from IEEE Xplore. Restrictions apply."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:04:36.266Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza concretamente a Teoria das Inteligências Múltiplas (TIM) por meio do software MI-MathS, que incorpora um sistema de diagnóstico (MIT) para identificar as preferências dos alunos e adapta o conteúdo de trigonometria em três categorias distintas (verbal-linguística, lógico-matemática e visual-espacial)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta fundamentação teórica sólida na literatura de Howard Gardner (citando obras como 'Multiple Intelligences' e 'Intelligence Reframed'), definindo com clareza as inteligências analisadas e modelando o design instrucional do software com base nelas."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo adota um desenho metodológico rigoroso de abordagem quasi-experimental envolvendo 6 grupos de tratamento (totalizando 59 alunos), com análises estatísticas formais incluindo testes t para ganho de aprendizagem e comparações de média entre grupos matched e mismatched."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação foi conduzida em um contexto educacional real, especificamente em uma escola secundária local em Selangor, Malásia, integrando o uso do courseware multimídia nas sessões normais de aulas de matemática ao longo de 10 sessões."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema personaliza ativamente a experiência de aprendizagem: ele utiliza um teste de prontidão e diagnóstico para direcionar automaticamente o aluno para os módulos adequados (revisão ou exploração) e adapta o material instrucional para corresponder à inteligência preferida diagnosticada do estudante."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+    "autores": [
+      "Bushro Ali",
+      "Halimah Badioze Zaman"
+    ],
+    "ano": 2008,
+    "inventario_metricas": [
+      {
+        "nome": "Escores de Teste de Matemática (Pré-teste e Pós-teste)",
+        "descricao": "Mede o conhecimento dos alunos e o ganho de aprendizagem sobre conceitos de trigonometria antes e depois da instrução multimídia.",
+        "como_foi_utilizada": "Aplicados por meio de testes de desempenho e módulos de avaliação (E-test) integrados ao software."
+      },
+      {
+        "nome": "Teste de Prontidão (Readiness Test)",
+        "descricao": "Mede o conhecimento prévio dos tópicos para determinar a rota de aprendizagem inicial do aluno.",
+        "como_foi_utilizada": "Teste diagnóstico integrado ao módulo de introdução do curso."
+      },
+      {
+        "nome": "Listas de Verificação de Usabilidade (Learnability, Ease of Use, Flexibility)",
+        "descricao": "Avaliam a facilidade de aprendizagem, a facilidade de uso e a flexibilidade do ambiente virtual de aprendizagem.",
+        "como_foi_utilizada": "Questionários baseados em escala Likert de 5 pontos aplicados aos estudantes."
+      },
+      {
+        "nome": "Questionário de Atitude do Usuário",
+        "descricao": "Mede a atitude, o engajamento e o nível de conforto e excitação dos alunos em relação ao uso do cursoware.",
+        "como_foi_utilizada": "Questionário baseado em escala Likert de 5 pontos."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escores de Teste de Matemática (Pré-teste e Pós-teste)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Avalia o ganho de aprendizagem em trigonometria por meio de conteúdos apresentados adaptados especificamente a essas três inteligências predominantes."
+      },
+      {
+        "metrica": "Teste de Prontidão (Readiness Test)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Mede o nível inicial de conhecimento para direcionar dinamicamente o aluno para módulos de revisão ou exploração adequados às suas preferências e necessidades cognitivas."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Teste de Prontidão (Readiness Test)",
+          "Teste Diagnóstico de Múltiplas Inteligências (MIT)"
+        ],
+        "tecnica_computacional": "Regras baseadas em limiares (thresholds) lógicos (se pontuação < 80%, direciona para o módulo de revisão; se > 80%, direciona para o módulo de exploração).",
+        "mecanismo_adaptacao": "O sistema adapta automaticamente a rota educacional e o material de aprendizagem para corresponder à inteligência dominante diagnosticada do estudante (verbal-linguística, lógico-matemática ou visual-espacial)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Alinhamento do material de instrução multimídia com o perfil de inteligência dominante do aluno (Grupo Combinado/Matched Group)",
+        "evidencia_ou_resultado": "Os estudantes do grupo experimental cujos materiais corresponderam às suas inteligências preferidas obtiveram ganhos de aprendizagem significativamente maiores (t-test = -2.212, p = 0.031) em comparação com o grupo desemparelhado (mismatched group)."
+      }
+    ],
+    "beneficios": "Os alunos demonstraram maior ganho de aprendizagem, retenção de informações a longo prazo, atitudes mais positivas em relação à matemática e alto engajamento quando expostos a materiais que correspondiam às suas inteligências preferidas. O sistema ofereceu alta flexibilidade e navegação autônoma.",
+    "desafios_limitacoes": "O estudo limitou-se a três tipos específicos de inteligências (verbal-linguística, lógico-matemática e visual-espacial) focadas exclusivamente na disciplina de trigonometria para o 4º ano do ensino secundário, com uma amostra reduzida a uma única escola local na Malásia.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

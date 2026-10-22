@@ -1,0 +1,54 @@
+{
+  "id": "7",
+  "nomeArquivo": "7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf",
+  "titulo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+  "triagem": {
+    "titulo_identificado": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência (Conference Proceedings)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014), May 28-30, 2014"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014), Shahrood University of Technology, Tehran, Iran"
+      },
+      "I04": {
+        "atenda": true,
+        "evidencia": "The aim of this work is to present an adaptive e-learning system and to compare the effectiveness of adaptive e-learning strategy based on Gardner's eight intelligences theory"
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "In total, 82 students in two different classes in the fifth grade participated in this work and of these 41 were in the experimental group and 41 were in the control group."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O estudo conduz um experimento empírico original com grupos experimental e de controle, não sendo uma revisão secundária."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo de conferência publicado com processo de revisão por pares (IEEE Xplore)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "In order to evaluate the designed system were used of science course of elementary fifth grade. The experiment group students using a learning management system... and post-test phase were performed for 81 participated students."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais da conferência IEEE com registro DOI/direitos autorais (©2014 IEEE)."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04"
+  },
+  "processadoEm": "2026-10-22T14:02:47.808Z"
+}

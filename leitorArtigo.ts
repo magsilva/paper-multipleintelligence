@@ -1,8 +1,16 @@
 import * as path from 'path';
 import * as fs from 'fs';
 import * as dotenv from 'dotenv';
-import { ArtigoService, GeminiService, TabelaService } from './src/index.ts';
-import type { ArtigoInfo } from './src/index.ts';
+import { 
+  ArtigoService, 
+  GeminiService, 
+  RegrasService, 
+  TabelaService 
+} from './src/index.ts';
+import type { 
+  ArtigoInfo, 
+  DossieArtigo 
+} from './src/index.ts';
 
 dotenv.config({ quiet: true });
 
@@ -10,31 +18,74 @@ const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
 async function main() {
   const pastaArtigos = path.join(process.cwd(), 'artigos');
-  const caminhoPrompt = path.join(process.cwd(), 'PromptLerArtigo.txt');
-  const caminhoTabelaMd = path.join(process.cwd(), 'tabela_revisao_sistematica.md');
-  const caminhoTabelaCsv = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
+  const pastaPrompts = path.join(process.cwd(), 'prompts');
   const pastaResultados = path.join(process.cwd(), 'resultados');
+  const pastaDadosResultados = path.join(pastaResultados, 'dados');
 
-  // Garante que a pasta de resultados existe
-  if (!fs.existsSync(pastaResultados)) {
-    fs.mkdirSync(pastaResultados, { recursive: true });
+  const caminhoAjustesManuais = path.join(process.cwd(), 'ajustes_manuais.json');
+  const caminhoTabelaMestreMd = path.join(process.cwd(), 'tabela_revisao_sistematica.md');
+  const caminhoTabelaMestreCsv = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
+  const caminhoTabelaQualidadeMd = path.join(process.cwd(), 'tabela_qualidade.md');
+  const caminhoTabelaQualidadeCsv = path.join(process.cwd(), 'tabela_qualidade.csv');
+  const caminhoTabelaMetricasMd = path.join(process.cwd(), 'tabela_metricas_tim.md');
+  const caminhoTabelaMetricasCsv = path.join(process.cwd(), 'tabela_metricas_tim.csv');
+
+  // Garante que os diretórios necessários existem
+  [pastaResultados, pastaDadosResultados].forEach(dir => {
+    if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
+  });
+
+  console.log(`========================================================================`);
+  console.log(`  LEITOR DE ARTIGOS RSL - PIPELINE EM 3 PASSADAS (IA + VALIDAÇÃO LÓGICA)`);
+  console.log(`========================================================================`);
+
+  // Carrega eventuais intervenções / ajustes manuais do pesquisador
+  const ajustesManuais = RegrasService.carregarAjustesManuais(caminhoAjustesManuais);
+  if (ajustesManuais.size > 0) {
+    console.log(`[Info] ${ajustesManuais.size} regra(s) de ajuste manual carregada(s) de 'ajustes_manuais.json'.`);
   }
 
-  console.log(`====================================================`);
-  console.log(`  LEITOR DE ARTIGOS - REVISÃO SISTEMÁTICA (RSL)`);
-  console.log(`====================================================`);
+  // Tratamento de argumentos da linha de comando
+  const args = process.argv.slice(2);
+  const isSincronizacao = args.includes('--sincronizar') || args.includes('-s');
 
-  // 1. Carrega o prompt base
-  let promptBase: string;
+  // Se o usuário só quer sincronizar os arquivos já salvos em disco (recalcular notas e tabelas sem gastar API)
+  if (isSincronizacao) {
+    console.log(`[Modo Sincronização] Recalculando regras determinísticas e regerando todas as tabelas...`);
+    const dossiesSalvos = TabelaService.carregarTodosDossies(pastaResultados);
+    
+    // Reaplica regras e ajustes manuais
+    for (const d of dossiesSalvos) {
+      const ajuste = ajustesManuais.get(d.id);
+      d.triagem = RegrasService.avaliarTriagem(d.triagem, ajuste);
+      if (d.qualidade) {
+        d.qualidade = RegrasService.calcularQualidade(d.qualidade, 5.0, ajuste);
+      }
+      TabelaService.salvarDossieIndividual(pastaResultados, d);
+    }
+
+    TabelaService.salvarTodasTabelas(process.cwd(), pastaResultados, dossiesSalvos);
+
+    console.log(`[Sucesso] ${dossiesSalvos.length} artigo(s) recalculados e sincronizados com sucesso.`);
+    return;
+  }
+
+  // Carrega os 3 prompts especializados
+  let promptTriagem: string;
+  let promptQualidade: string;
+  let promptExtracao: string;
+
   try {
-    promptBase = ArtigoService.carregarPrompt(caminhoPrompt);
-    console.log(`[OK] Prompt carregado com sucesso de '${path.basename(caminhoPrompt)}'.`);
+    promptTriagem = ArtigoService.carregarPrompt(path.join(pastaPrompts, 'passada1_triagem.txt'));
+    promptQualidade = ArtigoService.carregarPrompt(path.join(pastaPrompts, 'passada2_qualidade.txt'));
+    promptExtracao = ArtigoService.carregarPrompt(path.join(pastaPrompts, 'passada3_extracao.txt'));
+    console.log(`[OK] Prompts das 3 passadas carregados com sucesso.`);
   } catch (error: any) {
-    console.error(`[Erro Crítico] Falha ao carregar o prompt:`, error.message);
+    console.error(`[Erro Crítico] Falha ao carregar os prompts:`, error.message);
     process.exit(1);
   }
 
-  // 2. Inicializa o serviço do Gemini
+  // Inicializa o serviço do Gemini
   let gemini: GeminiService;
   try {
     gemini = new GeminiService();
@@ -44,86 +95,173 @@ async function main() {
     process.exit(1);
   }
 
-  // 3. Define lista de artigos a processar
+  // Identifica quais artigos processar
   let artigosParaProcessar: ArtigoInfo[] = [];
-  const argumentoArquivo = process.argv[2];
+  const argumentoAlvo = args.find(a => !a.startsWith('--'));
 
-  if (argumentoArquivo === '--reprocessar-tabela' || argumentoArquivo === '--sincronizar') {
-    console.log(`[Modo] Reprocessando cabeçalhos e aplicando validação lógica na tabela existente...`);
-    const { total, corrigidos } = TabelaService.reprocessarTabelaExistente(caminhoTabelaMd, caminhoTabelaCsv);
-    console.log(`[OK] Tabela reprocessada: ${total} linha(s) analisada(s), ${corrigidos} veredito(s) corrigido(s) com sucesso.`);
-    return;
-  }
-
-  if (argumentoArquivo && !argumentoArquivo.startsWith('--')) {
-    // Modo arquivo único
-    const caminhoCompleto = path.isAbsolute(argumentoArquivo)
-      ? argumentoArquivo
-      : path.join(pastaArtigos, argumentoArquivo);
+  if (argumentoAlvo) {
+    const caminhoCompleto = path.isAbsolute(argumentoAlvo)
+      ? argumentoAlvo
+      : path.join(pastaArtigos, argumentoAlvo);
 
     const { id, nomeArquivo } = ArtigoService.extrairIdENome(caminhoCompleto);
     artigosParaProcessar = [{ id, nomeArquivo, caminhoCompleto }];
-    console.log(`[Modo] Execução para artigo único: ID ${id} (${nomeArquivo})`);
+    console.log(`[Modo] Artigo único selecionado: ID ${id} (${nomeArquivo})`);
   } else {
-    // Modo lote (pasta inteira)
     artigosParaProcessar = ArtigoService.listarArtigos(pastaArtigos);
-    console.log(`[Modo] Lote completo: ${artigosParaProcessar.length} arquivo(s) PDF encontrado(s) ordenados por ID.`);
+    console.log(`[Modo] Processamento em lote: ${artigosParaProcessar.length} artigo(s) PDF encontrado(s).`);
   }
 
-  const delayMs = parseInt(process.env.DELAY_ENTRE_REQUISICOES_MS || '35000', 10);
+  // Nota de corte configurável (padrão: 5.0)
+  const argCorte = args.indexOf('--nota-corte');
+  const notaCorte = argCorte !== -1 && args[argCorte + 1] ? parseFloat(args[argCorte + 1]) : 5.0;
+  console.log(`[Config] Nota de corte para qualidade: ${notaCorte}/10.0`);
 
-  // 4. Itera e processa os artigos
+  const delayMs = parseInt(process.env.DELAY_ENTRE_REQUISICOES_MS || '15000', 10);
+
+  // Pool de dossiês em memória para consolidar tabelas
+  const mapaDossies = new Map<string, DossieArtigo>();
+  TabelaService.carregarTodosDossies(pastaResultados).forEach(d => mapaDossies.set(d.id, d));
+
+  // Loop do Pipeline
   for (let i = 0; i < artigosParaProcessar.length; i++) {
     const artigo = artigosParaProcessar[i];
-    console.log(`\n----------------------------------------------------`);
-    console.log(`[${i + 1}/${artigosParaProcessar.length}] Processando Artigo ID ${artigo.id}: ${artigo.nomeArquivo}`);
+    console.log(`\n========================================================================`);
+    console.log(`[${i + 1}/${artigosParaProcessar.length}] Artigo ID ${artigo.id}: ${artigo.nomeArquivo}`);
+    console.log(`========================================================================`);
 
-    // Verifica se já foi analisado anteriormente
-    if (TabelaService.verificarSeJaProcessado(caminhoTabelaMd, artigo.id, artigo.nomeArquivo)) {
-      console.log(`[Aviso] Artigo já registrado na tabela consolidada. Pulando...`);
-      continue;
+    const nomeBase = `${artigo.id}_${artigo.nomeArquivo.replace(/\.pdf$/i, '')}`;
+    const caminhoJsonCache = path.join(pastaDadosResultados, `${nomeBase}.json`);
+    const ajuste = ajustesManuais.get(artigo.id);
+
+    let dossie: DossieArtigo = {
+      id: artigo.id,
+      nomeArquivo: artigo.nomeArquivo,
+      titulo: '',
+      triagem: { criterios_inclusao: {} as any, criterios_exclusao: {} as any },
+      processadoEm: new Date().toISOString()
+    };
+
+    if (fs.existsSync(caminhoJsonCache)) {
+      try {
+        dossie = JSON.parse(fs.readFileSync(caminhoJsonCache, 'utf8'));
+      } catch {
+        // segue com dossie vazio
+      }
     }
 
     try {
-      console.log(`-> Enviando PDF e prompt para o Gemini...`);
-      const respostaIa = await gemini.analisarArtigo(promptBase, artigo);
+      // -------------------------------------------------------------
+      // PASSADA 1: Triagem de Inclusão e Exclusão
+      // -------------------------------------------------------------
+      if (!dossie.triagem?.criterios_inclusao?.I01) {
+        console.log(`-> [Passada 1] Extraindo evidências de Inclusão e Exclusão com Gemini...`);
+        const triagemRaw = await gemini.executarPassada1Triagem(artigo, promptTriagem);
+        dossie.triagem = triagemRaw;
+        if (triagemRaw.titulo_identificado) {
+          dossie.titulo = triagemRaw.titulo_identificado;
+        }
+        await delay(3000);
+      } else {
+        console.log(`-> [Passada 1] Evidências de triagem já carregadas do cache local.`);
+      }
 
-      // Extrai e normaliza a linha da tabela
-      const linhaFormatada = TabelaService.extrairLinhaFormatada(respostaIa, artigo);
+      // Aplica validação booleana estrita no código TypeScript
+      dossie.triagem = RegrasService.avaliarTriagem(dossie.triagem, ajuste);
+      console.log(`   Veredito da Triagem: ${dossie.triagem.veredito === 'Aprovado' ? '✅ Aprovado' : '❌ Rejeitado'}`);
+      if (dossie.triagem.motivo_rejeicao) {
+        console.log(`   Motivo: ${dossie.triagem.motivo_rejeicao}`);
+      }
 
-      // Adiciona na tabela Markdown consolidada
-      TabelaService.adicionarLinhaNaTabela(caminhoTabelaMd, linhaFormatada);
+      // Se rejeitado na triagem, encerra o artigo aqui
+      if (dossie.triagem.veredito !== 'Aprovado') {
+        console.log(`   [Interrupção Rápida] Artigo reprovado na triagem. Pulando Qualidade e Extração.`);
+        TabelaService.salvarDossieIndividual(pastaResultados, dossie);
+        mapaDossies.set(dossie.id, dossie);
+        continue;
+      }
 
-      // Sincroniza com a planilha CSV
-      TabelaService.sincronizarComCsv(caminhoTabelaMd, caminhoTabelaCsv);
+      // -------------------------------------------------------------
+      // PASSADA 2: Avaliação de Critérios de Qualidade (CQ1 a CQ5)
+      // -------------------------------------------------------------
+      if (!dossie.qualidade?.CQ1) {
+        console.log(`-> [Passada 2] Avaliando Critérios de Qualidade (CQ1..CQ5) com Gemini...`);
+        const qualidadeRaw = await gemini.executarPassada2Qualidade(artigo, promptQualidade);
+        dossie.qualidade = qualidadeRaw;
+        await delay(3000);
+      } else {
+        console.log(`-> [Passada 2] Avaliações de qualidade carregadas do cache local.`);
+      }
 
-      // Salva a resposta bruta do Gemini em um arquivo individual de auditoria
-      const nomeArquivoResultado = `${artigo.id}_${artigo.nomeArquivo.replace(/\.pdf$/i, '')}.md`;
-      const caminhoAuditoria = path.join(pastaResultados, nomeArquivoResultado);
-      fs.writeFileSync(caminhoAuditoria, `# Artigo ID ${artigo.id} - ${artigo.nomeArquivo}\n\n${respostaIa}\n`, 'utf8');
+      // Aplica cálculo matemático determinístico dos pesos no código TypeScript
+      dossie.qualidade = RegrasService.calcularQualidade(dossie.qualidade, notaCorte, ajuste);
+      console.log(`   Score de Qualidade: ${dossie.qualidade.score_total?.toFixed(2)}/10.0 (Corte >= ${notaCorte}: ${dossie.qualidade.atingiu_corte ? 'Sim' : 'Não'})`);
+      console.log(`   Notas: CQ1=${dossie.qualidade.cq1_nota} | CQ2=${dossie.qualidade.cq2_nota} | CQ3=${dossie.qualidade.cq3_nota} | CQ4=${dossie.qualidade.cq4_nota} | CQ5=${dossie.qualidade.cq5_nota}`);
 
-      console.log(`[Sucesso] Artigo processado e adicionado à tabela consolidada!`);
-      console.log(`Linha gerada:`);
-      console.log(linhaFormatada);
+      if (!dossie.qualidade.atingiu_corte) {
+        console.log(`   [Aviso] Artigo não atingiu a nota de corte de qualidade (${notaCorte}). Pulando Extração Profunda.`);
+        TabelaService.salvarDossieIndividual(pastaResultados, dossie);
+        mapaDossies.set(dossie.id, dossie);
+        continue;
+      }
+
+      // -------------------------------------------------------------
+      // PASSADA 3: Extração Profunda de Dados, Métricas, TIM e Adaptações
+      // -------------------------------------------------------------
+      if (!dossie.extracao?.inventario_metricas) {
+        console.log(`-> [Passada 3] Extraindo Inventário de Métricas, TIM e Adaptações com Gemini...`);
+        const extracaoRaw = await gemini.executarPassada3Extracao(artigo, promptExtracao);
+        dossie.extracao = extracaoRaw;
+        if (extracaoRaw.titulo_artigo) {
+          dossie.titulo = extracaoRaw.titulo_artigo;
+        }
+      } else {
+        console.log(`-> [Passada 3] Dados aprofundados carregados do cache local.`);
+      }
+
+      console.log(`   Título Oficial: ${dossie.titulo}`);
+      console.log(`   Métricas Identificadas: ${dossie.extracao?.inventario_metricas?.length || 0}`);
+      console.log(`   Mapeamentos Métricas x TIM: ${dossie.extracao?.relacao_metricas_tim?.length || 0}`);
+      console.log(`   Fluxos de Adaptação Mapeados: ${dossie.extracao?.processo_adaptacao?.length || 0}`);
+
+      // Salva o dossiê individual do artigo
+      TabelaService.salvarDossieIndividual(pastaResultados, dossie);
+      mapaDossies.set(dossie.id, dossie);
+      console.log(`[OK] Dossiê individual salvo em 'resultados/${nomeBase}.md'.`);
+
     } catch (error: any) {
       console.error(`[Erro] Falha ao processar artigo '${artigo.nomeArquivo}':`, error.message || error);
     }
 
-    // Intervalo de espera para respeitar a cota da API (quando houver próximos)
+    // Intervalo de segurança para cota de API
     if (i < artigosParaProcessar.length - 1) {
-      console.log(`Aguardando ${delayMs / 1000}s para controle de cota...`);
+      console.log(`Aguardando ${delayMs / 1000}s para controle de cota da API...`);
       await delay(delayMs);
     }
   }
 
-  console.log(`\n====================================================`);
-  console.log(`Processamento concluído!`);
-  console.log(`Tabela Markdown: ${caminhoTabelaMd}`);
-  console.log(`Planilha CSV:    ${caminhoTabelaCsv}`);
-  console.log(`Respostas salvas em: ${pastaResultados}`);
-  console.log(`====================================================\n`);
+  // Ao final do loop, gera e atualiza todas as tabelas consolidadas
+  console.log(`\n------------------------------------------------------------------------`);
+  console.log(`[Consolidação] Atualizando tabelas mestre Markdown e planilhas CSV...`);
+  const listaConsolidada = Array.from(mapaDossies.values()).sort((a, b) => {
+    const numA = parseInt(a.id, 10);
+    const numB = parseInt(b.id, 10);
+    if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+    return a.nomeArquivo.localeCompare(b.nomeArquivo);
+  });
+
+  TabelaService.salvarTodasTabelas(process.cwd(), pastaResultados, listaConsolidada);
+
+  console.log(`========================================================================`);
+  console.log(`Pipeline concluído com sucesso!`);
+  console.log(`1. Tabela Mestre da RSL:     tabela_revisao_sistematica.md / .csv`);
+  console.log(`2. Tabela de Qualidade (CQ):  tabela_qualidade.md / .csv`);
+  console.log(`3. Tabela Métricas x TIM:     tabela_metricas_tim.md / .csv`);
+  console.log(`(Tabelas exportadas tanto na raiz quanto na pasta 'resultados/')`);
+  console.log(`4. Dossiês Detalhados:        ${pastaResultados}`);
+  console.log(`========================================================================\n`);
 }
 
 main().catch(err => {
-  console.error("Erro inesperado na execução:", err);
+  console.error("Erro fatal na execução do pipeline:", err);
 });

@@ -1,0 +1,190 @@
+{
+  "id": "14",
+  "nomeArquivo": "14 Can serious games measure your cognitive profile in adults An innovative proposal to evaluate and stimulate cognitive skills.pdf",
+  "titulo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+  "triagem": {
+    "titulo_identificado": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico científico (journal)",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Universal Access in the Information Society (2024) 23:155–166 / Published online: 8 October 2022"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Universal Access in the Information Society"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "The TOI software is composed of two mobile phone applications: Boogies Academy, for children from 5 to 9 years old, and Cutie Cuis [...], which is designed for adults. In this case, considering the objectives and the age range of the participants, the Cutie Cuis application was used. This application has ten tests in a video game format that explore six of the eight intelligences proposed by Gardner..."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "The sample consisted of 209 participants (22.5% men), aged between 19 and 59 years [...] Secondly, several Latent Profile Analysis (LPA) was performed, both for the data obtained through the questionnaire and for those obtained in the video game, through tablets."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This study aims to analyse the classificatory precision of cognitive profiles acquired from the use of a serious game based on multiple intelligences..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "LONG PAPER / Accepted: 26 September 2022 / Published online: 8 October 2022"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The sample consisted of 209 participants (22.5% men), aged between 19 and 59 years (M=22.83, SD=6.36) from secondary to higher education."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Accepted: 26 September 2022 / Published online: 8 October 2022 in Universal Access in the Information Society"
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:08:24.234Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo implementa o software TOI (aplicação Cutie Cuis), que operacionaliza concretamente seis dimensões da Teoria das Inteligências Múltiplas por meio de dez testes em formato de videogame. Cada jogo aborda uma inteligência primária e secundária específica (como visual-spatial, logical-mathematical, verbal-linguistic, musical-rhythmic, naturalistic e bodily-kinaesthetic), mapeando o desempenho em variáveis funcionais de software (respostas corretas, erros, tempo e velocidade de reação)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida e baseada na literatura clássica e contemporânea da Teoria das Inteligências Múltiplas de Howard Gardner (1983, 2012, 2013), além de dialogar com autores como Armstrong (2006). O texto define com clareza as inteligências analisadas, a transição conceitual para abordagens pluralistas da mente e como foram modeladas nos instrumentos."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta um desenho metodológico rigoroso. Descreve detalhadamente uma amostra de 209 participantes adultos, utiliza dois instrumentos de avaliação (software de videogame e questionário de autorrelato com índices de confiabilidade alfa de Cronbach adequados), e aplica métodos estatísticos avançados, incluindo Análise de Perfil Latente (LPA) no software MPlus, testes de ajuste (AIC, BIC, SSA-BIC, LMRT) e análise de entropia e probabilidades a posteriori."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "Embora o estudo tenha sido conduzido com uma amostra real de 209 adultos de diferentes níveis educacionais (do ensino secundário ao superior e mestrado) no norte da Espanha, a aplicação ocorreu em um contexto de teste/avaliação individual utilizando os celulares dos próprios participantes para responder aos instrumentos (2 horas de duração), e não integrado de forma contínua a um currículo de Ambientes Virtuais de Aprendizagem (AVA) formal em sala de aula."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O software TOI avalia o desempenho em tempo real e fornece feedback imediato ao usuário, gerando um relatório detalhado com a porcentagem e o percentil de cada inteligência e um gráfico de barras indicando os pontos fortes e fracos (perfil cognitivo). No entanto, o sistema realiza uma classificação diagnóstica e exibição de perfil, sem adaptar ativamente a dificuldade ou a trilha pedagógica de forma dinâmica durante a interação no jogo."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 0.75,
+    "score_total": 8.5,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "autores": [
+      "Pablo Garmen",
+      "Débora Areces",
+      "Trinidad García",
+      "Juan Carlos San-Pedro",
+      "Celestino Rodríguez"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Respostas corretas",
+        "descricao": "Número de acertos realizados pelo usuário durante a execução das tarefas nos jogos sérios.",
+        "como_foi_utilizada": "Coleta automatizada de interações em tempo real pela ferramenta TOI Software (aplicação Cutie Cuis)."
+      },
+      {
+        "nome": "Erros",
+        "descricao": "Frequência de respostas incorretas ou falhas nos desafios propostos pelos minijogos.",
+        "como_foi_utilizada": "Registro automático de interações através da plataforma digital TOI Software."
+      },
+      {
+        "nome": "Tempo gasto no jogo",
+        "descricao": "Duração temporal despendida pelo participante para completar as fases ou testes do jogo.",
+        "como_foi_utilizada": "Medição contínua e automatizada via logs da aplicação do jogo sério."
+      },
+      {
+        "nome": "Índice de precisão",
+        "descricao": "Medida de exatidão nas ações executadas pelo usuário em relação aos objetivos de cada desafio.",
+        "como_foi_utilizada": "Calculado automaticamente pelo sistema TOI Software a partir do desempenho prático nas tarefas."
+      },
+      {
+        "nome": "Velocidade de reação",
+        "descricao": "Tempo de resposta do usuário aos estímulos visuais ou auditivos apresentados no ambiente digital.",
+        "como_foi_utilizada": "Mensuração eletrônica em tempo real durante o gameplay dos minijogos."
+      },
+      {
+        "nome": "Respostas em escala Likert (Questionário de Auto-relato)",
+        "descricao": "Grau de concordância do usuário com afirmações sobre suas preferências e percepções de habilidades.",
+        "como_foi_utilizada": "Aplicado via questionário em formato digital (Google Forms) com escala de 1 a 4."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Respostas corretas, erros e índice de precisão em tarefas de memória espacial e rastreamento (ex: Prison Break, Toucan's Jungle)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede a capacidade de processar informações visuais, lembrar localizações espaciais, calcular trajetórias e aplicar raciocínio espacial e numérico no ambiente virtual."
+      },
+      {
+        "metrica": "Velocidade de reação e acurácia em tarefas de ordenação numérica e cálculo mental (ex: Dumb Bags, Bank a count)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Avalia o raciocínio lógico, manipulação mental de números, velocidade de processamento e planejamento através de desafios quantitativos."
+      },
+      {
+        "metrica": "Desempenho em tarefas de identificação de rotas lexicais e códigos (ex: Pop the Word, Cuiboom)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Espacial/Visual",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mensura a competência verbal-linguística por meio de ordenação alfabética e digitação rápida de códigos textuais, engajando rotas lexicais."
+      },
+      {
+        "metrica": "Métricas de coordenação e sincronização em tempo real (ex: Crococui, Punch Pow)",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica",
+          "Musical-Rhythmic"
+        ],
+        "como_se_relaciona": "Avaliam a coordenação motora óculo-manual, ritmo, tempo de batida e resposta sensorial aos estímulos do jogo."
+      },
+      {
+        "metrica": "Acurácia na categorização de animais e elementos (ex: Instazoo)",
+        "inteligencias_relacionadas": [
+          "Naturalista",
+          "Espacial/Visual",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mede a capacidade de identificar, classificar e ordenar elementos do mundo natural de acordo com características biológicas."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Respostas corretas",
+          "Erros",
+          "Tempo gasto",
+          "Índice de precisão",
+          "Velocidade de reação"
+        ],
+        "tecnica_computacional": "Análise de Perfis Latentes (Latent Profile Analysis - LPA) e comparação estatística de percentis",
+        "mecanismo_adaptacao": "O sistema gera relatórios detalhados em tempo real e gráficos de barras comparando o desempenho do usuário com o de outros jogadores, identificando o perfil de inteligências predominantes e fornecendo feedback visual imediato sobre os pontos fortes e fracos para orientar intervenções pedagógicas e psicológicas individualizadas."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Avaliação dinâmica do perfil cognitivo baseada em jogos sérios em comparação com instrumentos tradicionais de papel e lápis",
+        "evidencia_ou_resultado": "Os autores demonstraram que o software Cutie Cuis foi capaz de registrar indicadores de desempenho sem viés e em tempo real, identificando 4 perfis distintos de inteligência em adultos (com alta precisão de classificação baseada em índices de entropia ao redor de 0.85), superando a visão unitária de inteligência dos testes tradicionais."
+      }
+    ],
+    "beneficios": "Facilitação de práticas educacionais mais individualizadas e inclusivas, adaptação de métodos de ensino aos estilos de aprendizagem dos alunos (como o modelo VARK), maior engajamento e motivação intrínseca proporcionada pelo formato de jogo sério, e automatização na coleta de dados cognitivos sem vieses.",
+    "desafios_limitacoes": "Tamanho da amostra relativamente restrito (209 participantes do norte da Espanha com predominância feminina), presença de perfis minoritários com menos de 5% de representação amostral, e a tendência observada de que participantes com pontuações altas em uma tarefa tendiam a pontuar alto em outras, dificultando a separação estanque entre domínios de inteligência isolados.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

@@ -1,6 +1,16 @@
-artigos/*
-node_modules/
+# Arquivos de ambiente e chaves de API (NUNCA versionar)
 .env
-log.txt
-resultados/
+.env*.local
+
+# Dependências do Node
+node_modules/
+
+# Arquivos PDF dos artigos (pesados e protegidos por direitos autorais)
+artigos/*
+!artigos/.gitkeep
+
+# Arquivos temporários de editores e planilhas
 .~lock*
+log.txt
+Thumbs.db
+.DS_Store

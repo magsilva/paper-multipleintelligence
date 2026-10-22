@@ -1,0 +1,148 @@
+{
+  "id": "2",
+  "nomeArquivo": "2 A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences.pdf",
+  "titulo": "A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences",
+  "triagem": {
+    "titulo_identificado": "A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência / Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Downloaded on October 13,2026 at 13:31:51 UTC from IEEE Xplore."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está integralmente redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 13,2026 at 13:31:51 UTC from IEEE Xplore."
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "Our paper seeks to contribute to this area by presenting AES based on the fuzzy Item Response Theory and learners’ multiple intelligences. Proposed AES estimates learner ability by gathering learner feedback responses after studying the recommended courseware."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities, where the studied subject was 'algorithmic'. There were 79 participants selected who were willing to join in testing this system."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities... There were 79 participants selected who were willing to join in testing this system."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 13,2026 at 13:31:51 UTC from IEEE Xplore. Restrictions apply."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Data from the pre-and post-test scores were quantitatively analyzed by descriptive and inferential statistical procedures, and the findings were examined in light of three research questions."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 13,2026 at 13:31:51 UTC from IEEE Xplore. Restrictions apply."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-10-22T14:01:27.006Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo menciona a Teoria das Inteligências Múltiplas e agrupa os estudantes em três categorias (Analytic, Introspective e Interactive), mas a TIM é utilizada primordialmente na fase inicial para agrupar os perfis dos alunos e coletar feedback, sem uma integração estrutural profunda ou mapeamento dinâmico complexo de cada uma das 9 dimensões individuais diretamente na lógica de adaptação funcional do software (que foca essencialmente na Fuzzy Item Response Theory)."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "A fundamentação teórica apresenta as nove áreas da Teoria das Inteligências Múltiplas de Howard Gardner e as agrupa em três categorias. No entanto, a discussão conceitual sobre como cada inteligência opera e é modelada no sistema é superficial, servindo mais como pano de fundo para a divisão dos grupos experimentais do que como núcleo da modelagem teórica do artigo."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta um desenho metodológico rigoroso, incluindo 79 participantes reais, divisão em grupos, pré-testes e pós-testes com questões validadas (coeficientes alfa de Cronbach de 0.76 e 0.89), além da aplicação de testes estatísticos formais como ANOVA e testes t para análise comparativa dos resultados."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa foi conduzida em um contexto educacional real, envolvendo 79 estudantes de graduação de universidades públicas argelinas cursando a disciplina obrigatória de 'algoritmo', utilizando o sistema proposto em situação real de aprendizagem acadêmica."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema personaliza ativamente a experiência de aprendizagem dos alunos ao recomendar atividades com base na estimativa de suas habilidades utilizando Fuzzy Item Response Theory e a estratégia de máxima informação, adaptando a dificuldade e as recomendações de courseware de forma individualizada."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 7.5,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences",
+    "autores": [
+      "Mohamed Hafidi",
+      "Mahnane Lamia"
+    ],
+    "ano": 2022,
+    "inventario_metricas": [
+      {
+        "nome": "Nível de Dificuldade da Atividade",
+        "descricao": "Avaliação subjetiva percebida pelo aluno sobre o grau de dificuldade da atividade recomendada.",
+        "como_foi_utilizada": "Coletado via interface de feedback explícito com escala Likert (Very easy, Easy, Moderate, Hard, Very Hard)."
+      },
+      {
+        "nome": "Percentual de Compreensão",
+        "descricao": "Estimativa quantitativa em porcentagem (%) do quanto o aluno compreendeu o conteúdo da atividade estudada.",
+        "como_foi_utilizada": "Coletado via barra deslizante (slider de 0% a 100%) na interface de feedback do usuário."
+      },
+      {
+        "nome": "Perfil de Inteligências Múltiplas",
+        "descricao": "Identificação da preferência de estilo de aprendizagem do aluno com base na Teoria das Inteligências Múltiplas de Gardner.",
+        "como_foi_utilizada": "Coletado por meio de múltipla escolha na interface de feedback, classificando o aluno em grupos analítico, introspectivo ou interativo."
+      },
+      {
+        "nome": "Pontuação de Pré-teste e Pós-teste",
+        "descricao": "Avaliação objetiva do conhecimento prévio e ganho de aprendizagem no domínio do assunto (Algoritmos).",
+        "como_foi_utilizada": "Questionário de 25 questões de múltipla escolha aplicado antes e depois da intervenção com o sistema."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de Inteligências Múltiplas",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Musical",
+          "Naturalista",
+          "Intrapessoal",
+          "Espacial/Visual",
+          "Existential",
+          "Linguística",
+          "Interpessoal",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "O sistema categoriza as 9 inteligências de Gardner em três grupos principais (Analítico, Introspectivo e Interativo) para estimular diferentes partes intelectuais e guiar a personalização e a recomendação de atividades adequadas ao perfil do estudante no ambiente digital."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Percentual de Compreensão",
+          "Perfil de Inteligências Múltiplas"
+        ],
+        "tecnica_computacional": "Fuzzy Item Response Theory (Fuzzy IRT) combinada com funções de pertinência fuzzy e estratégia de máxima informação baseada em Bayes.",
+        "mecanismo_adaptacao": "O sistema fuzzifica o percentual de compreensão relatado pelo aluno em graus de entendimento (baixo, moderado, alto), recalcula a habilidade estimada do aluno e recomenda dinamicamente a próxima atividade de aprendizagem com base na função de máxima informação."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Recomendação baseada em Fuzzy IRT e Estratégia de Máxima Informação adaptada ao perfil de inteligências múltiplas",
+        "evidencia_ou_resultado": "Os estudantes de todos os três grupos (Analítico, Introspectivo e Interativo) melhoraram significativamente suas pontuações do pré-teste para o pós-teste (p < 0,05), demonstrando eficácia na aceleração da eficiência e eficácia da aprendizagem."
+      }
+    ],
+    "beneficios": "O sistema permitiu estimar com precisão a habilidade do aluno aceitando respostas não-nítidas (fuzzy), exigindo apenas três perguntas simples de feedback por atividade. Houve ganhos estatisticamente significativos no desempenho dos alunos e altos índices de satisfação geral (médias superiores a 4,2 em uma escala de 5).",
+    "desafios_limitacoes": "O estudo focou em uma amostra específica de alunos de graduação em universidades argelinas na disciplina de algoritmos, necessitando de investigações futuras com outras áreas de estudo e ferramentas adicionais como diagnóstico de aprendizagem personalizado.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}
