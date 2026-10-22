@@ -6,7 +6,7 @@
     "titulo_identificado": "Visually Impaired Children's Acceptances on Assistive Courseware",
     "ano_publicacao": 2011,
     "idioma": "Inglês",
-    "tipo_publicacao": "Periódico científico (Journal)",
+    "tipo_publicacao": "Periódico",
     "criterios_inclusao": {
       "I01": {
         "atende": true,
@@ -14,69 +14,41 @@
       },
       "I02": {
         "atende": true,
-        "evidencia": "Trabalho redigido integralmente em inglês."
+        "evidencia": "Trabalho redigido inteiramente no idioma inglês."
       },
       "I03": {
         "atende": true,
-        "evidencia": "American Journal of Applied Sciences (periódico científico)"
+        "evidencia": "American Journal of Applied Sciences"
       },
       "I04": {
         "atende": true,
-        "evidencia": "The AC was installed into each personal computer... The AC contains three modules, which are Module 1: Learning through songs and Module 2: Learning wild animals, domestic animals and pets. Module 3: Exercise..."
+        "evidencia": "The AC was installed into each personal computer."
       },
       "I05": {
-        "atende": true,
-        "evidencia": "Qualitative data were gathered through observation, interview and practical testing. The subjects of the testing were 17 VI students..."
+        "atende": false,
+        "evidencia": "O estudo avalia a aceitação de um courseware assistivo para deficientes visuais com foco em áudio, formatação, gráficos e interação, mas NÃO realiza extração ou análise de dados relacionados à Teoria das Inteligências Múltiplas (TIM); a TIM é apenas citada na conclusão como recomendação de trabalho futuro ('The future recommended is to produce a much comprehensive version of AC by incorporating all the standard guidelines with multiple intelligence theory')."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Estudo primário que relata o desenvolvimento e teste prático de um protótipo próprio (Assistive Courseware)."
+        "evidencia": "Trata-se de um estudo primário que desenvolveu um protótipo e conduziu testes empíricos com 17 estudantes."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo completo publicado em periódico científico revisado por pares (American Journal of Applied Sciences)."
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (American Journal of Applied Sciences)."
       },
       "E03": {
         "atende": false,
-        "evidencia": "Testing was conducted during a class session in a school computer laboratory... The subjects of the testing were 17 VI students from one of the special education institutions in Malaysia."
+        "evidencia": "Qualitative data were gathered through observation, interview and practical testing."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente em periódico com ISSN 1546-9239 e © 2011 Science Publications."
+        "evidencia": "© 2011 Science Publications, artigo submetido ao processo formal de publicação em periódico."
       }
     },
-    "veredito": "Aprovado"
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05"
   },
-  "processadoEm": "2026-10-22T14:19:47.576Z",
-  "qualidade": {
-    "CQ1": {
-      "grau": 0,
-      "justificativa": "A Teoria das Inteligências Múltiplas (TIM) é mencionada apenas de forma superficial na conclusão como recomendação de trabalho futuro, não havendo nenhuma implementação funcional ou conceitual concreta da TIM no software desenvolvido neste estudo específico."
-    },
-    "CQ2": {
-      "grau": 0,
-      "justificativa": "O artigo não apresenta fundamentação teórica na literatura de Gardner ou na Teoria das Inteligências Múltiplas. O referencial teórico aborda exclusivamente Tecnologia Assistiva (AT) e design de cursoware para deficientes visuais."
-    },
-    "CQ3": {
-      "grau": 0.5,
-      "justificativa": "A avaliação utilizou métodos qualitativos (observação, think-aloud, entrevistas) e testes práticos com uma amostra pequena de 17 alunos com deficiência visual. No entanto, faltam testes estatísticos formais rigorosos, tratando-se de uma avaliação preliminar de aceitação de protótipo."
-    },
-    "CQ4": {
-      "grau": 1,
-      "justificativa": "O experimento foi conduzido em um ambiente educacional real, especificamente em um laboratório de informática de uma instituição de educação especial com 17 estudantes reais com deficiência visual (entre 7 e 12 anos) em situação de interação com o cursoware."
-    },
-    "CQ5": {
-      "grau": 0,
-      "justificativa": "O sistema desenvolvido foca em características estáticas de acessibilidade (tamanho de fonte, contraste, áudio) para deficientes visuais, mas não realiza personalização ou adaptação dinâmica ativa do percurso ou conteúdo com base no perfil individual do aluno."
-    },
-    "cq1_nota": 0,
-    "cq2_nota": 0,
-    "cq3_nota": 1,
-    "cq4_nota": 1.5,
-    "cq5_nota": 0,
-    "score_total": 2.5,
-    "atingiu_corte": false
-  }
+  "processadoEm": "2026-10-22T16:49:51.300Z"
 }

@@ -6,7 +6,7 @@
     "titulo_identificado": "What do K-12 students feel when dealing with technology and engineering issues? Gardner's multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School",
     "ano_publicacao": 2017,
     "idioma": "Inglês",
-    "tipo_publicacao": "Periódico científico (Journal)",
+    "tipo_publicacao": "Periódico",
     "criterios_inclusao": {
       "I01": {
         "atende": true,
@@ -14,15 +14,15 @@
       },
       "I02": {
         "atende": true,
-        "idioma": "Inglês"
+        "evidencia": "Artigo redigido em inglês."
       },
       "I03": {
         "atende": true,
-        "evidencia": "EUROPEAN JOURNAL OF ENGINEERING EDUCATION"
+        "evidencia": "European Journal of Engineering Education"
       },
       "I04": {
         "atende": false,
-        "evidencia": "This work presents a preliminary evaluation of how relevant is Gardner's multiple intelligence theory (MIT) in the teaching-learning process within the Technology Lessons."
+        "evidencia": "O estudo é ambientado em aulas presenciais de Tecnologia na Educação Secundária na Espanha, utilizando questionários físicos (testes em papel), sem o uso de ambientes digitais educacionais (AVAs, softwares assistivos ou jogos educativos)."
       },
       "I05": {
         "atende": true,
@@ -32,23 +32,23 @@
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "This research involved up to 135 students were subsequently tested..."
+        "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos com 135 estudantes."
       },
       "E02": {
         "atende": false,
-        "evidencia": "EUROPEAN JOURNAL OF ENGINEERING EDUCATION, Accepted 2 December 2016"
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Received 27 July 2016 Accepted 2 December 2016)."
       },
       "E03": {
         "atende": false,
-        "evidencia": "This research involved up to 135 students were subsequently tested about their predominant (IS) and on the emotions that arouse in them when working with each SU."
+        "evidencia": "O estudo apresenta validação empírica e coleta de dados com 115 alunos válidos."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Received 27 July 2016; Accepted 2 December 2016"
+        "evidencia": "Artigo formalmente publicado em periódico científico com processo de revisão por pares."
       }
     },
     "veredito": "Rejeitado",
     "motivo_rejeicao": "Não atendeu ao critério inclusivo I04"
   },
-  "processadoEm": "2026-10-22T14:16:39.744Z"
+  "processadoEm": "2026-10-22T16:42:49.687Z"
 }

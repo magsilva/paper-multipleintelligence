@@ -1,12 +1,12 @@
 {
   "id": "7",
   "nomeArquivo": "7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf",
-  "titulo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+  "titulo": "An adaptive e-learning system based on Gardner’s eight intelligence theory",
   "triagem": {
-    "titulo_identificado": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "titulo_identificado": "An adaptive e-learning system based on Gardner’s eight intelligence theory",
     "ano_publicacao": 2014,
     "idioma": "Inglês",
-    "tipo_publicacao": "Anais de Conferência (Conference Proceedings)",
+    "tipo_publicacao": "Anais de Conferência",
     "criterios_inclusao": {
       "I01": {
         "atende": true,
@@ -14,41 +14,135 @@
       },
       "I02": {
         "atende": true,
-        "evidencia": "Trabalho redigido inteiramente em inglês."
+        "evidencia": "Trabalho redigido em inglês."
       },
       "I03": {
         "atende": true,
-        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014), Shahrood University of Technology, Tehran, Iran"
+        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014)"
       },
       "I04": {
-        "atenda": true,
+        "atende": true,
         "evidencia": "The aim of this work is to present an adaptive e-learning system and to compare the effectiveness of adaptive e-learning strategy based on Gardner's eight intelligences theory"
       },
       "I05": {
         "atende": true,
-        "evidencia": "In total, 82 students in two different classes in the fifth grade participated in this work and of these 41 were in the experimental group and 41 were in the control group."
+        "evidencia": "In total, 82 students in two different classes in the fifth grade participated in this work and of these 41 were in the experimental group and 41 were in the control group... Univariate covariance analysis (ANCOVA) and multivariate covariance analysis (MANCOVA) have been calculated to analyze the result."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "O estudo conduz um experimento empírico original com grupos experimental e de controle, não sendo uma revisão secundária."
+        "evidencia": "O estudo apresenta coleta de dados empíricos primários com 82 alunos divididos em grupo experimental e de controle."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Trata-se de um artigo de conferência publicado com processo de revisão por pares (IEEE Xplore)."
+        "evidencia": "Artigo publicado em anais de conferência com processo formal de avaliação por pares da IEEE."
       },
       "E03": {
         "atende": false,
-        "evidencia": "In order to evaluate the designed system were used of science course of elementary fifth grade. The experiment group students using a learning management system... and post-test phase were performed for 81 participated students."
+        "evidencia": "In total, 82 students in two different classes in the fifth grade participated in this work... post-test phase were performed for 81 participated students."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente nos anais da conferência IEEE com registro DOI/direitos autorais (©2014 IEEE)."
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 13, 2026... ©2014 IEEE."
       }
     },
-    "veredito": "Rejeitado",
-    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04"
+    "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-22T14:02:47.808Z"
+  "processadoEm": "2026-10-22T16:23:18.739Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo implementa de forma concreta a Teoria das Inteligências Múltiplas em um sistema de e-learning baseado no Moodle. O sistema operacionaliza as 8 inteligências de Gardner por meio de cenários de aprendizagem específicos e mais de 100 conteúdos projetados para cada tipo de inteligência (ex: arquivos de áudio para musical, animações para visual, arrastar e soltar para cinestésica, fóruns para interpessoal, etc.)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta uma fundamentação conceitual sólida na teoria de Howard Gardner, conceituando explicitamente as oito inteligências (lingual, matemática, visual, cinestésica, musical, interpessoal, intrapessoal e naturalista) e detalhando como elas foram modeladas e mapeadas para a criação dos perfis dos usuários e dos conteúdos educacionais."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui alto rigor metodológico. O estudo descreve claramente a amostra (82 alunos do quinto ano divididos igualmente entre grupo experimental e controle por atribuição aleatória), utiliza pré-teste e pós-teste baseados na taxonomia de Bloom (30 questões), além de aplicar testes estatísticos formais como ANCOVA e MANCOVA para a análise dos resultados."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O sistema foi aplicado em um contexto educacional real e autêntico com estudantes do quinto ano do ensino fundamental na Shafaat School em Teerã, utilizando uma plataforma funcional de ensino baseada no LMS Moodle adaptado."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente possui fortes mecanismos de adaptação e personalização ao perfil do aluno. O sistema determina três prioridades de inteligência para cada usuário por meio de um questionário de 80 perguntas, apresenta conteúdos alinhados à primeira prioridade, avalia o desempenho por meio de testes progressivos e ajusta dinamicamente a rota de aprendizagem para as prioridades seguintes em caso de insucesso."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "An adaptive e-learning system based on Gardner’s eight intelligence theory",
+    "autores": [
+      "Sara Mazaheri",
+      "Omid Fatemi"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Questionário de Múltiplas Inteligências (MIT)",
+        "descricao": "Questionário com 80 questões baseado na escala Likert (de muito baixo a muito alto) dividido em 8 componentes (10 perguntas por inteligência) para identificar as três prioridades de inteligência do usuário.",
+        "como_foi_utilizada": "Aplicado via sistema na entrada do aluno, com atribuição de pesos inspirados em testes de QI para as opções para gerar maior confiabilidade na modelagem inicial."
+      },
+      {
+        "nome": "Testes de Avaliação de Conhecimento (Testes de Conteúdo)",
+        "descricao": "Testes compostos por 10 questões aplicados após cada uma das três seções de aprendizagem, progredindo do fácil para o difícil.",
+        "como_foi_utilizada": "Coleta de notas para avaliar o desempenho do aluno e verificar se o conteúdo da prioridade atual atendeu ao limiar necessário."
+      },
+      {
+        "nome": "Questionário de Aproveitamento (Achievement Questionnaire)",
+        "descricao": "Questionário estruturado conforme os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação, Avaliação) com 30 questões.",
+        "como_foi_utilizada": "Aplicado na fase de pré-teste e pós-teste em alunos do 5º ano para medir o progresso educacional e atitudes em relação ao aprendizado de ciências."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Questionário de Múltiplas Inteligências (MIT) e Testes de Conteúdo",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O questionário identifica o perfil predominante entre as 8 inteligências de Gardner, direcionando o aluno para cenários de ensino específicos (ex: animações para Visual, músicas para Musical, jogos de arrastar para Cinestésica, fóruns/chat para Interpessoal, etc.)."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Questionário de Múltiplas Inteligências (MIT)"
+        ],
+        "tecnica_computacional": "Atribuição de pesos diferenciados às opções do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do usuário.",
+        "mecanismo_adaptacao": "Criação do modelo de estudante inicial e seleção do primeiro cenário de conteúdo personalizado dentre mais de 100 tipos de conteúdos desenhados para cada inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Testes de Conteúdo (10 questões por seção)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada em limiares de acerto após a conclusão das três seções de aprendizado de uma dada prioridade.",
+        "mecanismo_adaptacao": "Se o limiar for atingido, confirma-se o diagnóstico da inteligência; caso contrário, o modelo do aluno é atualizado para a próxima prioridade de inteligência, alternando o conteúdo fornecido."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Estratégia de e-learning baseada em múltiplos cenários de conteúdo alinhados às 8 inteligências de Gardner com sistema de feedback positivo e progressão adaptativa de três prioridades.",
+        "evidencia_ou_resultado": "Os estudantes do grupo experimental treinado com a estratégia adaptativa obtiveram pontuações médias no pós-teste de ciências significativamente maiores (24,45) em comparação ao grupo controle no Moodle (19,00)."
+      }
+    ],
+    "beneficios": "Melhoria significativa no desempenho educacional e no progresso em todas as categorias cognitivas de Bloom (conhecimento, compreensão, uso, análise, combinação e avaliação), além de maior engajamento e redução da pressão ambiental ao respeitar as capacidades dominantes dos alunos.",
+    "desafios_limitacoes": "Possibilidade de fadiga, falta de concentração ou falta de familiaridade com computadores por parte dos alunos do ensino fundamental, o que pode incorrer em falhas na identificação inicial da inteligência, exigindo rotinas de re-treinamento por pontuação máxima ou relatórios aos pais.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
 }

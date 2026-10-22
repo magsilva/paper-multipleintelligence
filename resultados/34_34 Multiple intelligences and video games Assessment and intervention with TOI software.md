@@ -2,9 +2,9 @@
 
 * **Arquivo:** `34 Multiple intelligences and video games Assessment and intervention with TOI software.pdf`
 * **Título Oficial:** Multiple intelligences and video games: Assessment and intervention with software TOI
-* **Autores:** Pablo Garmen, Celestino Rodríguez, Patricia García-Redondo, Juan-Carlos San-Pedro-Veledo
+* **Autores:** Pablo Garmen, Dr. Celestino Rodríguez, Patricia García-Redondo, Dr. Juan-Carlos San-Pedro-Veledo
 * **Ano:** 2019
-* **Data do Processamento:** 2026-10-22T14:12:13.213Z
+* **Data do Processamento:** 2026-10-22T16:39:25.495Z
 
 ---
 
@@ -14,16 +14,16 @@
 
 ### Critérios de Inclusão (I01 - I05)
 - **I01** (✅ Sim): Published: 2019-01-01
-- **I02** (✅ Sim): Trabalho redigido em inglês.
+- **I02** (✅ Sim): Artigo redigido em inglês.
 - **I03** (✅ Sim): Comunicar, Media Education Research Journal
 - **I04** (✅ Sim): This work describes the design, development, and piloting of TOI (Tree of Intelligences) software, a digital tool to evaluate multiple intelligences and perform interventions through video games.
-- **I05** (✅ Sim): A total of 372 primary school students participated, aged 5 to 9 years old (M=7.04, SD=.871)... We performed a game by game analysis to check the distribution of the sample in the variables successes, total time and accuracy.
+- **I05** (✅ Sim): A total of 372 primary school students participated, aged 5 to 9 years old [...] The aim of the study is to present the design of the TOI software and test its operation, analysing the distribution of the results game by game and checking whether there are differences according to gender or school year.
 
 ### Critérios de Exclusão (E01 - E04)
-- **E01** (✅ Não): O estudo é um artigo primário que apresenta o desenvolvimento e teste prático (pilotagem) de um software próprio com coleta de dados inédita com 372 alunos.
-- **E02** (✅ Não): Artigo publicado em periódico científico revisado por pares (Comunicar, com datas de submissão, revisão e aceite registradas).
-- **E03** (✅ Não): A study was conducted with 372 primary school students where 'participants carried out the test by playing all the video games in the TOI software individually'.
-- **E04** (✅ Não): Received: 2018-05-29, Reviewed: 2018-07-15, Accepted: 2018-08-01 (demonstrando processo formal de peer-review).
+- **E01** (✅ Não): Trata-se de um estudo primário com coleta de dados empíricos com 372 estudantes.
+- **E02** (✅ Não): Artigo publicado em periódico científico revisado por pares (Received: 2018-05-29, Reviewed: 2018-07-15, Accepted: 2018-08-01).
+- **E03** (✅ Não): O estudo apresenta validação empírica e testes práticos com 372 alunos de escolas primárias.
+- **E04** (✅ Não): Artigo submetido a processo formal de avaliação por pares e publicado formalmente.
 
 ---
 
@@ -31,11 +31,11 @@
 
 | Critério | Peso | Grau (0/0.5/1.0) | Nota Obtida | Justificativa e Evidência do Artigo |
 | :--- | :---: | :---: | :---: | :--- |
-| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 1 | 2.50 | O estudo operacionaliza concretamente a TIM por meio do software TOI, composto por dez jogos digitais estruturados com base em critérios instrucionais claros. Cada jogo mapeia e ativa dimensões específicas das inteligências múltiplas de Gardner (como lógico-matemática, visual-spatial, verbal-linguistic, corporal-cinestésica, musical, interpessoal e naturalista) de forma primária e secundária, utilizando variáveis de software como sucessos, erros, tempo e nível de dificuldade. |
-| **CQ 2 – Abrangência teórica** | 2,5 | 1 | 2.50 | A fundamentação teórica é sólida e baseada diretamente na literatura de Howard Gardner e colaboradores (além de autores como Armstrong e Projeto Spectrum). O artigo define com clareza as oito inteligências analisadas, discute a concepção do intelecto humano como um conjunto de habilidades interconectadas e detalha como foram modeladas no design instrucional dos jogos. |
-| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 1 | 2.00 | O desenho metodológico é rigoroso, contando com uma amostra ampla de 372 estudantes do ensino fundamental descrita detalhadamente. Utiliza análise estatística game a game, verifica normalidade de distribuição (com critérios de Finney e DiStefano) e aplica testes estatísticos válidos e não-paramétricos (como Mann-Whitney U e Kruskal-Wallis) para comparar diferenças por gênero e ano escolar. |
-| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 1 | 1.50 | O estudo foi conduzido em um contexto educacional real, envolvendo 372 alunos de três escolas privadas em Astúrias e Madrid (Espanha). A aplicação ocorreu durante o horário letivo em sessões supervisionadas por pesquisadores, utilizando tablets e computadores com o aplicativo TOI diretamente com estudantes reais em situação de aprendizagem. |
-| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 1 | 1.50 | O sistema personaliza e adapta ativamente a experiência do aluno. Conforme descrito na seção sobre o 'Profile of Intelligences' e mecânicas de jogo, a duração e a dificuldade dos jogos ajustam-se dinamicamente com base no desempenho do usuário (aumentando o tempo com acertos e diminuindo com erros) e geram em tempo real um perfil individualizado com percentis, gráficos e recomendações de atividades complementares. |
+| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 1 | 2.50 | O estudo descreve detalhadamente o desenvolvimento do software TOI (Tree of Intelligences), composto por dez testes em formato de videogame que operacionalizam de forma concreta os conceitos da Teoria das Inteligências Múltiplas. Cada jogo foi estruturado com base em mecânicas, conteúdos e critérios de avaliação específicos para contemplar as inteligências de Gardner de maneira primária ou secundária. |
+| **CQ 2 – Abrangência teórica** | 2,5 | 1 | 2.50 | A fundamentação teórica é sólida e amplamente ancorada na literatura de Howard Gardner e colaboradores (como o Projeto Spectrum e obras de referência sobre a TIM). O artigo conceitua claramente as oito inteligências abordadas e detalha como a modelagem teórica orientou o design instrucional e a criação dos jogos. |
+| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 1 | 2.00 | A avaliação empírica apresenta rigor metodológico adequado, descrevendo com precisão a amostra (372 alunos), a utilização de variáveis dependentes claras (sucessos, erros, tempo e precisão) e a aplicação de testes estatísticos formais não-paramétricos (como Mann-Whitney U e Kruskal-Wallis) para análise de distribuição, diferenças de gênero e por ano escolar. |
+| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 1 | 1.50 | O estudo realizou uma aplicação prática autêntica com 372 estudantes reais do ensino fundamental (primeiros três anos de escolaridade) de três escolas diferentes, utilizando a plataforma digital TOI (compatível com dispositivos móveis e computadores) em ambiente escolar real durante o horário letivo. |
+| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 1 | 1.50 | O ambiente possui mecanismos de adaptação e personalização ativa da experiência, ajustando a dificuldade e a duração dos jogos com base no desempenho em tempo real do aluno (aumentando o tempo com acertos e diminuindo com erros), além de gerar um perfil de inteligências comparado com outros usuários e fornecer feedbacks e recomendações personalizadas. |
 | **TOTAL PONDERADO** | **10,0** | - | **10.00** | **Atingiu Corte: Sim** |
 
 ---
@@ -46,35 +46,35 @@
 
 | Métrica / Variável | Descrição | Como foi Utilizada na Prática |
 | :--- | :--- | :--- |
-| **Successes (Sucessos / Respostas corretas)** | Número total de acertos ou respostas corretas obtidas pelo jogador durante a execução dos minijogos. | Coletado internamente pelo software TOI através do registro de interações bem-sucedidas em cada minijogo. |
-| **Errors (Erros)** | Número de respostas incorretas ou falhas cometidas pelo jogador ao tentar resolver os desafios propostos. | Coletado internamente pelo software para monitorar o desempenho e ajustar dinamicamente o tempo de jogo. |
-| **Total playing time (Tempo total de jogo)** | Duração total da sessão de jogo, a qual variava dinamicamente com base no desempenho (aumentando com acertos e diminuindo com erros). | Registrado pelo cronômetro interno do software TOI para avaliar a persistência e a velocidade de processamento. |
-| **Accuracy (Acurácia / Índice de precisão)** | Porcentagem de respostas corretas em relação ao total de tentativas ou interações realizadas pelo usuário. | Calculada pelo algoritmo do software com base na proporção de sucessos e erros para mensurar a precisão na resolução dos problemas. |
-| **Gamma elements (Elementos de gamificação: troféus e moedas virtuais)** | Quantidade de recompensas virtuais coletadas durante as atividades para reforçar o engajamento. | Exibidas visualmente na interface para fomentar a motivação e a mecânica de gamificação. |
+| **Successes (Hits / Correct responses)** | Número de respostas corretas ou acertos obtidos pelo usuário ao resolver os desafios propostos em cada minijogo. | Coletado internamente pelo software TOI durante as partidas com duração inicial de 60 segundos (cuja duração variava conforme acertos ou erros). |
+| **Errors** | Número de erros cometidos pelo jogador ao tentar resolver os desafios dos minijogos. | Registrado internamente pelo sistema para avaliar o desempenho e ajustar a dinâmica temporal e de dificuldade do jogo. |
+| **Total playing time (Tempo de jogo)** | Duração total da sessão de jogo, que aumentava com respostas corretas e diminuía com erros. | Mensurado em segundos pelo algoritmo do TOI para monitorar o engajamento e a persistência na tarefa. |
+| **Accuracy index (Índice de precisão)** | Percentual ou proporção de acertos em relação ao total de interações ou tentativas realizadas pelo jogador. | Calculado pelo sistema e exibido na interface para fornecer feedback imediato de desempenho ao usuário. |
+| **Gamma elements (Trophies and virtual coins)** | Elementos de gamificação como troféus e moedas virtuais acumulados pelo usuário. | Utilizados na interface para reforçar a motivação e o engajamento no design de gamificação (gamma tool design). |
 
 ### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
 
 | Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
 | :--- | :--- | :--- |
-| **Successes e Accuracy no minijogo 'Mathlon'** | Lógico-Matemática, Espacial/Visual | Mede o raciocínio numérico, velocidade de processamento e aritmética mental através da solução de problemas matemáticos associados à mecânica de corrida. |
-| **Successes e Accuracy no minijogo 'Blu's garage' e 'Cleaning robots'** | Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica, Naturalista | Avaliam a percepção visual, coordenação visomotora e categorização de formas geométricas e resíduos recicláveis. |
-| **Successes e Accuracy nos minijocos 'Mecaboom' e 'Letter soup'** | Verbal-Linguística, Espacial/Visual | Mensuram a rota lexical, rastreamento visual e atenção seletiva através da identificação rápida de letras e palavras escondidas. |
-| **Successes e Accuracy no minijogo 'Lunch time'** | Corporal-Cinestésica, Espacial/Visual | Avaliam o tempo de reação, coordenação visomotora e rastreamento visual na ação rápida de coletar e servir pratos. |
-| **Successes e Accuracy nos minijocos 'Yog's Band' e 'Musical drops'** | Musical, Lógico-Matemática, Verbal-Linguística | Mensuram a memória auditiva, percepção e discriminação auditiva, além da sensibilidade ao ritmo por meio de identificação de tons e sequências sonoras. |
-| **Accuracy no minijogo 'Say cheese'** | Interpessoal, Intrapessoal, Espacial/Visual, Verbal-Linguística | Mede o reconhecimento de emoções e estados de humor dos personagens, avaliando empatia e acesso ao léxico emocional. |
+| **Successes e Accuracy em 'Blu's Garage' e 'Mathlon'** | Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica | Mede o desempenho na categorização geométrica e resolução de problemas matemáticos, ativando primariamente a inteligência lógico-matemática e secundariamente a visual e cinestésica. |
+| **Successes e Accuracy em 'Mecaboom' e 'Letter Soup'** | Verbal-Linguística, Espacial/Visual, Corporal-Cinestésica | Mede a rota lexical, atenção seletiva e rastreamento visual ao identificar letras e palavras, mapeando a inteligência verbal-linguística como principal. |
+| **Successes e Accuracy em 'Yog's Band' e 'Musical Drops'** | Musical, Lógico-Matemática, Verbal-Linguística | Mede a memória auditiva, percepção e discriminação de ritmo e tom, mapeando a inteligência musical como principal. |
+| **Successes e Accuracy em 'Say Cheese'** | Interpessoal, Intrapessoal, Espacial/Visual, Verbal-Linguística | Mede o reconhecimento de emoções, expressões e empatia, relacionando-se com as inteligências interpessoal e intrapessoal. |
+| **Successes e Accuracy em 'Cleaning robots'** | Naturalista, Espacial/Visual, Corporal-Cinestésica | Mede a capacidade de categorização e reciclagem de resíduos do rio, mapeando a inteligência naturalista como principal. |
 
 ### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
 
 | Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
-| **Successes, Errors, Total playing time** | Algoritmo de análise em tempo real baseado em regras de limiares de desempenho e pontuação ponderada de acordo com o peso primário ou secundário da inteligência no jogo. | Ajuste dinâmico da duração do jogo (o tempo inicial de 60 segundos aumenta com respostas corretas e diminui com erros) e geração de um perfil de inteligências comparado em tempo real com a média de outros usuários (percentis), além de recomendações personalizadas de atividades analógicas e digitais complementares. |
+| **Successes, Errors** | Algoritmo de tempo dinâmico do TOI baseado no registro de acertos e erros | O tempo de duração do jogo (inicialmente 60 segundos) aumenta automaticamente com respostas corretas e diminui com respostas erradas, ajustando o desafio em tempo real. |
+| **Successes, Accuracy, Total playing time** | Algoritmo de pontuação ponderada do TOI comparado com o desempenho histórico de outros usuários | Geração em tempo real de um perfil de inteligências (gráfico de barras e percentis) e fornecimento de feedback personalizado com conselhos e recomendações de atividades analógicas e digitais complementares. |
 
 ### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
 
-- **Uso de minijogos imersivos baseados no Método TOI com feedback em tempo real e perfis visuais de inteligências**: Os testes estatísticos demonstraram distribuição normal em 9 dos 10 jogos, confirmando a adequação da dificuldade para a faixa etária analisada (5 a 9 anos), além de evidenciar diferenças significativas por ano escolar, o que comprova a sensibilidade do sistema em refletir o desenvolvimento cognitivo por estágio educacional.
+- **Integração de mecânicas de jogos sérios (serious games) com design instrucional baseado na Teoria das Inteligências Múltiplas (TOI Method)**: O estudo comprovou que 9 de 10 jogos apresentaram distribuição normal nas métricas avaliadas, indicando que o nível de dificuldade é adequado para o público de 5 a 9 anos, promovendo alta motivação sem que os alunos percebam que estão sendo avaliados.
 
 ### 3.5 Síntese Pedagógica e Técnica
 
-* **Benefícios Reportados:** O software TOI demonstrou alto potencial pedagógico por integrar a avaliação de inteligências múltiplas diretamente a uma experiência de aprendizagem lúdica e motivadora (gamificação), evitando a ansiedade de testes tradicionais. Fornece feedback imediato e recomendações úteis para professores e alunos, auxiliando no desenho de estratégias educacionais mais inclusivas e personalizadas.
-* **Desafios e Limitações:** O estudo apontou limitações como viés de amostra restrita a escolas privadas, necessidade de análises psicométricas adicionais de validade e fidedignidade, ajustes específicos de design em alguns jogos (como 'Electric colours' e 'Letter soup' devido a assimetrias e controle de erros), além da dificuldade intrínseca em avaliar de forma automatizada as inteligências interpessoal e intrapessoal.
-* **Neurodivergência e Acessibilidade:** Os autores declaram explicitamente a intenção de verificar a validade e confiabilidade do software TOI para intervenções futuras com grupos com necessidades educacionais específicas, tais como altas capacidades ou TDAH. No entanto, no escopo do estudo atual com os 372 alunos de desenvolvimento típico, o suporte específico a neurodivergências não foi implementado empiricamente, sendo considerado uma linha futura.
+* **Benefícios Reportados:** O software TOI demonstrou ser uma ferramenta válida e atrativa para avaliar as inteligências múltiplas de forma lúdica em tempo real, integrando avaliação e intervenção pedagógica. Promoveu engajamento através da gamificação, permitiu o mapeamento automatizado dos perfis de inteligência e forneceu feedback com recomendações personalizadas para o desenvolvimento de áreas fortes e compensação de áreas fracas.
+* **Desafios e Limitações:** A amostra foi restrita a escolas privadas, gerando possível viés que limita a generalização para a população geral. Houve assimetria negativa em um dos jogos ('Electric colours'), necessidade de ajustes no controle de variáveis de erro em outro ('Letter soup'), e apontou-se a dificuldade intrínseca de avaliar de forma automatizada as inteligências interpessoal e intrapessoal, além da necessidade de validação psicométrica aprofundada.
+* **Neurodivergência e Acessibilidade:** Não abordado no escopo atual da aplicação principal, embora os autores citem explicitamente como linha futura de trabalho a verificação da validade e confiabilidade do TOI para intervenção com grupos de necessidades educativas específicas, como altas capacidades ou TDAH.
