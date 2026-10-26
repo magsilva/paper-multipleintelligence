@@ -1,0 +1,54 @@
+{
+  "id": "58",
+  "nomeArquivo": "58 RETRACTED_ARTICLE_A_teaching_management_system_for.pdf",
+  "titulo": "A teaching management system for physical education in colleges and universities using the theory of multiple intelligences and SVM",
+  "triagem": {
+    "titulo_identificado": "A teaching management system for physical education in colleges and universities using the theory of multiple intelligences and SVM",
+    "ano_publicacao": 2023,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Accepted: 30 October 2023 / Published online: 24 November 2023"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Soft Computing (2024) 28:685–701"
+      },
+      "I04": {
+        "atende": true,
+        "evidencia": "we introduced a teaching management system created for the ever-changing needs of physical education in colleges and universities."
+      },
+      "I05": {
+        "atende": true,
+        "evidencia": "To evaluate the performance of the overall system, we divide students into two groups: control group and experimental groups. The experimental group of students is exposed to a teaching approach informed by the theory of multiple intelligences that incorporates sports technology..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando um sistema próprio e testes experimentais comparativos."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico com processo formal de arbitragem (peer-review)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "To test the teaching effect of this system, we set up the control group and the experimental group to make an experimental judgment on the system effect."
+      },
+      "E04": {
+        "atende": true,
+        "evidencia": "RETRACTED ARTICLE (O artigo possui marcas d'água e indicação explícita de 'RETRACTED ARTICLE' nas páginas do PDF)."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Violou critério exclusivo E04"
+  },
+  "processadoEm": "2026-10-26T12:07:47.676Z"
+}
