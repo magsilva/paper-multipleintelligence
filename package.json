@@ -11,7 +11,9 @@
     "resetar": "node scripts/limparResultados.ts",
     "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
     "sincronizar": "node leitorArtigo.ts --sincronizar",
-    "reprocessar": "node leitorArtigo.ts --sincronizar"
+    "reprocessar": "node leitorArtigo.ts --sincronizar",
+    "reanalisar": "node leitorArtigo.ts --forcar",
+    "forcar": "node leitorArtigo.ts --forcar"
   },
   "dependencies": {
     "@google/generative-ai": "^0.24.1",

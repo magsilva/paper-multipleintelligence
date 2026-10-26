@@ -47,7 +47,7 @@
             "E01": { "atende": false, "evidencia": "Trecho demonstrando tratar-se de estudo primário" },
             "E02": { "atende": false, "evidencia": "Evidência confirmando a natureza da publicação revisada por pares" },
             "E03": { "atende": false, "evidencia": "Trecho descrevendo testes práticos, experimentos ou coleta empírica" },
-            "E04": { "atende": false, "evidencia": "Informação sobre revisão por pares e publicação formal" }
+            "E04": { "atende": false, "evidencia": "Informação sobre revisão por pares e publicação formal e ausência de aviso ou marca d'água de retratação (se houver aviso de retratação ou 'RETRACTED', atende deve ser true com a citação do aviso)" }
           }
         }
     </ExpectedOutput>

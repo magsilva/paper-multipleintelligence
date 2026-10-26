@@ -45,6 +45,7 @@ async function main() {
   // Tratamento de argumentos da linha de comando
   const args = process.argv.slice(2);
   const isSincronizacao = args.includes('--sincronizar') || args.includes('-s');
+  const isForcar = args.includes('--forcar') || args.includes('-f') || args.includes('--no-cache');
 
   // Se o usuário só quer sincronizar os arquivos já salvos em disco (recalcular notas e tabelas sem gastar API)
   if (isSincronizacao) {
@@ -94,12 +95,21 @@ async function main() {
 
   // Identifica quais artigos processar
   let artigosParaProcessar: ArtigoInfo[] = [];
-  const argumentoAlvo = args.find(a => !a.startsWith('--'));
+  const argumentoAlvo = args.find(a => !a.startsWith('-'));
 
   if (argumentoAlvo) {
-    const caminhoCompleto = path.isAbsolute(argumentoAlvo)
+    let caminhoCompleto = path.isAbsolute(argumentoAlvo)
       ? argumentoAlvo
       : path.join(pastaArtigos, argumentoAlvo);
+
+    // Se o arquivo não existir diretamente (ex: passou apenas o número '1' ou '8'), busca na pasta de artigos
+    if (!fs.existsSync(caminhoCompleto)) {
+      const todos = ArtigoService.listarArtigos(pastaArtigos);
+      const encontrado = todos.find(a => a.id === argumentoAlvo || a.nomeArquivo.toLowerCase().includes(argumentoAlvo.toLowerCase()));
+      if (encontrado) {
+        caminhoCompleto = encontrado.caminhoCompleto;
+      }
+    }
 
     const { id, nomeArquivo } = ArtigoService.extrairIdENome(caminhoCompleto);
     artigosParaProcessar = [{ id, nomeArquivo, caminhoCompleto }];
@@ -128,7 +138,7 @@ async function main() {
     console.log(`========================================================================`);
 
     const nomeBase = `${artigo.id}_${artigo.nomeArquivo.replace(/\.pdf$/i, '')}`;
-    const caminhoJsonCache = path.join(pastaDadosResultados, `${nomeBase}.json`);
+    const caminhoJsonCache = path.join(pastaDados, `${nomeBase}.json`);
     const ajuste = ajustesManuais.get(artigo.id);
 
     let dossie: DossieArtigo = {
@@ -139,12 +149,14 @@ async function main() {
       processadoEm: new Date().toISOString()
     };
 
-    if (fs.existsSync(caminhoJsonCache)) {
+    if (!isForcar && fs.existsSync(caminhoJsonCache)) {
       try {
         dossie = JSON.parse(fs.readFileSync(caminhoJsonCache, 'utf8'));
       } catch {
         // segue com dossie vazio
       }
+    } else if (isForcar) {
+      console.log(`[Modo Forçar] Ignorando cache local para reavaliar artigo com a IA.`);
     }
 
     try {
@@ -224,7 +236,7 @@ async function main() {
       // Salva o dossiê individual do artigo
       TabelaService.salvarDossieIndividual(pastaResultados, dossie);
       mapaDossies.set(dossie.id, dossie);
-      console.log(`[OK] Dossiê individual salvo em 'resultados/${nomeBase}.md'.`);
+      console.log(`[OK] Dossiê individual salvo em 'resultados/dossies/${nomeBase}.md'.`);
 
     } catch (error: any) {
       console.error(`[Erro] Falha ao processar artigo '${artigo.nomeArquivo}':`, error.message || error);
