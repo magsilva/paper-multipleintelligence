@@ -14,7 +14,7 @@
       },
       "I02": {
         "atende": true,
-        "evidencia": "Trabalho redigido inteiramente em inglês."
+        "evidencia": "Trabalho redigido em inglês."
       },
       "I03": {
         "atende": true,
@@ -22,54 +22,54 @@
       },
       "I04": {
         "atende": true,
-        "evidencia": "The ToI method is currently in two digital tools, \"Boogies Academy\" and \"Cuibrain,\" developed for smartphones and tablets."
+        "evidencia": "The ToI method is currently in two digital tools, “Boogies Academy” and “Cuibrain,” developed for smartphones and tablets."
       },
       "I05": {
         "atende": true,
-        "evidencia": "This study analyzes the effects on attention of a serious game based on multiple intelligences in a sample of 44 students... The intervention consisted of 28 sessions... in which the participants trained with 10 games based on multiple intelligences."
+        "evidencia": "This study analyzes the effects on attention of a serious game based on multiple intelligences in a sample of 44 students... The intervention consisted of 28 sessions (10 min each), in which the participants trained with 10 games based on multiple intelligences."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo empírico primário com coleta de dados e intervenção direta com participantes."
+        "evidencia": "Trata-se de um estudo primário empírico com intervenção e coleta de dados própria ('This study analyzes the effects on attention of a serious game...')."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo de periódico científico revisado por pares (Received: 4 June 2019; Accepted: 8 July 2019; Published: 11 July 2019)."
+        "evidencia": "Artigo publicado em periódico científico revisado por pares ('Received: 4 June 2019; Accepted: 8 July 2019; Published: 11 July 2019')."
       },
       "E03": {
         "atende": false,
-        "evidencia": "O estudo apresenta validação empírica e testes práticos com um grupo experimental e um grupo controle (amostra de 44 estudantes)."
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com uma amostra de 44 estudantes divididos em grupo experimental e controle."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente em periódico indexado com processo de revisão por pares (MDPI)."
+        "evidencia": "Artigo formalmente publicado em periódico revisado por pares, sem nenhum aviso de retratação."
       }
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-23T14:59:06.412Z",
+  "processadoEm": "2026-10-26T13:40:46.471Z",
   "qualidade": {
     "CQ1": {
       "grau": 1,
-      "justificativa": "O estudo implementa de forma concreta a Teoria das Inteligências Múltiplas por meio de ferramentas digitais ('Boogies Academy' e 'Cuibrain') baseadas no método 'Tree of Intelligences' (ToI), cobrindo sub-jogos que ativam as 8 inteligências de Gardner (musical, corporal-cinemática, lógico-matemática, linguística, espacial, interpersonal, intrapersonal e naturalista)."
+      "justificativa": "O estudo implementa de forma concreta a Teoria das Inteligências Múltiplas (TIM) por meio de ferramentas digitais ('Boogies Academy' e 'Cuibrain') baseadas no método 'Tree of Intelligences' (ToI). Conforme descrito, 'Both games have a total of 10 sub-games, covering at least one key ability from each of the 8 intelligences recognized by Gardner's theory (musical, bodily-kinaesthetic, logical-mathematical, linguistic, spatial, interpersonal and intrapersonal, and naturalistic intelligence)'."
     },
     "CQ2": {
       "grau": 1,
-      "justificativa": "A fundamentação teórica é sólida na literatura de Gardner (TIM), conceituando explicitamente as inteligências múltiplas como potenciais mutáveis e descrevendo como o software mapeia o perfil de inteligência do usuário para fortalecer áreas fortes e compensar fraquezas."
+      "justificativa": "A fundamentação teórica é robusta e baseia-se explicitamente na literatura de Howard Gardner. O artigo conceitua a teoria afirmando que 'MIT was initially posed by Gardner [29,30], who defines intelligence as a potential which is present in the individual and can be changed through experience. The author originally identified seven intelligences... although he later added naturalistic intelligence'."
     },
     "CQ3": {
       "grau": 1,
-      "justificativa": "O estudo apresenta alto rigor metodológico, utilizando um delineamento quasi-experimental com grupo experimental (n=24) e controle (n=20), controle de variáveis de confusão (como idade e QI via WISC-IV), pré e pós-testes, além de análises estatísticas formais (ANCOVAs) e cálculo de tamanho de efeito (Eta squared)."
+      "justificativa": "A avaliação empírica apresenta alto rigor metodológico. O estudo utilizou um desenho quase-experimental com grupo experimental (n=24) e grupo controle (n=20), controlando variáveis via pré-testes e pós-testes, além de empregar medidas de desempenho (teste d2) e observação (escala EDAH) e análises estatísticas formais como ANCOVAs e cálculo de tamanho de efeito (Eta squared)."
     },
     "CQ4": {
       "grau": 0.5,
-      "justificativa": "A intervenção foi aplicada em contexto educacional/clínico real (centro especializado em dificuldades de aprendizagem) com estudantes diagnosticados com TDAH e distúrbios específicos de aprendizagem, utilizando tablets individuais, porém não ocorreu estritamente em um Ambiente Virtual de Aprendizagem (AVA) tradicional do tipo Moodle/Canvas, mas sim em aplicativos/jogos sérios dedicados."
+      "justificativa": "A intervenção ocorreu com estudantes reais diagnosticados com TDAH e transtornos específicos de aprendizagem, recrutados de um serviço de psicologia educacional. Contudo, foi aplicada individualmente com tablets em uma sala separada para pequenos grupos em um centro especializado (fora de um ambiente de sala de aula formal ou de um AVA tradicional como Moodle/Canvas), justificando a pontuação parcial."
     },
     "CQ5": {
       "grau": 1,
-      "justificativa": "O ambiente conta com um algoritmo que mede o desempenho do jogador em tempo real, fornecendo informações sobre o perfil de inteligências e adaptando a experiência para trabalhar as áreas fortes e compensar as fracas. Conforme o texto, 'The result of this synergy is an algorithm that allows the individual’s performance to be measured in real time, offering information about their intelligence profile'."
+      "justificativa": "O ambiente digital demonstra capacidade de adaptação e personalização ativa através de um algoritmo integrado. O texto destaca que 'The result is an algorithm which allows the real-time measurement of a player's achievement, providing information about their profile of intelligences, as well as advice for improving strong areas and compensating for weaker areas'."
     },
     "cq1_nota": 2.5,
     "cq2_nota": 2.5,
@@ -92,62 +92,68 @@
     "inventario_metricas": [
       {
         "nome": "D2 Total Quality of Attention (D2-TOT)",
-        "descricao": "Métrica de desempenho geral que mede a eficácia total e qualidade da atenção, obtida subtraindo a soma dos erros de omissão e comissão do total de respostas.",
-        "como_foi_utilizada": "Coletada através do Teste de Atenção D2 administrado antes e depois da intervenção."
+        "descricao": "Medida de desempenho geral ou qualidade da atenção, obtida pelo total de respostas menos a soma de erros de omissão e comissão.",
+        "como_foi_utilizada": "Testes de desempenho aplicados pré e pós-intervenção (D2 Attention Test)."
       },
       {
         "nome": "D2 Concentration (D2-CON)",
-        "descricao": "Medida específica de atenção sustentada e concentração, calculada como o total de respostas corretas menos as comissões.",
-        "como_foi_utilizada": "Coletada através do Teste de Atenção D2 administrado antes e depois da intervenção."
+        "descricao": "Medida específica de atenção sustentada ou concentração, calculada como o total de respostas corretas menos as comissões.",
+        "como_foi_utilizada": "Testes de desempenho aplicados pré e pós-intervenção (D2 Attention Test)."
       },
       {
         "nome": "D2 Correct Responses (D2-CR)",
-        "descricao": "Medida de precisão de desempenho, correspondendo ao número total de respostas corretas na identificação de estímulos relevantes.",
-        "como_foi_utilizada": "Coletada através do Teste de Atenção D2 administrado antes e depois da intervenção."
+        "descricao": "Medida de precisão de desempenho baseada no número de respostas corretas.",
+        "como_foi_utilizada": "Testes de desempenho aplicados pré e pós-intervenção (D2 Attention Test)."
       },
       {
-        "nome": "EDAH Attention Deficit (EDAH-AD)",
-        "descricao": "Avaliação de sintomas de déficit de atenção baseada em observação comportamental de 20 itens.",
-        "como_foi_utilizada": "Questionário/escala preenchido por familiares antes e depois da intervenção."
+        "nome": "EDAH Attention Deficit Symptoms (EDAH-AD)",
+        "descricao": "Escala de observação preenchida por familiares para avaliar sintomas de déficit de atenção.",
+        "como_foi_utilizada": "Questionários preenchidos por familiares (escala comportamental EDAH) nos momentos pré e pós-intervenção."
       },
       {
-        "nome": "EDAH Hyperactivity/Impulsivity (EDAH-H/I)",
-        "descricao": "Avaliação de sintomas de hiperatividade e impulsividade baseada em observação comportamental.",
-        "como_foi_utilizada": "Questionário/escala preenchido por familiares antes e depois da intervenção."
+        "nome": "EDAH Hyperactivity/Impulsivity Symptoms (EDAH-H/I)",
+        "descricao": "Escala de observação preenchida por familiares para avaliar sintomas de hiperatividade e impulsividade.",
+        "como_foi_utilizada": "Questionários preenchidos por familiares (escala comportamental EDAH) nos momentos pré e pós-intervenção."
       },
       {
-        "nome": "EDAH ADHD Total (EDAH-ADHD)",
-        "descricao": "Escore combinado de déficit de atenção e hiperatividade/impulsividade.",
-        "como_foi_utilizada": "Questionário/escala preenchido por familiares antes e depois da intervenção."
+        "nome": "Wechsler Intelligence Scale for Children-IV (WISC-IV) IQ",
+        "descricao": "Quociente de Inteligência utilizado para determinar a habilidade intelectual e critérios de inclusão/exclusão.",
+        "como_foi_utilizada": "Avaliação clínica pré-intervenção para excluir participantes com QI inferior a 85 ou superior a 130."
       }
     ],
     "relacao_metricas_tim": [
       {
-        "metrica": "D2 Correct Responses (D2-CR) e D2 Concentration (D2-CON)",
+        "metrica": "D2 Total Quality of Attention, Concentration and Correct Responses",
         "inteligencias_relacionadas": [
+          "Lógico-Matemática",
           "Espacial/Visual",
-          "Lógico-Matemática"
+          "Corporal-Cinestésica",
+          "Musical",
+          "Linguística",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
         ],
-        "como_se_relaciona": "As tarefas do teste D2 exigem discriminação visual rápida e processamento de estímulos, competências mapeadas nas inteligências visual-espacial e lógico-matemática estimuladas pelos sub-jogos baseados na Teoria das Inteligências Múltiplas."
+        "como_se_relaciona": "Os jogos sérios baseados na Teoria das Inteligências Múltiplas (método ToI) utilizam subjogos que ativam as 8 inteligências como vias de acesso para treinar e melhorar processos cognitivos básicos deficitários, como a atenção visual e a concentração, mensurados pelas métricas D2."
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Desempenho em tempo real nos sub-jogos"
+          "Perfil de desempenho em tempo real nos subjogos"
         ],
-        "tecnica_computacional": "Algoritmo da metodologia Tree of Intelligences (ToI) integrado aos jogos (Boogies Academy e Cuibrain)",
-        "mecanismo_adaptacao": "O algoritmo mede o desempenho do jogador em tempo real para oferecer informações sobre seu perfil de inteligências, fornecendo orientações para fortalecer áreas fortes e compensar áreas fracas."
+        "tecnica_computacional": "Algoritmo de avaliação em tempo real baseado no método Tree of Intelligences (ToI)",
+        "mecanismo_adaptacao": "O sistema oferece informações sobre o perfil de inteligências do jogador, fornecendo orientações para fortalecer áreas fortes e simultaneamente compensar áreas fracas através de desafios de resolução de problemas em 10 subjogos."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Uso de ferramentas baseadas no método Tree of Intelligences (ToI) com 10 sub-jogos cobrindo as 8 inteligências múltiplas",
-        "evidencia_ou_resultado": "O grupo experimental apresentou melhorias estatisticamente significativas com efeitos de grande magnitude nas medidas de desempenho de atenção (D2-TOT, D2-CON e D2-CR) em comparação ao grupo controle, com destaque para a precisão (respostas corretas com eta ao quadrado de 0.210)."
+        "adaptacao": "Uso de ferramentas gamificadas baseadas no método Tree of Intelligences (ToI) com 10 subjogos cobrindo as 8 inteligências múltiplas de Gardner (\"Boogies Academy\" para crianças e \"Cuibrain\" para adolescentes)",
+        "evidencia_ou_resultado": "O grupo experimental apresentou melhorias estatisticamente significativas e de grande efeito em todas as medidas de desempenho de atenção (D2-TOT, D2-CON e D2-CR) em comparação com o grupo controle no pós-teste, com destaque para a precisão (respostas corretas, eta parcial ao quadrado de 0.210)."
       }
     ],
-    "beneficios": "Melhorias significativas no desempenho da atenção visual (concentração, eficácia total e precisão) em estudantes com dificuldades de aprendizagem e TDAH, utilizando os pontos fortes das inteligências múltiplas como rota de acesso para treinar processos cognitivos deficitários.",
-    "desafios_limitacoes": "Tamanho de amostra reduzido, natureza heterogênea da amostra, ausência de grupo controle sem dificuldades de aprendizagem, ausência de medidas de acompanhamento de longo prazo (follow-up) e discrepância entre medidas de desempenho e medidas de observação preenchidas por familiares.",
-    "neurodivergencia_acessibilidade": "Abordado explicitamente. O estudo foca em estudantes diagnosticados com Transtorno do Déficit de Atenção com Hiperatividade (TDAH) e Transtorno Específico de Aprendizagem (TEA/SLD), utilizando abordagens personalizadas via inteligências múltiplas para auxiliar na remediação de déficits cognitivos atencionais."
+    "beneficios": "Melhoria significativa nas medidas de desempenho atencional (atenção visual, concentração e precisão) em estudantes com dificuldades de aprendizagem (TDAH e Transtorno Específico de Aprendizagem) por meio de uma abordagem motivador e lúdica fundamentada nas inteligências múltiplas.",
+    "desafios_limitacoes": "Tamanho de amostra pequeno e heterogêneo; ausência de grupo controle de alunos sem dificuldades de aprendizagem; falta de correspondência entre as medidas de desempenho (D2) e as medidas de observação parental (EDAH); e ausência de acompanhamento de longo prazo (follow-up).",
+    "neurodivergencia_acessibilidade": "Abordado explicitamente. O estudo focou em estudantes diagnosticados com TDAH (Transtorno do Déficit de Atenção com Hiperatividade) e TEA/SLD (Transtorno Específico de Aprendizagem), utilizando ferramentas adaptadas para idades específicas (infância e adolescência) com o objetivo de melhorar processos cognitivos básicos deficitários."
   }
 }

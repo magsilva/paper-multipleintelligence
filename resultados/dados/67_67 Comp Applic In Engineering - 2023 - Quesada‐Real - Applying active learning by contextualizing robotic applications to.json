@@ -22,7 +22,7 @@
       },
       "I04": {
         "atende": true,
-        "evidencia": "The study was applied to the 56 students enrolled in the optional Micro‐Robotics Application spring course in the year 2021 at the University of Cádiz (Spain)... Lab sessions are carried out in the 'Applied Robotic Laboratory' (see Figure 2), which has a capacity of 20 students."
+        "evidencia": "The study was applied to the 56 students enrolled in the optional Micro-Robotics Application spring course in the year 2021 at the University of Cádiz (Spain)."
       },
       "I05": {
         "atende": true,
@@ -32,44 +32,44 @@
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo primário com aplicação prática em uma disciplina universitária e coleta de dados própria."
+        "evidencia": "Trata-se de um estudo primário empírico que aplicou uma metodologia educacional em um curso universitário."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo de pesquisa revisado por pares publicado em periódico científico (Received: 29 May 2023 | Revised: 12 September 2023 | Accepted: 17 September 2023)."
+        "evidencia": "Received: 29 May 2023 | Revised: 12 September 2023 | Accepted: 17 September 2023 - Artigo revisado por pares publicado em periódico científico."
       },
       "E03": {
         "atende": false,
-        "evidencia": "The study was applied to the 56 students enrolled in the optional Micro‐Robotics Application spring course in the year 2021 at the University of Cádiz (Spain)."
+        "evidencia": "The study was applied to the 56 students enrolled in the optional Micro-Robotics Application spring course in the year 2021 at the University of Cádiz (Spain)."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo formalmente aceito e publicado em periódico científico indexado com processo de revisão por pares."
+        "evidencia": "Artigo formalmente publicado por Wiley Periodicals LLC sem nenhum aviso ou marca d'água de retratação."
       }
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-23T15:03:12.870Z",
+  "processadoEm": "2026-10-26T13:52:01.305Z",
   "qualidade": {
     "CQ1": {
       "grau": 0.5,
-      "justificativa": "O estudo menciona a Teoria das Inteligências Múltiplas (TIM) e enumera como cada uma das oito inteligências foi abordada nas atividades (ex: linguística com apresentações, lógico-matemática na resolução de problemas, espacial com cálculos de trajetória, etc.). No entanto, a operacionalização da TIM no sistema robótico/software é descrita de forma genérica e teórica, sem modelagem computacional formal ou algoritmos específicos adaptados diretamente a dimensões psicométricas da TIM."
+      "justificativa": "O estudo menciona a Teoria das Inteligências Múltiplas (TIM) e enumera como cada inteligência de Gardner foi abordada pedagogicamente nas atividades e sessões práticas (por exemplo, inteligência lógico-matemática através de resolução de problemas, espacial com cálculos de trajetória, cinemática e manuseio de maquetes de robótica), mas o sistema físico/software em si (Arduino e braços robóticos Braccio) não modela ou computa as dimensões da TIM de forma automatizada ou adaptativa. A operacionalização da TIM ocorreu no design instrucional e pedagógico das atividades, e não no software do sistema."
     },
     "CQ2": {
       "grau": 1,
-      "justificativa": "O artigo apresenta uma fundamentação conceitual sólida baseada na literatura de Howard Gardner ('Frames of Mind'), definindo explicitamente as oito inteligências (linguística, lógico-matemática, musical, espacial, corporal-kinestésica, naturalística, interpersonal e intrapersonal) e detalhando de que maneira cada uma delas foi integrada ao planejamento pedagógico do curso."
+      "justificativa": "O artigo apresenta uma fundamentação conceitual sólida na literatura da Teoria das Inteligências Múltiplas de Howard Gardner, conceituando explicitamente as oito inteligências (linguística, lógico-matemática, musical, espacial, corporal-kinestésica, naturalista, interpersonal e intrapersonal) e detalhando de forma sistemática como cada uma delas foi integrada e estimulada ao longo das sessões teóricas e práticas do curso."
     },
     "CQ3": {
       "grau": 1,
-      "justificativa": "O rigor metodológico da avaliação empírica é bem estruturado. O estudo descreve claramente a amostra (56 estudantes de engenharia), o uso de múltiplos instrumentos de coleta de dados (questionários iniciais e finais, rubricas detalhadas para avaliação dos projetos finais nos Apêndices B1 e B2) e métricas quantitativas robustas para avaliação de desempenho acadêmico (taxa de sucesso, taxa de desempenho e média de notas comparada com anos anteriores)."
+      "justificativa": "O estudo apresenta alto rigor metodológico na avaliação empírica, detalhando a amostra de participantes (56 alunos do curso de Micro-Robotics Applications no ano letivo de 2020/2021), utilizando métricas quantitativas formais de desempenho acadêmico (taxa de desempenho, taxa de sucesso e nota média comparadas com anos anteriores), além de pesquisas estruturadas com alunos (pré e pós-testes sobre monumentos e questionários de feedback) e rubricas detalhadas para a avaliação dos projetos finais."
     },
     "CQ4": {
       "grau": 1,
-      "justificativa": "A aplicação prática foi realizada em um contexto educacional real e autêntico: os 56 estudantes matriculados na disciplina opcional de Micro-Robotics Applications (MRA) no ano letivo de 2020/2021 na Escola de Engenharia da Universidade de Cádiz, Espanha, utilizando laboratórios físicos equipados com braços robóticos e kits Arduino."
+      "justificativa": "A abordagem foi aplicada em um contexto educacional real e autêntico, envolvendo estudantes universitários reais matriculados na disciplina opcional de Micro-Robotics Applications no ano de 2021 na Escola de Engenharia da Universidade de Cádiz, Espanha, utilizando o laboratório de robótica aplicada da instituição e o campus virtual para a coleta de dados."
     },
     "CQ5": {
       "grau": 0,
-      "justificativa": "O ambiente de aprendizagem e os materiais pedagógicos foram estruturados com base na Teoria das Inteligências Múltiplas para atender a diferentes perfis de alunos de forma geral, mas o sistema não realiza adaptação ou personalização dinâmica e automatizada da experiência do aluno (como recomendação algorítmica de conteúdos, ajuste dinâmico de rotas ou tutoria personalizada baseada no perfil individual)."
+      "justificativa": "O ambiente e o software desenvolvidos no estudo não possuem capacidade de adaptação ou personalização automática ou ativa da experiência do aluno (como recomendação automatizada de conteúdos, ajuste dinâmico de rotas ou tutoria personalizada baseada no perfil individual). A personalização relatada refere-se ao planejamento pedagógico humano (design instrucional para abranger diferentes inteligências), e não a mecanismos computacionais adaptativos do sistema."
     },
     "cq1_nota": 1.25,
     "cq2_nota": 2.5,
@@ -82,37 +82,37 @@
   "extracao": {
     "titulo_artigo": "Applying active learning by contextualizing robotic applications to historical heritage",
     "autores": [
-      "Francisco J. Quesada‐Real",
-      "Fernando Perez‐Peña",
-      "Arturo Morgado‐Estévez",
-      "Juan J. Ruiz‐Lendínez"
+      "Francisco J. Quesada-Real",
+      "Fernando Perez-Peña",
+      "Arturo Morgado-Estévez",
+      "Juan J. Ruiz-Lendínez"
     ],
     "ano": 2024,
     "inventario_metricas": [
       {
         "nome": "Performance rate",
-        "descricao": "Proporção de estudantes que concluem o curso (não abandonam)",
-        "como_foi_utilizada": "Dados de matrícula e conclusão de curso coletados pela instituição"
+        "descricao": "Proporção de estudantes que concluem o curso em relação ao total de matriculados.",
+        "como_foi_utilizada": "Dados de matrícula e conclusão de curso extraídos do campus virtual da Universidade de Cádiz."
       },
       {
         "nome": "Success rate",
-        "descricao": "Proporção de estudantes que aprovam o curso entre os que não abandonaram",
-        "como_foi_utilizada": "Notas finais e registros acadêmicos do campus virtual"
+        "descricao": "Proporção de estudantes que aprovam o curso entre aqueles que não abandonaram.",
+        "como_foi_utilizada": "Registros acadêmicos e notas finais lançadas no campus virtual."
       },
       {
         "nome": "Average mark",
-        "descricao": "Nota média obtida pelos estudantes no curso",
-        "como_foi_utilizada": "Avaliações somativas (dois exames parciais e projeto final)"
+        "descricao": "Média das notas finais obtidas pelos estudantes na avaliação somativa.",
+        "como_foi_utilizada": "Cálculo estatístico com base nas notas finais de exames intermediários, projeto final e avaliações."
       },
       {
         "nome": "Initial and final surveys about Cádiz's monuments",
-        "descricao": "Questionários aplicados no início e no final do curso para mensurar a evolução do conhecimento sobre o patrimônio histórico",
-        "como_foi_utilizada": "Questionários publicados no campus virtual da Universidade de Cádiz"
+        "descricao": "Questionários aplicados no início e no término da disciplina para mensurar o conhecimento sobre o patrimônio histórico.",
+        "como_foi_utilizada": "Questionários online publicados no campus virtual da universidade."
       },
       {
-        "nome": "Final student feedback questionnaire",
-        "descricao": "Pesquisa de opinião sobre as sessões laboratoriais, motivação, utilidade e preferência por metodologias ativas",
-        "como_foi_utilizada": "Questionário Likert de 1 a 5 respondido ao término do curso"
+        "nome": "Final feedback questionnaire",
+        "descricao": "Pesquisa de opinião sobre as sessões de laboratório, nível de motivação e utilidade percebida das habilidades.",
+        "como_foi_utilizada": "Escalas de Likert e perguntas de múltipla escolha respondidas anonimamente pelos alunos ao final da disciplina."
       }
     ],
     "relacao_metricas_tim": [
@@ -120,38 +120,59 @@
         "metrica": "Initial and final surveys about Cádiz's monuments",
         "inteligencias_relacionadas": [
           "Linguística",
-          "Espacial/Visual",
-          "Naturalista"
-        ],
-        "como_se_relaciona": "O aprendizado e vocabulário técnico associado aos monumentos históricos estimulam o domínio linguístico e a familiaridade com elementos do ambiente físico e espacial."
-      },
-      {
-        "metrica": "Final student feedback questionnaire",
-        "inteligencias_relacionadas": [
-          "Intrapessoal",
+          "Naturalista",
           "Interpessoal"
         ],
-        "como_se_relaciona": "Permite avaliar a auto-reflexión, motivação individual (intrapessoal) e a percepção sobre o trabalho em equipe multidisciplinar (interpessoal)."
+        "como_se_relaciona": "A avaliação do conhecimento sobre monumentos e termos específicos do patrimônio estimula a inteligência linguística (uso de terminologias e apresentações), naturalista (contextualização com o meio e monumentos) e interpessoal (pesquisa e apresentações em grupo)."
+      },
+      {
+        "metrica": "Performance rate, Success rate e Average mark",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Intrapersonal"
+        ],
+        "como_se_relaciona": "O desempenho acadêmico geral reflete a assimilação de conceitos de robótica, cálculo de trajetórias e cinemática (lógico-matemática e espacial), manipulação física de robôs e montagem (corporal-cinestésica) e autonomia e autorregulação (intrapersonal)."
+      },
+      {
+        "metrica": "Final feedback questionnaire (Sessões de laboratório e apresentações)",
+        "inteligencias_relacionadas": [
+          "Musical",
+          "Interpessoal",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O feedback capta a percepção dos alunos sobre atividades específicas como o uso de buzzers e melodias em código Morse (musical), além do trabalho colaborativo e apresentações orais em equipe (interpessoal e linguística)."
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Desempenho em cinemática e robótica",
-          "Erros na identificação de cores com sensor TCS3200"
+          "Initial survey about Cádiz's monuments"
         ],
-        "tecnica_computacional": "Abordagem pedagógica eclética combinando Aprendizagem Baseada em Projetos (PBL), Aprendizagem Baseada em Descoberta, Tutoria entre Pares e Teoria das Inteligências Múltiplas",
-        "mecanismo_adaptacao": "Adaptação de todo o conteúdo prático e teórico (como o uso de braços robóticos e Arduino) para o tema transversal do patrimônio histórico de Cádiz (mockups 3D de monumentos e quebra-cabeças)."
+        "tecnica_computacional": "Regra de decisão pedagógica baseada no nível de conhecimento prévio e atribuição aleatória de monumentos",
+        "mecanismo_adaptacao": "Atribuição de um monumento histórico específico (maquete 3D impressa) a cada grupo de estudantes para direcionar os desafios de projeto de robótica para aquele contexto específico."
+      },
+      {
+        "metricas_usadas": [
+          "Feedback de insatisfação com sensores colorimétricos e dificuldades de calibração"
+        ],
+        "tecnica_computacional": "Regras de andaimento (scaffolding) e realimentação incremental síncrona",
+        "mecanismo_adaptacao": "Reestruturação temporal das sessões e suporte instrucional contínuo, permitindo que os grupos realizassem melhorias físicas nas maquetes e ajustes iterativos nos algoritmos de calibração do braço robótico e sensor de cor."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Contextualização dos exercícios de robótica e Arduino com maquetes 3D de monumentos históricos locais (patrimônio de Cádiz) e resolução de quebra-cabeças robóticos",
-        "evidencia_ou_resultado": "Aumento da taxa de sucesso para 100%, taxa de abandono zero, aumento de 0,8 pontos na nota média (7,9/10) e maior engajamento e motivação dos alunos (com mais de 108 horas extras dedicadas voluntariamente nos laboratórios)."
+        "adaptacao": "Contextualização dos problemas de robótica com o patrimônio histórico de Cádiz utilizando maquetes 3D e braços robóticos",
+        "evidencia_ou_resultado": "Taxa de sucesso de 100%, taxa de abandono zero, aumento de 0,8 pontos na nota média final (7,9/10) e relatos de que os alunos gastaram coletivamente 108 horas extras voluntárias no laboratório para aprimorar suas maquetes."
+      },
+      {
+        "adaptacao": "Abordagem eclética combinando Aprendizagem Baseada em Projetos (PBL), Aprendizagem Cooperativa, Tutoria entre Pares, Aprendizagem por Descoberta e Teoria das Inteligências Múltiplas",
+        "evidencia_ou_resultado": "Mais de 92% dos estudantes preferiram a abordagem baseada em projetos em relação ao ensino tradicional, destacando o desenvolvimento de resolução de problemas, adaptação a mudanças e trabalho em equipe."
       }
     ],
-    "beneficios": "Os benefícios pedagógicos e técnicos reportados incluem um aumento expressivo na motivação, engajamento, criatividade, retenção de conhecimento conceitual e habilidades práticas de resolução de problemas, raciocínio e trabalho em equipe em engenharia.",
-    "desafios_limitacoes": "Como limitações, os autores destacam o tempo restrito de impressão 3D dos monumentos, falhas e problemas técnicos com os braços robóticos e o comportamento instável/impreciso dos sensores de cor de baixo custo, além do tamanho limitado da amostra (56 estudantes).",
+    "beneficios": "Aumento expressivo da motivação, engajamento e criatividade dos alunos; eliminação do abandono escolar (taxa de abandono zero); melhoria significativa no desempenho acadêmico (nota média subiu para 7,9/10); aquisição de competências práticas e transversais valorizadas no mercado de trabalho; e consolidação de aprendizagem significativa ancorada em cenários do mundo real.",
+    "desafios_limitacoes": "Restrições logísticas de impressão 3D em larga escala (longo tempo de fabricação das maquetes); falhas técnicas e comportamento instável de sensores de cor de baixo custo sob variações de iluminação do laboratório; limitações impostas pelas restrições de distanciamento social da pandemia de COVID-19; e tamanho da amostra limitado a 56 estudantes em uma única instituição.",
     "neurodivergencia_acessibilidade": "Não abordado"
   }
 }

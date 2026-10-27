@@ -6,19 +6,19 @@
     "titulo_identificado": "A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching",
     "ano_publicacao": 2014,
     "idioma": "Inglês",
-    "tipo_publicacao": "Anais de Conferência / Periódico (Procedia Computer Science)",
+    "tipo_publicacao": "Anais de Conferência",
     "criterios_inclusao": {
       "I01": {
         "atende": true,
-        "evidencia": "Procedia Computer Science Volume 29, 2014, Pages 1413–1422; ICCS 2014. 14th International Conference on Computational Science"
+        "evidencia": "Procedia Computer Science Volume 29, 2014, Pages 1413–1422 ICCS 2014. 14th International Conference on Computational Science"
       },
       "I02": {
         "atende": true,
-        "evidencia": "Trabalho redigido em inglês."
+        "evidencia": "O artigo está redigido em língua inglesa."
       },
       "I03": {
         "atende": true,
-        "evidencia": "Procedia Computer Science, Volume 29, 2014, Pages 1413-1422, ICCS 2014. 14th International Conference on Computational Science"
+        "evidencia": "Procedia Computer Science / ICCS 2014. 14th International Conference on Computational Science"
       },
       "I04": {
         "atende": true,
@@ -26,13 +26,13 @@
       },
       "I05": {
         "atende": true,
-        "evidencia": "The laboratory has been tested with computer science students at UNESP's Rio Preto campus... An online questionnaire containing 6 questions divided into 2 sets, one addressing the use of the learning environment and the other the ease of learning..."
+        "evidencia": "The laboratory has been tested with computer science students at UNESP's Rio Preto campus... An online questionnaire containing 6 questions divided into 2 sets... The results displayed in Figure 3 show that the acceptance of students regarding the use of the laboratory was mostly good..."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo primário apresentando o desenvolvimento e teste prático de um ambiente virtual baseado na TIM."
+        "evidencia": "Trata-se de um estudo primário apresentando o desenvolvimento e teste de um ambiente virtual próprio."
       },
       "E02": {
         "atende": false,
@@ -44,32 +44,32 @@
       },
       "E04": {
         "atende": false,
-        "evidencia": "Selection and peer-review under responsibility of the Scientific Programme Committee of ICCS 2014"
+        "evidencia": "Selection and peer-review under responsibility of the Scientific Programme Committee of ICCS 2014 c The Authors. Published by Elsevier B.V."
       }
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-22T16:47:36.912Z",
+  "processadoEm": "2026-10-26T13:49:39.375Z",
   "qualidade": {
     "CQ1": {
       "grau": 1,
-      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) no ambiente 3D (Labvirsd) integrado ao Moodle por meio do Sloodle. Conforme a seção 5, cada uma das sete inteligências de Gardner foi mapeada para atividades concretas: a linguística (fóruns, chats, leituras), lógico-matemática (construção de circuitos), corporal-kinestésica (uso do mouse e criação de objetos), musical (uso de vídeos, chat de voz e sons), espacial (percepção de tamanho/posição e movimentação como andar, correr ou voar), e interpessoal/intrapersonal (atividades em grupo)."
+      "justificativa": "O estudo descreve a operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) no ambiente virtual 3D (Labvirsd) integrado ao Moodle via Sloodle. Conforme a Seção 5 ('Didactic proposal'), cada uma das inteligências de Gardner é associada a atividades práticas e ferramentas específicas: 'linguistic intelligence is stimulated by student participation in forums, chats as well as the reading and interpretation of assessments exercises', 'logical-mathematical intelligence is stimulated by building circuits within the virtual environment', entre outras conexões detalhadas para musical, visual-espacial, corporal-kinestésica, interpessoal e intrapessoal."
     },
     "CQ2": {
       "grau": 1,
-      "justificativa": "A fundamentação teórica é sólida, baseando-se explicitamente na obra de Howard Gardner (citações de 1995, 1998, 1999). O artigo conceitua a inteligência segundo Gardner, discute as múltiplas inteligências e detalha como a proposta didática foi estruturada para estimular especificamente as inteligências no contexto do ensino de sistemas digitais."
+      "justificativa": "A fundamentação teórica é sólida, baseada explicitamente nos conceitos de Howard Gardner (citando obras como 'Estruturas da Mente' e as nove inteligências propostas). O artigo discute a definição de inteligência segundo Gardner e mapeia claramente como as dimensões teóricas foram consideradas na concepção didática e pedagógica do laboratório virtual de sistemas digitais."
     },
     "CQ3": {
       "grau": 0.5,
-      "justificativa": "Embora o estudo descreva a aplicação e a coleta de dados com um questionário online de 6 questões aplicado a estudantes de ciência da computação da UNESP (seção 6), a avaliação metodológica empírica é preliminar. O artigo apresenta apenas estatísticas descritivas básicas e gráficos de porcentagem (Figuras 3 e 4), sem a utilização de testes estatísticos formais, grupo controle ou delineamento experimental robusto."
+      "justificativa": "A avaliação empírica possui limitações metodológicas. Embora o estudo descreva a aplicação com estudantes de ciência da computação da UNESP e utilize um questionário online de 6 perguntas dividido em dois conjuntos (Seção 6, 'Results'), ele carece de um grupo controle formal rigoroso, pré/pós-testes padronizados e análises estatísticas inferenciais avançadas, limitando-se a apresentar estatísticas descritivas básicas e gráficos de percepção dos alunos ('Figure 3 - Result of the first set of questions' e 'Figure 4')."
     },
     "CQ4": {
       "grau": 1,
-      "justificativa": "O ambiente foi aplicado em um contexto educacional real e formal: com estudantes universitários de ciência da computação (2º ao 8º semestre) da UNESP (Campus de Rio Preto), utilizando um Ambiente Virtual de Aprendizagem (Moodle) integrado a um mundo virtual 3D (OpenSim) através do plugin Sloodle."
+      "justificativa": "O ambiente foi aplicado em um contexto educacional real e formal. Conforme relatado na Seção 6 ('Results'), 'The laboratory has been tested with computer science students at UNESP's Rio Preto campus. Students that took part in the test are enrolled between the second and eighth semesters of this course.' Além disso, faz uso estruturado de um Ambiente Virtual de Aprendizagem (Moodle) integrado a um mundo 3D (OpenSim) via plugin Sloodle."
     },
     "CQ5": {
       "grau": 0.5,
-      "justificativa": "O ambiente oferece flexibilidade e ferramentas adaptadas às atividades e perfis (como a seção 6 menciona que 'All environments can be configured according to the profile of the activity to be performed'), mas o sistema não realiza adaptações ou personalizações ativas e automatizadas em tempo de execução com base no perfil individual ou cognitivo (perfil TIM) de cada aluno."
+      "justificativa": "O ambiente propõe atividades diversificadas que atendem a diferentes perfis cognitivos e preferências de aprendizagem com base na TIM (permitindo que os alunos interajam por chat, construam circuitos, visualizem vídeos e usem avatares). No entanto, o sistema em si não demonstra mecanismos automatizados avançados de adaptação dinâmica em tempo real ou recomendação personalizada baseada no perfil individual de inteligências do aluno durante a execução."
     },
     "cq1_nota": 2.5,
     "cq2_nota": 2.5,
@@ -91,43 +91,56 @@
     "ano": 2014,
     "inventario_metricas": [
       {
-        "nome": "Questionário de Avaliação do Ambiente e Aprendizagem",
-        "descricao": "Questionário online contendo 6 perguntas divididas em dois conjuntos para avaliar a aceitação estrutural do ambiente, locomoção, atividades e a facilidade de aprendizado.",
-        "como_foi_utilizada": "Aplicado aos estudantes após uma aula de teste de aproximadamente 30 minutos para coletar percepções sobre o uso do laboratório virtual 3D."
+        "nome": "Questionário de Avaliação do Ambiente",
+        "descricao": "Métrica baseada na percepção dos alunos sobre a estrutura, locomoção e atividades do laboratório virtual.",
+        "como_foi_utilizada": "Questionário online aplicado aos alunos após uma aula experimental de 30 minutos, dividido em conjuntos de perguntas com escalas de Likert/satisfação."
+      },
+      {
+        "nome": "Questionário de Facilidade de Aprendizagem",
+        "descricao": "Métrica para avaliar o nível de facilidade e aceitação do uso do ambiente 3D para o ensino.",
+        "como_foi_utilizada": "Questionário online aplicado após a sessão prática para medir a opinião dos estudantes quanto à utilidade das tecnologias 3D."
       }
     ],
     "relacao_metricas_tim": [
       {
-        "metrica": "Questionário de Avaliação do Ambiente e Aprendizagem",
+        "metrica": "Questionário de Avaliação do Ambiente",
         "inteligencias_relacionadas": [
-          "Linguística",
-          "Lógico-Matemática",
           "Espacial/Visual",
           "Corporal-Cinestésica",
-          "Interpessoal",
-          "Intrapessoal",
-          "Musical"
+          "Interpessoal"
         ],
-        "como_se_relaciona": "O questionário avalia a experiência global do estudante no laboratório 3D, o qual foi estruturado metodologicamente para estimular as sete inteligências de Gardner através de chats, construção de circuitos, navegação no metaverso e atividades em grupo."
+        "como_se_relaciona": "A avaliação do ambiente engloba a percepção espacial de navegação (andar, correr, voar), o uso físico do mouse e interações em grupo por chat, mapeando diretamente essas dimensões da TIM."
+      },
+      {
+        "metrica": "Questionário de Facilidade de Aprendizagem",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mede indiretamente a assimilação de conteúdos de sistemas digitais (lógica, diagramas de estados) e o uso de ferramentas textuais de suporte no Moodle e Virtualab."
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Questionário de Avaliação do Ambiente e Aprendizagem"
+          "Questionário de Avaliação do Ambiente"
         ],
-        "tecnica_computacional": "Análise descritiva de feedback de questionário para ajustes estruturais e pedagógicos",
-        "mecanismo_adaptacao": "Reconfiguração de ambientes virtuais e planejamento de novas tarefas interativas baseadas em jogos (gamificação) com base na avaliação dos alunos."
+        "tecnica_computacional": "Análise estatística descritiva de questionários (gráficos de percentual de aceitação)",
+        "mecanismo_adaptacao": "Ajustes estruturais planejados e identificação de melhorias na navegação e nas ferramentas pedagógicas do laboratório virtual OpenSim/Moodle para fases futuras."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Integração do OpenSim com Moodle via plugin Sloodle (ferramentas como chat, glossário, quadro de recordes e ferramentas de teste)",
-        "evidencia_ou_resultado": "A aceitação dos estudantes em relação à estrutura do ambiente, locomoção e atividades foi avaliada como majoritariamente boa (71% de aprovação no uso do ambiente)."
+        "adaptacao": "Integração do ambiente 3D OpenSim com a plataforma Moodle via plugin Sloodle",
+        "evidencia_ou_resultado": "Permitiu o rastreamento de ações dos alunos e o uso de ferramentas como chat, glossários, quadros de quiz (Chair Quiz) e quadros de pontuação, obtendo uma aceitação predominantemente boa (71%) quanto à estrutura e locomoção."
+      },
+      {
+        "adaptacao": "Ferramenta de suporte pedagógico Virtualab",
+        "evidencia_ou_resultado": "Disponibilização online de textos, imagens e vídeos acessados diretamente pelo navegador dentro do laboratório virtual, apoiando a consulta de conteúdos teóricos."
       }
     ],
-    "beneficios": "O ambiente virtual baseado em 3D (OpenSim) integrado ao Moodle proporcionou um espaço seguro e imersivo para o ensino de sistemas digitais, permitindo a exploração de conceitos teóricos e práticos com suporte a múltiplas formas de interação (chat de voz/texto, criação de objetos e ferramentas de avaliação), estimulando diferentes inteligências dos alunos.",
-    "desafios_limitacoes": "O estudo encontra-se em uma fase inicial de desenvolvimento, com limitações na implementação de todas as ferramentas pedagógicas planejadas. Os alunos ficaram divididos quanto à facilidade de aprendizado usando o ambiente 3D, indicando a necessidade de ajustes e refinamentos nas próximas fases do projeto.",
+    "beneficios": "O uso de mundos virtuais 3D (OpenSim) integrados ao Moodle proporcionou um ambiente de experimentação seguro para o ensino de sistemas digitais, estimulando múltiplas inteligências por meio de chat, avatares, construção de objetos e ferramentas de quiz, além de alta motivação dos alunos pela similaridade com jogos online.",
+    "desafios_limitacoes": "A fase inicial restrita a usuários de uma única universidade, a divisão dos estudantes quanto à facilidade de aprendizado devido à ausência inicial de algumas ferramentas pedagógicas, e a necessidade de ajustes estruturais contínuos.",
     "neurodivergencia_acessibilidade": "Não abordado"
   }
 }

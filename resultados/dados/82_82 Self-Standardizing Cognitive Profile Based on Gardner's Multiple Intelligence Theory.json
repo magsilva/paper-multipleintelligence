@@ -10,11 +10,11 @@
     "criterios_inclusao": {
       "I01": {
         "atende": true,
-        "evidencia": "7th IEEE International Conference on Cognitive Infocommunications (CogInfoCom 2016) • October 16-18, 2016"
+        "evidencia": "7th IEEE International Conference on Cognitive Infocommunications (CogInfoCom 2016) • October 16-18, 2016 • Wrocław, Poland"
       },
       "I02": {
         "atende": true,
-        "evidencia": "Trabalho redigido em inglês."
+        "evidencia": "Artigo redigido em inglês."
       },
       "I03": {
         "atende": true,
@@ -26,50 +26,50 @@
       },
       "I05": {
         "atende": true,
-        "evidencia": "For measuring multiple intelligence, we use web-based games adapted to mobile platform. These games were developed in collaboration with psychology experts, and are designed to numerically measure the intelligence fields."
+        "evidencia": "With the procession of the game results on the server side, we are able to generate numerical data characterizing the user’s intelligence in the given intelligence fields."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo primário apresentando uma solução e arcabouço próprios ('In this paper we present an automatic cognitive profiling system')."
+        "evidencia": "Trata-se de um estudo primário apresentando um sistema próprio de adaptação e perfil cognitivo baseado em jogos educacionais."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo publicado em anais de conferência internacional revisada por pares (IEEE)."
+        "evidencia": "Artigo publicado em Anais de Conferência Internacional revisada por pares (7th IEEE International Conference on Cognitive Infocommunications)."
       },
       "E03": {
         "atende": false,
-        "evidencia": "O estudo apresenta implementação prática e testes de um sistema de jogos educacionais adaptativos com sensores de biofeedback."
+        "evidencia": "O estudo apresenta a proposta e avaliação de um framework prático com jogos educacionais e sensores de biofeedback (AdaptEd)."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente nos anais da IEEE com direitos autorais e processo de conferência."
+        "evidencia": "Artigo formalmente publicado pelo IEEE Xplore, sem qualquer aviso ou marca d'água de retratação."
       }
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-22T16:50:28.122Z",
+  "processadoEm": "2026-10-26T13:55:51.342Z",
   "qualidade": {
     "CQ1": {
       "grau": 1,
-      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas por meio de jogos web adaptados a plataformas móveis, cobrindo quatro áreas de inteligência (lógico-matemática, verbal-linguística, visual-espacial e musical-rítmica) com tarefas específicas detalhadas nas seções de avaliação (ex: 'N-back com números', 'Master Mind', 'Picture Memory', 'Simon says')."
+      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas por meio de jogos web adaptados a plataformas móveis, que foram desenvolvidos em colaboração com especialistas em psicologia para medir numericamente quatro campos de inteligência: lógico-matemática, verbal-linguística, visual-espacial e musical-rítmica, conforme descrito na seção IV ('For measuring multiple intelligence, we use web-based games adapted to mobile platform')."
     },
     "CQ2": {
       "grau": 1,
-      "justificativa": "Fundamentação conceitual sólida baseada na literatura de Howard Gardner, conceituando claramente as modalidades de inteligência ('In his multiple intelligence theory, Gardner states that intelligence can be differentiated into many inter-correlated modalities... He separates nine fields of intelligence'). O estudo detalha quais campos foram modelados e medidos."
+      "justificativa": "O artigo possui fundamentação conceitual sólida baseada na literatura de Howard Gardner (referências [6] e [7]), conceituando claramente as modalidades de inteligência ('In his multiple intelligence theory, Gardner states that intelligence can be differentiated into many inter-correlated modalities... He separates nine fields of intelligence') e especificando quais foram modeladas e medidas no estudo."
     },
     "CQ3": {
       "grau": 0.5,
-      "justificativa": "O artigo descreve a arquitetura do sistema, o uso de sensores de biofeedback (EEG, frequência cardíaca) e algoritmos de classificação (SVM), além de parâmetros de entrada e saída dos jogos. No entanto, há limitações na descrição rigorosa de uma avaliação empírica formal com amostragem estatística detalhada de estudantes, focando primariamente na apresentação da estrutura técnica do sistema."
+      "justificativa": "Embora o estudo descreva detalhadamente a arquitetura técnica, os jogos, os parâmetros de entrada e saída (Tabelas 1 e 2) e o uso de algoritmos como SVM para classificar o esforço cognitivo, há uma limitação na descrição empírica formal de uma avaliação com participantes reais, testes estatísticos formais ou grupos experimentais, focando primariamente no design e na proposta técnica do sistema."
     },
     "CQ4": {
       "grau": 0.5,
-      "justificativa": "Embora o sistema seja projetado com foco educacional e voltado para crianças e ambientes escolares (mencionando o uso de smartphones/tablets e exemplos práticos como crianças com discalculia), o estudo apresenta a arquitetura e a proposta de solução tecnológica (framework AdaptEd), sem evidenciar uma aplicação empírica de campo extensiva e validada com turmas reais em ambiente escolar formal."
+      "justificativa": "O sistema utiliza dispositivos inteligentes e um framework de jogos educacionais adaptativos ('AdaptEd') voltado para o contexto educacional (mencionando o uso por crianças e exemplos como um aluno de 8 anos), mas o artigo apresenta o desenvolvimento técnico e a arquitetura da ferramenta, sem relatar um estudo de caso prático completo ou aplicação a longo prazo em uma sala de aula real ou AVA tradicional (como Moodle)."
     },
     "CQ5": {
       "grau": 1,
-      "justificativa": "O ambiente demonstra alta capacidade de adaptação e personalização ao perfil do aluno. O sistema utiliza biofeedback (sinais de EEG, frequência cardíaca, variabilidade da frequência cardíaca e tamanho da pupila) combinados com o desempenho nos jogos para calcular e ajustar dinamicamente a dificuldade das tarefas ('Our system measures both physiological signals and the performance of the user, and uses these as an input to calculate and change the difficulty of the games')."
+      "justificativa": "O ambiente demonstra alta capacidade de adaptação e personalização ao perfil do aluno por meio de um loop de feedback com sensores de biofeedback (EEG, frequência cardíaca, variabilidade da frequência cardíaca e tamanho da pupila). O framework calcula a dificuldade sugerida para os desafios e parametriza o jogo dinamicamente ('After the initial interaction, the framework calculates the suggested difficulty for the user for the next set of challenges')."
     },
     "cq1_nota": 2.5,
     "cq2_nota": 2.5,
@@ -92,75 +92,75 @@
     "ano": 2016,
     "inventario_metricas": [
       {
-        "nome": "Heart Rate Variability (HRV)",
-        "descricao": "Métrica baseada na variação da frequência cardíaca, onde o aumento da carga mental causa diminuição na banda de média frequência (MF, 0.07-0.15 Hz).",
-        "como_foi_utilizada": "Sensores de biofeedback para monitorar o esforço mental durante a interação com os jogos."
+        "nome": "Heart Rate Variance (HRV)",
+        "descricao": "Variação na frequência cardíaca utilizada como indicador de esforço mental e carga cognitiva (o aumento da carga mental causa diminuição na banda de média frequência MF, 0.07-0.15 Hz).",
+        "como_foi_utilizada": "Sensores de biofeedback integrados em dispositivos móveis durante a execução dos jogos educativos."
       },
       {
-        "nome": "Sinais de EEG (Eletroencefalografia)",
-        "descricao": "Ondas cerebrais que fornecem informações diretas sobre a carga de trabalho mental, desempenho cognitivo e atenção (ondas alfa, beta e teta).",
-        "como_foi_utilizada": "Sensores de biofeedback para medir o desempenho cognitivo (alfas), atenção (beta baixo) e fadiga/processamento cognitivo (teta)."
+        "nome": "EEG Signals (Alpha, Beta, Theta waves)",
+        "descricao": "Atividade elétrica cerebral; ondas alfa avaliam desempenho cognitivo, ondas beta baixas fornecem dados sobre atenção e ondas theta indicam fadiga no processamento cognitivo.",
+        "como_foi_utilizada": "Sensores de biofeedback (EEG) acoplados ao usuário durante as sessões de jogos de inteligência múltipla."
       },
       {
-        "nome": "Tamanho da Pupila",
-        "descricao": "Dilatação ou constrição pupilar indicativa de esforço e resposta autonômica.",
-        "como_foi_utilizada": "Coleta por meio de sensores integrados de biofeedback durante a sessão de jogo."
+        "nome": "Pupil Size",
+        "descricao": "Medida do tamanho da pupila para monitoramento do estado cognitivo.",
+        "como_foi_utilizada": "Coletada por meio de sensores de biofeedback durante a interação com o ambiente digital."
       },
       {
-        "nome": "Desempenho no Jogo (Game Performance / Dynamic Events)",
-        "descricao": "Métricas de sucesso ou erro nas tarefas dos jogos (respostas corretas, número de passos, eventos de toque/swipe).",
-        "como_foi_utilizada": "Registros de eventos dinâmicos armazenados e enviados ao servidor durante a execução dos jogos educativos."
+        "nome": "Gameplay Performance Metrics (previousCorrect, correctAnswer, stepNumber, isGameEnded, disksWithCoords)",
+        "descricao": "Desempenho direto do usuário nas tarefas dos jogos (respostas corretas/incorretas, número do passo atual, estado do jogo e posicionamento em jogos espaciais).",
+        "como_foi_utilizada": "Eventos dinâmicos capturados pelos componentes de software dos jogos e armazenados no servidor."
       }
     ],
     "relacao_metricas_tim": [
       {
-        "metrica": "Desempenho em jogos de Lógica-Matemática (N-back numérico, Pin Code, Counting)",
+        "metrica": "Gameplay Performance em Jogos Lógico-Matemáticos (N-back numérico, Pin Code, Counting)",
         "inteligencias_relacionadas": [
           "Lógico-Matemática"
         ],
-        "como_se_relaciona": "Mede a habilidade com números, lógica, abstrações e raciocínio crítico através de tarefas de sequenciamento e cálculo."
+        "como_se_relaciona": "Mede a habilidade com números, lógica, abstrações e pensamento crítico através de tarefas de sequenciamento e cálculo."
       },
       {
-        "metrica": "Desempenho em jogos de Verbal-Linguística (N-back com caracteres, Master Mind, Cypher, Anagram)",
+        "metrica": "Gameplay Performance em Jogos Verbal-Lingüísticos (N-back com caracteres, Master Mind, Cypher, Anagram)",
         "inteligencias_relacionadas": [
           "Linguística"
         ],
-        "como_se_relaciona": "Mede a facilidade com palavras, decodificação de textos e formação de vocabulário."
+        "como_se_relaciona": "Mede a facilidade com palavras, decodificação de textos e manipulação de caracteres e linguagem."
       },
       {
-        "metrica": "Desempenho em jogos de Visual-Espacial (N-back com formas, Picture Memory, Space Plane Relation)",
+        "metrica": "Gameplay Performance em Jogos Espaciais/Visuais (N-back com formas, Picture Memory, Short-term 2D visual memory, Space Plane Relation)",
         "inteligencias_relacionadas": [
           "Espacial/Visual"
         ],
-        "como_se_relaciona": "Avalia o julgamento espacial, memória visual de curto prazo e capacidade de visualizar objetos em 2D e 3D."
+        "como_se_relaciona": "Mede julgamento espacial, memória visual de curto prazo e capacidade de visualizar objetos tridimensionais em vistas bidimensionais."
       },
       {
-        "metrica": "Desempenho em jogos de Musical-Rítmica (N-back com sons, Simon says)",
+        "metrica": "Gameplay Performance em Jogos Musical-Rítmicos (N-back com sons, Simon says)",
         "inteligencias_relacionadas": [
           "Musical"
         ],
-        "como_se_relaciona": "Mede a sensibilidade a sons, música e ritmo por meio da repetição e reconhecimento de sequências auditivas."
+        "como_se_relaciona": "Mede a sensibilidade a sons, música e ritmo através da repetição de séries de tons e vozes."
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Sinais de EEG",
-          "HRV",
-          "Desempenho de jogo"
+          "EEG signals (ondas alpha, beta, theta)",
+          "Heart Rate Variance (HRV)",
+          "Desempenho de jogo anterior"
         ],
-        "tecnica_computacional": "Classificador SVM linear (Support Vector Machine) e regras de decisão baseadas em perfis cognitivos",
-        "mecanismo_adaptacao": "Parametrização dinâmica da dificuldade do jogo (ex: duração, número de elementos, intervalo N-back) com base no esforço mental e desempenho do usuário."
+        "tecnica_computacional": "Classificador SVM linear (Support Vector Machine) e modelo de loop de feedback",
+        "mecanismo_adaptacao": "Parametrização e ajuste dinâmico da dificuldade do jogo (ex: duração, número mínimo/máximo de elementos como discos, exibição de dicas) com base no esforço mental e desempenho."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Auto-estandardização de perfis cognitivos e personalização baseada em múltiplos domínios de inteligência combinados com biofeedback",
-        "evidencia_ou_resultado": "Permite comparar o usuário com subgrupos específicos (ex: crianças com discalculia) em vez de uma média global, tornando o aprendizado mais eficiente, menos estressante e ajustado ao talento individual."
+        "adaptacao": "Sistema de perfil cognitivo auto-estandardizado baseado em múltiplos domínios de inteligência e biofeedback",
+        "evidencia_ou_resultado": "Permite comparar o usuário com grupos de referência específicos (ex: comparar uma criança com discalculia com outras de habilidades semelhantes em vez da média geral), otimizando a experiência de aprendizagem em termos de desempenho e engajamento."
       }
     ],
-    "beneficios": "Automatização do processo de avaliação de inteligências múltiplas, integração de sensores de biofeedback para monitorar o esforço cognitivo em tempo real, redução de comportamentos de trapaça através da mensuração fisiológica, e criação de um ambiente de aprendizagem personalizado que se adapta ao perfil do aluno.",
-    "desafios_limitacoes": "A intercorrelação entre diferentes campos de inteligência dependendo dos testes, a necessidade de validação aprofundada dos modelos de classificação de esforço mental, e o escopo restrito a quatro dos nove campos de Gardner no estágio atual.",
-    "neurodivergencia_acessibilidade": "O estudo menciona explicitamente a aplicabilidade da auto-estandardização para comparar perfis específicos, citando o exemplo de uma criança com discalculia avaliada em relação a pares com habilidades semelhantes, demonstrando potencial para atendimento a necessidades educacionais especiais."
+    "beneficios": "Desenvolvimento de um sistema automatizado de perfil cognitivo que integra a Teoria das Inteligências Múltiplas com sensores de biofeedback móveis. Permite o monitoramento em tempo real por supervisores, personalização dinâmica de tarefas e a criação de uma base de dados auto-estandardizada que reduz o estresse e aumenta a eficiência da aprendizagem.",
+    "desafios_limitacoes": "A necessidade de lidar com a intercorrelação entre diferentes campos de inteligência em testes específicos e a dependência de calibração complexa dos algoritmos de classificação de esforço mental (SVM).",
+    "neurodivergencia_acessibilidade": "Abordado explicitamente no contexto de personalização para perfis cognitivos específicos, exemplificando o uso do sistema para estandardizar o desempenho de uma criança de 8 anos com discalculia em comparação com pares de habilidades similares."
   }
 }

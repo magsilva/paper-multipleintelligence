@@ -26,13 +26,13 @@
       },
       "I05": {
         "atende": false,
-        "evidencia": "O estudo desenvolve uma estrutura teórica ('This paper develops a theoretical framework') e propõe tabelas conceituais correlacionando inteligências múltiplas com análises de aprendizagem multimodal, sem realizar coleta, extração ou análise de dados empíricos próprios."
+        "evidencia": "O estudo desenvolve uma estrutura teórica (theoretical framework) e propõe um modelo conceitual mapeando inteligências múltiplas com análises de aprendizado multimodal, mas não realiza extração ou análise de dados empíricos próprios nem demonstra aplicação prática com dados de participantes."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um artigo original proposto pela autora (Ayesha Perveen) desenvolvendo uma estrutura teórica, e não de uma revisão sistemática ou mapeamento da literatura."
+        "evidencia": "Trata-se de um artigo original proposto como estrutura teórica e reflexão acadêmica, não sendo uma revisão sistemática ou mapeamento da literatura."
       },
       "E02": {
         "atende": false,
@@ -40,15 +40,15 @@
       },
       "E03": {
         "atende": true,
-        "evidencia": "The study develops a theoretical framework which first establishes online education’s potential to facilitate multiple intelligences and then traces the possibility of tracking and cultivating multiple intelligences through the use of MMLA."
+        "evidencia": "The study develops a theoretical framework which first establishes online education's potential to facilitate multiple intelligences and then traces the possibility of tracking and cultivating multiple intelligences through the use of MMLA. (Estudo puramente teórico/conceitual sem validação empírica ou coleta própria de dados)."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente em periódico com ISSN (ISSN 1302-6488)."
+        "evidencia": "Artigo publicado formalmente em periódico com ISSN e processo editorial, sem aviso de retratação."
       }
     },
     "veredito": "Rejeitado",
     "motivo_rejeicao": "Não atendeu ao critério inclusivo I05; Violou critério exclusivo E03"
   },
-  "processadoEm": "2026-10-22T16:39:01.338Z"
+  "processadoEm": "2026-10-26T13:43:45.374Z"
 }

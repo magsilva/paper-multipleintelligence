@@ -1,9 +1,9 @@
 {
   "id": "36",
   "nomeArquivo": "36 What do K-12 students feel when dealing with technology and engineering issues.pdf",
-  "titulo": "What do K-12 students feel when dealing with technology and engineering issues? Gardner's multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School",
+  "titulo": "What do K-12 students feel when dealing with technology and engineering issues? Gardner’s multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School",
   "triagem": {
-    "titulo_identificado": "What do K-12 students feel when dealing with technology and engineering issues? Gardner's multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School",
+    "titulo_identificado": "What do K-12 students feel when dealing with technology and engineering issues? Gardner’s multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School",
     "ano_publicacao": 2017,
     "idioma": "Inglês",
     "tipo_publicacao": "Periódico",
@@ -22,7 +22,7 @@
       },
       "I04": {
         "atende": false,
-        "evidencia": "O estudo é ambientado em aulas presenciais de Tecnologia na Educação Secundária na Espanha, utilizando questionários físicos (testes em papel), sem o uso de ambientes digitais educacionais (AVAs, softwares assistivos ou jogos educativos)."
+        "evidencia": "O estudo é ambientado em aulas presenciais de tecnologia no ensino secundário na Espanha ('Technology Lessons in Secondary School in Spain'), sem o uso de ambientes digitais educacionais, AVAs, softwares ou jogos educativos."
       },
       "I05": {
         "atende": true,
@@ -36,19 +36,19 @@
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo publicado em periódico científico revisado por pares (Received 27 July 2016 Accepted 2 December 2016)."
+        "evidencia": "Artigo publicado em periódico científico com histórico de submissão e aceite revisado por pares ('Received 27 July 2016, Accepted 2 December 2016')."
       },
       "E03": {
         "atende": false,
-        "evidencia": "O estudo apresenta validação empírica e coleta de dados com 115 alunos válidos."
+        "evidencia": "O estudo apresenta validação empírica e coleta de dados com 135 alunos do ensino secundário."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo formalmente publicado em periódico científico com processo de revisão por pares."
+        "evidencia": "Artigo formalmente publicado e submetido a revisão por pares, sem qualquer aviso de retratação."
       }
     },
     "veredito": "Rejeitado",
     "motivo_rejeicao": "Não atendeu ao critério inclusivo I04"
   },
-  "processadoEm": "2026-10-22T16:42:49.687Z"
+  "processadoEm": "2026-10-26T13:45:26.799Z"
 }

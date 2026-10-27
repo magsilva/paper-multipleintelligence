@@ -14,7 +14,7 @@
       },
       "I02": {
         "atende": true,
-        "evidencia": "O artigo está redigido inteiramente em inglês."
+        "evidencia": "Trabalho redigido inteiramente em língua inglesa."
       },
       "I03": {
         "atende": true,
@@ -22,61 +22,61 @@
       },
       "I04": {
         "atende": true,
-        "evidencia": "The data in this research is sourced from learners' interactions with an online learning platform, namely a module-based Learning Management System (LMS) owned by the Directorate General of Teachers and Education Personnel, Ministry of Education, Culture, Research and Technology, Republic of Indonesia."
+        "evidencia": "The data in this research is sourced from learners' interactions with an online learning platform, namely a module-based Learning Management System (LMS)"
       },
       "I05": {
         "atende": true,
-        "evidencia": "This research has produced the results of the Support Vector Machine (SVM) classification accuracy performance test, reaching 83.64% using the Radial kernel..."
+        "evidencia": "This research has produced the results of the Support Vector Machine (SVM) classification accuracy performance test, reaching 83.64% using the Radial kernel"
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo primário que coleta dados empíricos de interações em LMS e aplica algoritmos de machine learning."
+        "evidencia": "Trata-se de um estudo primário apresentando nova metodologia e testes práticos com machine learning e dados de LMS."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Artigo publicado em Anais de Conferência internacional (ICICoS) revisado por pares, conforme indicam os metadados de copyright IEEE."
+        "evidencia": "Publicado em anais de conferência internacional revisada por pares (IEEE)."
       },
       "E03": {
         "atende": false,
-        "evidencia": "O estudo apresenta validação empírica e coleta de dados práticos a partir de 250.792 registros de log do Moodle LMS de 66 estudantes."
+        "evidencia": "The sample was obtained from 66 students from 69 students who attended online lectures... Data processing resulted in a dataset containing sixty-six instances with 22 attributes supporting five classes of multiple intelligences."
       },
       "E04": {
         "atende": false,
-        "evidencia": "Artigo publicado formalmente nos anais da IEEE (2024 7th International Conference on Informatics and Computational Sciences)."
+        "evidencia": "Artigo formalmente publicado pela IEEE sem avisos de retratação."
       }
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-10-22T16:26:15.608Z",
+  "processadoEm": "2026-10-26T13:31:40.060Z",
   "qualidade": {
     "CQ1": {
       "grau": 1,
-      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) mapeando interações e atividades de estudantes em um LMS (Moodle) em variáveis e atributos específicos (como tempo gasto e número de acessos em assignments, fóruns, materiais, URLs, blogs) para classificar 5 classes de inteligências (lógico-matemática, verbal-linguística, visual-espacial, interpessoal e intrapessoal), detalhadas na Tabela II."
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) mapeando interações e logs de atividades em um LMS (Moodle) para modelar variáveis de 22 atributos divididos em classes de inteligência, como demonstrado na Tabela II: 'Information Used to Determine the Dominant Intelligence', que relaciona componentes educacionais (como tarefas, fóruns, materiais e blogs) a dimensões específicas da TIM."
     },
     "CQ2": {
       "grau": 1,
-      "justificativa": "A fundamentação teórica baseia-se solidamente em Howard Gardner e na Teoria das Inteligências Múltiplas, conceituando detalhadamente as diferentes dimensões de inteligência e seus estilos de aprendizagem associados, conforme apresentado na Seção I e na Tabela I do artigo."
+      "justificativa": "A fundamentação teórica baseia-se explicitamente na Teoria das Inteligências Múltiplas de Howard Gardner. O artigo discute os conceitos das inteligências abordadas e detalha as características de aprendizagem associadas a cada uma, conforme a Tabela I ('Multiple Intelligences Theory and Learning Styles')."
     },
     "CQ3": {
       "grau": 1,
-      "justificativa": "O rigor metodológico da avaliação empírica é elevado, descrevendo claramente a amostra (66 estudantes do programa PPG da Musamus University, 250.792 registros de log), o uso de técnica de balanceamento (Random Oversampling), validação cruzada de 10 folds, métricas de avaliação (acurácia, precisão, recall, F1-score) e testes estatísticos formais como o teste t pareado para comparar os diferentes kernels do SVM."
+      "justificativa": "A avaliação metodológica apresenta forte rigor empírico. O estudo descreve claramente a amostra (66 estudantes), o uso de técnicas de pré-processamento e balanceamento de dados (random oversampling), validação cruzada de 10-fold, testes estatísticos formais (como paired t-tests entre os kernels do SVM) e métricas quantitativas robustas (acurácia, precisão, revocação e F1-score)."
     },
     "CQ4": {
       "grau": 1,
-      "justificativa": "A pesquisa utilizou dados reais de estudantes em um contexto educacional formal (professores em formação continuada realizando palestras e atividades online por três meses) utilizando um ambiente virtual de aprendizagem real (Moodle LMS da Indonésia)."
+      "justificativa": "A aplicação prática ocorreu com estudantes reais em um contexto educacional formal. O estudo utilizou dados de interação de 66 alunos da Musamus University Professional Teacher Education (PPG) Study Program em Merauke, Papua, obtidos através de logs de um ambiente virtual de aprendizagem real (Moodle LMS) durante três meses de aulas online."
     },
     "CQ5": {
-      "grau": 0,
-      "justificativa": "O estudo foca estritamente na detecção e classificação do estilo de aprendizagem/inteligência dominante baseada em machine learning (SVM), não implementando nem avaliando mecanismos ativos de adaptação, recomendação de conteúdo ou personalização dinâmica da interface para o aluno dentro do ambiente."
+      "grau": 0.5,
+      "justificativa": "O estudo aborda a detecção preditiva do estilo de aprendizagem baseado nas inteligências múltiplas dos alunos utilizando algoritmos de machine learning (SVM). No entanto, o foco principal é a classificação e detecção de padrões no dataset, limitando-se a apresentar previsões de dominância (como na Tabela VII), sem implementar ativamente mecanismos dinâmicos de adaptação, recomendação de conteúdo ou personalização em tempo real dentro do sistema."
     },
     "cq1_nota": 2.5,
     "cq2_nota": 2.5,
     "cq3_nota": 2,
     "cq4_nota": 1.5,
-    "cq5_nota": 0,
-    "score_total": 8.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
     "atingiu_corte": true
   },
   "extracao": {
@@ -89,114 +89,114 @@
     "ano": 2024,
     "inventario_metricas": [
       {
-        "nome": "Att01_t",
-        "descricao": "Time spent solving Problem-solving concepts and solutions",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Tarefa/Assignment)"
+        "nome": "Time spent solving Problem-solving concepts and solutions (Att01_t)",
+        "descricao": "Tempo gasto resolvendo conceitos e soluções de resolução de problemas em tarefas.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Assinment/Tarefa)."
       },
       {
-        "nome": "Att01_n",
-        "descricao": "Number of access resolves Problem-solving concepts and solutions",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Tarefa/Assignment)"
+        "nome": "Number of access resolves Problem-solving concepts and solutions (Att01_n)",
+        "descricao": "Número de acessos para resolver conceitos e soluções de resolução de problemas.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Assignment/Tarefa)."
       },
       {
-        "nome": "Att02_t",
-        "descricao": "Time spent interacting to develop problem-solving models and solutions",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Fórum)"
+        "nome": "Time spent Interacting to develop problem-solving models and solutions (Att02_t)",
+        "descricao": "Tempo gasto interagindo para desenvolver modelos e soluções de resolução de problemas.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Fórum)."
       },
       {
-        "nome": "Att02_n",
-        "descricao": "Number of access interact to develop problem solving models and solutions",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Fórum)"
+        "nome": "Number of access Interact to develop problem solving models and solutions (Att02_n)",
+        "descricao": "Número de acessos para interagir no desenvolvimento de modelos e soluções.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Fórum)."
       },
       {
-        "nome": "Att03_t",
-        "descricao": "Time spent studying material deepening",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Livro/Material)"
+        "nome": "Time spent Studying material deepening (Att03_t)",
+        "descricao": "Tempo gasto estudando o aprofundamento do material.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Book/Material)."
       },
       {
-        "nome": "Att03_n",
-        "descricao": "Number of accesses in learning material deepening",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Livro/Material)"
+        "nome": "Number of accesses in learning material deepening (Att03_n)",
+        "descricao": "Número de acessos no aprofundamento do material de aprendizagem.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Book/Material)."
       },
       {
-        "nome": "Att04_t",
-        "descricao": "Time spent studying/reading the study guide and accessing audio files",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Time spent studying/reading study guide and accessing audio files (Att04_t)",
+        "descricao": "Tempo gasto estudando/lendo o guia de estudo e acessando arquivos de áudio.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att04_n",
-        "descricao": "Number of accesses in studying/reading the learning guidelines and accessing audio files",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Number of accesses studying guide and audio files (Att04_n)",
+        "descricao": "Número de acessos estudando o guia e arquivos de áudio.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att05_t",
-        "descricao": "Time spent learning materials in ppt and pdf file formats",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Pasta/Material)"
+        "nome": "Time spent learning materials in ppt and pdf file formats (Att05_t)",
+        "descricao": "Tempo gasto aprendendo materiais em formatos ppt e pdf.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Folder/Material)."
       },
       {
-        "nome": "Att05_n",
-        "descricao": "Number of accesses to learning materials in ppt and pdf file formats",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Pasta/Material)"
+        "nome": "Number of accesses to learning materials in ppt and pdf (Att05_n)",
+        "descricao": "Número de acessos a materiais de aprendizagem em ppt e pdf.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Folder/Material)."
       },
       {
-        "nome": "Att06_t",
-        "descricao": "Time spent interacting and engaging in learning simulation activities",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (Fórum, Blog OU, Questionário)"
+        "nome": "Time spent interacting in learning simulation activities (Att06_t)",
+        "descricao": "Tempo gasto interagindo e engajando em atividades de simulação de aprendizagem.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componentes Forum, OU Blog, Questionnaire)."
       },
       {
-        "nome": "Att06_n",
-        "descricao": "Number of access points interacting and engaging in learning simulation activities",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (Fórum, Blog OU, Questionário)"
+        "nome": "Number of access points in simulation activities (Att06_n)",
+        "descricao": "Número de pontos de acesso interagindo em simulações.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componentes Forum, OU Blog, Questionnaire)."
       },
       {
-        "nome": "Att07_t",
-        "descricao": "Time spent studying and accessing learning recordings",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Time spent studying and accessing learning recordings (Att07_t)",
+        "descricao": "Tempo gasto estudando e acessando gravações de aprendizagem.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att07_n",
-        "descricao": "Number of accesses to study and access learning recordings",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Number of accesses to study and access learning recordings (Att07_n)",
+        "descricao": "Número de acessos para estudar gravações de aprendizagem.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att08_t",
-        "descricao": "Time spent engaging in collaboration and discussion exploring the causes of the problem",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Fórum)"
+        "nome": "Time spent engaging in collaboration and discussion (Att08_t)",
+        "descricao": "Tempo gasto engajando em colaboração e discussão explorando causas de problemas.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Fórum)."
       },
       {
-        "nome": "Att08_n",
-        "descricao": "Amount of access to collaboration and discussion to explore the causes of the problem",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Fórum)"
+        "nome": "Amount of access to collaboration and discussion (Att08_n)",
+        "descricao": "Quantidade de acessos à colaboração e discussão.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Fórum)."
       },
       {
-        "nome": "Att09_t",
-        "descricao": "Time spent studying discussion results and reinforcement of learning",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Time spent studying discussion results and reinforcement (Att09_t)",
+        "descricao": "Tempo gasto estudando resultados de discussões e reforço da aprendizagem.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att09_n",
-        "descricao": "The amount of access to learning from discussions and reinforcement of learning",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de URL)"
+        "nome": "Amount of access to learning from discussions (Att09_n)",
+        "descricao": "Quantidade de acessos ao aprendizado a partir de discussões.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de URL)."
       },
       {
-        "nome": "Att10_t",
-        "descricao": "Time devoted to finishing tasks, making plans for action, and reflecting",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Tarefa/Assignment)"
+        "nome": "Time devoted to finishing tasks, plans, and reflecting (Att10_t)",
+        "descricao": "Tempo dedicado a concluir tarefas, criar planos de ação e refletir.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Assignment/Tarefa)."
       },
       {
-        "nome": "Att10_n",
-        "descricao": "Number of access activities for completing assignments and creating action plans and reflections",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Tarefa/Assignment)"
+        "nome": "Number of access activities for completing assignments/reflections (Att10_n)",
+        "descricao": "Número de acessos para concluir tarefas, planos de ação e reflexões.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de Assignment/Tarefa)."
       },
       {
-        "nome": "Att11_t",
-        "descricao": "Time spent on self-assessment",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Blog OU)"
+        "nome": "Time spent on self-assessment (Att11_t)",
+        "descricao": "Tempo gasto em autoavaliação.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de UO Blog)."
       },
       {
-        "nome": "Att11_n",
-        "descricao": "Number of times doing self-assessment activities",
-        "como_foi_utilizada": "Coletado a partir dos logs de atividade do LMS Moodle (componente de Blog OU)"
+        "nome": "Number of times doing self-assessment activities (Att11_n)",
+        "descricao": "Número de vezes realizando atividades de autoavaliação.",
+        "como_foi_utilizada": "Logs de atividades no Moodle (componente de UO Blog)."
       }
     ],
     "relacao_metricas_tim": [
@@ -205,54 +205,54 @@
         "inteligencias_relacionadas": [
           "Lógico-Matemática"
         ],
-        "como_se_relaciona": "Mede o tempo e a frequência de acesso a tarefas e fóruns voltados para resolução de problemas e raciocínio lógico, característicos de aprendizes com forte inteligência lógico-matemática."
+        "como_se_relaciona": "Mapeia atividades focadas em resolução de problemas lógicos, raciocínio e construção de modelos matemáticos ou conceituais em tarefas e fóruns."
       },
       {
         "metrica": "Att03_t, Att03_n, Att04_t, Att04_n",
         "inteligencias_relacionadas": [
           "Verbal-Linguística"
         ],
-        "como_se_relaciona": "Mede o engajamento com materiais textuais, guias de estudo e arquivos de áudio, alinhando-se com a preferência de aprendizado baseada em palavras faladas ou escritas."
+        "como_se_relaciona": "Mapeia o tempo e acessos dedicados à leitura de materiais extensos, guias de estudo e compreensão de arquivos textuais e de áudio."
       },
       {
         "metrica": "Att05_t, Att05_n, Att06_t, Att06_n, Att07_t, Att07_n",
         "inteligencias_relacionadas": [
           "Espacial/Visual"
         ],
-        "como_se_relaciona": "Mede o tempo de estudo em materiais visuais (PPT, PDF), simulações e gravações visuais, correspondendo ao aprendizado por imagens, diagramas e mídias visuais."
+        "como_se_relaciona": "Mapeia interações com materiais visuais em formatos PPT/PDF, simulações de aprendizagem e gravações visuais/multimídia."
       },
       {
         "metrica": "Att08_t, Att08_n, Att09_t, Att09_n",
         "inteligencias_relacionadas": [
           "Interpessoal"
         ],
-        "como_se_relaciona": "Mede o envolvimento com colaboração, discussões em fóruns e interações grupais, refletindo a preferência de aprendizado social e em grupo."
+        "como_se_relaciona": "Mapeia o engajamento em colaboração, discussões em fóruns e interações sociais para explorar problemas e reforçar o aprendizado em grupo."
       },
       {
         "metrica": "Att10_t, Att10_n, Att11_t, Att11_n",
         "inteligencias_relacionadas": [
           "Intrapersonal"
         ],
-        "como_se_relaciona": "Mede atividades individuais como planejamento de ações, reflexão sobre tarefas e autoavaliação, alinhando-se ao perfil que prefere solidude e reflexão interna."
+        "como_se_relaciona": "Mapeia o tempo dedicado ao planejamento individual, reflexão, conclusão de tarefas pessoais e autoavaliação (blog)."
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Att01_t a Att11_n (22 atributos de tempo e frequência extraídos de logs do LMS)"
+          "Att01_t a Att11_n (dados comportamentais de interações no Moodle LMS)"
         ],
-        "tecnica_computacional": "Algoritmo Support Vector Machine (SVM) com kernel Radial (RBF), precedido por balanceamento de dados por Random Oversampling e validação cruzada de 10 folds.",
-        "mecanismo_adaptacao": "Detecção automática e classificação do estilo de aprendizagem baseado nas Inteligências Múltiplas do aluno no ambiente e-learning para posterior recomendação ou personalização de recursos."
+        "tecnica_computacional": "Support Vector Machine (SVM) com Kernel Radial (RBF) e técnica de balanceamento Random Oversampling",
+        "mecanismo_adaptacao": "Detecção automática do estilo de aprendizagem baseado nas Inteligências Múltiplas do aluno (classes: lógica, verbal, visual, interpessoal, intrapersonal) a partir dos rastros de interação, alcançando 83.64% de acurácia."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Uso do classificador Support Vector Machine (SVM) com Kernel Radial (RBF)",
-        "evidencia_ou_resultado": "Atingiu uma acurácia de classificação de 83.64% na detecção dos estilos de inteligências múltiplas, superando significativamente outros kernels como Dot (40.83%), Polynomial (72.20%), Anova (64.70%) e Multiquadric (22.27%), além de superar médias históricas da literatura que costumavam ficar abaixo de 76%."
+        "adaptacao": "Implementação do classificador SVM utilizando o Kernel Radial (RBF) combinado com Random Oversampling",
+        "evidencia_ou_resultado": "Atingiu uma acurácia de classificação de 83.64%, superando outros kernels como Dot (40.83%), Polynomial (72.20%), Anova (64.70%), Epachnenikov (82.65%) e Multiquadric (22.27%), resolvendo eficazmente o problema de conjuntos de dados desbalanceados."
       }
     ],
-    "beneficios": "O estudo demonstrou a viabilidade técnica de automatizar a detecção de estilos de aprendizagem baseados na Teoria das Inteligências Múltiplas utilizando dados comportamentais extraídos de logs do LMS Moodle (com 250.792 registros brutos processados), eliminando a dependência exclusiva de questionários e alcançando alta acurácia com o SVM com kernel RBF.",
-    "desafios_limitacoes": "O conjunto de dados inicial apresentou desbalanceamento severo entre as classes de inteligências múltiplas (exigindo a aplicação de técnicas de Random Oversampling) e o tamanho total da amostra (66 instâncias) ainda é considerado pequeno, necessitando de expansão para conjuntos de dados maiores e mais representativos no futuro.",
+    "beneficios": "Identificação automatizada e de alta precisão (83.64%) dos estilos de aprendizagem baseados em Inteligências Múltiplas utilizando dados de interação em LMS (Moodle), mitigando a baixa acurácia histórica reportada na literatura (abaixo de 76%) e dispensando o uso exclusivo de questionários estáticos.",
+    "desafios_limitacoes": "Tamanho de amostra inicial reduzido (66 instâncias utilizáveis), presença de datasets altamente desbalanceados exigindo técnicas de reamostragem (Random Oversampling), e exclusão da inteligência corporal-kinestésica devido à dificuldade de detecção em ambientes online.",
     "neurodivergencia_acessibilidade": "Não abordado"
   }
 }

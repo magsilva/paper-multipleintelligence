@@ -26,29 +26,29 @@
       },
       "I05": {
         "atende": true,
-        "evidencia": "To evaluate the performance of the overall system, we divide students into two groups: control group and experimental groups. The experimental group of students is exposed to a teaching approach informed by the theory of multiple intelligences that incorporates sports technology..."
+        "evidencia": "To test the teaching effect of this system, we set up the control group and the experimental group to make an experimental judgment on the system effect."
       }
     },
     "criterios_exclusao": {
       "E01": {
         "atende": false,
-        "evidencia": "Trata-se de um estudo primário apresentando um sistema próprio e testes experimentais comparativos."
+        "evidencia": "Trata-se de um estudo primário com teste experimental e coleta de dados próprios."
       },
       "E02": {
         "atende": false,
-        "evidencia": "Publicado em periódico científico com processo formal de arbitragem (peer-review)."
+        "evidencia": "Publicado em periódico científico revisado por pares (Soft Computing)."
       },
       "E03": {
         "atende": false,
-        "evidencia": "To test the teaching effect of this system, we set up the control group and the experimental group to make an experimental judgment on the system effect."
+        "evidencia": "The result shows that the score of the experimental group is 88.9, which is higher than the control group's 83.5."
       },
       "E04": {
         "atende": true,
-        "evidencia": "RETRACTED ARTICLE (O artigo possui marcas d'água e indicação explícita de 'RETRACTED ARTICLE' nas páginas do PDF)."
+        "evidencia": "RETRACTED ARTICLE - O artigo possui a marca d'água e indicação explícita de retratação nas páginas."
       }
     },
     "veredito": "Rejeitado",
     "motivo_rejeicao": "Violou critério exclusivo E04"
   },
-  "processadoEm": "2026-10-26T12:07:47.676Z"
+  "processadoEm": "2026-10-26T13:49:24.931Z"
 }
