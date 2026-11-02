@@ -5,17 +5,25 @@
   "scripts": {
     "start": "node leitorArtigo.ts",
     "analisar": "node leitorArtigo.ts",
+    "analisar:gemini": "node leitorArtigo.ts --provedor=gemini",
+    "analisar:anthropic": "node leitorArtigo.ts --provedor=anthropic",
     "comparar": "node scripts/compararGabarito.ts",
+    "comparar:gabarito": "node scripts/compararGabarito.ts",
+    "comparar:ias": "node scripts/compararIas.ts",
     "validar": "node scripts/compararGabarito.ts",
     "limpar": "node scripts/limparResultados.ts",
+    "limpar:gemini": "node scripts/limparResultados.ts --gemini",
+    "limpar:anthropic": "node scripts/limparResultados.ts --anthropic",
     "resetar": "node scripts/limparResultados.ts",
     "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
     "sincronizar": "node leitorArtigo.ts --sincronizar",
     "reprocessar": "node leitorArtigo.ts --sincronizar",
     "reanalisar": "node leitorArtigo.ts --forcar",
+    "reanalisar:gemini": "node leitorArtigo.ts --provedor=gemini --forcar",
     "forcar": "node leitorArtigo.ts --forcar"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0",
     "@google/generative-ai": "^0.24.1",
     "dotenv": "^17.4.2"
   },

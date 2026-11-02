@@ -1,0 +1,58 @@
+{
+  "id": "31",
+  "nomeArquivo": "31 Facilitating Multiple Intelligences Through Multimodal Learning Analytics.pdf",
+  "titulo": "FACILITATING MULTIPLE INTELLIGENCES THROUGH MULTIMODAL LEARNING ANALYTICS",
+  "triagem": {
+    "titulo_identificado": "FACILITATING MULTIPLE INTELLIGENCES THROUGH MULTIMODAL LEARNING ANALYTICS",
+    "ano_publicacao": 2018,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Turkish Online Journal of Distance Education-TOJDE January 2018"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido integralmente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Turkish Online Journal of Distance Education-TOJDE"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é estritamente teórico e conceitual, propondo uma estrutura teórica sem implementar ou avaliar um ambiente digital educacional funcional.",
+        "evidencia": "This paper develops a theoretical framework for employing learning analytics in online education to trace multiple learning variations of online students..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo discute conceitualmente a aplicação da teoria das inteligências múltiplas com análises multimodais de aprendizagem, mas não realiza extração ou análise de dados empíricos.",
+        "evidencia": "The study develops a theoretical framework which first establishes online education’s potential to facilitate multiple intelligences and then traces the possibility of tracking and cultivating multiple intelligences through the use of MMLA."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Embora seja um artigo de revisão/proposta teórica, trata-se de um artigo original de pesquisa conceitual/propositiva (ensaio teórico) e não de uma revisão sistemática da literatura ou mapeamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado como artigo formal em periódico científico (Turkish Online Journal of Distance Education)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This paper develops a theoretical framework for employing learning analytics in online education to trace multiple learning variations... The study develops a theoretical framework which first establishes online education’s potential..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico revisado por pares, sem nenhum aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-02T22:37:40.435Z"
+}

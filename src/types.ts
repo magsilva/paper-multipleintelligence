@@ -4,9 +4,13 @@ export interface ArtigoInfo {
   caminhoCompleto: string;
 }
 
+export type NivelAtendimentoCriterio = 'Ruim' | 'Médio' | 'Bom' | 'Excelente';
+
 export interface CriterioTriagemFato {
   atende: boolean;
   evidencia: string;
+  nivel?: NivelAtendimentoCriterio;
+  justificativa_nivel?: string;
 }
 
 export interface TriagemResultado {
@@ -106,6 +110,7 @@ export interface AjusteManualArtigo {
   overrides?: {
     veredito?: 'Aprovado' | 'Rejeitado';
     criterios_inclusao?: Record<string, boolean>;
+    criterios_inclusao_nivel?: Record<string, NivelAtendimentoCriterio>;
     criterios_exclusao?: Record<string, boolean>;
     cq1_grau?: number;
     cq2_grau?: number;

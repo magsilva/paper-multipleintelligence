@@ -1,0 +1,257 @@
+{
+  "id": "1",
+  "nomeArquivo": "1 Adapting to intelligence profile in an adaptive.pdf",
+  "titulo": "Adapting to intelligence profile in an adaptive educational system",
+  "triagem": {
+    "titulo_identificado": "Adapting to intelligence profile in an adaptive educational system",
+    "ano_publicacao": 2006,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "'Available online 20 January 2006' e 'Interacting with Computers 18 (2006) 385–409'"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente em inglês, por exemplo: 'Educational research tells us that one size does not fit all' (Introdução)."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Interacting with Computers 18 (2006) 385–409' e 'www.elsevier.com/locate/intcom'."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza o EDUCE, um sistema educacional adaptativo web funcional, com conteúdo de Ciências, fluxo de aprendizagem (Awaken, Explain, Reinforce, Transfer), atividades pedagógicas e questões interativas. Não há evidência de implantação como AVA formal consolidado (ex.: Moodle/Canvas), e a aplicação ocorreu em sessões de aula de um único colégio, o que não configura plataforma consolidada em larga escala. Por isso, classifica-se como 'Bom' e não 'Excelente'.",
+        "evidencia": "'EDUCE is an adaptive intelligent educational system...' e 'EDUCE is implemented as a web based adaptive intelligent educational system using Java servlet and XML technology.' Também: 'The study was conducted as part of normal class time and integrated into the daily school curriculum.'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo coleta dados de MI por inventário estático (MIDAS) e registra dados de interação no software (tempo em recursos, primeiro recurso selecionado, reutilização, questões tentadas), que alimentam um perfil dinâmico de MI por classificador Naive Bayes. Esses dados de navegação são analisados em relação ao ganho de aprendizagem e ao perfil MI (ANOVA, correlações). Não há relato de acurácia ou validação formal do classificador preditivo, o que impede classificação como 'Excelente'.",
+        "evidencia": "'The model describes how a student uses different resources using the following criteria: ... Which resource did the student use first?' e 'The predictive engine employs an Artificial Intelligence based classification algorithm, Naïve Bayes...'. Também: 'For the 47 students in the study, the highest-ranking intelligence was Verbal/Linguistic for 15 students, Logical/Mathematical for 22, Visual/Spatial for eight and Musical/Rhythmic for two students.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "'This paper describes a research study, using EDUCE, that explores the following research questions.' Trata-se de estudo primário com experimento próprio."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação em periódico científico (Interacting with Computers, Elsevier), não sendo relatório técnico, artigo de opinião ou material de workshop. O texto não contém declaração explícita de processo de peer-review."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "'Using EDUCE, an experiment was designed to explore the effect of different adaptive presentation strategies...' e 'Forty-seven boys from one mixed ability school participated in the study'."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Publicação formal em periódico Elsevier com DOI 'doi:10.1016/j.intcom.2005.11.009'. Não há aviso de retratação ou marca 'RETRACTED' no documento."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:04:06.399Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O EDUCE operacionaliza a TIM de forma concreta no software. A seção 4 descreve quatro inteligências modeladas (Lógico/matemática, Verbal/linguística, Visual/espacial e Musical/rítmica) e a estrutura do domínio do conhecimento é organizada segundo os princípios da TIM: 'The principles of Multiple Intelligences are used to structure the domain model and develop different versions of the same content'. Cada recurso 'uses dominantly the one intelligence'. A taxonomia pedagógica (Fig. 2) orienta a criação dos materiais, e a Fig. 3 mostra um exemplo de conteúdo baseado na inteligência visual/espacial. O modelo do aluno é construído a partir da interação com o material diferenciado por inteligência, e o preditor identifica a preferência por recurso MI. A TIM aparece, portanto, como variável do modelo do aluno, como conteúdo e como dinâmica de apresentação (variantes de página por inteligência)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A seção 2 fundamenta a TIM na obra de Gardner (1983, 1993, 2000), definindo inteligência como 'the biopsychological potential to process information that can be activated in a cultural setting' e enumerando as oito inteligências. O texto diferencia inteligências de estilos de aprendizagem ('Intelligences are concerned with how much, styles with how') e justifica a escolha teórica do modelo. A seção 4 conceitua cada uma das quatro inteligências modeladas e justifica a exclusão das demais, indicando que LM, VL e VS foram escolhidas por refletirem 'abilities that are historically designated as intelligences' e MR pela potência emotiva da música. A fundamentação é explícita, embora o estudo utilize apenas quatro das oito inteligências, o que é declarado e justificado."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica é rigorosa e explicitada. A amostra é descrita: 47 meninos de 13 anos de uma escola de capacidade mista, com distribuição por grupo (20 single, 18 inventory, 9 dynamic). O delineamento é misto entre/intra-sujeitos com contrabalanceamento, e há pré-teste e pós-teste de 10 questões de múltipla escolha. As métricas são quantitativas (ganho relativo, nível de atividade, engajamento, conhecimento prévio, perfil MIDAS) e as análises incluem ANOVA mista (Wilks Lambda, F, p e eta quadrado), correlações de Pearson e ANOVAs one-way. Há limitações não discutidas em profundidade: amostra composta apenas por meninos de uma única escola, grupos desiguais (n=9 no dinâmico), efeito de aprendizagem entre pré e pós-teste com as mesmas questões, e um resultado marginal (p=.077) interpretado com cautela. Ainda assim, os critérios de descrição de amostra, pré/pós-teste, métricas e testes estatísticos formais são atendidos."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorre com estudantes reais em contexto escolar formal. O experimento foi realizado 'as part of normal class time and integrated into the daily school curriculum', com alunos de 12 a 14 anos da escola St. Benildus College (agradecimento a professores e alunos). O EDUCE é uma plataforma web funcional, implementada com Java servlets, XML e MySQL, com sessões de cerca de 25 minutos por tutorial em três dias. Não se trata de um AVA comercial como Moodle ou Canvas, mas o critério admite plataforma funcional de ensino, que é o caso."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente adapta ativamente a experiência do aluno em vários níveis. A adaptação de apresentação ocorre por meio de variantes de página ('Page variants... There is a variant for each possible multiple intelligence'), e a adaptação de navegação por orientação direta e ocultação de links ('Link hiding restricts the navigation space'). Um motor preditivo baseado em Naïve Bayes, que atualiza o perfil dinâmico do aluno, define qual recurso é apresentado primeiro. Os três níveis de escolha (single, inventory e dynamic) e as estratégias most preferred e least preferred mostram adaptação explícita à preferência do estudante. Há também tutoria personalizada, com a sequência de recursos dependente do perfil e do comportamento do aluno."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Adapting to intelligence profile in an adaptive educational system",
+    "autores": [
+      "Declan Kelly",
+      "Brendan Tangney"
+    ],
+    "ano": 2006,
+    "inventario_metricas": [
+      {
+        "nome": "Ganho de aprendizagem relativo (Relative learning gain)",
+        "descricao": "Diferença proporcional entre o escore do pós-teste e do pré-teste, calculada como (pós-teste - pré-teste)/pré-teste; indicador principal de desempenho de aprendizagem.",
+        "como_foi_utilizada": "Pré-teste e pós-teste de 10 questões de múltipla escolha, idênticas entre si e extraídas das questões online das tutoriais, aplicados antes e depois de cada sessão de aproximadamente 25 min (dias 2 e 3 do experimento)."
+      },
+      {
+        "nome": "Nível de atividade (Activity level / navigation profile)",
+        "descricao": "Percentual de recursos MI utilizados pelo estudante em cada unidade de aprendizagem, incluindo painéis visitados, diversidade de recursos, reuso de recursos e direção de navegação.",
+        "como_foi_utilizada": "Registro de navegação (logs do sistema) do EDUCE; média percentual entre as condições least e most preferred, categorizada em grupos baixo, médio e alto por tercis de estudantes."
+      },
+      {
+        "nome": "Engajamento (Engagement)",
+        "descricao": "Medida da progressão do estudante no tutorial e das tentativas de responder perguntas interativas, em função de acertos e erros.",
+        "como_foi_utilizada": "Logs de interação com questões online: pontuação dada a cada acerto e subtraída de um ponto por erro; correlacionada ao pós-teste (Pearson)."
+      },
+      {
+        "nome": "Conhecimento prévio (Prior knowledge)",
+        "descricao": "Nível de conhecimento anterior do estudante no domínio de ciências.",
+        "como_foi_utilizada": "Escore obtido no teste de Natal (Christmas test) aplicado no meio do ano letivo, usado como covariável em correlações com pré-teste, pós-teste e engajamento."
+      },
+      {
+        "nome": "Perfil de inteligência dominante (Dominant intelligence / MI profile)",
+        "descricao": "Inteligência múltipla de maior pontuação do estudante (Verbal/Linguística, Lógico-Matemática, Visual/Espacial, Musical/Rítmica).",
+        "como_foi_utilizada": "Questionário psicométrico MIDAS MI Inventory aplicado no dia 1 do experimento; usado para classificar participantes e analisar diferenças de desempenho entre perfis (ANOVA)."
+      },
+      {
+        "nome": "Perfil MI dinâmico (Dynamic MI profile)",
+        "descricao": "Perfil de preferências por recurso MI construído e atualizado continuamente a partir do comportamento do estudante.",
+        "como_foi_utilizada": "Coletado por logs do sistema via motor preditivo (Naive Bayes, Weka) a partir de atributos: tempo no recurso, primeiro recurso selecionado, único recurso, outros recursos selecionados, questão tentada; usado na condição de escolha 'Dynamic'."
+      },
+      {
+        "nome": "Tempo em recurso (Time on resource)",
+        "descricao": "Tempo gasto em cada recurso MI, usado para distinguir engajamento real de mera visualização rápida.",
+        "como_foi_utilizada": "Registrado pelo sistema (logs); tempo mínimo define não engajamento e tempo longo indica preferência; atributo de entrada do classificador Naive Bayes."
+      },
+      {
+        "nome": "Ordem de seleção e reuso de recursos (First selected / Repeated viewing)",
+        "descricao": "Recurso escolhido primeiro e número de revisitas ao mesmo recurso, indicadores de preferência forte.",
+        "como_foi_utilizada": "Capturados nos logs de navegação e usados como atributos do classificador preditivo."
+      },
+      {
+        "nome": "Taxa de acerto em questões (Question attempted/correct)",
+        "descricao": "Indica se o estudante tentou e acertou uma questão após visualizar um recurso, sugerindo aprendizagem mais profunda.",
+        "como_foi_utilizada": "Registro de respostas às questões interativas (multiescolha de quatro opções) durante o tutorial."
+      },
+      {
+        "nome": "Escore de pós-teste (Post-test score)",
+        "descricao": "Desempenho absoluto ao final da sessão.",
+        "como_foi_utilizada": "Teste de múltipla escolha de 10 itens aplicado após cada tutorial; analisado por ANOVA com nível de atividade e estratégia de apresentação."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Ganho de aprendizagem relativo",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mede o resultado cognitivo dos conteúdos apresentados em múltiplas formas; o pós-teste é composto por questões de múltipla escolha, o que, segundo os autores, favorece formas de raciocínio lógico e verbal. O ganho não se associou significativamente a nenhum perfil MI, indicando que o instrumento não favoreceu uma inteligência específica."
+      },
+      {
+        "metrica": "Nível de atividade (navegação entre recursos)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A exploração voluntária de diferentes recursos MI reflete autonomia e disposição do estudante para explorar modos alternativos de pensamento; não há mapeamento direto explícito no artigo, mas a inferência se apoia na noção de que a autoescolha de representações envolve processos metacognitivos e de autorregulação (inferência dos autores sobre 'transcender preferências habituais')."
+      },
+      {
+        "metrica": "Engajamento (tentativas de resposta a questões)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Responder questões de múltipla escolha exige raciocínio dedutivo e processamento verbal; o engajamento correlacionou-se com o desempenho (r=.527), o que sugere que a participação ativa em tarefas de raciocínio é relevante."
+      },
+      {
+        "metrica": "Perfil de inteligência dominante (MIDAS)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "Instrumento que classifica o estudante nas quatro inteligências modeladas pelo EDUCE (VL, LM, VS, MR). Não houve diferença significativa de desempenho entre perfis; os autores notam tendência de VL a pontuar mais alto."
+      },
+      {
+        "metrica": "Perfil MI dinâmico / preferências por recurso",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "Representa a preferência observada do estudante por cada representação MI (recursos verbais, lógicos, visuais e musicais), sendo a base da modelagem adaptativa do sistema."
+      },
+      {
+        "metrica": "Tempo em recurso",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "Tempo prolongado em recursos visuais (ilustrações, animações) ou musicais indica engajamento sensorial e apelo estético do material, conforme a lógica de design de recursos MI do EDUCE."
+      },
+      {
+        "metrica": "Conhecimento prévio",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Medido por teste de ciências; relaciona-se a capacidades de raciocínio e domínio verbal, mas o artigo não o associa diretamente às inteligências, apenas o usa como controle."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Perfil MI estático (MIDAS)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada na análise do inventário MI (sem aprendizado de máquina)",
+        "mecanismo_adaptacao": "Na condição Single/Inventory, o sistema apresenta primeiro o recurso MI mais compatível com o perfil estático; no modo Adaptive, a navegação é guiada diretamente (direct guidance) ao recurso indicado e outros recursos ficam ocultos até o avanço (link hiding)."
+      },
+      {
+        "metricas_usadas": [
+          "Tempo em recurso",
+          "Primeiro recurso selecionado",
+          "Recurso único vs. múltiplos",
+          "Reuso de recurso",
+          "Tentativa de questão",
+          "Acerto de questão"
+        ],
+        "tecnica_computacional": "Classificador Naive Bayes (Weka) em um motor preditivo que prediz, no início de cada unidade, o recurso MI preferido (predicted preferred resource), aprendendo online sem informação prévia",
+        "mecanismo_adaptacao": "Na condição Dynamic, o sistema apresenta primeiro o recurso predito como mais preferido (estratégia Most preferred) ou o menos preferido (estratégia Least preferred), usando page variants (variantes de página por inteligência) e direct guidance."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil MI dinâmico",
+          "Perfil MI estático"
+        ],
+        "tecnica_computacional": "Seleção de variante de página via adaptive presentation (page variants) com base em informações do modelo do estudante",
+        "mecanismo_adaptacao": "Apresentação do mesmo conteúdo em quatro variantes MI (verbal, lógica, visual, musical) selecionadas conforme o modelo, com estratégias pedagógicas de preferência, restrição, guiamento por sistema ou exposição a recursos não preferidos."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil de escolha do estudante (Free/Adaptive)"
+        ],
+        "tecnica_computacional": "Controle de modo de operação definido pelo próprio aluno (learner control) versus adaptividade ativa",
+        "mecanismo_adaptacao": "O aluno escolhe no início e ao longo do tutorial entre modo Adaptive (sistema guia e oculta links) e Free (todos os recursos acessíveis)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Apresentação prioritária de recursos MI não preferidos (estratégia Least preferred) para estudantes de baixo nível de atividade, combinada com a condição de escolha dinâmica/inventário",
+        "evidencia_ou_resultado": "Ganho relativo médio significativamente maior na condição least preferred (M=76,2; DP=99,5) do que na most preferred (M=38,9; DP=51,9), F(1,43)=4,944, p=.031, η²=.103. Para estudantes de baixa atividade, o ganho relativo no grupo least foi de 174,07 (DP=160,75) contra 46,30 na condição most, com interação ativity x strategy marginal (p=.077). Os autores concluem que estudantes de baixa atividade são os que mais se beneficiam de estratégias adaptativas de apresentação."
+      },
+      {
+        "adaptacao": "Ativação de guiamento adaptativo (adaptive presentation e direct guidance) para estudantes de atividade baixa",
+        "evidencia_ou_resultado": "Estudantes de atividade alta e média não apresentaram diferença significativa entre as estratégias, indicando que a adaptação beneficia especificamente aqueles que exploram pouco o ambiente. Os autores relatam que a estratégia não alterou o nível de atividade (correlação r=.65, p<.01 entre condições)."
+      }
+    ],
+    "beneficios": "Ganhos de aprendizagem maiores para estudantes de baixa atividade quando expostos a recursos não preferidos; modelagem dinâmica do perfil MI sem informação prévia via Naive Bayes; arquitetura de sistema adaptativo com modelos de estudante, domínio, pedagógico, de apresentação e preditivo; relação positiva entre engajamento e desempenho (r=.527); possibilidade de personalização com motivação via desafio, conforme a analogia com jogos (Prensky, 2001).",
+    "desafios_limitacoes": "Amostra pequena e homogênea (47 meninos de uma escola, idade média de 13 anos); distribuição desigual entre grupos (20 single, 18 inventory, 9 dynamic); diferenças entre grupos de escolha não significativas; ausência de efeito significativo do perfil MI sobre desempenho; baixa sensibilidade do ganho relativo aos escores de pré-teste (correlação negativa r=-.485); pouca clareza sobre o papel da estratégia no engajamento; modelo MI limitado a quatro inteligências; resultados contrários à hipótese original, exigindo replicação; teste idêntico ao pré-teste pode gerar efeitos de aprendizagem; a relação entre atividade e ganho ainda não é causal; a predição do perfil dinâmico tem validação limitada; não há estudo de longo prazo.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

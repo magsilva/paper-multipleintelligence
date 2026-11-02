@@ -27,6 +27,19 @@ export class RegrasService {
   }
 
   /**
+   * Normaliza strings para as categorias padronizadas de nível de atendimento (Ruim, Médio, Bom, Excelente).
+   */
+  public static normalizarNivel(nivelRaw?: string): 'Ruim' | 'Médio' | 'Bom' | 'Excelente' | undefined {
+    if (!nivelRaw) return undefined;
+    const n = nivelRaw.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (n.includes('excelent') || n.includes('otim')) return 'Excelente';
+    if (n.includes('bom') || n.includes('boa') || n.includes('alto') || n.includes('forte')) return 'Bom';
+    if (n.includes('medio') || n.includes('media') || n.includes('parcial') || n.includes('moderado')) return 'Médio';
+    if (n.includes('ruim') || n.includes('frac') || n.includes('baixo') || n.includes('inexistente') || n.includes('insuficiente')) return 'Ruim';
+    return undefined;
+  }
+
+  /**
    * Avalia programaticamente o veredito de inclusão e exclusão de um artigo com base estrita na álgebra booleana.
    * Regra RSL:
    * Aprovado = (I01 AND I02 AND I03 AND I04 AND I05) AND (NOT E01 AND NOT E02 AND NOT E03 AND NOT E04)
@@ -38,15 +51,34 @@ export class RegrasService {
     const inc = { ...triagem.criterios_inclusao };
     const exc = { ...triagem.criterios_exclusao };
 
-    // Normaliza os objetos para garantir a chave 'atende' padronizada
+    // Normaliza os objetos para garantir a chave 'atende' e 'nivel' padronizadas
     for (const [k, v] of Object.entries(inc)) {
-      if (v) inc[k] = { ...v, atende: this.extrairBooleanoCriterio(v) };
+      if (v) {
+        let atende = this.extrairBooleanoCriterio(v);
+        const nivel = this.normalizarNivel(v.nivel);
+        if (nivel === 'Ruim') {
+          atende = false;
+        } else if (nivel && (nivel === 'Médio' || nivel === 'Bom' || nivel === 'Excelente') && v.atende !== false) {
+          atende = true;
+        }
+        inc[k] = { ...v, atende, nivel };
+      }
     }
     for (const [k, v] of Object.entries(exc)) {
       if (v) exc[k] = { ...v, atende: this.extrairBooleanoCriterio(v) };
     }
 
-    // Aplica overrides manuais se houver
+    // Aplica overrides manuais de nível se houver
+    if (ajuste?.overrides?.criterios_inclusao_nivel) {
+      for (const [k, v] of Object.entries(ajuste.overrides.criterios_inclusao_nivel)) {
+        if (inc[k]) {
+          inc[k].nivel = v;
+          inc[k].atende = v !== 'Ruim';
+        }
+      }
+    }
+
+    // Aplica overrides manuais de booleano se houver
     if (ajuste?.overrides?.criterios_inclusao) {
       for (const [k, v] of Object.entries(ajuste.overrides.criterios_inclusao)) {
         if (inc[k]) inc[k].atende = v;
@@ -66,7 +98,8 @@ export class RegrasService {
       const criterio = inc[cod];
       const atende = this.extrairBooleanoCriterio(criterio);
       if (!atende) {
-        motivos.push(`Não atendeu ao critério inclusivo ${cod}`);
+        const compl = criterio?.nivel ? ` (Nível: ${criterio.nivel})` : '';
+        motivos.push(`Não atendeu ao critério inclusivo ${cod}${compl}`);
       }
     }
 

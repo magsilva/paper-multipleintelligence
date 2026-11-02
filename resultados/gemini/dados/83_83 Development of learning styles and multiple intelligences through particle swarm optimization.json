@@ -1,0 +1,145 @@
+{
+  "id": "83",
+  "nomeArquivo": "83 Development of learning styles and multiple intelligences through particle swarm optimization.pdf",
+  "titulo": "Development of Learning Styles and Multiple Intelligences through Particle Swarm Optimization",
+  "triagem": {
+    "titulo_identificado": "Development of Learning Styles and Multiple Intelligences through Particle Swarm Optimization",
+    "ano_publicacao": 2013,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2013 IEEE International Conference on Systems, Man, and Cybernetics"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2013 IEEE International Conference on Systems, Man, and Cybernetics"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo propõe e implementa um método computacional adaptativo baseado em objetos de aprendizagem associados a múltiplas inteligências e estilos de aprendizagem, atuando como um ambiente assistivo/adaptativo funcional.",
+        "evidencia": "This proposal considers each course content as a learning object (LO), where the features can be associated to at least one of the four MI. It is also supposed that the student has answered both inventories... As described in Algorithm 1, in each Kolb cycle stage, a sequence (LO_list) of four learning objects is determined and presented to the student."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo realiza simulações e experimentos computacionais testando perfis de estudantes e analisando o desempenho e a evolução das dimensões de inteligências múltiplas e estilos de aprendizagem por meio de algoritmos de otimização.",
+        "evidencia": "Four different student profiles were tested. In the first MI and LS values are set to minimum. In the second, the dominant learning style is the assimilator and MI is Logical/Mathematical... Table I shows the results of the first experiment."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper proposes an innovative method that is driven by the Kolb learning process in order to improve the intelligence percentages..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional com revisão por pares da IEEE (2013 IEEE International Conference on Systems, Man, and Cybernetics)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Four different student profiles were tested... Table I shows the results of the first experiment."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado nos anais da IEEE com DOI (10.1109/SMC.2013.148), sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:42:49.940Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) de forma concreta por meio de objetos de aprendizagem cujas características são associadas a quatro inteligências (Verbal/Linguistic, Logical/Mathematical, Visual/Spatial e Bodily/Kinesthetic), utilizando um algoritmo de Otimização por Enxame de Partículas (PSO) para selecionar a ordem ideal desses objetos para cada aluno."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação conceitual é sólida, baseando-se na teoria de Howard Gardner e no ciclo de aprendizagem de Kolb. O artigo conceitua claramente as inteligências múltiplas e os estilos de aprendizagem, além de discutir a relação entre ambos com base na literatura e em visões teóricas (como as reflexões de Gardner sobre mitos e a distinção entre inteligências e estilos)."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta rigor metodológico na avaliação empírica ao testar a abordagem proposta com quatro perfis de estudantes diferentes em simulações baseadas em enxames (500 partículas), comparando o método proposto com outras abordagens (Gardner e PSO tradicional) por meio de métricas quantitativas e análise detalhada dos resultados expressos em tabelas e curvas."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "Embora o sistema proposto seja direcionado a ambientes educacionais computadorizados e simule o comportamento de estudantes e o uso de objetos de aprendizagem, o estudo conduz experimentos baseados em simulações computacionais de perfis de estudantes em vez de realizar uma aplicação prática de campo com turmas de estudantes reais em uma escola, universidade ou AVA funcional."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente demonstra alta capacidade de adaptação e personalização ativa ao utilizar o algoritmo PSO para selecionar dinamicamente sequências de objetos de aprendizagem ajustadas ao perfil individual do aluno, além de contar com funções de melhoria que atualizam continuamente os percentuais de inteligências e estilos de aprendizagem com base no desempenho e na avaliação do estudante."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Development of Learning Styles and Multiple Intelligences through Particle Swarm Optimization",
+    "autores": [
+      "Fábio F. de Moura",
+      "Lucas M. Franco",
+      "Sara L. de Melo",
+      "Márcia A. Fernandes"
+    ],
+    "ano": 2013,
+    "inventario_metricas": [
+      {
+        "nome": "Kolb Learning Style Inventory (LSI)",
+        "descricao": "Mede as preferências e habilidades de aprendizagem divididas em quatro dimensões: Experiência Concreta (CE), Observação Reflexiva (RO), Conceituação Abstrata (AC) e Experimentação Ativa (AE).",
+        "como_foi_utilizada": "Questionário psicométrico aplicado no início e avaliado dinamicamente durante o ciclo de aprendizagem do aluno."
+      },
+      {
+        "nome": "Múltiplas Inteligências (MI)",
+        "descricao": "Mede percentuais de afinidade em inteligências específicas (Verbal/Linguística, Lógico-Matemática, Espacial/Visual e Corporal-Cinestésica).",
+        "como_foi_utilizada": "Questionário psicométrico inicial complementado por rastreamento de uso de Objetos de Aprendizagem (LO)."
+      },
+      {
+        "nome": "Variável de Conhecimento (Knowledge)",
+        "descricao": "Valor que representa o desempenho do estudante e o progresso em relação aos objetos de aprendizagem.",
+        "como_foi_utilizada": "Testes de conhecimento avaliados em conjunto com a cooperação entre os estudantes utilizando uma função probabilística."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Percentual de Inteligências Múltiplas (MI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "As métricas de MI são mapeadas para selecionar Objetos de Aprendizagem (LO) que correspondem à inteligência dominante do aluno, sendo incrementadas incrementalmente quando o aluno é bem-sucedido nas atividades."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Kolb LSI",
+          "Múltiplas Inteligências (MI)",
+          "Variável de Conhecimento"
+        ],
+        "tecnica_computacional": "Particle Swarm Optimization (PSO) e versão modificada com decrescimento de gbest",
+        "mecanismo_adaptacao": "Seleção automatizada e sequenciamento de Objetos de Aprendizagem (LO list) alinhados às dimensões de Kolb e inteligências múltiplas, atualizando dinamicamente os perfis de MI e estilos de aprendizagem."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Algoritmo PSO Modificado com ponderação do gbest",
+        "evidencia_ou_resultado": "Gerou curvas de aprendizagem muito mais suaves em comparação com abordagens aleatórias ou baseadas apenas em ordenação estática, demonstrando maior eficácia na detecção correta e correção da auto-avaliação inicial do estudante."
+      }
+    ],
+    "beneficios": "Integração bem-sucedida de duas teorias educacionais (Estilos de Aprendizagem de Kolb e Teoria das Inteligências Múltiplas) com otimização por enxame de partículas (PSO), permitindo a detecção e correção automática da auto-avaliação inicial do aluno e a melhoria progressiva das porcentagens de inteligência.",
+    "desafios_limitacoes": "A necessidade de lidar com perfis de estudantes heterogêneos onde partículas individuais precisam encontrar suas próprias soluções sem convergência prematura para uma solução tendenciosa.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

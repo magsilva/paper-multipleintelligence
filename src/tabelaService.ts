@@ -70,14 +70,19 @@ export class TabelaService {
         : '-';
 
       const simNao = (val?: boolean) => (val === true ? 'Sim' : val === false ? 'Não' : '-');
+      const simNaoComNivel = (c?: any) => {
+        if (!c) return '-';
+        const sn = simNao(c.atende);
+        return c.nivel ? `${sn} [${c.nivel}]` : sn;
+      };
       const inc = d.triagem.criterios_inclusao;
       const exc = d.triagem.criterios_exclusao;
 
       const i01 = simNao(inc?.I01?.atende);
       const i02 = simNao(inc?.I02?.atende);
       const i03 = simNao(inc?.I03?.atende);
-      const i04 = simNao(inc?.I04?.atende);
-      const i05 = simNao(inc?.I05?.atende);
+      const i04 = simNaoComNivel(inc?.I04);
+      const i05 = simNaoComNivel(inc?.I05);
 
       const e01 = simNao(exc?.E01?.atende);
       const e02 = simNao(exc?.E02?.atende);
@@ -244,7 +249,8 @@ export class TabelaService {
     }
     md += `\n### Critérios de Inclusão (I01 - I05)\n`;
     for (const [cod, obj] of Object.entries(dossie.triagem.criterios_inclusao)) {
-      md += `- **${cod}** (${obj.atende ? '✅ Sim' : '❌ Não'}): ${obj.evidencia}\n`;
+      const nivelInfo = obj.nivel ? ` [Nível: **${obj.nivel}**${obj.justificativa_nivel ? ` - ${this.limparTexto(obj.justificativa_nivel)}` : ''}]` : '';
+      md += `- **${cod}** (${obj.atende ? '✅ Sim' : '❌ Não'})${nivelInfo}: ${obj.evidencia}\n`;
     }
     md += `\n### Critérios de Exclusão (E01 - E04)\n`;
     for (const [cod, obj] of Object.entries(dossie.triagem.criterios_exclusao)) {

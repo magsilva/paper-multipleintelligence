@@ -3,13 +3,14 @@ import * as fs from 'fs';
 import * as dotenv from 'dotenv';
 import { 
   ArtigoService, 
-  GeminiService, 
+  LlmFactory, 
   RegrasService, 
   TabelaService 
 } from './src/index.ts';
 import type { 
   ArtigoInfo, 
-  DossieArtigo 
+  DossieArtigo,
+  ILlmService 
 } from './src/index.ts';
 
 dotenv.config({ quiet: true });
@@ -17,9 +18,19 @@ dotenv.config({ quiet: true });
 const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
 
 async function main() {
+  const args = process.argv.slice(2);
+  const isSincronizacao = args.includes('--sincronizar') || args.includes('-s');
+  const isForcar = args.includes('--forcar') || args.includes('-f') || args.includes('--no-cache');
+
+  // Identificação do provedor de IA via argumento CLI ou .env
+  const argProvedor = args.find(a => a.startsWith('--provedor='))?.split('=')[1]
+    || (args.includes('--anthropic') ? 'anthropic' : args.includes('--gemini') ? 'gemini' : undefined);
+  const provedor = (argProvedor || process.env.LLM_PROVIDER || 'gemini').trim().toLowerCase();
+
   const pastaArtigos = path.join(process.cwd(), 'artigos');
   const pastaPrompts = path.join(process.cwd(), 'prompts');
-  const pastaResultados = path.join(process.cwd(), 'resultados');
+  const pastaResultadosRaiz = path.join(process.cwd(), 'resultados');
+  const pastaResultados = path.join(pastaResultadosRaiz, provedor);
   const pastaTabelas = path.join(pastaResultados, 'tabelas');
   const pastaDossies = path.join(pastaResultados, 'dossies');
   const pastaDados = path.join(pastaResultados, 'dados');
@@ -28,12 +39,13 @@ async function main() {
   const caminhoAjustesManuais = path.join(process.cwd(), 'ajustes_manuais.json');
 
   // Garante que os diretórios necessários existem
-  [pastaResultados, pastaTabelas, pastaDossies, pastaDados, pastaRelatorios].forEach(dir => {
+  [pastaResultadosRaiz, pastaResultados, pastaTabelas, pastaDossies, pastaDados, pastaRelatorios].forEach(dir => {
     if (!fs.existsSync(dir)) fs.mkdirSync(dir, { recursive: true });
   });
 
   console.log(`========================================================================`);
   console.log(`  LEITOR DE ARTIGOS RSL - PIPELINE EM 3 PASSADAS (IA + VALIDAÇÃO LÓGICA)`);
+  console.log(`  Provedor Ativo: ${provedor.toUpperCase()} | Destino: resultados/${provedor}/`);
   console.log(`========================================================================`);
 
   // Carrega eventuais intervenções / ajustes manuais do pesquisador
@@ -41,11 +53,6 @@ async function main() {
   if (ajustesManuais.size > 0) {
     console.log(`[Info] ${ajustesManuais.size} regra(s) de ajuste manual carregada(s) de 'ajustes_manuais.json'.`);
   }
-
-  // Tratamento de argumentos da linha de comando
-  const args = process.argv.slice(2);
-  const isSincronizacao = args.includes('--sincronizar') || args.includes('-s');
-  const isForcar = args.includes('--forcar') || args.includes('-f') || args.includes('--no-cache');
 
   // Se o usuário só quer sincronizar os arquivos já salvos em disco (recalcular notas e tabelas sem gastar API)
   if (isSincronizacao) {
@@ -83,13 +90,13 @@ async function main() {
     process.exit(1);
   }
 
-  // Inicializa o serviço do Gemini
-  let gemini: GeminiService;
+  // Inicializa o serviço de IA configurado (Gemini ou Anthropic)
+  let llm: ILlmService;
   try {
-    gemini = new GeminiService();
-    console.log(`[OK] Serviço Gemini inicializado com sucesso.`);
+    llm = LlmFactory.criarServico(provedor);
+    console.log(`[OK] Serviço de IA inicializado: ${llm.nomeProvedor}.`);
   } catch (error: any) {
-    console.error(`[Erro Crítico] Falha ao inicializar o Gemini:`, error.message);
+    console.error(`[Erro Crítico] Falha ao inicializar o serviço de IA:`, error.message);
     process.exit(1);
   }
 
@@ -164,8 +171,8 @@ async function main() {
       // PASSADA 1: Triagem de Inclusão e Exclusão
       // -------------------------------------------------------------
       if (!dossie.triagem?.criterios_inclusao?.I01) {
-        console.log(`-> [Passada 1] Extraindo evidências de Inclusão e Exclusão com Gemini...`);
-        const triagemRaw = await gemini.executarPassada1Triagem(artigo, promptTriagem);
+        console.log(`-> [Passada 1] Extraindo evidências de Inclusão e Exclusão com ${llm.nomeProvedor}...`);
+        const triagemRaw = await llm.executarPassada1Triagem(artigo, promptTriagem);
         dossie.triagem = triagemRaw;
         if (triagemRaw.titulo_identificado) {
           dossie.titulo = triagemRaw.titulo_identificado;
@@ -194,8 +201,8 @@ async function main() {
       // PASSADA 2: Avaliação de Critérios de Qualidade (CQ1 a CQ5)
       // -------------------------------------------------------------
       if (!dossie.qualidade?.CQ1) {
-        console.log(`-> [Passada 2] Avaliando Critérios de Qualidade (CQ1..CQ5) com Gemini...`);
-        const qualidadeRaw = await gemini.executarPassada2Qualidade(artigo, promptQualidade);
+        console.log(`-> [Passada 2] Avaliando Critérios de Qualidade (CQ1..CQ5) com ${llm.nomeProvedor}...`);
+        const qualidadeRaw = await llm.executarPassada2Qualidade(artigo, promptQualidade);
         dossie.qualidade = qualidadeRaw;
         await delay(3000);
       } else {
@@ -218,8 +225,8 @@ async function main() {
       // PASSADA 3: Extração Profunda de Dados, Métricas, TIM e Adaptações
       // -------------------------------------------------------------
       if (!dossie.extracao?.inventario_metricas) {
-        console.log(`-> [Passada 3] Extraindo Inventário de Métricas, TIM e Adaptações com Gemini...`);
-        const extracaoRaw = await gemini.executarPassada3Extracao(artigo, promptExtracao);
+        console.log(`-> [Passada 3] Extraindo Inventário de Métricas, TIM e Adaptações com ${llm.nomeProvedor}...`);
+        const extracaoRaw = await llm.executarPassada3Extracao(artigo, promptExtracao);
         dossie.extracao = extracaoRaw;
         if (extracaoRaw.titulo_artigo) {
           dossie.titulo = extracaoRaw.titulo_artigo;
@@ -262,13 +269,13 @@ async function main() {
   TabelaService.salvarTodasTabelas(pastaResultados, listaConsolidada);
 
   console.log(`========================================================================`);
-  console.log(`Pipeline concluído com sucesso!`);
-  console.log(`* Tabelas Consolidadas da RSL: resultados/tabelas/`);
+  console.log(`Pipeline concluído com sucesso para o provedor: ${provedor.toUpperCase()}`);
+  console.log(`* Tabelas Consolidadas da RSL: resultados/${provedor}/tabelas/`);
   console.log(`  - tabela_revisao_sistematica.md / .csv`);
   console.log(`  - tabela_qualidade.md / .csv`);
   console.log(`  - tabela_metricas_tim.md / .csv`);
-  console.log(`* Dossiês Detalhados por Artigo: resultados/dossies/`);
-  console.log(`* Dados JSON Estruturados:      resultados/dados/`);
+  console.log(`* Dossiês Detalhados por Artigo: resultados/${provedor}/dossies/`);
+  console.log(`* Dados JSON Estruturados:      resultados/${provedor}/dados/`);
   console.log(`========================================================================\n`);
 }
 

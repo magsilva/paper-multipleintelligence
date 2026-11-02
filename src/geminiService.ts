@@ -5,13 +5,15 @@ import type {
   QualidadeResultado, 
   ExtracaoResultado 
 } from './types.ts';
+import type { ILlmService } from './interfaces/llmService.ts';
 import { ArtigoService } from './artigoService.ts';
 
 /**
  * Serviço especializado na comunicação com a API do Google Gemini,
  * utilizando saída estruturada JSON para cada etapa da Revisão Sistemática.
  */
-export class GeminiService {
+export class GeminiService implements ILlmService {
+  public readonly nomeProvedor = 'Google Gemini';
   private genAI: GoogleGenerativeAI;
   private modeloNome: string;
 

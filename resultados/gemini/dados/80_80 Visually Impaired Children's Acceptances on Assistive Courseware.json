@@ -1,0 +1,58 @@
+{
+  "id": "80",
+  "nomeArquivo": "80 Visually Impaired Children's Acceptances on Assistive Courseware.pdf",
+  "titulo": "Visually Impaired Children's Acceptances on Assistive Courseware",
+  "triagem": {
+    "titulo_identificado": "Visually Impaired Children's Acceptances on Assistive Courseware",
+    "ano_publicacao": 2011,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "American Journal of Applied Sciences 8 (10): 1019-1026, 2011"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "American Journal of Applied Sciences"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolveu um software assistivo interativo (Assistive Courseware) direcionado a crianças com deficiência visual, contendo módulos de aprendizagem pedagógica.",
+        "evidencia": "By utilizing the data gathered in phase 1, the prototype of AC was developed... The AC was designed by applying special instructional approach and provides special elements for VI children to learn and enjoy lesson similarly like normal children."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo menciona a Teoria das Inteligências Múltiplas apenas como recomendação futura de pesquisa, sem coletar, extrair ou analisar dados empíricos relacionados à TIM.",
+        "evidencia": "The future recommended is to produce a much comprehensive version of AC by incorporating all the standard guidelines with multiple intelligence theory."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This study presents an ongoing project that determines whether the VI children can accept the Assistive Courseware (AC) as one of the effective tools in their learning process."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (American Journal of Applied Sciences)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Qualitative data were gathered through observation, interview and practical testing."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formal publicado em periódico científico sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-02T22:41:44.937Z"
+}

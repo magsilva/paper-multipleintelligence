@@ -1,101 +1,115 @@
 import * as fs from 'fs';
 import * as path from 'path';
+import * as dotenv from 'dotenv';
+
+dotenv.config({ quiet: true });
 
 /**
- * Script para limpar a pasta de resultados com segurança, realizando backup prévio automático.
+ * Script para limpar resultados de um provedor específico (Gemini ou Anthropic)
+ * ou de todos, com backup prévio automático de segurança.
  */
 function limparResultados() {
-  const pastaResultados = path.join(process.cwd(), 'resultados');
-  const pastaBackup = path.join(process.cwd(), 'resultados_backup');
+  const args = process.argv.slice(2);
+  const isTodos = args.includes('--todos') || args.includes('-t');
+  const isGemini = args.includes('--gemini') || args.includes('-g') || (!isTodos && args.find(a => a.includes('gemini')) !== undefined);
+  const isAnthropic = args.includes('--anthropic') || args.includes('-a') || (!isTodos && args.find(a => a.includes('anthropic')) !== undefined);
+
+  let provedorAlvo: 'gemini' | 'anthropic' | 'todos' = 'todos';
+  if (isGemini) provedorAlvo = 'gemini';
+  else if (isAnthropic) provedorAlvo = 'anthropic';
+  else if (!isTodos) {
+    const provEnv = (process.env.LLM_PROVIDER || '').trim().toLowerCase();
+    if (provEnv === 'gemini' || provEnv === 'anthropic') {
+      provedorAlvo = provEnv;
+    }
+  }
 
   console.log(`========================================================================`);
   console.log(`  LIMPEZA DE RESULTADOS E PREPARAÇÃO PARA NOVO PROCESSAMENTO`);
+  console.log(`  Alvo selecionado: ${provedorAlvo.toUpperCase()}`);
   console.log(`========================================================================`);
 
-  if (!fs.existsSync(pastaResultados)) {
-    console.log(`[Info] A pasta 'resultados' não existe. Criando nova pasta...`);
-    fs.mkdirSync(path.join(pastaResultados, 'dados'), { recursive: true });
-    console.log(`[OK] Pasta 'resultados/dados' pronta.`);
-    return;
-  }
+  const pastaResultadosRaiz = path.join(process.cwd(), 'resultados');
+  const pastaBackupRaiz = path.join(process.cwd(), 'resultados_backup');
 
-  // 1. Faz backup automático da pasta atual
-  try {
-    if (fs.existsSync(pastaBackup)) {
-      try {
-        fs.rmSync(pastaBackup, { recursive: true, force: true });
-      } catch {
-        // ignora se houver lock no backup
-      }
+  // Função utilitária para limpar uma pasta mantendo as subpastas essenciais
+  const limparSubpastas = (pasta: string) => {
+    if (!fs.existsSync(pasta)) {
+      fs.mkdirSync(pasta, { recursive: true });
     }
-    fs.cpSync(pastaResultados, pastaBackup, { recursive: true });
-    console.log(`[Backup] Cópia de segurança criada com sucesso em: 'resultados_backup/'.`);
-  } catch (err: any) {
-    console.warn(`[Aviso] Falha ao criar backup (prosseguindo com a limpeza):`, err.message);
-  }
-
-  // 2. Remove o conteúdo interno da pasta resultados
-  let errosBloqueio: string[] = [];
-  try {
-    const itens = fs.readdirSync(pastaResultados);
+    const erros: string[] = [];
+    const itens = fs.readdirSync(pasta);
     for (const item of itens) {
-      const caminhoItem = path.join(pastaResultados, item);
+      const p = path.join(pasta, item);
       try {
-        fs.rmSync(caminhoItem, { recursive: true, force: true });
-      } catch (errItem: any) {
-        // Se estiver bloqueado (ex: arquivo aberto no Excel/LibreOffice), tenta sobrescrever com vazio
-        try {
-          if (fs.statSync(caminhoItem).isFile()) {
-            fs.writeFileSync(caminhoItem, '', 'utf8');
-          }
-        } catch {
-          errosBloqueio.push(item);
-        }
-      }
-    }
-    ['tabelas', 'relatorios', 'dossies', 'dados'].forEach(sub => {
-      fs.mkdirSync(path.join(pastaResultados, sub), { recursive: true });
-    });
-    console.log(`[OK] Subpastas de 'resultados/' (tabelas, relatorios, dossies, dados) reinicializadas.`);
-  } catch (err: any) {
-    console.error(`[Erro] Falha ao limpar conteúdo de resultados:`, err.message);
-  }
-
-  // 3. Remove as tabelas geradas na raiz se existirem
-  const tabelasRaiz = [
-    'tabela_revisao_sistematica.md',
-    'tabela_revisao_sistematica.csv',
-    'tabela_qualidade.md',
-    'tabela_qualidade.csv',
-    'tabela_metricas_tim.md',
-    'tabela_metricas_tim.csv'
-  ];
-
-  for (const tab of tabelasRaiz) {
-    const caminho = path.join(process.cwd(), tab);
-    if (fs.existsSync(caminho)) {
-      try {
-        fs.unlinkSync(caminho);
+        fs.rmSync(p, { recursive: true, force: true });
       } catch {
         try {
-          fs.writeFileSync(caminho, '', 'utf8');
+          if (fs.statSync(p).isFile()) fs.writeFileSync(p, '', 'utf8');
         } catch {
-          errosBloqueio.push(tab);
+          erros.push(item);
         }
       }
     }
-  }
-  console.log(`[OK] Tabelas da raiz resetadas para nova geração.`);
+    ['dados', 'dossies', 'tabelas', 'relatorios'].forEach(sub => {
+      fs.mkdirSync(path.join(pasta, sub), { recursive: true });
+    });
+    return erros;
+  };
 
-  if (errosBloqueio.length > 0) {
-    console.log(`\n[Atenção] Os seguintes arquivos não puderam ser excluídos porque estão abertos no Excel/LibreOffice:`);
-    errosBloqueio.forEach(e => console.log(` - ${e}`));
-    console.log(`Feche o aplicativo de planilhas se desejar que sejam totalmente removidos.`);
+  // 1. Limpeza do Gemini
+  if (provedorAlvo === 'gemini' || provedorAlvo === 'todos') {
+    const pastaGemini = path.join(pastaResultadosRaiz, 'gemini');
+    const backupGemini = path.join(pastaBackupRaiz, 'gemini');
+
+    if (fs.existsSync(pastaGemini)) {
+      try {
+        if (!fs.existsSync(pastaBackupRaiz)) fs.mkdirSync(pastaBackupRaiz, { recursive: true });
+        fs.cpSync(pastaGemini, backupGemini, { recursive: true });
+        console.log(`[Backup] Cópia de segurança criada em: 'resultados_backup/gemini/'.`);
+      } catch (err: any) {
+        console.warn(`[Aviso] Falha no backup do Gemini:`, err.message);
+      }
+      limparSubpastas(pastaGemini);
+      console.log(`[OK] Resultados do Gemini reinicializados com sucesso.`);
+    }
+
+    // Limpa também resíduos legados da raiz de resultados se existirem
+    ['dados', 'dossies', 'tabelas', 'relatorios'].forEach(sub => {
+      const p = path.join(pastaResultadosRaiz, sub);
+      if (fs.existsSync(p)) {
+        try { fs.rmSync(p, { recursive: true, force: true }); } catch {}
+      }
+    });
+  }
+
+  // 2. Limpeza do Anthropic
+  if (provedorAlvo === 'anthropic' || provedorAlvo === 'todos') {
+    const pastaAnthropic = path.join(pastaResultadosRaiz, 'anthropic');
+    const backupAnthropic = path.join(pastaBackupRaiz, 'anthropic');
+
+    if (fs.existsSync(pastaAnthropic)) {
+      try {
+        if (!fs.existsSync(pastaBackupRaiz)) fs.mkdirSync(pastaBackupRaiz, { recursive: true });
+        fs.cpSync(pastaAnthropic, backupAnthropic, { recursive: true });
+        console.log(`[Backup] Cópia de segurança criada em: 'resultados_backup/anthropic/'.`);
+      } catch (err: any) {
+        console.warn(`[Aviso] Falha no backup do Anthropic:`, err.message);
+      }
+      limparSubpastas(pastaAnthropic);
+      console.log(`[OK] Resultados do Anthropic reinicializados com sucesso.`);
+    }
   }
 
   console.log(`========================================================================`);
-  console.log(`Ambiente pronto para reexecutar o pipeline completo!`);
-  console.log(`Execute agora: npm start`);
+  console.log(`Ambiente pronto para reexecutar o pipeline!`);
+  if (provedorAlvo === 'gemini') {
+    console.log(`Para reanalisar com o Gemini, execute:`);
+    console.log(`   npm run analisar:gemini`);
+  } else if (provedorAlvo === 'anthropic') {
+    console.log(`Para reanalisar com o Anthropic, execute:`);
+    console.log(`   npm run analisar`);
+  }
   console.log(`========================================================================\n`);
 }
 

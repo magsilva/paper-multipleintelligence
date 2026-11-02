@@ -1,5 +1,8 @@
 import * as fs from 'fs';
 import * as path from 'path';
+import * as dotenv from 'dotenv';
+
+dotenv.config({ quiet: true });
 
 interface ItemGabarito {
   id: string;
@@ -155,24 +158,34 @@ function carregarResultadosSistema(caminhoCsv: string): Map<string, ItemSistema>
  * Executa o algoritmo de comparação e calcula métricas estatísticas de concordância.
  */
 function executarComparacao() {
+  const args = process.argv.slice(2);
+  const argProvedor = args.find(a => a.startsWith('--provedor='))?.split('=')[1]
+    || (args.includes('--anthropic') ? 'anthropic' : args.includes('--gemini') ? 'gemini' : undefined);
+  const provedor = (argProvedor || process.env.LLM_PROVIDER || 'gemini').trim().toLowerCase();
+
   const caminhoGabarito = path.join(process.cwd(), 'referencia', 'gabarito_danilo.csv');
   const caminhoGabaritoFallback = path.join(process.cwd(), 'gabarito_danilo.csv');
   const caminhoAlvoGabarito = fs.existsSync(caminhoGabarito) ? caminhoGabarito : caminhoGabaritoFallback;
 
+  // Busca na pasta do provedor especificado
+  const caminhoProvedorTabelas = path.join(process.cwd(), 'resultados', provedor, 'tabelas', 'tabela_revisao_sistematica.csv');
   const caminhoResultadosTabelas = path.join(process.cwd(), 'resultados', 'tabelas', 'tabela_revisao_sistematica.csv');
   const caminhoResultadosRaiz = path.join(process.cwd(), 'tabela_revisao_sistematica.csv');
   const caminhoResultadosAlt = path.join(process.cwd(), 'resultados', 'tabela_revisao_sistematica.csv');
 
-  let caminhoAlvoResultados = caminhoResultadosTabelas;
+  let caminhoAlvoResultados = caminhoProvedorTabelas;
   if (!fs.existsSync(caminhoAlvoResultados)) {
-    caminhoAlvoResultados = fs.existsSync(caminhoResultadosAlt) ? caminhoResultadosAlt : caminhoResultadosRaiz;
+    caminhoAlvoResultados = fs.existsSync(caminhoResultadosTabelas)
+      ? caminhoResultadosTabelas
+      : fs.existsSync(caminhoResultadosAlt) ? caminhoResultadosAlt : caminhoResultadosRaiz;
   }
 
   console.log(`========================================================================`);
   console.log(`  ALGORITMO DE COMPARAÇÃO COM GABARITO (AVALIAÇÃO DE CONCORDÂNCIA)`);
+  console.log(`  Provedor Analisado: ${provedor.toUpperCase()}`);
   console.log(`========================================================================`);
   console.log(`* Gabarito de Referência: ${caminhoAlvoGabarito}`);
-  console.log(`* Resultados do Sistema:  ${caminhoAlvoResultados}\n`);
+  console.log(`* Resultados da IA:       ${caminhoAlvoResultados}\n`);
 
   const gabarito = carregarGabarito(caminhoAlvoGabarito);
   const sistema = carregarResultadosSistema(caminhoAlvoResultados);
@@ -296,8 +309,8 @@ function executarComparacao() {
     console.log(`[Perfeito] Concordância de 100% em todos os artigos comparados!`);
   }
 
-  // Gera o relatório em Markdown e CSV na pasta resultados/relatorios/
-  const pastaRelatorios = path.join(process.cwd(), 'resultados', 'relatorios');
+  // Gera o relatório em Markdown e CSV na pasta do provedor
+  const pastaRelatorios = path.join(process.cwd(), 'resultados', provedor, 'relatorios');
   if (!fs.existsSync(pastaRelatorios)) {
     fs.mkdirSync(pastaRelatorios, { recursive: true });
   }
@@ -305,10 +318,11 @@ function executarComparacao() {
   const caminhoRelatorioMd = path.join(pastaRelatorios, 'relatorio_comparacao_gabarito.md');
   const caminhoRelatorioCsv = path.join(pastaRelatorios, 'relatorio_comparacao_gabarito.csv');
 
-  let md = `# Relatório de Comparação: Gabarito Danilo vs. Sistema RSL\n\n`;
+  let md = `# Relatório de Comparação: Gabarito Danilo vs. ${provedor.toUpperCase()}\n\n`;
+  md += `* **Provedor Analisado:** ${provedor.toUpperCase()}\n`;
   md += `* **Data da Comparação:** ${new Date().toLocaleString('pt-BR')}\n`;
   md += `* **Gabarito Utilizado:** \`referencia/gabarito_danilo.csv\`\n`;
-  md += `* **Resultados Analisados:** \`tabela_revisao_sistematica.csv\`\n`;
+  md += `* **Arquivo Analisado:** \`${caminhoAlvoResultados}\`\n`;
   md += `* **Total de Artigos Comparados:** ${totalEmComum}\n\n`;
 
   md += `## 1. Resumo das Métricas de Validação\n\n`;

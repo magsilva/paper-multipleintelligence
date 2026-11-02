@@ -1,0 +1,58 @@
+{
+  "id": "67",
+  "nomeArquivo": "67 Comp Applic In Engineering - 2023 - Quesada‐Real - Applying active learning by contextualizing robotic applications to.pdf",
+  "titulo": "Applying active learning by contextualizing robotic applications to historical heritage",
+  "triagem": {
+    "titulo_identificado": "Applying active learning by contextualizing robotic applications to historical heritage",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Comput Appl Eng Educ. 2024;32:e22687. (Received: 29 May 2023 | Revised: 12 September 2023 | Accepted: 17 September 2023)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: \"In this study, an eclectic approach is proposed, applying a mixture of active learning methods together with the theory of multiple intelligences\")."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "\"Computer Applications in Engineering Education published by Wiley Periodicals LLC.\" (cabeçalho e rodapé do artigo)"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O ambiente descrito é um laboratório físico de robótica (Arduino, braço robótico Braccio com quatro graus de liberdade, mockups impressos em 3D e sensor de cor TCS3200). Não há AVA, jogo educativo, software assistivo nem plataforma digital de aprendizagem. A ferramenta Tinkercad é citada apenas para o curso de 2019/2020, não para a turma analisada (2020/2021).",
+        "evidencia": "\"Lab sessions are carried out in the 'Applied Robotic Laboratory' (see Figure 2), which has a capacity of 20 students.\""
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "A Teoria das Inteligências Múltiplas é aplicada como estratégia pedagógica, mas o estudo não coleta nem analisa dados das inteligências dos estudantes. Os dados coletados (desempenho acadêmico, opinião sobre sessões, percepção de habilidades e conhecimento sobre monumentos) não são relacionados empiricamente às dimensões da TIM.",
+        "evidencia": "\"The application of multiple intelligences aimed to foster the skills of each student.\" (aplicação pedagógica, sem coleta ou análise de dados de TIM)"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Estudo primário: apresenta uma intervenção educacional com 56 estudantes e coleta de dados (\"The study was applied to the 56 students enrolled in the optional Micro-Robotics Application spring course\")."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de periódico com processo de revisão por pares (\"Received: 29 May 2023 | Revised: 12 September 2023 | Accepted: 17 September 2023\"), não se tratando de relatório técnico, artigo de opinião ou publicação de workshop."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Estudo com validação empírica: \"Results demonstrate that this combination of active learning methodologies increased students' motivation\" e análise de desempenho acadêmico (Tabela 4) e questionários (Tabela 5, Figura 7)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento; o artigo consta como publicado (\"Comput Appl Eng Educ. 2024;32:e22687\") com datas de recebimento, revisão e aceite."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-02T22:17:12.055Z"
+}
