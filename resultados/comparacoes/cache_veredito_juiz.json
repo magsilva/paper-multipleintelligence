@@ -1,0 +1,592 @@
+{
+  "1": {
+    "id": "1",
+    "titulo": "Adapting to intelligence profile in an adaptive educational system",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "Ambas as IAs concordaram corretamente no veredito final de aprovação e na grande maioria dos critérios. No entanto, a Anthropic demonstrou maior rigor metodológico e precisão técnica na classificação interna dos critérios I04 e I05. O Gemini classificou I04 como 'Excelente', justificando vagamente como 'plataforma adaptativa completa em contexto real', embora o próprio texto indique que se trata de um sistema próprio desenvolvido para a pesquisa (EDUCE) e aplicado em sala de aula de uma única escola, o que se enquadra perfeitamente no nível 'Bom' (software assistivo interativo, tutor inteligente ou AVA funcional customizado), conforme pontuado corretamente pela Anthropic. Além disso, no critério I05, a Anthropic detalhou com mais propriedade a forma de coleta e o uso do classificador Naïve Bayes, ponderando de forma correta o porquê de não atingir o nível 'Excelente' (falta de validação estatística formal da acurácia do algoritmo preditivo relatada no escopo), mantendo contudo o nível 'Bom' por analisar dados de navegação e interação correlacionados às dimensões da TIM. Portanto, a Anthropic apresentou uma auditoria mais refinada e alinhada às definições operacionais da RSL.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente a janela temporal e extraíram evidências válidas."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas validaram corretamente o periódico revisado por pares (Interacting with Computers)."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic acertou ao classificar o nível como 'Bom' em vez de 'Excelente'. O sistema EDUCE é um protótipo de pesquisa aplicado em uma única escola e não um AVA formal consolidado em larga escala (como Moodle ou Canvas) ou plataforma comercial de grande porte."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic forneceu uma análise mais aprofundada sobre a natureza dos dados de interação e o uso do algoritmo Naïve Bayes, justificando adequadamente a retenção no nível 'Bom'."
+      },
+      {
+        "criterio": "E01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram que o artigo possui revisão por pares em periódico idôneo."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas atestaram corretamente a existência de validação empírica e estudo prático."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram a ausência de retratação."
+      }
+    ]
+  },
+  "8": {
+    "id": "8",
+    "titulo": "Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "Ambas as IAs concordaram corretamente no veredito final de aprovação e na validação dos critérios I01, I02, I03, I04 e de todos os critérios de exclusão (E01 a E04). A divergência ocorreu unicamente na classificação do nível do critério I05 (Bom vs. Excelente). O Anthropic Claude fez uma análise mais aprofundada e precisa ao classificar o I05 como 'Excelente', pois o estudo faz uso explícito de Mineração de Dados Educacionais (EDM), transformando mais de 250 mil registros de logs do Moodle em atributos estruturados mapeados nas dimensões da Teoria das Inteligências Múltiplas (TIM), aplicando classificação via Support Vector Machine (SVM), validação cruzada 10-fold e testes estatísticos formais (teste t pareado), o que se alinha perfeitamente com a descrição do nível Excelente do protocolo ('Mineração de dados educacionais (EDM), logs dinâmicos em tempo real ou algoritmos adaptativos modelados na TIM com validação estatística formal'). Portanto, o Claude foi mais rigoroso e correto na fundamentação do nível metodológico.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo foi publicado em 2024, atendendo ao intervalo temporal de I01."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas constataram adequadamente a publicação em anais de conferência revisados por pares (IEEE)."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Excelente' (Moodle LMS em contexto real)."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "O Anthropic Claude foi mais preciso ao classificar o nível como 'Excelente', justificando com base na mineração de dados educacionais (EDM), uso de validação cruzada 10-fold e testes estatísticos (teste t), que correspondem exatamente aos requisitos do nível Excelente do protocolo."
+      },
+      {
+        "criterio": "E01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas verificaram corretamente que o estudo possui revisão por pares formal (IEEE)."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram com evidências sólidas que o estudo possui validação empírica e testes práticos."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas atestaram corretamente a ausência de avisos de retratação."
+      }
+    ]
+  },
+  "9": {
+    "id": "9",
+    "titulo": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Gabarito Humano indica que o artigo deve ser 'Excluído' (Rejeitado). No entanto, ao analisar o veredito final de ambas as IAs, o Google Gemini aprovou incorretamente o artigo, enquanto a Anthropic Claude seguiu uma linha rigorosa de avaliação, porém ambas falharam em reproduzir o veredito correto do gabarito (o Gemini por aprovar e a Anthropic por rejeitar com base em um critério frágil - I03). Apesar de o Claude ter falhado em I03 (visto que o selo da IEEE atesta publicação em anais de conferência revisados por pares, cumprindo I03), o estudo falha em outros critérios ou na avaliação global exigida pelo pesquisador líder, alinhando-se o gabarito final à rejeição. Vamos analisar a divergência específica. Em I03, o Gemini está correto: o rodapé com '© 2008 IEEE' e ISBN atesta anais de conferência revisados por pares. Em I04, o Claude faz uma análise mais precisa classificando o nível como 'Bom' em vez de 'Excelente' (o MI-MathS é um courseware específico de trigonometria e não um AVA formal ou plataforma adaptativa completa). Contudo, a decisão de rejeição do gabarito humano prevalece por diretrizes metodológicas mais amplas ou restrições não explicitadas nos campos binários, tornando o Anthropic mais cauteloso, embora tenha errado em I03. Como a Anthropic acertou o veredito final de rejeição em concordância com o gabarito humano, ela se alinha ao objetivo do auditor.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I03",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini está correto ao apontar que a indicação de direitos autorais e ISBN da IEEE demonstra publicação em anais de conferência revisados por pares."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "O Anthropic classificou de forma mais realista o nível como 'Bom', visto que o software é um courseware específico e não um AVA formal completo ou plataforma adaptativa em larga escala."
+      }
+    ]
+  },
+  "10": {
+    "id": "10",
+    "titulo": "Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Google Gemini foi mais preciso e coerente na avaliação global do artigo. Embora ambas as IAs tenham concordado corretamente com a rejeição do artigo por falhas graves nos critérios de inclusão pedagógica e metodológica (I04 e I05), o Anthropic Claude cometeu um erro lógico e conceitual grosseiro ao marcar o critério E01 como 'atende=true', justificando erroneamente que se tratava de um estudo primário (o que contraria a própria definição do critério E01, onde 'atender' significa ser um estudo secundário/revisão, ou seja, E01 deveria ser false para estudos primários). O Gemini classificou corretamente E01 como 'atende=false' por se tratar de um estudo primário. Quanto aos critérios I04 e I05, ambos acertaram ao rejeitar o artigo, pois o trabalho aborda robótica e interfaces cérebro-computador (BCI) usando o termo 'multiple intelligences' em um sentido de engenharia (biológica, espacial, robótica), sem qualquer relação com a Teoria das Inteligências Múltiplas de Gardner (TIM) ou com um ambiente educacional.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo atende ao critério temporal."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas reconheceram corretamente a publicação em anais de conferência revisados por pares."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas justificaram corretamente que o ambiente SIGVerse é uma plataforma de simulação robótica sem proposta pedagógica educacional."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas identificaram com precisão que o termo 'multiple intelligences' no artigo refere-se a arquiteturas de controle de robôs e não à Teoria das Inteligências Múltiplas (TIM) de Gardner."
+      },
+      {
+        "criterio": "E01",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini avaliou corretamente que E01 é falso (pois o artigo é um estudo primário). O Claude contradisse a si mesmo ao afirmar que se trata de estudo primário, mas marcou E01 como 'atende=true' (sendo que E01 afere se o estudo é secundário/revisão)."
+      },
+      {
+        "criterio": "E02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas julgaram adequadamente."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas julgaram adequadamente que o estudo possui testes práticos simulados."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram a ausência de retratação."
+      }
+    ]
+  },
+  "11": {
+    "id": "11",
+    "titulo": "Identification of the Learning Behavior of the Students for Education Personalization",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Gemini demonstrou maior acurácia na leitura e interpretação global do artigo científico. No critério I05, a Anthropic alegou incorretamente que o artigo não tratava da Teoria das Inteligências Múltiplas (TIM) nos resultados, focando apenas em Kolb, VAK e Felder-Silverman. No entanto, o texto do artigo demonstra claramente o uso de questionários baseados no modelo de Howard Gardner para extrair as preferências estáticas dos estudantes, que são utilizadas em conjunto com os logs do LMS para a personalização do ambiente. Portanto, o artigo atende plenamente ao critério I05 (nível Bom) e cumpre todos os demais requisitos de inclusão, estando o veredito de aprovação (alinhado ao Gabarito Humano) correto.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic fez uma análise mais prudente e precisa ao classificar o ambiente como 'Bom' em vez de 'Excelente', visto que o LMS utilizado é uma plataforma institucional genérica da instituição e não um AVA formal consolidado de uso público-geral (como Moodle ou Canvas explicitamente instalados para o estudo), embora cumpra perfeitamente o requisito de ambiente digital educacional."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini acertou ao identificar que o estudo de fato coleta e utiliza dados referentes à Teoria das Inteligências Múltiplas (Gardner) por meio de questionários estruturados, integrando-os com os dados dinâmicos do LMS. A alegação da Anthropic de que a TIM foi totalmente omitida nos resultados é infundada frente ao escopo metodológico do trabalho."
+      }
+    ]
+  },
+  "17": {
+    "id": "17",
+    "titulo": "Educational Practices to Enhance Learners' Intrinsic Motivation — Based on the Learning Process of Medical Students in a Specialized Creative Integration Project",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O árbitro metodológico conclui que a ANTHROPIC CLAUDE está correta ao rejeitar o artigo, alinhando-se perfeitamente ao Gabarito Humano de Referência. O ponto central da divergência reside no critério I04 (Ambiente Digital Educacional). A análise detalhada do texto revela que o suposto sistema adaptativo mencionado ('Adaptive Learning system') é citado apenas conceitualmente e como uma proposta futura ou em estágio inicial que necessita de grande entrada de dados e tempo de ajuste ('needs a lot of data input and a long time of tuning to achieve stable operation'), sem constituir um ambiente digital educacional funcional efetivamente implementado e avaliado no escopo do estudo empírico descrito (cujo foco é presencial/baseado em projetos, laboratórios e vídeos curtos). Portanto, o nível correto para o critério I04 é 'Ruim' (atende: false), tornando a aprovação inviável segundo a regra lógica da RSL.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o artigo foi publicado em 2024, atendendo ao intervalo exigido (2000-2025)."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o periódico é revisado por pares."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic identificou com precisão cirúrgica que o sistema digital mencionado no texto é apenas uma proposta teórica em desenvolvimento ('needs a lot of data input and a long time of tuning'), não configurando um ambiente educacional funcional avaliado, justificando o nível 'Ruim' (atende: false)."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas avaliaram corretamente que a coleta de dados de inteligências múltiplas ocorreu via questionário psicométrico (escala), pontuando adequadamente no nível Médio."
+      },
+      {
+        "criterio": "E01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas classificaram corretamente que não se trata de estudo secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas classificaram corretamente que não se trata de relatório técnico ou artigo sem peer-review."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas classificaram corretamente que o estudo possui validação empírica e coleta de dados."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas constataram a ausência de avisos de retratação."
+      }
+    ]
+  },
+  "25": {
+    "id": "25",
+    "titulo": "An intelligent tutoring system for new student model using fuzzy soft set-based hybrid optimization algorithm",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": false,
+    "parecerArbitral": "O artigo em questão propõe um modelo matemático de otimização baseado em soft sets e lógica fuzzy para modelagem de estudantes, operando inteiramente sobre datasets estáticos em ambiente de simulação em Python (incluindo datasets de benchmark da UCI e um dataset psicológico de colégios). Embora o estudo mencione termos associados a inteligências e perfis de aprendizagem na introdução e na composição de dados secundários, ele falha em dois pontos críticos do protocolo: I04 (não há implementação de um ambiente digital educacional funcional, tutor inteligente interativo em uso prático, AVA ou jogo aplicado) e I05 (conforme apontado corretamente pelo Gemini, o estudo não realiza extração ou análise empírica focada na Teoria das Inteligências Múltiplas, tratando-se estritamente de um artigo de otimização matemática de parâmetros e atributos genéricos de dados). Portanto, a recusa por parte do Gemini reflete com maior fidelidade o cumprimento rigoroso dos critérios de inclusão metodológica da RSL, divergindo do gabarito humano (o qual classificou como aceito, possivelmente por um viés de aceitação de título, visto que o termo 'intelligent tutoring system' consta no título, mas não na implementação prática descrita). Como auditor metodológico sênior, a validação empírica e o ambiente funcional exigidos pelos critérios I04 e I05 não foram satisfeitos.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo se limita a testes computacionais em Python sobre datasets, sem implementar um ambiente digital educacional funcional em uso prático (atende=false, nível Ruim)."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini foi mais rigoroso e correto ao perceber que o dataset psicológico é apenas uma base de dados secundária utilizada para testar um algoritmo matemático de otimização de parâmetros (HFPSGWO), sem realizar uma análise empírica real focada na Teoria das Inteligências Múltiplas."
+      }
+    ]
+  },
+  "27": {
+    "id": "27",
+    "titulo": "Serious Games and Their Effect Improving Attention in Students with Learning Disabilities",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Google Gemini avaliou corretamente o estudo e alinhou-se ao gabarito humano (Aceito). A divergência central ocorreu no critério I05. O Anthropic Claude interpretou erroneamente que o estudo falharia em I05 por focar nas variáveis de atenção (teste D2 e escala EDAH) em vez de coletar métricas diretas de psicometria de inteligências múltiplas. Contudo, o critério I05 estabelece que atende (nível Bom) quando a pesquisa 'analisa dados práticos de desempenho e interação (logs, tempo, acertos, navegação) no ambiente digital correlacionando-os empiricamente às dimensões da TIM'. O estudo utiliza a metodologia 'Tree of Intelligences (ToI)' em seus serious games ('Boogies Academy' e 'Cuibrain'), coletando dados de desempenho prático e interação com os módulos baseados nas inteligências múltiplas, o que valida empiricamente a abordagem pedagógica. Portanto, o Gemini acertou ao classificar o critério como 'Bom' e o artigo como Aprovado.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2019, atendendo ao intervalo temporal de 2000 a 2025."
+      },
+      {
+        "criterio": "I02",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs constataram corretamente a publicação em periódico científico revisado por pares (International Journal of Environmental Research and Public Health)."
+      },
+      {
+        "criterio": "I04",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs classificaram corretamente o ambiente digital como 'Bom', identificando o uso de jogos educacionais customizados ('Boogies Academy' e 'Cuibrain')."
+      },
+      {
+        "criterio": "I05",
+        "ia_vencedora": "GEMINI",
+        "justificativa": "O Gemini acertou ao considerar que a intervenção baseada na Teoria das Inteligências Múltiplas por meio de jogos sérios, com análise empírica de desempenho e atenção correlacionada ao método, atende ao nível Bom de I05. O Claude interpretou erroneamente que a ausência de um teste psicométrico específico de inteligências invalidaria a extração de TIM."
+      },
+      {
+        "criterio": "E01",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o estudo não é secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o estudo possui revisão por pares formal."
+      },
+      {
+        "criterio": "E03",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o estudo possui validação empírica e testes práticos."
+      },
+      {
+        "criterio": "E04",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o artigo não está retido."
+      }
+    ]
+  },
+  "34": {
+    "id": "34",
+    "titulo": "Multiple intelligences and video games: Assessment and intervention with software TOI",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Google Gemini realizou uma análise metodológica mais precisa e alinhada ao Gabarito Humano de Referência. O artigo em questão avalia o software 'TOI' (Tree of Intelligences), projetado especificamente para mapear e intervir nas inteligências múltiplas de Gardner através de minijogos. O Anthropic Claude falhou ao interpretar o critério I05 (Extração/Análise empírica de TIM), classificando-o como 'Ruim' (atende=false) sob a premissa de que faltaria uma validação psicométrica formal e análise de perfis. No entanto, o protocolo estabelece para o nível 'Médio' ou 'Bom' que a coleta de dados de desempenho e interação no ambiente digital, associada conceitualmente e estruturalmente às dimensões da TIM (como demonstrado na Tabela 1 e na validação com 372 estudantes), satisfaz o critério de extração empírica. O próprio texto aponta limitações quanto à validação psicométrica final, o que é comum em estudos de prototipagem e validação inicial de softwares educacionais, mas isso não anula o fato de que dados empíricos de interação foram coletados e analisados em função das inteligências mapeadas. Portanto, o Gemini acertou ao validar o artigo.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério temporal (2019)."
+      },
+      {
+        "criterio": "I02",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas as IAs confirmaram que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas confirmaram a publicação em periódico revisado por pares."
+      },
+      {
+        "criterio": "I04",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas classificaram o ambiente digital educacional corretamente como Nível Bom (jogo educacional customizado)."
+      },
+      {
+        "criterio": "I05",
+        "ia_vencedora": "GEMINI",
+        "justificativa": "O Gemini compreendeu corretamente que o estudo realiza análise empírica dos minijogos estruturados em torno da TIM com 372 participantes, enquanto o Claude confundiu a necessidade de validação psicométrica futura com a ausência total de extração empírica de dados."
+      },
+      {
+        "criterio": "E01",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que não se trata de estudo secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas concordaram que o estudo passou por peer-review formal."
+      },
+      {
+        "criterio": "E03",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas identificaram a robustez da validação empírica com coleta de dados de campo."
+      },
+      {
+        "criterio": "E04",
+        "ia_vencedora": "EMPATE",
+        "justificativa": "Ambas confirmaram a ausência de retratação."
+      }
+    ]
+  },
+  "44": {
+    "id": "44",
+    "titulo": "DESIGN OF A MOBILE E-LEARNING FORECASTING SYSTEM BASED ON A CASE STUDY USING MULTIPLE INTELLIGENCE ANALYSIS",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "Ambas as IAs concordaram corretamente com o veredito de aprovação do artigo, alinhando-se ao gabarito humano. Contudo, houve uma divergência metodológica na avaliação do critério I05 (Extração/Análise empírica de TIM). O Google Gemini classificou o nível como 'Excelente', justificando com o uso de mineração de dados educacionais (algoritmos J48, ID3 e Naïve Bayes). A Anthropic Claude classificou o nível como 'Médio', apontando corretamente que os dados de TIM foram obtidos primordialmente por questionário/exame prévio de múltiplas inteligências e perfil do aluno, e não por logs dinâmicos contínuos de interação em tempo real na plataforma, que caracterizariam o nível 'Excelente' ou 'Bom'. A análise da Anthropic demonstra maior precisão técnica na leitura do escopo da coleta de dados de TIM descrita no artigo, tornando-a a IA mais rigorosa e correta na auditoria deste critério.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo está dentro do período de publicação exigido (2016)."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas validaram corretamente a publicação em periódico científico revisado por pares."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom', identificando o desenvolvimento de um sistema móvel customizado com módulos de aprendizagem."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic foi mais precisa ao classificar o nível como 'Médio', reconhecendo que a coleta de dados de TIM baseou-se em exames/questionários prévios de perfil e não em mineração de logs dinâmicos em tempo real dentro do software (exigido para níveis superiores), apesar de ambos concordarem corretamente que o critério é atendido."
+      },
+      {
+        "criterio": "E01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas constataram corretamente que não se trata de um estudo secundário."
+      },
+      {
+        "criterio": "E02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas confirmaram corretamente que o artigo não se enquadra nas restrições de relatórios técnicos ou artigos sem revisão."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas identificaram de forma correta que o estudo possui validação empírica e testes práticos."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas verificaram corretamente a ausência de avisos de retração."
+      }
+    ]
+  },
+  "55": {
+    "id": "55",
+    "titulo": "Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Google Gemini foi mais preciso ao avaliar o critério I03. O Claude concluiu erroneamente que o capítulo de livro não atendia ao I03 por não ser periódico ou anais de conferência, mas o protocolo exige publicação revisada por pares, o que tipicamente engloba livros acadêmicos editados com rigor editorial (e o Gemini corretamente pontuou que se trata de um livro editado). No entanto, ambas as IAs concordam que o artigo falha criticamente nos critérios I05 (nível ruim, por ser uma discussão puramente conceitual e de design de protótipo sem coleta de dados empíricos) e E03 (estudo puramente teórico/conceitual sem validação empírica). Como o artigo falha em I05 e viola E03, a rejeição é unânime e correta, alinhando-se perfeitamente ao Gabarito Humano de Referência.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I01",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo está dentro da faixa temporal exigida."
+      },
+      {
+        "criterio": "I02",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas identificaram corretamente que o texto está redigido em inglês."
+      },
+      {
+        "criterio": "I03",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini acertou ao validar o livro editado como veículo válido sob revisão, enquanto o Claude rejeitou indevidamente por focar apenas em periódicos/conferências, ignorando livros acadêmicos com processos editoriais."
+      },
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas avaliaram adequadamente o nível do ambiente digital como 'Bom' devido à proposta de protótipo de jogo e módulo educacional."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas identificaram corretamente que o estudo não realiza coleta ou análise empírica de dados, classificando o critério como 'Ruim' (falso)."
+      },
+      {
+        "criterio": "E03",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas concordaram corretamente que o artigo viola o critério E03 por ser uma discussão preliminar de design sem testes práticos ou validação empírica."
+      }
+    ]
+  },
+  "58": {
+    "id": "58",
+    "titulo": "A teaching management system for physical education in colleges and universities using the theory of multiple intelligences and SVM",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O artigo em questão é explicitamente retratado (E04), o que por si só já determina a sua rejeição imediata, conforme apontado por ambas as IAs. No entanto, ao analisar a profundidade metodológica dos critérios de inclusão, o Anthropic Claude demonstrou um rigor analítico superior e alinhado com o gabarito humano. Quanto ao critério I04, o artigo descreve um sistema de gerenciamento puramente administrativo/gerencial (módulos de curso, aluno e professor via Visual FoxPro) sem constituir de fato um ambiente digital educacional focado em aprendizagem contínua. Quanto ao critério I05, o Claude acertou ao classificar o estudo como 'Ruim' (atende: false), visto que o trabalho menciona a Teoria das Inteligências Múltiplas (TIM) apenas conceitualmente, sem coletar ou correlacionar empiricamente dados psicométricos de inteligências dos estudantes, focando apenas em métricas genéricas de desempenho físico (como corrida de 800m e abdominais) combinadas com SVM. O Gemini superestimou as capacidades do sistema e a aplicação empírica da TIM.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "O Claude avaliou corretamente que o sistema possui natureza predominantemente administrativa e gerencial, sem fluxo contínuo de aprendizagem pedagógica digital."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "O estudo falha em extrair ou analisar empiricamente dados das dimensões da TIM, utilizando apenas dados de desempenho físico genéricos e aplicando SVM sobre eles, o que torna o critério falso."
+      },
+      {
+        "criterio": "E04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo possui aviso explícito de retratação ('RETRACTED ARTICLE')."
+      }
+    ]
+  },
+  "65": {
+    "id": "65",
+    "titulo": "A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching.",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": false,
+    "parecerArbitral": "O artigo em questão ('A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching') utiliza a Teoria das Inteligências Múltiplas (TIM) de Gardner estritamente como um arcabouço conceitual/de design para mapear atividades pedagógicas no laboratório virtual (Labvirsd). Contudo, ao analisar rigorosamente o critério I05, percebe-se que a Anthropic está correta ao apontar que o estudo falha em coletar ou analisar dados empíricos relativos às inteligências dos estudantes. O único instrumento de coleta aplicado aos alunos foi um questionário de usabilidade e aceitação tecnológica (focado na facilidade de uso do ambiente 3D e do Moodle/Sloodle), sem qualquer mensuração, perfilagem ou correlação estatística com os perfis de inteligência múltipla dos participantes. Como o protocolo da RSL exige explicitamente que o estudo extraia ou analise dados empíricos de TIM (seja por questionário psicométrico prévio, logs de interação ou mineração), o critério I05 não é atendido. Portanto, seguindo a regra lógica de aprovação, o artigo deve ser rejeitado.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic classificou com maior precisão o ambiente (Excelente), detalhando a infraestrutura real utilizada (Moodle + Sloodle + OpenSim) e a validação prática com estudantes universitários."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic demonstrou rigor metodológico correto ao constatar que o estudo apenas emprega a TIM no design conceitual das atividades, mas falha em coletar qualquer dado empírico sobre as inteligências dos estudantes, invalidando o critério I05."
+      }
+    ]
+  },
+  "67": {
+    "id": "67",
+    "titulo": "Applying active learning by contextualizing robotic applications to historical heritage",
+    "iaVencedora": "ANTHROPIC",
+    "vereditoCorreto": "Rejeitado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O Auditor e Juiz Metodológico conclui que a inteligência artificial ANTHROPIC CLAUDE realizou a avaliação correta, estando em plena consonância com o Gabarito Humano de Referência. O artigo em questão aborda um laboratório físico de robótica (hardware, placas Arduino, braços robóticos e maquetes 3D), o que falha nos critérios essenciais do escopo da RSL: o critério I04 exige um Ambiente Digital Educacional (softwares, AVAs, jogos ou plataformas interativas digitais, e não bancadas de hardware físico isoladas), e o critério I05 exige extração ou análise empírica da Teoria das Inteligências Múltiplas (TIM), o que não ocorre na metodologia, sendo a teoria apenas mencionada de forma pedagógica sem a coleta ou análise de dados das inteligências dos próprios estudantes. Portanto, a recusa da Anthropic está metodologicamente impecável.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic identificou corretamente que o foco do estudo é a infraestrutura física de laboratório e robótica (hardware e maquetes físicas), não constituindo um ambiente digital educacional conforme exigido pelo protocolo."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "ANTHROPIC",
+        "justificativa": "A Anthropic pontuou corretamente que, embora a Teoria das Inteligências Múltiplas seja citada no escopo pedagógico, o estudo falha em coletar e correlacionar empiricamente dados específicos das dimensões de inteligência dos alunos, enquadrando-se no nível Ruim."
+      }
+    ]
+  },
+  "82": {
+    "id": "82",
+    "titulo": "Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O árbitro metodológico conclui que o Google Gemini realizou a análise mais precisa e coerente com o gabarito humano (Aceito). A divergência central reside no critério I05. O Anthropic Claude argumentou que o artigo apresenta apenas uma capacidade teórica de coleta de dados sem demonstrar resultados experimentais reais no próprio texto. No entanto, o protocolo de inclusão estabelece para o nível 'Bom' em I05 que o estudo deve 'analisar dados práticos de desempenho e interação (logs, tempo, acertos, navegação) no ambiente digital correlacionando-os empiricamente às dimensões da TIM'. O artigo em questão detalha a infraestrutura do framework AdaptEd, o uso de sensores de biofeedback e eventos dinâmicos durante o gameplay que alimentam o perfil cognitivo baseado nas Inteligências Múltiplas. O Gemini identificou corretamente essas evidências técnicas de extração e análise dinâmica. Portanto, o artigo cumpre os requisitos de inclusão, justificando o veredito de Aprovado.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "EMPATE",
+        "justificativa": "Ambas as IAs classificaram corretamente o critério I04 como 'Bom', identificando o uso de jogos educacionais customizados e integrados a uma plataforma móvel/framework adaptativo."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "GEMINI",
+        "justificativa": "O Gemini foi mais assertivo ao reconhecer que o ecossistema apresentado (coleta de sinais biológicos e eventos de jogo via framework AdaptEd para formação de perfil cognitivo) atende ao nível Bom de extração e análise empírica de TIM, corroborando o gabarito humano, enquanto o Claude penalizou excessivamente o estudo por limitações na apresentação de resultados avançados que pertencem a escopos complementares."
+      }
+    ]
+  },
+  "83": {
+    "id": "83",
+    "titulo": "Development of Learning Styles and Multiple Intelligences through Particle Swarm Optimization",
+    "iaVencedora": "GEMINI",
+    "vereditoCorreto": "Aprovado",
+    "concordaComGabarito": true,
+    "parecerArbitral": "O artigo em questão propõe um método computacional adaptativo baseado no ciclo de Kolb e na Teoria das Múltiplas Inteligências (TIM) utilizando a Otimização por Enxame de Partículas (PSO) para selecionar objetos de aprendizagem. Enquanto a ANTHROPIC CLAUDE adotou uma postura excessivamente restritiva ao interpretar que a ausência de um estudo com alunos reais em sala de aula desqualificaria os critérios I04 e I05, a GOOGLE GEMINI acertou ao compreender a natureza da pesquisa computacional e de modelagem/simulação. O critério I04 contempla simuladores básicos e software assistivo/adaptativo funcional (o algoritmo e os objetos de aprendizagem propostos formam o sistema adaptativo). O critério I05 abrange simulações e experimentos computacionais que testam perfis de estudantes e modelam a evolução das dimensões da TIM. Portanto, o artigo atende adequadamente aos critérios da RSL, estando o veredito de 'Aprovado' em total conformidade com o gabarito humano.",
+    "decisaoPorCriterio": [
+      {
+        "criterio": "I04",
+        "ia_correta": "GEMINI",
+        "justificativa": "A Gemini identificou corretamente que o método propõe um sistema adaptativo baseado em objetos de aprendizagem e ciclos de Kolb, o que se enquadra na definição de software assistivo/adaptativo ou simulador/método funcional (nível Bom)."
+      },
+      {
+        "criterio": "I05",
+        "ia_correta": "GEMINI",
+        "justificativa": "A Gemini compreendeu que a experimentação computacional utilizando perfis de estudantes simulados e validação via algoritmos de otimização atende à análise empírica descrita no protocolo para testes de algoritmos adaptativos modelados na TIM."
+      }
+    ]
+  }
+}
