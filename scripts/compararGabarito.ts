@@ -18,6 +18,8 @@ interface ItemSistema {
   veredito: 'Aprovado' | 'Rejeitado';
   scoreQualidade: string;
   criterios: Record<string, boolean | null>;
+  criteriosBrutos: Record<string, string>;
+  motivo?: string;
 }
 
 interface ComparacaoArtigo {
@@ -27,6 +29,7 @@ interface ComparacaoArtigo {
   statusSistema: 'Aprovado' | 'Rejeitado';
   concordaVeredito: boolean;
   divergenciasCriterios: string[];
+  motivo?: string;
 }
 
 /**
@@ -58,13 +61,14 @@ function parseLinhaCsv(linha: string, delimitador: string): string[] {
 }
 
 /**
- * Normaliza strings para booleano.
+ * Normaliza strings para booleano (suporta sufixos como "[Bom]", "[Ruim]", etc.).
  */
 function normalizarBooleano(valor?: string): boolean | null {
   if (!valor) return null;
-  const v = valor.trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
-  if (['true', 'sim', 'yes', 's', '1', 'aceito', 'aprovado'].includes(v)) return true;
-  if (['false', 'nao', 'no', 'n', '0', 'excluido', 'rejeitado'].includes(v)) return false;
+  const valorBase = valor.split('[')[0].trim();
+  const v = valorBase.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  if (['true', 'sim', 'yes', 's', '1', 'aceito', 'aprovado'].includes(v) || v.startsWith('sim') || v.startsWith('true') || v.startsWith('yes') || v.startsWith('aceit') || v.startsWith('aprov')) return true;
+  if (['false', 'nao', 'no', 'n', '0', 'excluido', 'rejeitado'].includes(v) || v.startsWith('nao') || v.startsWith('false') || v.startsWith('no') || v.startsWith('excl') || v.startsWith('rejeit')) return false;
   return null;
 }
 
@@ -142,13 +146,17 @@ function carregarResultadosSistema(caminhoCsv: string): Map<string, ItemSistema>
 
     const codigosCriterios = ['I01', 'I02', 'I03', 'I04', 'I05', 'E01', 'E02', 'E03', 'E04'];
     const criterios: Record<string, boolean | null> = {};
+    const criteriosBrutos: Record<string, string> = {};
 
     for (let c = 0; c < codigosCriterios.length; c++) {
-      const valor = colunas[5 + c];
+      const valor = colunas[5 + c] || '';
       criterios[codigosCriterios[c]] = normalizarBooleano(valor);
+      criteriosBrutos[codigosCriterios[c]] = valor;
     }
 
-    mapa.set(id, { id, arquivo, titulo, veredito, scoreQualidade, criterios });
+    const motivo = colunas[17] || '';
+
+    mapa.set(id, { id, arquivo, titulo, veredito, scoreQualidade, criterios, criteriosBrutos, motivo });
   }
 
   return mapa;
@@ -248,9 +256,10 @@ function executarComparacao() {
     for (const crit of codigosCriterios) {
       const vGab = itemGab.criterios[crit];
       const vSis = itemSis.criterios[crit];
+      const brutoSis = itemSis.criteriosBrutos?.[crit] || (vSis ? 'Sim' : 'Não');
 
       if (vGab !== null && vSis !== null && vGab !== vSis) {
-        divergenciasCriterios.push(`${crit}: Gabarito=${vGab ? 'Sim' : 'Não'} vs IA=${vSis ? 'Sim' : 'Não'}`);
+        divergenciasCriterios.push(`${crit}: Gabarito=${vGab ? 'Sim' : 'Não'} vs IA=${brutoSis}`);
       }
     }
 
@@ -260,7 +269,8 @@ function executarComparacao() {
       statusGabarito: itemGab.status,
       statusSistema: itemSis.veredito,
       concordaVeredito: concordam,
-      divergenciasCriterios
+      divergenciasCriterios,
+      motivo: itemSis.motivo
     });
   }
 
@@ -304,6 +314,9 @@ function executarComparacao() {
       } else {
         console.log(`* (Veredito divergiu devido à combinação dos critérios)`);
       }
+      if (d.motivo && d.motivo !== '-') {
+        console.log(`* Motivo / Justificativa da IA: ${d.motivo}`);
+      }
     }
   } else {
     console.log(`[Perfeito] Concordância de 100% em todos os artigos comparados!`);
@@ -338,21 +351,22 @@ function executarComparacao() {
   md += `| **Falsos Negativos (FN - IA rejeitou o que foi aceito)** | ${fn} |\n\n`;
 
   md += `## 2. Detalhamento Artigo por Artigo\n\n`;
-  md += `| ID | Título do Artigo | Gabarito Danilo | Sistema IA | Concorda? | Divergências nos Critérios |\n`;
-  md += `| :---: | :--- | :---: | :---: | :---: | :--- |\n`;
+  md += `| ID | Título do Artigo | Gabarito Danilo | Sistema IA | Concorda? | Divergências nos Critérios | Observações / Motivo da IA |\n`;
+  md += `| :---: | :--- | :---: | :---: | :---: | :--- | :--- |\n`;
 
   const linhasCsv: string[] = [
-    '"ID";"Titulo";"Status_Gabarito";"Status_Sistema";"Concorda_Veredito";"Divergencias_Criterios"'
+    '"ID";"Titulo";"Status_Gabarito";"Status_Sistema";"Concorda_Veredito";"Divergencias_Criterios";"Motivo_IA"'
   ];
 
   for (const c of comparacoes) {
     const concordaStr = c.concordaVeredito ? '✅ Sim' : '❌ Não';
     const divsStr = c.divergenciasCriterios.length > 0 ? c.divergenciasCriterios.join('; ') : 'Nenhuma';
     const tituloLimpo = c.titulo.replace(/\|/g, '/').replace(/"/g, '""');
+    const motivoLimpo = (c.motivo || '-').replace(/\|/g, '/').replace(/"/g, '""');
 
-    md += `| ${c.id} | ${tituloLimpo} | ${c.statusGabarito} | ${c.statusSistema} | ${concordaStr} | ${divsStr} |\n`;
+    md += `| ${c.id} | ${tituloLimpo} | ${c.statusGabarito} | ${c.statusSistema} | ${concordaStr} | ${divsStr} | ${motivoLimpo} |\n`;
 
-    linhasCsv.push(`"${c.id}";"${tituloLimpo}";"${c.statusGabarito}";"${c.statusSistema}";"${c.concordaVeredito ? 'SIM' : 'NAO'}";"${divsStr.replace(/"/g, '""')}"`);
+    linhasCsv.push(`"${c.id}";"${tituloLimpo}";"${c.statusGabarito}";"${c.statusSistema}";"${c.concordaVeredito ? 'SIM' : 'NAO'}";"${divsStr.replace(/"/g, '""')}";"${motivoLimpo}"`);
   }
 
   fs.writeFileSync(caminhoRelatorioMd, md, 'utf8');
