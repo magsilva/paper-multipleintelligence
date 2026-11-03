@@ -14,6 +14,7 @@
     "comparar:ias": "node scripts/compararIas.ts",
     "veredito": "node scripts/juizVeredito.ts",
     "arbitrar": "node scripts/juizVeredito.ts",
+    "exportar:sheets": "node scripts/gerarPlanilhaGabaritoIa.ts",
     "validar": "node scripts/compararGabarito.ts",
     "limpar": "node scripts/limparResultados.ts",
     "limpar:gemini": "node scripts/limparResultados.ts --gemini",
