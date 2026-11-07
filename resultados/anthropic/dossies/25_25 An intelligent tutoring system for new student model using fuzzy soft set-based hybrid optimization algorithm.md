@@ -2,7 +2,7 @@
 
 * **Arquivo:** `25 An intelligent tutoring system for new student model using fuzzy soft set-based hybrid optimization algorithm.pdf`
 * **Título Oficial:** An intelligent tutoring system for new student model using fuzzy soft set-based hybrid optimization algorithm
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2021
 * **Data do Processamento:** 2026-11-02T22:13:51.187Z
 

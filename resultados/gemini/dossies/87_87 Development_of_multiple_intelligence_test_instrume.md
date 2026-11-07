@@ -2,7 +2,7 @@
 
 * **Arquivo:** `87 Development_of_multiple_intelligence_test_instrume.pdf`
 * **Título Oficial:** Development of multiple intelligence test instrument for teen students in perspective of physics learning
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-02T22:43:19.081Z
 

@@ -1,0 +1,156 @@
+{
+  "id": "38",
+  "nomeArquivo": "38 Comp Applic In Engineering - 2016 - Chikh - Towards a cooperative learning approach using intelligence based learners.pdf",
+  "titulo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+  "triagem": {
+    "titulo_identificado": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received 7 July 2015; accepted 21 March 2016 ... © 2016 Wiley Periodicals, Inc. Comput Appl Eng Educ 24:639–650, 2016"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Computers Applications in Engineering Education (Comput Appl Eng Educ)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O artigo apresenta o desenvolvimento de um protótipo de framework (IF4CL) com interface gráfica e funcionalidades de suporte ao aprendizado cooperativo e gestão baseada em inteligências múltiplas.",
+        "evidencia": "A first prototype of the IF4CL framework has been developed. The graphical user interface is split into four spaces: Learner’s space; Instructor’s space, Tutor’s space and Administrator’s space."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Utiliza dados de questionários psicométricos (MIDAS) para avaliar as inteligências múltiplas dos estudantes e realizar matrizes de incidência e alocação, sem dados dinâmicos de interação em tempo real validados com turmas reais.",
+        "evidencia": "For a simplicity reason, we used in this research work the direct mode where the learners (engineering students from a computer science department) were asked to complete the MIDAS questionnaire proposed by Shearer [33] and recommended by Gardner [4]."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper aims to propose a novel cooperative learning approach using a multiple-intelligence based learners grouping technique."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Computers Applications in Engineering Education)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta simulações numéricas e matrizes de dados de exemplo (ex: tabelas de 1 a 8 com dados de alunos e algoritmos genéticos e programação linear)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received 7 July 2015; accepted 21 March 2016, sem avisos de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:23:42.576Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) de forma concreta por meio de um modelo conceitual, decompondo unidades de aprendizagem e tarefas com base nas dimensões da TIM e cruzando-os com objetivos de Bloom, utilizando matrizes de incidência e algoritmos genéticos para formação de grupos."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há sólida fundamentação na literatura de Howard Gardner, conceituando explicitamente as oito inteligências (linguística, lógico-matemática, musical, espacial/visual, cinestésica, interpersonal, intrapersonal e naturalística) e detalhando como foram modeladas e mapeadas em tarefas de aprendizagem."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O artigo detalha rigorosamente a modelagem matemática (programação linear e algoritmos genéticos) e a arquitetura do sistema, porém a avaliação empírica propriamente dita é limitada nesta fase, focando-se predominantemente na demonstração de viabilidade conceitual e pré-processamento (dados de amostra simulados/estudantes de ciência da computação)."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "A proposta é voltada para ambientes de e-learning e apresenta um arcabouço tecnológico (IF4CL) com protótipo funcional e interface gráfica para suporte a o aprendizado cooperativo. No entanto, o texto restringe-se a descrever a arquitetura e a fase de pré-aprendizagem, sem evidenciar um estudo de campo completo em um ambiente educacional real em larga escala."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente proposto (IF4CL) realiza adaptação ativa e personalizada dos alunos ao propor a aquisição de perfis de inteligência via questionários MIDAS, mapeando os perfis individuais às demandas de tarefas específicas e utilizando otimização por algoritmos genéticos para construir dinamicamente grupos balanceados e alocações personalizadas."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "autores": [
+      "Azeddine Chikh",
+      "Saida Hank"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Perfil de Inteligências Múltiplas (MIDAS)",
+        "descricao": "Avaliação das oito inteligências múltiplas de Howard Gardner (Linguística, Lógico-Matemática, Espacial, Musical, Cinestésica, Interpessoal, Intrapessoal e Naturalista).",
+        "como_foi_utilizada": "Questionário psicométrico (MIDAS) com 119 questões de múltipla escolha respondidas diretamente pelos alunos."
+      },
+      {
+        "nome": "Taxonomia de Bloom para Objetivos de Aprendizagem",
+        "descricao": "Classificação dos níveis cognitivos das tarefas de aprendizagem (Conhecimento, Compreensão, Aplicação, Análise, Síntese e Avaliação).",
+        "como_foi_utilizada": "Combinada com a teoria das inteligências múltiplas para definir verbos de ação e classificar tarefas de aprendizagem."
+      },
+      {
+        "nome": "Matriz de Incidência Aluno-Tarefa (LT)",
+        "descricao": "Métrica binária indicando se um aluno possui a capacidade mínima exigida para realizar uma determinada tarefa de aprendizagem.",
+        "como_foi_utilizada": "Derivada da combinação da matriz de inteligência do aluno e da matriz de requisitos da tarefa (valor 1 se apto, 0 caso contrário)."
+      },
+      {
+        "nome": "Matriz de Inteligência Aluno-Tarefa (LTI)",
+        "descricao": "Pontuação exata da inteligência utilizada por um aluno específico para concluir uma tarefa de aprendizagem específica.",
+        "como_foi_utilizada": "Calculada com base nas pontuações normalizadas do MIDAS e utilizada na função objetivo de alocação."
+      },
+      {
+        "nome": "Função de Aptidão (Fitness Function)",
+        "descricao": "Avaliação da taxa de contribuição dos alunos do mesmo grupo para uma tarefa em comparação com outros grupos.",
+        "como_foi_utilizada": "Utilizada no algoritmo genético para equilibrar a inteligência entre diferentes grupos realizando a mesma atividade de aprendizagem."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de Inteligências Múltiplas (MIDAS)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia diretamente as pontuações dos alunos em cada um dos 8 domínios da teoria de Gardner, servindo de base para a criação de grupos heterogêneos equilibrados."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Perfil de Inteligências Múltiplas (MIDAS)",
+          "Requisitos de Inteligência da Tarefa"
+        ],
+        "tecnica_computacional": "Programação Linear (para resolver o Problema de Atribuição Generalizada - GAP) combinada com Algoritmo Genético (para otimização e balanceamento dos grupos)",
+        "mecanismo_adaptacao": "Alocação dinâmica de alunos em grupos de aprendizagem cooperativa heterogêneos e designação de papéis específicos (como coordenador baseado na inteligência interpessoal e relator na linguística)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Agrupamento Heterogêneo Baseado em Inteligências Múltiplas com Alinhamento de Tarefas",
+        "evidencia_ou_resultado": "O modelo proposto maximiza a inteligência necessária para a conclusão das atividades, promove a diversidade intra-grupo e o equilíbrio inter-grupo, garantindo que cada aluno execute tarefas adequadas ao seu perfil e desenvolvendo um sentimento de sucesso e realização."
+      }
+    ],
+    "beneficios": "Do ponto de vista pedagógico, a abordagem promove a aprendizagem cooperativa estruturada (método Jigsaw), valoriza as diferenças individuais e assegura que os grupos sejam heterogêneos e equilibrados em termos de competências. Do ponto de vista técnico, o uso de Programação Linear e Algoritmos Genéticos automatiza eficientemente o processo complexo de formação de equipes e alocação de tarefas.",
+    "desafios_limitacoes": "O artigo foca estritamente na fase pré-aprendizagem (aquisição de conhecimento e agrupamento), deixando a implementação prática completa das fases de aprendizagem e pós-aprendizagem para trabalhos futuros. Além disso, a validação experimental exaustiva em ambientes reais de e-learning em larga escala ainda precisa ser expandida.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

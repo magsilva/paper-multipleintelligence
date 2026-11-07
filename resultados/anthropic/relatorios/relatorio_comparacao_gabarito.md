@@ -1,29 +1,30 @@
 # Relatório de Comparação: Gabarito Danilo vs. ANTHROPIC
 
 * **Provedor Analisado:** ANTHROPIC
-* **Data da Comparação:** 03/11/2026, 09:11:35
+* **Data da Comparação:** 06/11/2026, 22:53:55
 * **Gabarito Utilizado:** `referencia/gabarito_danilo.csv`
 * **Arquivo Analisado:** `C:\Users\Danilus04\Documents\Faculdade\LeitorArtigo\resultados\anthropic\tabelas\tabela_revisao_sistematica.csv`
-* **Total de Artigos Comparados:** 22
+* **Total de Artigos Comparados:** 23
 
 ## 1. Resumo das Métricas de Validação
 
 | Métrica | Valor Obtido |
 | :--- | :---: |
-| **Acurácia (Concordância Geral)** | **68.2%** (15/22) |
+| **Acurácia (Concordância Geral)** | **65.2%** (15/23) |
 | **Precisão (Precision)** | **100.0%** |
-| **Revocação (Recall / Sensibilidade)** | **41.7%** |
-| **F1-Score** | **58.8%** |
+| **Revocação (Recall / Sensibilidade)** | **38.5%** |
+| **F1-Score** | **55.6%** |
 | **Verdadeiros Positivos (TP)** | 5 |
 | **Verdadeiros Negativos (TN)** | 10 |
 | **Falsos Positivos (FP - IA aprovou o que foi excluído)** | 0 |
-| **Falsos Negativos (FN - IA rejeitou o que foi aceito)** | 7 |
+| **Falsos Negativos (FN - IA rejeitou o que foi aceito)** | 8 |
 
 ## 2. Detalhamento Artigo por Artigo
 
 | ID | Título do Artigo | Gabarito Danilo | Sistema IA | Concorda? | Divergências nos Critérios | Observações / Motivo da IA |
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
 | 1 | Adapting to intelligence profile in an adaptive educational system | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
+| 2 | A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences | Aceito | Rejeitado | ❌ Não | I03: Gabarito=Sim vs IA=Não | Não atendeu ao critério inclusivo I03 |
 | 7 | An adaptive e-learning system based on Gardner's eight intelligence theory | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 8 | Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 9 | Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS) | Excluído | Rejeitado | ✅ Sim | I03: Gabarito=Sim vs IA=Não; I05: Gabarito=Não vs IA=Sim [Bom] | Não atendeu ao critério inclusivo I03 |

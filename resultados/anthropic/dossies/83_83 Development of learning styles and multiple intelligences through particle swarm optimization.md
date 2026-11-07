@@ -2,7 +2,7 @@
 
 * **Arquivo:** `83 Development of learning styles and multiple intelligences through particle swarm optimization.pdf`
 * **Título Oficial:** Development of Learning Styles and Multiple Intelligences through Particle Swarm Optimization
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2013
 * **Data do Processamento:** 2026-11-02T22:18:10.528Z
 

@@ -2,7 +2,7 @@
 
 * **Arquivo:** `58 RETRACTED_ARTICLE_A_teaching_management_system_for.pdf`
 * **Título Oficial:** A teaching management system for physical education in colleges and universities using the theory of multiple intelligences and SVM
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2023
 * **Data do Processamento:** 2026-11-02T22:16:38.275Z
 

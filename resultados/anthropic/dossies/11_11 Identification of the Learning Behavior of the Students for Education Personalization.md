@@ -2,7 +2,7 @@
 
 * **Arquivo:** `11 Identification of the Learning Behavior of the Students for Education Personalization.pdf`
 * **Título Oficial:** Identification of the Learning Behavior of the Students for Education Personalization
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2017
 * **Data do Processamento:** 2026-11-02T22:12:07.037Z
 

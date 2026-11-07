@@ -1,0 +1,166 @@
+{
+  "id": "7",
+  "nomeArquivo": "7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf",
+  "titulo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+  "triagem": {
+    "titulo_identificado": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014), May 28-30, 2014, Shahrood University of Technology, Tehran, Iran"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "6th Conference on Information and Knowledge Technology (IKT 2014)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo desenvolveu e implementou uma plataforma adaptativa baseada em um Sistema de Gerenciamento de Aprendizagem (LMS/Moodle) com múltiplos cenários de conteúdo educacional aplicado em contexto real de ensino.",
+        "evidencia": "The experiment group students using a learning management system is presented in this paper and starting with their first priority of their intelligence and the students in control group using the Moodle system trained same learning subjects without specifying their intelligences."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo realizou coleta de dados empíricos por meio de questionário de inteligências múltiplas, avaliações progressivas associadas a logs de interação/acertos no ambiente e análise estatística avançada (ANCOVA e MANCOVA) correlacionando o desempenho dos alunos com as dimensões da TIM.",
+        "evidencia": "In order to analyze the survey data was used descriptive statistics indicators (frequency, mean and standard deviation and ...) and to test inferential hypotheses used of ANCOVA and MANCOVA analysis."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário com intervenção empírica própria envolvendo 82 alunos divididos em grupo experimental e controle."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional (IEEE) com processo formal de revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com 82 estudantes do ensino fundamental em grupos experimental e controle."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente pelo IEEE sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:12:00.100Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) em um ambiente e-learning integrado ao Moodle. Foram desenvolvidos mais de 100 tipos de conteúdos específicos para as oito inteligências de Gardner (ex: arquivos de áudio para musical, animações para visual, jogos para lingual, arrastar e soltar para cinestésica, etc.) e cenários de aprendizagem distintos conforme descrito na seção III."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida na literatura de Howard Gardner ('Frames of Mind' e 'Multiple Intelligences: The Theory in Practice'). O artigo conceitua claramente cada uma das oito inteligências (lingual, matemática, visual, cinestésica, musical, interpersonal, intrapessoal e naturalística) e detalha como foram mapeadas para modelagem no sistema."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta alto rigor metodológico. O estudo utilizou 82 alunos do 5º ano divididos em grupo experimental (41) e grupo controle (41) por atribuição aleatória. Utilizou-se questionários de aproveitamento baseados nos domínios cognitivos de Bloom e análise estatística formal por meio de ANCOVA (análise de covariância) e MANCOVA, além de estatísticas descritivas (média e desvio padrão)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O estudo foi aplicado em um contexto educacional real e autêntico: alunos do 5º ano do ensino fundamental na Shafaat School em Teerã durante o ano letivo de 2013-2014. A intervenção utilizou o ambiente virtual de aprendizagem Moodle modificado com o sistema adaptativo proposto."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente possui forte capacidade de personalização e adaptação ativa. O sistema determina três prioridades de inteligência para cada usuário através de um questionário de 80 perguntas com pesos baseados em testes de QI, apresenta conteúdos adaptados à primeira prioridade, realiza avaliações progressivas de 10 questões e atualiza dinamicamente o modelo do aluno, redirecionando-o para novas rotas ou prioridades caso o limiar de sucesso não seja atingido."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "autores": [
+      "Sara Mazaheri",
+      "Omid Fatemi"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Multiple Intelligence Questionnaire",
+        "descricao": "Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI.",
+        "como_foi_utilizada": "Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário."
+      },
+      {
+        "nome": "Achievement Test in Science (Testes Formativos)",
+        "descricao": "Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência.",
+        "como_foi_utilizada": "Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno."
+      },
+      {
+        "nome": "Achievement Post-test in Science",
+        "descricao": "Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação).",
+        "como_foi_utilizada": "Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Multiple Intelligence Questionnaire",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem."
+      },
+      {
+        "metrica": "Achievement Test in Science",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Avalia o desempenho do aluno após a exposição a cenários de aprendizagem personalizados especificamente para cada uma das 8 inteligências."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Multiple Intelligence Questionnaire"
+        ],
+        "tecnica_computacional": "Atribuição de pesos ponderados às respostas do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do aluno e construir o modelo de usuário.",
+        "mecanismo_adaptacao": "Apresentação inicial de conteúdos e cenários educacionais (mais de 100 tipos de conteúdos diferenciados) alinhados à primeira prioridade de inteligência do aluno."
+      },
+      {
+        "metricas_usadas": [
+          "Achievement Test in Science (Testes Formativos)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada em limiar de pontuação média obtida em três testes progressivos (30 questões no total por prioridade).",
+        "mecanismo_adaptacao": "Se o limiar for atingido, o sistema confirma o diagnóstico da inteligência; caso contrário, atualiza o modelo do aluno migrando para a próxima prioridade ou selecionando novamente conteúdo da pontuação máxima anterior."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Cenários de aprendizagem diversificados (mais de 100 tipos de conteúdo) adaptados às 8 inteligências (ex: músicas para inteligência musical, animações para visual, arrastar e soltar para cinestésica, fóruns e chats para interpessoal).",
+        "evidencia_ou_resultado": "Os estudantes treinados com a estratégia baseada na TIM obtiveram notas significativamente superiores no pós-teste em comparação ao grupo controle (média de 24.45 contra 19 no grupo controle)."
+      }
+    ],
+    "beneficios": "Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.",
+    "desafios_limitacoes": "Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

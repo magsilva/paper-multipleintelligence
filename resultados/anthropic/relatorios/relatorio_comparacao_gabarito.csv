@@ -1,5 +1,6 @@
 ﻿"ID";"Titulo";"Status_Gabarito";"Status_Sistema";"Concorda_Veredito";"Divergencias_Criterios";"Motivo_IA"
 "1";"Adapting to intelligence profile in an adaptive educational system";"Aceito";"Aprovado";"SIM";"Nenhuma";"Aprovado para RSL"
+"2";"A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences";"Aceito";"Rejeitado";"NAO";"I03: Gabarito=Sim vs IA=Não";"Não atendeu ao critério inclusivo I03"
 "7";"An adaptive e-learning system based on Gardner's eight intelligence theory";"Aceito";"Aprovado";"SIM";"Nenhuma";"Aprovado para RSL"
 "8";"Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm";"Aceito";"Aprovado";"SIM";"Nenhuma";"Aprovado para RSL"
 "9";"Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)";"Excluído";"Rejeitado";"SIM";"I03: Gabarito=Sim vs IA=Não; I05: Gabarito=Não vs IA=Sim [Bom]";"Não atendeu ao critério inclusivo I03"

@@ -1,0 +1,58 @@
+{
+  "id": "06",
+  "nomeArquivo": "06 Intelligent_Tutor_for_Programming_System_Using_Multiple_Intelligences.pdf",
+  "titulo": "Intelligent Tutor for Programming System Using Multiple Intelligences",
+  "triagem": {
+    "titulo_identificado": "Intelligent Tutor for Programming System Using Multiple Intelligences",
+    "ano_publicacao": 2018,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "IEEE LATIN AMERICA TRANSACTIONS, VOL. 16, NO. 2, FEB. 2018"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "\"I. INTRODUCCIÓN A ENSEÑANZA de la Programación Orientada a Objetos (POO) presenta dificultades...\" (corpo do texto em espanhol; resumo em inglês)"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "\"IEEE LATIN AMERICA TRANSACTIONS, VOL. 16, NO. 2, FEB. 2018\" (cabeçalho das páginas, periódico)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Sistema tutor inteligente com atividades pedagógicas de programação (exercícios práticos de POO) aplicado em cursos na plataforma, com interação com plataformas eLearning. Não há descrição de AVA formal consolidado nem de plataforma adaptativa completa implementada em contexto real de forma detalhada; o modelo é apresentado principalmente em diagrama conceitual.",
+        "evidencia": "\"Para el grupo experimental (Ge) al registrarse y comenzar a trabajar en los cursos se contó con el soporte descrito en este trabajo. A los estudiantes se les orientó trabajar en el curso Programación Orientada a Objetos, un enfoque práctico.\" e \"Este componente se apoya en el Modelo del Alumno, e interactúa con diferentes plataformas eLearning.\""
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O modelo prevê entradas de questionário de tipos de inteligência e um 'mapa dinâmico de Inteligências Múltiplas', porém o artigo não reporta dados coletados sobre inteligências dos estudantes nem qualquer análise empírica relacionando dados de interação às dimensões da TIM. A avaliação experimental usa apenas a métrica genérica de intentos incorrectos, sem relação com a TIM. Aplicação conceitual da TIM sem dados analisados.",
+        "evidencia": "Não atendido: o experimento mensura apenas \"la variable cantidad de intentos incorrectos\" e os resultados reportam \"3256 soluciones, 1233 correctas y 2023 incorrectas\", sem análise de inteligências. Único elemento relacionado: \"Mapa dinámico de Inteligencias Múltiples en base a conceptos (figura 2)\", apresentado sem dados quantitativos ou análise estatística vinculada à TIM."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário com proposta de modelo e experimento: \"Se realizó un experimento, sobre 115 estudiantes\"."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de pesquisa com experimento e resultados (seções Metodologia, Resultados e Conclusões); não é relatório técnico, artigo de opinião nem publicação de workshop. Não há menção explícita a revisão por pares no texto."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "\"Se realizó un experimento, sobre 115 estudiantes, pertenecientes a la carrera de Ingeniería Informática\"; \"Se conformaron 2 grupos, un grupo experimental de 61 estudiantes y un grupo control de 54 estudiantes\"."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. Publicação em periódico IEEE com DOI 10.1109/TLA.2018.8327423. O texto não explicita o processo de revisão por pares."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:31:55.132Z"
+}

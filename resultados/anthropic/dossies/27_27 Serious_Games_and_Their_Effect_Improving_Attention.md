@@ -2,7 +2,7 @@
 
 * **Arquivo:** `27 Serious_Games_and_Their_Effect_Improving_Attention.pdf`
 * **Título Oficial:** Serious Games and Their Effect Improving Attention in Students with Learning Disabilities
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-02T22:14:08.293Z
 

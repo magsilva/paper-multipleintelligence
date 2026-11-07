@@ -2,7 +2,7 @@
 
 * **Arquivo:** `55 Chapter 21 Cybercartography for education The case of the cybercartographic atlas of antarctica.pdf`
 * **Título Oficial:** Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2005
 * **Data do Processamento:** 2026-11-02T22:39:27.415Z
 

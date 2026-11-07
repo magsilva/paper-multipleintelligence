@@ -2,7 +2,7 @@
 
 * **Arquivo:** `65 A Multiple Intelligences Theory-based 3D Virtual Lab Environment for Digital Systems Teaching.pdf`
 * **Título Oficial:** A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching.
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2014
 * **Data do Processamento:** 2026-11-02T22:16:56.335Z
 

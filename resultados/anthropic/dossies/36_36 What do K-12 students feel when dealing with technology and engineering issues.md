@@ -2,7 +2,7 @@
 
 * **Arquivo:** `36 What do K-12 students feel when dealing with technology and engineering issues.pdf`
 * **Título Oficial:** What do K-12 students feel when dealing with technology and engineering issues? Gardner's multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2017
 * **Data do Processamento:** 2026-11-02T22:14:57.904Z
 

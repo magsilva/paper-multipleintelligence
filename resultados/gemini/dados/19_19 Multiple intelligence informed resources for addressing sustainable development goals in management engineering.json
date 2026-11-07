@@ -1,0 +1,58 @@
+{
+  "id": "19",
+  "nomeArquivo": "19 Multiple intelligence informed resources for addressing sustainable development goals in management engineering.pdf",
+  "titulo": "Multiple Intelligence Informed Resources for Addressing Sustainable Development Goals in Management Engineering",
+  "triagem": {
+    "titulo_identificado": "Multiple Intelligence Informed Resources for Addressing Sustainable Development Goals in Management Engineering",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Sustainability 2022, 14, 8439. Published: 10 July 2022"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está redigido integralmente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Sustainability"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo propõe uma metodologia conceitual de recursos de ensino baseados na teoria das inteligências múltiplas para um curso de engenharia, sem o uso ou implementação de um ambiente digital educacional (AVA, software assistivo ou jogo digital) para a execução do aprendizado.",
+        "evidencia": "This study seeks to design a methodology for the teaching-learning resources associated with the nature of the prevailing intelligence in the competence-based model."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo realiza a coleta de dados empíricos através de dois questionários aplicados a 50 estudantes para avaliar o conhecimento e a priorização das inteligências múltiplas, mas sem dados dinâmicos de interação em software.",
+        "evidencia": "Fifty students were surveyed, aged between 20 and 25. They all answered both questionnaires, and their responses were collected online and anonymously."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário que propõe uma nova metodologia e coleta dados de questionários com 50 estudantes."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Sustainability, MDPI)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta coleta de dados empíricos por meio de questionários aplicados a cinquenta estudantes."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received: 30 May 2022; Accepted: 8 July 2022; Published: 10 July 2022. Sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:15:56.950Z"
+}

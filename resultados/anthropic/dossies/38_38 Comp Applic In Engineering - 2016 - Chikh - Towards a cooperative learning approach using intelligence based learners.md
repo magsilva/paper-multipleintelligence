@@ -1,0 +1,95 @@
+# Dossiê RSL: Artigo ID 38 - Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping
+
+* **Arquivo:** `38 Comp Applic In Engineering - 2016 - Chikh - Towards a cooperative learning approach using intelligence based learners.pdf`
+* **Título Oficial:** Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping
+* **Autores:** Azeddine Chikh, Saida Hank
+* **Ano:** 2016
+* **Data do Processamento:** 2026-11-06T21:40:08.970Z
+
+---
+
+## 1. Passada 1: Triagem de Inclusão e Exclusão
+
+* **Veredito da Triagem:** **Aprovado**
+
+### Critérios de Inclusão (I01 - I05)
+- **I01** (✅ Sim): Comput Appl Eng Educ 24:639–650, 2016; Received 7 July 2015; accepted 21 March 2016
+- **I02** (✅ Sim): Texto integral redigido em inglês (ex.: 'Grouping learners in cooperative learning can help interaction and discussion among learners.')
+- **I03** (✅ Sim): Cabeçalho: 'Comput Appl Eng Educ 24:639–650, 2016' (Wiley Periodicals, Inc.)
+- **I04** (✅ Sim) [Nível: **Médio** - Há um framework web (IF4CL) com interface de Learner's Space, cadastro, questionário MIDAS e comunicação; porém o próprio artigo declara que apenas a 'first prototype' foi desenvolvida e que os processos de aprendizagem (learning) e pós-aprendizagem ainda são trabalhos futuros, sem fluxo de aprendizagem contínuo implementado em contexto real.]: 'A first prototype of the IF4CL framework has been developed.' e 'Future work will handle first the two remaining processes: learning and post-learning.'
+- **I05** (✅ Sim) [Nível: **Médio** - Os dados de TIM são coletados por questionário psicométrico estático (MIDAS, 119 questões de múltipla escolha, autoaplicado), usado para classificar e agrupar aprendizes; não há logs ou dados dinâmicos de interação no software. As tabelas de dados são apresentadas como amostras ilustrativas, sem validação estatística reportada.]: 'the learners (engineering students from a computer science department) were asked to complete the MIDAS questionnaire proposed by Shearer [33] and recommended by Gardner [4]... It contains 119 multiple choice questions classified by type of intelligence.'
+
+### Critérios de Exclusão (E01 - E04)
+- **E01** (✅ Não): Trata-se de estudo primário que propõe uma abordagem, um modelo conceitual e um protótipo: 'We propose in this paper a novel cooperative learning approach using multiple-intelligence based learners grouping.'
+- **E02** (✅ Não): Publicação em periódico científico com processo de submissão e aceite formal ('Received 7 July 2015; accepted 21 March 2016'), não se tratando de relatório técnico, artigo de opinião ou trabalho de workshop.
+- **E03** (✅ Não): Há coleta de dados e validação prática: 'the learners ... were asked to complete the MIDAS questionnaire' e 'A first prototype of the IF4CL framework has been developed... to demonstrate its feasibility.'
+- **E04** (✅ Não): Não há aviso de retratação ou marca 'RETRACTED'. Publicação com revisão por pares e aceite formal: 'accepted 21 March 2016'.
+
+---
+
+## 2. Passada 2: Critérios de Qualidade (Score: 5.50 / 10.0)
+
+| Critério | Peso | Grau (0/0.5/1.0) | Nota Obtida | Justificativa e Evidência do Artigo |
+| :--- | :---: | :---: | :---: | :--- |
+| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 0.5 | 1.25 | O artigo operacionaliza a Teoria das Inteligências Múltiplas (TIM) como modelo de aprendiz em um diagrama de classes (Figura 1), no qual cada atividade de aprendizagem exige um estilo de inteligência, e a inteligência do aprendiz é avaliada por cada um dos tipos via questionário MIDAS (119 questões), normalizado em escala de 1 a 5 (Tabelas 2 e 3). Também há a Tabela 1, com verbos de ação associados a cada combinação de inteligência e objetivo de Bloom. Contudo, a operacionalização limita-se à fase de pré-aprendizagem e ao protótipo de interface (IF4CL), e o próprio texto afirma que os processos de aprendizagem e pós-aprendizagem ainda não foram implementados ('Future work will handle first the two remaining processes'). As inteligências não são transformadas em conteúdo ou dinâmica de ambiente durante a aprendizagem, o que caracteriza implementação preliminar. |
+| **CQ 2 – Abrangência teórica** | 2,5 | 1 | 2.50 | O artigo fundamenta a TIM explicitamente em Gardner (citações [4–7]), descrevendo a teoria como pluralista e apresentando as oito inteligências (linguística, lógico-matemática, musical, espacial/visual, cinestésica/corporal, interpessoal, intrapessoal e naturalista/ecológica), com definição de cada uma na seção 'Differentiated Pedagogy and Multiple-Intelligence Theory'. Também relaciona a TIM a Bloom e a trabalhos de operacionalização (DISCOVER, Nicholson-Nelson, Paquette), e modela as inteligências no diagrama conceitual da Figura 1. |
+| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 0.5 | 1.00 | A avaliação empírica é restrita: menciona que os participantes eram estudantes de engenharia de um departamento de ciência da computação que responderam ao questionário MIDAS, mas não descreve tamanho amostral real, grupo controle, pré/pós-teste, nem apresenta testes estatísticos. As tabelas (2, 3, 5, 6, 7) são exemplos ilustrativos com 10 aprendizes, não resultados experimentais. O próprio artigo afirma que a avaliação dos resultados do agrupamento será feita em trabalhos futuros ('it will assess the results of the grouping methods'). Há apenas descrição metodológica do algoritmo (PL e AG) e um protótipo sem validação. |
+| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 0 | 0.00 | Não há aplicação prática com estudantes reais em ambiente educacional formal utilizando AVA. O artigo apresenta um protótipo em desenvolvimento (interfaces 'Learner's Space', Figura 6, executadas em localhost) e afirma que 'a first prototype ... has been developed' e que a interface está sendo aprimorada. Os dados das tabelas são ilustrativos. Não há relato de uso em curso, turma ou plataforma funcional de ensino. |
+| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 0.5 | 0.75 | O artigo propõe mecanismos de agrupamento balanceado de aprendizes por inteligência (modelo de programação linear com restrições, seguido de algoritmo genético para balancear a inteligência entre grupos) e atribuição de papéis (coordenador e relator) com base em inteligências interpessoal e linguística. Essa é uma forma de adaptação ao perfil, porém restrita à formação de grupos na fase pré-aprendizagem. Não há recomendação de conteúdos, ajuste dinâmico de dificuldade, alteração de rotas ou tutoria personalizada durante a aprendizagem, que é descrita apenas como trabalho futuro. |
+| **TOTAL PONDERADO** | **10,0** | - | **5.50** | **Atingiu Corte: Sim** |
+
+---
+
+## 3. Passada 3: Extração de Dados Aprofundada
+
+### 3.1 Inventário Detalhado de Métricas e Instrumentos
+
+| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
+| :--- | :--- | :--- |
+| **Escore MIDAS bruto por inteligência** | Estimativa psicométrica da intensidade de cada um dos oito tipos de inteligência múltipla do aprendiz, expressa numa escala de 0 a 100. | Coletada por questionário de autorrelato (MIDAS, de Shearer, recomendado por Gardner), com 119 questões de múltipla escolha. Os escores alimentam a matriz de aprendizes L[8,10]. Modo de coleta adotado: direto. O artigo apresenta uma matriz ilustrativa de 10 aprendizes; não há relato de coleta empírica com um grupo real. |
+| **Escore normalizado de inteligência (1 a 5)** | Conversão do escore bruto em cinco níveis: Muito Alto (80-100), Alto (60-79), Moderado (40-59), Baixo (20-39) e Muito Baixo (0-19). | Aplicada à matriz de aprendizes para gerar a Tabela 3 (matriz normalizada). Serve como base para comparar a intensidade de cada inteligência com o mínimo exigido pela tarefa. |
+| **Tipo de inteligência exigido pela tarefa** | Categoria de inteligência múltipla que uma tarefa de aprendizagem exige para ser concluída. Cada tarefa é associada a uma única inteligência. | Definida pelo instrutor na matriz de tarefas T[4,3] (Tabela 4), a partir da decomposição de uma atividade baseada em inteligências múltiplas em tarefas de inteligência única. Os verbos de ação da Tabela 1 apoiam essa classificação. |
+| **Capacidade da tarefa (número de aprendizes requeridos)** | Quantidade de aprendizes necessária para cada tarefa, definida pelo instrutor. | Parâmetro cj da Tabela 4 e restrição (2) do modelo de programação linear. O tamanho do grupo C é a soma dos cj da atividade (C = 5 no exemplo). |
+| **Intensidade mínima exigida pela tarefa** | Limiar de inteligência abaixo do qual o aprendiz não é considerado apto a executar a tarefa. | Valor mínimo por tarefa na Tabela 4, usado para gerar a matriz de incidência LT. Quando o escore é inferior ao mínimo, o aprendiz é desqualificado para a tarefa. |
+| **Matriz de incidência aprendiz-tarefa (LT)** | Matriz binária que indica se o aprendiz é capaz (1) ou não (0) de executar cada tarefa. | Gerada na fase de inicialização de dados, cruzando L e T (Tabela 5). Variável de decisão da programação linear, com restrições de binaridade (4). |
+| **Intensidade de contribuição aprendiz-tarefa (LTI)** | Valor da inteligência que um aprendiz empenha na execução de uma tarefa específica. | Matriz LTI[10,4] (Tabela 6), usada como coeficiente na função objetivo (soma de LT x LTI) e como base do cálculo de LTI por grupo. |
+| **Soma de intensidade por tarefa e grupo (LTI^h_i) e total** | Soma das intensidades dos aprendizes de um grupo h em uma tarefa i, e soma total dessas intensidades entre todos os grupos que executam a mesma atividade. | Calculada na fase de otimização da solução com o algoritmo genético (Tabela 8) para medir o equilíbrio entre grupos. |
+| **Função de aptidão (fitness) F(LTI^h_i)** | Razão entre a intensidade de um grupo numa tarefa e o total de todos os grupos para a mesma tarefa, comparada à média. | Critério de seleção e substituição no algoritmo genético. Grupos abaixo da média são recombinados com grupos acima dela (Figura 4). |
+| **Escore de interpessoal máximo (coordenador)** | Maior escore da inteligência interpessoal entre os membros do grupo. | Usado para designar automaticamente o coordenador do grupo, calculado como Max(L(i,6)). Proposta teórica sem validação empírica. |
+| **Escore de linguística máximo (relator)** | Maior escore da inteligência linguística entre os membros do grupo. | Usado para designar automaticamente o relator do grupo, calculado como Max(L(i,1)). Proposta teórica sem validação empírica. |
+| **Traços de interação do aprendiz (modo indireto)** | Registros automáticos das interações do aprendiz com um curso de amostra, usados para inferir inteligências. | Descrito apenas como modo alternativo de avaliação (indireto e misto). Não foi aplicado no estudo, que usou exclusivamente o modo direto por simplicidade. |
+
+### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+
+| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
+| :--- | :--- | :--- |
+| **Escore MIDAS bruto por inteligência** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O MIDAS mede as oito inteligências de Gardner, uma por dimensão. Cada escore expressa a predominância de uma inteligência no aprendiz, conforme a pluralidade de inteligências da TIM. O artigo assume que a inteligência dominante orienta a forma como o aprendiz apreende o mundo. |
+| **Escore normalizado de inteligência (1 a 5)** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Transforma a intensidade de cada inteligência em uma escala ordinal comparável entre inteligências, permitindo verificar se o aprendiz atinge o nível exigido por uma tarefa de determinado tipo. |
+| **Tipo de inteligência exigido pela tarefa** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Faz a ponte entre a TIM e o desenho instrucional. Cada tarefa é atribuída a uma inteligência, e os verbos de ação da Tabela 1 combinam as oito inteligências com os níveis da taxonomia de Bloom. |
+| **Intensidade mínima exigida pela tarefa** | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal, Intrapessoal | Os valores de exemplo associam-se às inteligências das tarefas t1 a t4 do estudo (Lógico-Matemática, Linguística, Visual e Interpessoal). O limiar define qual inteligência é suficiente para a tarefa, respeitando a diversidade de inteligências no grupo. |
+| **Matriz de incidência aprendiz-tarefa (LT)** | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal | Indica quais aprendizes possuem a inteligência requerida por cada tarefa. Materializa a correspondência entre o perfil de inteligências do aprendiz e a inteligência exigida pela tarefa. |
+| **Intensidade de contribuição aprendiz-tarefa (LTI)** | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal | Quantifica quanto da inteligência específica da tarefa o aprendiz traz. A função objetivo maximiza essa contribuição, levando à atribuição de aprendizes com inteligências fortes às tarefas correspondentes. |
+| **Função de aptidão (fitness) F(LTI^h_i)** | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal, Intrapessoal | Avalia o equilíbrio de inteligências para cada tarefa entre grupos, evitando grupos fracos em uma mesma inteligência. Relaciona-se à noção de heterogeneidade de perfis defendida pela TIM. |
+| **Escore de interpessoal máximo (coordenador)** | Interpessoal | A inteligência interpessoal, definida como a capacidade de trabalhar e colaborar com outros, é usada para atribuir o papel de coordenador, que gerencia a comunicação do grupo. |
+| **Escore de linguística máximo (relator)** | Linguística | A inteligência linguística, relacionada à comunicação oral e escrita, é usada para atribuir o papel de relator, responsável pelo resumo final. |
+| **Traços de interação do aprendiz (modo indireto)** | Interpessoal, Intrapessoal | Interações com o conteúdo e com colegas poderiam revelar traços interpessoais e intrapessoais. O artigo não detalha essa correspondência, apenas a menciona como possibilidade futura. |
+
+### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
+
+| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| :--- | :--- | :--- |
+| **Escore normalizado de inteligência (1 a 5), Intensidade mínima exigida pela tarefa, Tipo de inteligência exigido pela tarefa, Capacidade da tarefa (número de aprendizes requeridos)** | Regra de elegibilidade (LT = 1 se o escore for maior ou igual ao mínimo) seguida de programação linear inteira binária (modelo de GAP), que maximiza a soma de LT x LTI sujeita a: cada aprendiz em no máximo uma tarefa; cada tarefa com cj aprendizes; tamanho do grupo C; variáveis binárias. O limite inferior de intensidade é reduzido progressivamente enquanto houver aprendizes não alocados. | Formação inicial de grupos de aprendizes atribuídos a tarefas da atividade, de acordo com o perfil de inteligências de cada um. A personalização ocorre pela atribuição de tarefas compatíveis com a inteligência dominante do aprendiz. |
+| **Soma de intensidade por tarefa e grupo (LTI^h_i) e total, Função de aptidão (fitness) F(LTI^h_i)** | Algoritmo genético com população inicial dada pela solução da programação linear, seleção por ordenação crescente da aptidão, cruzamento entre a tarefa de menor contribuição e a de maior contribuição, e substituição dos pais pelos descendentes se a aptidão for melhor que a média (Figura 4). | Rebalanceamento dinâmico da composição dos grupos: aprendizes trocam de grupo, mantendo a mesma tarefa, para equilibrar a intensidade de inteligência entre grupos que executam a mesma atividade. |
+| **Escore de interpessoal máximo (coordenador), Escore de linguística máximo (relator)** | Regra de decisão baseada em máximo: Max(L(i,6)) para o coordenador e Max(L(i,1)) para o relator entre os membros de cada grupo. | Atribuição automática de papéis dentro do grupo (coordenador e relator), com permissões de gerenciamento de comunicação e de submissão do trabalho no ambiente IF4CL. |
+| **Escore MIDAS bruto por inteligência, Escore normalizado de inteligência (1 a 5)** | Não há técnica computacional específica para este fluxo além da normalização por faixas; a Tabela 3 é a saída direta da conversão de escalas. | Perfil de inteligências do aprendiz exibido e usado para organizar o trabalho em grupo e as tarefas, no espaço do aprendiz da interface IF4CL. O artigo não descreve mecanismo de exibição de perfil ao aprendiz. |
+
+### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+
+- **Formação de grupos cooperativos baseada em inteligências múltiplas, com otimização combinada de programação linear e algoritmo genético para equilibrar a intensidade de inteligência entre grupos que realizam a mesma tarefa.**: Apresentada como contribuição teórica e de arquitetura, com um exemplo numérico ilustrativo (10 aprendizes, 4 tarefas). O artigo não relata ganhos empíricos de aprendizagem, engajamento ou desempenho. Os autores declaram que a avaliação dos resultados de agrupamento é trabalho futuro.
+- **Modelo jigsaw (quebra-cabeça) em três fases, com trabalho individual, grupos de especialistas e reconstituição dos grupos, combinado com a atribuição de papéis de coordenador e relator.**: Descrito como método de realização da aprendizagem cooperativa no IF4CL. Não há resultados experimentais. A fase de trabalho individual permite a avaliação individual de cada aprendiz.
+
+### 3.5 Síntese Pedagógica e Técnica
+
+* **Benefícios Reportados:** Benefícios pedagógicos reportados (com base em estudos citados na revisão, não no experimento do artigo): maior interação e discussão, aprendizagem mais eficaz, desenvolvimento de habilidades de cooperação e pensamento crítico, e apoio à diversidade de perfis. Benefícios técnicos propostos: modelo formal de grupos como GAP, arquitetura IF4CL com base de conhecimento e subsistemas pré-aprendizagem, aprendizagem e pós-aprendizagem, interface intuitiva que exige pouco treinamento do instrutor, e atribuição automática de papéis.
+* **Desafios e Limitações:** Ausência de validação empírica dos agrupamentos e dos ganhos de aprendizagem, com protótipo apenas demonstrativo. Uso exclusivo do modo direto (autorrelato via MIDAS), sem o modo indireto ou misto implementado. Cada tarefa é atribuída a uma única inteligência, o que é uma simplificação da TIM. Dependência da classificação prévia de tarefas pelo instrutor. Limitação de considerar apenas a inteligência dominante quando há múltiplas. Dificuldade de equilibrar grupos com inteligências e tamanhos variados. Capacidade de tratar apenas uma atividade por vez no modelo. Os autores reconhecem que as abordagens de agrupamento revisadas (PSO, crowding evolutivo, DIANA, k-means) têm limitações próprias, e que o DIANA não oferece avaliação individual.
+* **Neurodivergência e Acessibilidade:** Não abordado

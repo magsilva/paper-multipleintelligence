@@ -1,0 +1,148 @@
+{
+  "id": "15",
+  "nomeArquivo": "15 Exploring the Teaching Reform of Music Appreciation Course in Polytechnic Institutions Combined with Students’ Memory Characteristics.pdf",
+  "titulo": "Exploring the Teaching Reform of Music Appreciation Course in Polytechnic Institutions Combined with Students’ Memory Characteristics",
+  "triagem": {
+    "titulo_identificado": "Exploring the Teaching Reform of Music Appreciation Course in Polytechnic Institutions Combined with Students’ Memory Characteristics",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Available online January 31, 2024"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo envolve uma intervenção prática de ensino e testes/avaliações aplicados em sala de aula de música, configurando uma aplicação educacional com suporte computacional/modelagem, embora não utilize um AVA formal completo.",
+        "evidencia": "The second stage is the implementation stage of music appreciation teaching reform, using the multiple intelligences music appreciation teaching model designed in this paper to practice teaching for 30 students in the experimental class..."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo extrai e analisa dados práticos de desempenho, habilidades e interações dos estudantes (pré-testes e pós-testes em múltiplas dimensões musicais) correlacionando-os empiricamente à Teoria das Inteligências Múltiplas.",
+        "evidencia": "To verify the effect of this paper’s music appreciation course reform based on multiple intelligences, the experiment chooses 60 students from M school as the experimental subjects... the pre and post-test data obtained were compared and analyzed."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário contendo experimento próprio com alunos e coleta de dados inédita."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Applied Mathematics and Nonlinear Sciences)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com turmas experimentais e de controle."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received December 26, 2023; Accepted January 4, 2024; Available online January 31, 2024. Sem avisos de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:13:42.164Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo menciona a Teoria das Inteligências Múltiplas (TIM) e propõe um modelo de ensino de apreciação musical baseado nela ('The ‘immersion’ teaching of music appreciation course is reformed in this paper, using the theory of Multiple Intelligences (MI)...'), mas a operacionalização matemática/computacional foca primariamente em redes de memória (LSTM) e rastreamento de conhecimento baseados em características musicais e emocionais, sem detalhar de forma robusta como cada inteligência específica de Gardner foi modelada individualmente em variáveis do sistema."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "Embora o artigo cite repetidamente a Teoria das Inteligências Múltiplas (TIM) e proponha um modelo conceitual ('Multiple Intelligences Music Appreciation 'Immersion' Teaching Model'), a fundamentação teórica detalhada sobre as categorias de inteligências de Gardner e sua tradução conceitual para o domínio educacional é superficial, priorizando o formalismo matemático de processamento de sinal e redes neurais."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta rigor metodológico claro na avaliação empírica, incluindo a seleção de uma amostra de 60 estudantes divididos em classe experimental (30) e classe controle (30), aplicação de pré e pós-testes, testes de homogeneidade prévia, e uso de testes estatísticos formais (como teste t para amostras independentes via SPSS 23.0) para comparar os resultados."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A intervenção foi aplicada em um contexto educacional real com estudantes reais ('the experiment chooses 60 students from M school as the experimental subjects, 30 students are chosen as the experimental class and 30 students are chosen as the control class') durante um curso prático de apreciação musical de 4 semanas."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O estudo desenvolve um modelo de rastreamento de conhecimento baseado em memória (MKVMN) que capta a dificuldade e a habilidade de aprendizado do aluno, o que possui potencial para adaptação. No entanto, o artigo não demonstra a implementação prática de mecanismos ativos de personalização ou recomendação automatizada customizada em tempo de execução para os alunos."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 6.75,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Exploring the Teaching Reform of Music Appreciation Course in Polytechnic Institutions Combined with Students’ Memory Characteristics",
+    "autores": [
+      "Han Yue"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Coeficiente de Dificuldade da Questão (dt)",
+        "descricao": "Mede o nível de dificuldade de uma questão musical com base na porcentagem de alunos que responderam corretamente.",
+        "como_foi_utilizada": "Calculado a partir da proporção de respostas corretas em relação ao total de alunos no conjunto de dados de interação."
+      },
+      {
+        "nome": "Habilidade de Aprendizagem Apreciativa Individual (at)",
+        "descricao": "Representa a capacidade atual de aprendizagem do aluno inferida a partir de sua sequência histórica de interações.",
+        "como_foi_utilizada": "Calculada como a diferença entre a taxa de acertos e a taxa de erros do aluno ao longo do intervalo de índice de tempo [0, t]."
+      },
+      {
+        "nome": "Pontuação de Capacidade de Apreciação Musical",
+        "descricao": "Métricas multidimensionais avaliando o senso musical, ressonância emocional, conhecimentos básicos, análise musical, história da música e habilidade de audição.",
+        "como_foi_utilizada": "Coletadas por meio de testes pré-teste e pós-teste aplicados individualmente aos alunos e analisados estatisticamente via SPSS 23.0."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Pontuação de Capacidade de Apreciação Musical (Senso musical e Habilidade de audição)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Mapeia diretamente a inteligência musical, avaliando a percepção auditiva, o discernimento e a sensibilidade aos elementos acústicos e estruturais das obras musicais."
+      },
+      {
+        "metrica": "Ressonância Emocional e Análise Musical",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Envolve a interpretação interna dos sentimentos despertados pela música (intrapessoal) e a capacidade analítica de estruturar o conhecimento e a história musical."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Coeficiente de Dificuldade da Questão (dt)",
+          "Habilidade de Aprendizagem Apreciativa (at)",
+          "Respostas dos alunos (rit)"
+        ],
+        "tecnica_computacional": "Modelo de rastreamento de conhecimento em rede de memória com fusão multi-característica (MKVMN) combinado com a Teoria de Resposta ao Item (IRT) e redes LSTM.",
+        "mecanismo_adaptacao": "Previsão da probabilidade de acerto do aluno em conceitos de conhecimento musical e personalização do nível de dificuldade e progressão do conteúdo no ambiente de ensino imersivo."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Modelo de ensino 'imersivo' de apreciação musical baseado na Teoria das Inteligências Múltiplas integrado ao rastreamento de conhecimento por rede de memória (MKVMN).",
+        "evidencia_ou_resultado": "O grupo experimental obteve uma pontuação total média de apreciação musical de 10.21 contra 7.78 do grupo controle, representando um ganho de 2.43 pontos (diferença estatisticamente significativa com p < 0.001)."
+      }
+    ],
+    "beneficios": "Melhoria estatisticamente significativa na habilidade global de apreciação musical dos estudantes, com destaque para ressonância emocional, análise musical e capacidade de escuta. Do ponto de vista técnico, o modelo MKVMN apresentou uma eficácia de rastreamento de conhecimento 0.15 a 0.21 superior aos modelos tradicionais.",
+    "desafios_limitacoes": "O estudo focou em instituições politécnicas onde a educação musical costuma ser secundarizada, havendo limitações na generalização para outras áreas e necessidade de otimização contínua dos dados de características emocionais da música.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

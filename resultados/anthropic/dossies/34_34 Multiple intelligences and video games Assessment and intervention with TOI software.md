@@ -2,7 +2,7 @@
 
 * **Arquivo:** `34 Multiple intelligences and video games Assessment and intervention with TOI software.pdf`
 * **Título Oficial:** Multiple intelligences and video games: Assessment and intervention with software TOI
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-02T22:14:39.805Z
 

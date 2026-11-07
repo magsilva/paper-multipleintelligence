@@ -2,7 +2,7 @@
 
 * **Arquivo:** `67 Comp Applic In Engineering - 2023 - Quesada‐Real - Applying active learning by contextualizing robotic applications to.pdf`
 * **Título Oficial:** Applying active learning by contextualizing robotic applications to historical heritage
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-02T22:17:12.055Z
 

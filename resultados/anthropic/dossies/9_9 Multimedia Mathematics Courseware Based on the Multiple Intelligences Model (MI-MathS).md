@@ -2,7 +2,7 @@
 
 * **Arquivo:** `9 Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS).pdf`
 * **Título Oficial:** Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2008
 * **Data do Processamento:** 2026-11-02T22:11:33.726Z
 

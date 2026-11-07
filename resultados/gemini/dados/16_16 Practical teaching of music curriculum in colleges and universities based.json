@@ -1,0 +1,167 @@
+{
+  "id": "16",
+  "nomeArquivo": "16 Practical teaching of music curriculum in colleges and universities based.pdf",
+  "titulo": "Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory",
+  "triagem": {
+    "titulo_identificado": "Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Available online January 31, 2024"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza uma plataforma de informação baseada em tecnologia (smart classroom information platform / cloud web application) com recursos de vídeo, testes e recomendação personalizada, configurando um ambiente digital educacional interativo.",
+        "evidencia": "guided by the theory of multiple intelligences, the collection of piano music teaching resources is carried out by using the informationization platform... smart classroom information platform (cloud web application)"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo aplica modelos matemáticos avançados (Fuzzy-CDF e algoritmo Apriori) e algoritmos de recomendação baseados em enxame de partículas para analisar dados empíricos de desempenho e interações dos estudantes, relacionando-os empiricamente às dimensões da Teoria das Inteligências Múltiplas com validação estatística formal (testes t e correlações).",
+        "evidencia": "Based on the theory of multiple intelligences, it mainly includes eight aspects: linguistic intelligence (A), musical intelligence (B)... A T-test was conducted to analyze how personalized learning of piano music correlates with multiple intelligences in the multivariate blended teaching model"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário que conduziu um experimento prático de ensino com duas turmas (classes experimental e controle)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico com processo formal de avaliação por pares (Received December 26, 2023, Accepted January 3, 2024)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e teste de campo real envolvendo duas turmas com 120 alunos (60 em cada classe) ao longo de um semestre."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico revisado por pares, sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:14:29.950Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) combinada com uma sala de aula invertida e modelos computacionais (Fuzzy-CDF e algoritmo Apriori) para modelar as dimensões cognitivas e de aprendizagem dos alunos em um curso de piano, conforme descrito na Seção 3 e Seção 4."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, baseando-se explicitamente nos conceitos de Gardner sobre as inteligências múltiplas (incluindo inteligência musical, linguística, lógico-matemática, espacial, corporal-cinestésica, interpessoal, intrapessoal e naturalista), detalhando sua estrutura e aplicação na educação musical (Seção 3.1)."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta alto rigor metodológico, utilizando um estudo quase-experimental com duas turmas (grupo experimental e grupo controle de 60 alunos cada), testes estatísticos formais (como testes t de amostras independentes), análise de confiabilidade (alfa de cronbach de 0.902) e métricas detalhadas (Seção 5.1 e 5.2)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorreu em um contexto educacional real e formal, envolvendo estudantes do primeiro ano do curso de música da University of H Conservatory of Music em T City, utilizando uma plataforma de tecnologia da informação para o ensino misto (Seção 1 e Seção 5.1)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente implementa mecanismos ativos de personalização e adaptação utilizando o modelo Fuzzy-CDF para quantificar o nível cognitivo, o algoritmo Apriori para sequenciamento de conhecimento e o algoritmo de otimização por enxame de partículas binário (NFSBPSO) para recomendar recursos de aprendizagem personalizados de acordo com as necessidades dos alunos (Seção 4)."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory",
+    "autores": [
+      "Tao Sun"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Nível de Conhecimento Cognitivo (Fuzzy-CDF)",
+        "descricao": "Quantificação do nível cognitivo do estudante em relação aos pontos de conhecimento de piano com base em respostas de testes, considerando fatores de descuido e adivinhação.",
+        "como_foi_utilizada": "Modelagem matemática baseada na Teoria de Resposta ao Item (IRT) e conjuntos fuzzy para avaliar o domínio dos tópicos a partir de questionários aplicados na plataforma."
+      },
+      {
+        "nome": "Resultados de Testes de Habilidades de Piano",
+        "descricao": "Avaliação de desempenho em dimensões como harmonia ao teclado, arranjo de canções, tocar e cantar, teoria musical, audição, memória rítmica e melódica.",
+        "como_foi_utilizada": "Questionários e testes pré e pós-experimentais aplicados em classes experimental e de controle."
+      },
+      {
+        "nome": "Capacidade de Reconhecimento de Notas",
+        "descricao": "Mensuração da habilidade de leitura à primeira vista e reconhecimento de notas musicais sob condições controladas (andamento 55, execução única sem pré-visualização).",
+        "como_foi_utilizada": "Testes práticos individuais com 20 peças selecionadas do 'Piano Sight-reading and Rhythm Training Tutorial'."
+      },
+      {
+        "nome": "Múltiplas Inteligências (8 Dimensões)",
+        "descricao": "Avaliação do desenvolvimento de competências associadas à Teoria das Inteligências Múltiplas (linguística, musical, lógico-matemática, espacial, corporal-cinestésica, auto-cognitiva, interpessoal e museológica).",
+        "como_foi_utilizada": "Testes estatísticos (T-test para amostras independentes) aplicados no final do semestre para correlacionar o aprendizado personalizado com as inteligências múltiplas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Capacidade de Reconhecimento de Notas e Audição",
+        "inteligencias_relacionadas": [
+          "Musical",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Avalia diretamente a sensibilidade a timbre, altura e ritmo musicais, além da tradução visual da partitura para a execução instrumental."
+      },
+      {
+        "metrica": "Auto-cognição e Atitudes Emocionais",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Mede a capacidade de integrar sentimentos pessoais na música, internalizando o conhecimento e guiando o comportamento de execução instrumental."
+      },
+      {
+        "metrica": "Harmonia ao Teclado, Arranjo e Execução",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Envolve o raciocínio estrutural da teoria musical e a coordenação motora fina exigida para tocar o piano."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Nível de Conhecimento Cognitivo (Fuzzy-CDF)",
+          "Conjunto de Pontos de Conhecimento Não Dominados"
+        ],
+        "tecnica_computacional": "Algoritmo Apriori para mineração de regras de associação combinado com grafo de conhecimento",
+        "mecanismo_adaptacao": "Geração automatizada de uma sequência personalizada de pontos de conhecimento adequada ao perfil de lacunas de aprendizado do aluno."
+      },
+      {
+        "metricas_usadas": [
+          "Sequência de Pontos de Conhecimento",
+          "Nível Cognitivo do Aluno"
+        ],
+        "tecnica_computacional": "Algoritmo de Enxame de Partículas Binário com inicialização caótica (NFSBPSO), estratégia de atualização de piores partículas e perturbação de partículas ótimas",
+        "mecanismo_adaptacao": "Recomendação personalizada de recursos de aprendizagem de música para piano (vídeos, materiais e tarefas) alinhados às necessidades específicas do estudante."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Modelo de Ensino Híbrido Múltiplo baseado na Teoria das Inteligências Múltiplas e Sala de Aula Invertida com Recomendações Personalizadas por Algoritmos Evolutivos",
+        "evidencia_ou_resultado": "A classe experimental apresentou uma média geral de 92.33 pontos (10.21 pontos superior à classe controle). A memória melódica aumentou 18.78% e a habilidade de reconhecimento de notas apresentou diferença média pré/pós-teste de 8.4 pontos (contra 2.6 no grupo controle)."
+      }
+    ],
+    "beneficios": "O modelo híbrido promoveu melhoria significativa nas habilidades musicais, aumento do engajamento emocional, personalização eficiente dos conteúdos conforme a dificuldade e profundidade desejadas, e estímulo ao pensamento independente por meio da sala de aula invertida.",
+    "desafios_limitacoes": "O estudo não relata explicitamente limitações técnicas ou computacionais no artigo, focando nos resultados positivos da implementação prática em uma instituição.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

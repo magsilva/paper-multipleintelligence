@@ -1,20 +1,20 @@
 # Relatório de Comparação: Gabarito Danilo vs. GEMINI
 
 * **Provedor Analisado:** GEMINI
-* **Data da Comparação:** 03/11/2026, 09:11:46
+* **Data da Comparação:** 06/11/2026, 22:53:44
 * **Gabarito Utilizado:** `referencia/gabarito_danilo.csv`
 * **Arquivo Analisado:** `C:\Users\Danilus04\Documents\Faculdade\LeitorArtigo\resultados\gemini\tabelas\tabela_revisao_sistematica.csv`
-* **Total de Artigos Comparados:** 21
+* **Total de Artigos Comparados:** 23
 
 ## 1. Resumo das Métricas de Validação
 
 | Métrica | Valor Obtido |
 | :--- | :---: |
-| **Acurácia (Concordância Geral)** | **81.0%** (17/21) |
-| **Precisão (Precision)** | **76.9%** |
-| **Revocação (Recall / Sensibilidade)** | **90.9%** |
-| **F1-Score** | **83.3%** |
-| **Verdadeiros Positivos (TP)** | 10 |
+| **Acurácia (Concordância Geral)** | **82.6%** (19/23) |
+| **Precisão (Precision)** | **80.0%** |
+| **Revocação (Recall / Sensibilidade)** | **92.3%** |
+| **F1-Score** | **85.7%** |
+| **Verdadeiros Positivos (TP)** | 12 |
 | **Verdadeiros Negativos (TN)** | 7 |
 | **Falsos Positivos (FP - IA aprovou o que foi excluído)** | 3 |
 | **Falsos Negativos (FN - IA rejeitou o que foi aceito)** | 1 |
@@ -25,9 +25,11 @@
 | :---: | :--- | :---: | :---: | :---: | :--- | :--- |
 | 1 | Adapting to intelligence profile in an adaptive educational system | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 2 | A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
+| 7 | An adaptive e-learning system based on Gardner's eight intelligence theory | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 8 | Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 9 | Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS) | Excluído | Aprovado | ❌ Não | I05: Gabarito=Não vs IA=Sim [Bom] | Aprovado para RSL |
 | 10 | Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences | Excluído | Rejeitado | ✅ Sim | Nenhuma | Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim) |
+| 11 | Identification of the Learning Behavior of the Students for Education Personalization | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 14 | Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills | Aceito | Aprovado | ✅ Sim | Nenhuma | Aprovado para RSL |
 | 17 | Educational Practices to Enhance Learners' Intrinsic Motivation — Based on the Learning Process of Medical Students in a Specialized Creative Integration Project | Excluído | Aprovado | ❌ Não | I04: Gabarito=Não vs IA=Sim [Médio]; I05: Gabarito=Não vs IA=Sim [Médio] | Aprovado para RSL |
 | 25 | An intelligent tutoring system for new student model using fuzzy soft set-based hybrid optimization algorithm | Aceito | Rejeitado | ❌ Não | I04: Gabarito=Sim vs IA=Não [Ruim]; I05: Gabarito=Sim vs IA=Não [Ruim] | Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim) |

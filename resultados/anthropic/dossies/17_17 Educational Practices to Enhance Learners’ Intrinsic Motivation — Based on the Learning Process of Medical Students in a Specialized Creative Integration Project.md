@@ -2,7 +2,7 @@
 
 * **Arquivo:** `17 Educational Practices to Enhance Learners’ Intrinsic Motivation — Based on the Learning Process of Medical Students in a Specialized Creative Integration Project.pdf`
 * **Título Oficial:** Educational Practices to Enhance Learners' Intrinsic Motivation — Based on the Learning Process of Medical Students in a Specialized Creative Integration Project
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-02T22:13:33.712Z
 

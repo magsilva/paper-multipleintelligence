@@ -2,7 +2,7 @@
 
 * **Arquivo:** `10 Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences.pdf`
 * **Título Oficial:** Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2016
 * **Data do Processamento:** 2026-11-02T22:11:52.146Z
 

@@ -1,0 +1,270 @@
+{
+  "id": "04",
+  "nomeArquivo": "04 Boosting_Performance_Classification_of_Multiple_Intelligence_Learning_Styles_in_Learning_Management_System_Using_Feature_Extraction_Technique.pdf",
+  "titulo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+  "triagem": {
+    "titulo_identificado": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "979-8-3503-8965-4/24/$31.00 © 2024 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Abstract— The demand for personalized and adaptive learning according to learner needs..."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2024 International Conference on ICT for Smart Society (ICISS)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo utiliza um ambiente virtual de aprendizagem formal (Moodle) implementado em contexto real de ensino com estudantes de pós-graduação.",
+        "evidencia": "The Learning Management System (LMS) is the part that collects student interaction data in this study. The LMS is used by students of the Professional Teacher Education Study Programme (PPG) at Musamus University in Merauke, Papua."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Analisa dados práticos de desempenho e interação (logs, tempo, acessos) extraídos do LMS correlacionando-os empiricamente às dimensões da Teoria das Inteligências Múltiplas.",
+        "evidencia": "This research uses data analysis methods, including data collection from learning interactions with the module-based Learning Management System (LMS)... using the Multiple Intelligences Inventory to obtain the dominant intelligence class value"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research aims to improve the classification performance of multiple intelligence learning styles detection in online learning by applying feature extraction techniques to the dataset."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "2024 International Conference on ICT for Smart Society (ICISS) | Authorized licensed use limited to: Universidade Tecnologica Federal do Parana."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The experimental results show that the SVM classification performance accuracy reaches 83.33% on the dataset using SVD..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on November 06,2026 at 12:59:25 UTC from IEEE Xplore."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:10:32.180Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) mapeando interações e atividades de estudantes em um ambiente Moodle LMS para 22 atributos divididos em 5 categorias de inteligência (lógico-matemática, verbal-linguística, visual-espacial, interpessoal e intrapessoal), conforme detalhado na Tabela I e na seção de materiais e métodos."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é baseada nos conceitos de Howard Gardner e no inventário de Múltiplas Inteligências de Walter McKenzie, conceituando claramente as dimensões e os estilos de aprendizagem associados, como explicitado na introdução e na seção de aparatos."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta rigor metodológico robusto, descrevendo a amostra (66 estudantes), divisão de conjuntos de treino/teste (80/20), uso de técnicas de balanceamento (SMOTE-Tomek), redução de dimensionalidade (ICA e SVD), validação cruzada de 10 pastas (10-fold cross-validation), além de métricas de avaliação (precisão, revocação, f1-score) e testes estatísticos formais (Wilcoxon signed-rank)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorreu com estudantes reais de um contexto educacional formal (programa de educação de professores na Universidade Musamus em Merauke, Papua) utilizando dados de interação em um Ambiente Virtual de Aprendizagem (Moodle LMS) coletados ao longo de três meses."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O artigo foca exclusivamente na detecção e classificação preditiva dos estilos de aprendizagem baseados na TIM usando machine learning, sem implementar mecanismos de adaptação ou personalização ativa em tempo real para o aluno dentro do ambiente."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0,
+    "score_total": 8.5,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "autores": [
+      "Gerzon Jokomen Maulany",
+      "Paulus Insap Santosa",
+      "Indriana Hidayah"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Att01_T",
+        "descricao": "Tempo alocado para formulação de conceitos e estratégias de resolução de problemas em tarefas (Assignment).",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Tarefas."
+      },
+      {
+        "nome": "Att01_N",
+        "descricao": "Quantidade de acessos a conceitos e soluções para resolução de problemas em tarefas.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Tarefas."
+      },
+      {
+        "nome": "Att02_T",
+        "descricao": "Duração do tempo colaborando para criar modelos e respostas para resolução de problemas em fóruns.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Fórum."
+      },
+      {
+        "nome": "Att02_N",
+        "descricao": "Número de acessos e interações para desenvolver modelos e soluções de problemas em fóruns.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Fórum."
+      },
+      {
+        "nome": "Att03_T",
+        "descricao": "Duração do tempo dedicado ao aprofundamento do material de estudo (Book/Material).",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em Livros e Materiais."
+      },
+      {
+        "nome": "Att03_N",
+        "descricao": "Número de acessos para aprofundamento do material de aprendizagem.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em Livros e Materiais."
+      },
+      {
+        "nome": "Att04_T",
+        "descricao": "Tempo despendido estudando/lendo o guia de estudo e acessando arquivos de áudio via URL.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att04_N",
+        "descricao": "Quantidade de acessos a arquivos de áudio e leitura de instruções de aprendizagem via URL.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att05_T",
+        "descricao": "Tempo despendido aprendendo materiais em formatos PPT e PDF (Folder/Material).",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em Pastas e Materiais."
+      },
+      {
+        "nome": "Att05_N",
+        "descricao": "Número de acessos a materiais de aprendizagem em formatos PPT e PDF.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em Pastas e Materiais."
+      },
+      {
+        "nome": "Att06_T",
+        "descricao": "Duração do tempo gasto interagindo e engajando-se em atividades de aprendizagem simulada (Fórum, OU Blog, Questionário).",
+        "como_foi_utilizada": "Coletado a partir dos logs de interação do Moodle em Fóruns, Blogs e Questionários."
+      },
+      {
+        "nome": "Att06_N",
+        "descricao": "Número de acessos para interagir e engajar-se em atividades de simulação de aprendizagem.",
+        "como_foi_utilizada": "Coletado a partir dos logs de interação do Moodle em Fóruns, Blogs e Questionários."
+      },
+      {
+        "nome": "Att07_T",
+        "descricao": "Tempo despendido estudando e acessando gravações de aulas via URL.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att07_N",
+        "descricao": "Quantidade de acessos para estudar e acessar gravações de aulas.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att08_T",
+        "descricao": "Tempo gasto engajando-se na colaboração e discussão explorando as causas do problema em fóruns.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Fórum."
+      },
+      {
+        "nome": "Att08_N",
+        "descricao": "Quantidade de acessos à colaboração e discussão para explorar as causas do problema.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Fórum."
+      },
+      {
+        "nome": "Att09_T",
+        "descricao": "Tempo gasto estudando resultados de discussões e reforço da aprendizagem via URL.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att09_N",
+        "descricao": "Quantidade de acessos para aprender a partir de discussões e reforço da aprendizagem.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle em URLs."
+      },
+      {
+        "nome": "Att10_T",
+        "descricao": "Tempo dedicado a concluir tarefas, elaborar planos de ação e refletir (Assignment).",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Tarefas."
+      },
+      {
+        "nome": "Att10_N",
+        "descricao": "Quantidade de acesso a atividades para conclusão de lição de casa, planos de ação e reflexão.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente de Tarefas."
+      },
+      {
+        "nome": "Att11_T",
+        "descricao": "Tempo gasto com introspecção e autoavaliação (UO Blog).",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente UO Blog."
+      },
+      {
+        "nome": "Att11_N",
+        "descricao": "Frequência de engajamento em atividades de autoavaliação.",
+        "como_foi_utilizada": "Coletado a partir dos arquivos de log de interação do Moodle no componente UO Blog."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Att01_T e Att01_N",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede o tempo e o acesso dedicados a estratégias de resolução de problemas e conceitos lógicos em tarefas e fóruns."
+      },
+      {
+        "metrica": "Att03_T, Att03_N, Att04_T e Att04_N",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Avalia o tempo e a frequência de leitura de materiais aprofundados, guias de estudo e arquivos de áudio textuais."
+      },
+      {
+        "metrica": "Att05_T, Att05_N, Att06_T, Att06_N, Att07_T e Att07_N",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Mede o engajamento com apresentações visuais (PPT/PDF), simulações e gravações de aulas."
+      },
+      {
+        "metrica": "Att08_T, Att08_N, Att09_T e Att09_N",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Captura o tempo e os acessos em interações sociais colaborativas, discussões em grupo e reforço coletivo."
+      },
+      {
+        "metrica": "Att10_T, Att10_N, Att11_T e Att11_N",
+        "inteligencias_relacionadas": [
+          "Intrapersonal"
+        ],
+        "como_se_relaciona": "Monitora atividades individuais voltadas para planejamento pessoal, reflexão, introspecção e autoavaliação."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Att01_T a Att11_N (22 atributos de interação do LMS)"
+        ],
+        "tecnica_computacional": "Técnicas de extração de características (Independent Component Analysis - ICA e Singular Value Decomposition - SVD), combinadas com SMOTE-Tomek para balanceamento e classificadores de Machine Learning (K-NN, Random Forest e Support Vector Machine)",
+        "mecanismo_adaptacao": "Detecção automatizada e baseada em dados do estilo de aprendizagem dominante baseado na Teoria das Inteligências Múltiplas a partir dos rastros de interação no LMS Moodle"
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso do classificador SVM combinado com a técnica de extração de características SVD (DS_SMOTE_Tomek+SVD)",
+        "evidencia_ou_resultado": "Alcançou a maior acurácia de classificação de 83,33%, com 83% de precisão, 83% de revocação e 83% de F1-score."
+      },
+      {
+        "adaptacao": "Uso do classificador SVM combinado com a técnica de extração de características ICA (DS_SMOTE_Tomek+ICA)",
+        "evidencia_ou_resultado": "Atingiu uma acurácia de 80,56%, com 81% de precisão, 81% de revocação e 80% de F1-score."
+      },
+      {
+        "adaptacao": "Uso do classificador Random Forest combinado com SVD (DS_SMOTE_Tomek+SVD)",
+        "evidencia_ou_resultado": "Alcançou uma acurácia de 80,11%, com 84% de precisão, 80% de revocação e 81% de F1-score."
+      }
+    ],
+    "beneficios": "O estudo demonstrou que a aplicação de técnicas de extração de características (ICA e SVD) e de balanceamento de dados (SMOTE-Tomek) melhora significativamente o desempenho de classificação dos estilos de aprendizagem baseados em inteligências múltiplas em ambientes e-learning, superando pesquisas anteriores (aumentos de acurácia de até 10,30% com SVD+SVM).",
+    "desafios_limitacoes": "O conjunto de dados inicial era pequeno (66 instâncias) e altamente desbalanceado entre as classes de inteligências múltiplas. Os autores apontam que ainda são necessárias mais características de suporte para melhorar a detecção em datasets multidimensionais.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

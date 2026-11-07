@@ -2,7 +2,7 @@
 
 * **Arquivo:** `80 Visually Impaired Children's Acceptances on Assistive Courseware.pdf`
 * **Título Oficial:** Visually Impaired Children's Acceptances on Assistive Courseware
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2011
 * **Data do Processamento:** 2026-11-02T22:41:44.937Z
 

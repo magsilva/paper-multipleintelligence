@@ -2,7 +2,7 @@
 
 * **Arquivo:** `31 Facilitating Multiple Intelligences Through Multimodal Learning Analytics.pdf`
 * **Título Oficial:** FACILITATING MULTIPLE INTELLIGENCES THROUGH MULTIMODAL LEARNING ANALYTICS
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2018
 * **Data do Processamento:** 2026-11-02T22:37:40.435Z
 

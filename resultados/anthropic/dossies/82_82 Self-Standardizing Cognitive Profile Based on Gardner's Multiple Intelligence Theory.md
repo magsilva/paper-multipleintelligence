@@ -2,7 +2,7 @@
 
 * **Arquivo:** `82 Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory.pdf`
 * **Título Oficial:** Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory
-* **Autores:** N/A
+* **Autores:** -
 * **Ano:** 2016
 * **Data do Processamento:** 2026-11-02T22:17:50.651Z
 

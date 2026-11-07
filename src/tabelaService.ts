@@ -8,6 +8,18 @@ import type { DossieArtigo } from './types.ts';
  */
 export class TabelaService {
   /**
+   * Formata arrays ou valores únicos em string segura separada por delimitador.
+   */
+  private static formatarLista(valor: any, separador: string = ', '): string {
+    if (!valor) return '-';
+    if (Array.isArray(valor)) {
+      const itens = valor.filter(v => v !== undefined && v !== null).map(v => String(v).trim());
+      return itens.length > 0 ? itens.join(separador) : '-';
+    }
+    return String(valor).trim() || '-';
+  }
+
+  /**
    * Sanitiza strings para tabelas Markdown (remove quebras de linha e pipes).
    */
   private static limparTexto(texto?: string): string {
@@ -179,7 +191,8 @@ export class TabelaService {
         const inv = mapaInventario.get(rel.metrica.trim().toLowerCase());
         const desc = this.limparTexto(inv?.desc || '-');
         const uso = this.limparTexto(inv?.uso || '-');
-        const tims = this.limparTexto(rel.inteligencias_relacionadas.join(', '));
+        const listaTims = (rel as any).inteligencias_relacionadas || (rel as any).inteligences_relacionadas;
+        const tims = this.limparTexto(this.formatarLista(listaTims));
         const como = this.limparTexto(rel.como_se_relaciona);
 
         const linha = `| ${id} | ${titulo} | ${this.limparTexto(rel.metrica)} | ${desc} | ${uso} | ${tims} | ${como} |`;
@@ -236,7 +249,7 @@ export class TabelaService {
     let md = `# Dossiê RSL: Artigo ID ${dossie.id} - ${dossie.titulo || dossie.nomeArquivo}\n\n`;
     md += `* **Arquivo:** \`${dossie.nomeArquivo}\`\n`;
     md += `* **Título Oficial:** ${dossie.titulo || 'Não extraído'}\n`;
-    md += `* **Autores:** ${dossie.extracao?.autores?.join(', ') || 'N/A'}\n`;
+    md += `* **Autores:** ${this.limparTexto(this.formatarLista(dossie.extracao?.autores))}\n`;
     md += `* **Ano:** ${dossie.extracao?.ano || dossie.triagem.ano_publicacao || 'N/A'}\n`;
     md += `* **Data do Processamento:** ${dossie.processadoEm}\n\n`;
     md += `---` + `\n\n`;
@@ -292,7 +305,8 @@ export class TabelaService {
       md += `| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |\n`;
       md += `| :--- | :--- | :--- |\n`;
       for (const r of ext.relacao_metricas_tim) {
-        md += `| **${this.limparTexto(r.metrica)}** | ${this.limparTexto(r.inteligencias_relacionadas.join(', '))} | ${this.limparTexto(r.como_se_relaciona)} |\n`;
+        const listaTims = (r as any).inteligencias_relacionadas || (r as any).inteligences_relacionadas;
+        md += `| **${this.limparTexto(r.metrica)}** | ${this.limparTexto(this.formatarLista(listaTims))} | ${this.limparTexto(r.como_se_relaciona)} |\n`;
       }
       md += `\n`;
 
@@ -301,7 +315,8 @@ export class TabelaService {
       md += `| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |\n`;
       md += `| :--- | :--- | :--- |\n`;
       for (const a of ext.processo_adaptacao) {
-        md += `| **${this.limparTexto(a.metricas_usadas.join(', '))}** | ${this.limparTexto(a.tecnica_computacional)} | ${this.limparTexto(a.mecanismo_adaptacao)} |\n`;
+        const listaMetricas = (a as any).metricas_usadas || (a as any).metrics_used;
+        md += `| **${this.limparTexto(this.formatarLista(listaMetricas))}** | ${this.limparTexto(a.tecnica_computacional)} | ${this.limparTexto(a.mecanismo_adaptacao)} |\n`;
       }
       md += `\n`;
 
