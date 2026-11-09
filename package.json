@@ -25,7 +25,8 @@
     "reprocessar": "node leitorArtigo.ts --sincronizar",
     "reanalisar": "node leitorArtigo.ts --forcar",
     "reanalisar:gemini": "node leitorArtigo.ts --provedor=gemini --forcar",
-    "forcar": "node leitorArtigo.ts --forcar"
+    "forcar": "node leitorArtigo.ts --forcar",
+    "balanco": "node scripts/verificarBalancoArtigos.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
