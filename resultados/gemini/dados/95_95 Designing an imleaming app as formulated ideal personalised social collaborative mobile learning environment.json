@@ -1,0 +1,58 @@
+{
+  "id": "95",
+  "nomeArquivo": "95 Designing an imleaming app as formulated ideal personalised social collaborative mobile learning environment.pdf",
+  "titulo": "Designing an iMLearning Apps as Formulated Ideal Personalised Social Collaborative Mobile Learning Environment",
+  "triagem": {
+    "titulo_identificado": "Designing an iMLearning Apps as Formulated Ideal Personalised Social Collaborative Mobile Learning Environment",
+    "ano_publicacao": 2015,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2015 IEEE Conference on e-Learning, e-Management and e-Services"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2015 IEEE Conference on e-Learning, e-Management and e-Services"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo apresenta o design de um aplicativo móvel educacional customizado (iMLearning) com múltiplas funcionalidades integradas de aprendizagem, funcionando como um ambiente virtual interativo.",
+        "evidencia": "This article presents the design of m-learning apps namely iMLearning as Formulated Ideal Personalised Social Collaborative Mobile Learning Environment (FIPSCOMOLE)..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo descreve apenas a proposta de design e arquitetura do aplicativo mencionando conceitualmente a Teoria das Inteligências Múltiplas, sem coletar, extrair ou analisar dados empíricos de inteligências dos estudantes.",
+        "evidencia": "To that end, this study aimed to design an effective m-learning apps and will then verified its usability, usefulness and effectiveness for m-learning in future research."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This article presents the design of m-learning apps namely iMLearning as Formulated Ideal Personalised Social Collaborative Mobile Learning Environment..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência com revisão por pares (2015 IEEE Conference on e-Learning, e-Management and e-Services)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "The initial prototype has been published and is accessible at this URL... Furthermore, empirical studies such as surveys or experiments will be conducted to evaluate the effectiveness of our solution."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formal publicado em anais de conferência IEEE, sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:16:51.485Z"
+}

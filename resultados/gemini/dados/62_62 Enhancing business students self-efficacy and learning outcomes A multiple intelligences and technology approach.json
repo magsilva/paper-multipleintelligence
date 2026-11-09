@@ -1,0 +1,180 @@
+{
+  "id": "62",
+  "nomeArquivo": "62 Enhancing business students self-efficacy and learning outcomes A multiple intelligences and technology approach.pdf",
+  "titulo": "Enhancing business students’ self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+  "triagem": {
+    "titulo_identificado": "Enhancing business students' self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+    "ano_publicacao": 2023,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Contemporary Educational Technology, 2023, 15(4), ep470"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Contemporary Educational Technology"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utilizou atividades em ambiente digital enriquecido, incluindo simulações de realidade virtual, plataformas colaborativas online, tutoriais e questionários interativos aplicados em um curso universitário.",
+        "evidencia": "A range of technology-based activities incorporating MI strategies was employed... demonstrating how digital tools like virtual reality, interactive platforms, and online tutorials can enhance learning experiences."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo coletou dados empíricos de 276 estudantes utilizando escalas validadas e aplicou modelagem de equações estruturais (PLS-SEM) para analisar as relações entre a estratégia de ensino de inteligências múltiplas em ambientes tecnológicos e os resultados de aprendizagem.",
+        "evidencia": "At the end of the course, students are filled with the questionnaires of 'teaching with multiple intelligences approach scale', 'self-efficacy scale', and 'learning confidence scale' for analyzing students' changes in learning. 269 complete surveys were included in the study."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research investigates the effect of multiple intelligences (MIs) teaching strategy with technology-enriched environments on business administration students' self-efficacy..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Research Article - Contemporary Educational Technology (Peer-reviewed journal)"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The study involved 276 participants from a university's business administration department, undergoing an international business course."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received: 28 Jun 2023; Accepted: 4 Aug 2023. Open Access research article with no retraction notice."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:11:14.844Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma concreta a Teoria das Inteligências Múltiplas (TIM) combinada com tecnologias no curso de negócios internacionais, definindo dimensões como 'High expectations', 'Change of viewpoint' e 'Return subject', e mapeando atividades específicas baseadas em inteligências (como lógico-matemática, espacial, interpessoal, cinestésico-corporal) em conjunto com ferramentas tecnológicas (como realidade virtual, plataformas interativas e simulações) detalhadas na Tabela 1."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, ancorada explicitamente nos trabalhos de Howard Gardner (1983) e na literatura sobre a TIM (ex: Nguyen, 2019; Armstrong, 2009), conceituando as capacidades de inteligência e explicando como foram modeladas e integradas ao design instrucional do estudo."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta alto rigor metodológico, incluindo validação por especialistas (I-CVI), análise fatorial exploratória (KMO e teste de Bartlett), e modelagem de equações estruturais baseada em mínimos quadrados parciais (PLS-SEM) utilizando softwares como R, avaliando cargas fatoriais, fidedignidade, AVE, HTMT e coeficientes de caminho com testes estatísticos formais."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa foi aplicada em um contexto educacional real com estudantes universitários reais (276 participantes matriculados em um curso de negócios internacionais em uma universidade), utilizando ambientes e recursos tecnológicos integrados em sala de aula (smartphones, computadores, Wi-Fi, plataformas interativas, VR e simulações)."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "Embora o estudo discuta teoricamente a personalização do aprendizado e a adaptação baseada nas forças e fraquezas dos alunos de acordo com as inteligências múltiplas (mencionando sistemas de tutoria inteligente e plataformas de aprendizagem adaptativa baseadas em dados), a implementação prática descrita nas atividades do curso foca em estratégias pedagógicas diversificadas para a turma como um todo, sem evidenciar um sistema automatizado ativo de adaptação individual em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Enhancing business students’ self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+    "autores": [
+      "Sri Gunawan",
+      "Chich-Jen Shieh"
+    ],
+    "ano": 2023,
+    "inventario_metricas": [
+      {
+        "nome": "High Expectations (Expectativas Elevadas)",
+        "descricao": "Dimensão de estratégias de ensino baseada em inteligências múltiplas que assume cada estudante como talentoso desde o início do design instrucional.",
+        "como_foi_utilizada": "Questionário psicométrico (escala de ensino com inteligências múltiplas) avaliado por itens validados por especialistas."
+      },
+      {
+        "nome": "Change of Viewpoint (Mudança de Ponto de Vista)",
+        "descricao": "Dimensão pedagógica voltada para compreender os alunos de acordo com seus pontos fortes e tendências de inteligência vantajosas.",
+        "como_foi_utilizada": "Questionário psicométrico aplicado ao final do curso."
+      },
+      {
+        "nome": "Return to Subject (Retorno ao Assunto)",
+        "descricao": "Abordagem de treinamento de inteligências múltiplas que utiliza múltiplos canais para despertar o interesse na discussão aprofundada do conteúdo.",
+        "como_foi_utilizada": "Questionários respondidos pelos alunos ao término da implementação curricular."
+      },
+      {
+        "nome": "Self-Concept (Autoconceito)",
+        "descricao": "Dimensão de autoeficácia refletindo a crença do aluno em planejar e realizar ações para atingir objetivos.",
+        "como_foi_utilizada": "Escala psicométrica adaptada de Ng e Stillman (2007) com itens analisados via análise fatorial exploratória."
+      },
+      {
+        "nome": "Ability and Motivation (Habilidade e Motivação)",
+        "descricao": "Fator de autoeficácia relacionado à capacidade percebida e ao esforço direcionado à aprendizagem.",
+        "como_foi_utilizada": "Escala psicométrica integrada ao questionário de autoeficácia."
+      },
+      {
+        "nome": "Learning Effect (Efeito de Aprendizagem)",
+        "descricao": "Primeiro fator da confiança na aprendizagem medindo o impacto imediato do processo instrucional.",
+        "como_foi_utilizada": "Escala psicométrica de confiança baseada em literatura prévia, validada por especialistas e análise fatorial."
+      },
+      {
+        "nome": "Learning Gain (Ganho de Aprendizagem)",
+        "descricao": "Segundo fator da confiança na aprendizagem avaliando a evolução e retenção de conhecimentos.",
+        "como_foi_utilizada": "Escala psicométrica de confiança aplicada pós-curso."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "High Expectations",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal",
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "A crença no potencial elevado de cada aluno abrange perfis variados da Teoria das Inteligências Múltiplas, promovendo confiança independentemente do canal cognitivo dominante."
+      },
+      {
+        "metrica": "Change of Viewpoint",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Relaciona-se com a valorização de tendências específicas de inteligência, permitindo que os alunos explorem conteúdos por vias alternativas (como RV e simulações)."
+      },
+      {
+        "metrica": "Return to Subject",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Estimula discussões e interações via múltiplos canais e plataformas digitais para aprofundar o entendimento conceitual."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "High Expectations",
+          "Change of Viewpoint",
+          "Return to Subject"
+        ],
+        "tecnica_computacional": "Modelagem de Equações Estruurais baseada em Mínimos Quadrados Parciais (PLS-SEM)",
+        "mecanismo_adaptacao": "Personalização curricular baseada em atividades mistas em ambientes enriquecidos por tecnologia (plataformas interativas, realidade virtual, tutoriais online) mapeadas para perfis de inteligências múltiplas."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integração de Tecnologias Enriquecidas (Realidade Virtual, Plataformas Interativas e Simulações de Negócios) com Atividades de Inteligências Múltiplas",
+        "evidencia_ou_resultado": "O modelo estrutural demonstrou efeitos moderados e significativos no efeito de aprendizagem (R² = 46.6%) e no ganho de aprendizagem (R² = 50.9%), comprovando que altas expectativas e mudanças de perspectiva impulsionam o autoconceito e a motivação."
+      }
+    ],
+    "beneficios": "Aumento significativo da autoeficácia, do autoconceito, da motivação e dos resultados de aprendizagem dos estudantes de administração através da personalização com ferramentas digitais alinhadas à TIM.",
+    "desafios_limitacoes": "O estudo foi conduzido em uma única universidade com amostra restrita a um departamento de administração, dependência de medidas auto-relatadas (sujeitas a viés), pressuposição de alfabetização digital prévia e duração limitada a um semestre.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

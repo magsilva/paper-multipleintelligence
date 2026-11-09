@@ -1,0 +1,58 @@
+{
+  "id": "102",
+  "nomeArquivo": "102 A Framework for Collaborative Artificial Intelligence in Marketing.pdf",
+  "titulo": "A Framework for Collaborative Artificial Intelligence in Marketing",
+  "triagem": {
+    "titulo_identificado": "A Framework for Collaborative Artificial Intelligence in Marketing",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Journal of Retailing 98 (2022) 209-223"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal of Retailing"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda inteligência artificial colaborativa e marketing em nível conceitual e teórico, sem estar ambientado em um ambiente digital educacional (AVA, jogo educativo ou software assistivo de aprendizagem).",
+        "evidencia": "We develop a conceptual framework for collaborative artificial intelligence (AI) in marketing, providing systematic guidance for how human marketers and consumers can team up with AI"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo menciona brevemente a teoria das inteligências múltiplas de Gardner apenas como base analógica para discutir inteligências artificiais múltiplas, sem realizar extração ou análise de dados empíricos sobre a Teoria das Inteligências Múltiplas (TIM).",
+        "evidencia": "Drawing from the multiple intelligences view that AI advances from mechanical, to thinking, to feeling intelligence (based on how difficult for AI to mimic human intelligences)..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo conceitual e propositivo original apresentando uma nova estrutura teórica ('We develop a conceptual framework...'), e não de um estudo secundário de revisão."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Journal of Retailing)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "We develop a conceptual framework for collaborative artificial intelligence (AI) in marketing... O estudo é puramente teórico/conceitual e não apresenta coleta de dados empíricos próprios."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Publicado formalmente no Journal of Retailing, sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:17:36.768Z"
+}

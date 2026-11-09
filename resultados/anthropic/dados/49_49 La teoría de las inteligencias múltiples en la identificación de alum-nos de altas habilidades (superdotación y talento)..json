@@ -1,0 +1,58 @@
+{
+  "id": "49",
+  "nomeArquivo": "49 La teoría de las inteligencias múltiples en la identificación de alum-nos de altas habilidades (superdotación y talento)..pdf",
+  "titulo": "The theory of multiple intelligences in the identification of high-ability students",
+  "triagem": {
+    "titulo_identificado": "The theory of multiple intelligences in the identification of high-ability students",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "anales de psicología, 2014, vol. 30, nº 1 (enero), 192-200"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Abstract e corpo do texto redigidos em inglês (\"The theory of multiple intelligences in the identification of high-ability students\"), com resumo adicional em espanhol."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: \"anales de psicología, 2014, vol. 30, nº 1 (enero), 192-200\"; \"© Copyright 2014: Servicio de Publicaciones de la Universidad de Murcia. Murcia (España)\"; \"ISSN edición impresa: 0212-9728\"."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Não há ambiente digital educacional. Os instrumentos são escalas de autorrelato e avaliadores em papel (SSEMI de 28 itens em escala de 4 pontos) e o teste de aptidões DAT-5, aplicados em sessões presenciais de uma hora e trinta minutos. Não há software, AVA, jogo ou plataforma digital.",
+        "evidencia": "\"The first and second phases of the investigation were completed in two sessions of one hour and thirty minutes each.\" Os instrumentos citados são \"The Screening Scales for the Evaluation of Multiple Intelligences (SSEMI; Llor et al., 2012)\" e \"The Differential Aptitude Test—Level 1 (DAT-5; Bennet, Harold, & Wesman, 2000)\", sem menção a ambiente digital."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de TIM por meio de escalas de avaliação (Likert de 4 pontos) preenchidas por alunos, pais e professores, com análise fatorial e de componentes sobre as sete inteligências. Não há dados dinâmicos de interação, logs ou desempenho em software; a relação com a TIM é feita por instrumento estático/autodeclarado.",
+        "evidencia": "\"The three rating scales include 28-item in which informants (teachers, parents, and students) express their agreement about the characteristics and behaviors of the students on a 4-point scale ranging from 1 (never) to 4 (always), in terms of Gardner's MI.\" E: \"Principal components analyses were performed to identify groupings among the seven multiple intelligences rated by students, parents, and teachers.\""
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário com coleta empírica: \"Participants were 566 secondary school students (46.5% girls) nominated as high-ability students by their teachers in the Region of Murcia (Spain).\""
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de artigo de pesquisa e não de relatório técnico, artigo de opinião ou trabalho de workshop. Histórico editorial: \"(Article received: 05-03-2012; reviewed: 03-04-2012; accepted: 27-02-2013)\"."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Há validação empírica e coleta de dados: \"Descriptive analysis provided preliminary information about students' MI profile\"; \"Multitrait-Multimethod matrix\"; e \"A correlation analysis between the academic and non-academic components ... and standardized instrument of intelligence (i.e., DAT-5) was performed\"."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED'. Informação de processo editorial: \"(Article received: 05-03-2012; reviewed: 03-04-2012; accepted: 27-02-2013)\", publicado em periódico com ISSN 0212-9728 (edição impressa)."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:28:55.089Z"
+}

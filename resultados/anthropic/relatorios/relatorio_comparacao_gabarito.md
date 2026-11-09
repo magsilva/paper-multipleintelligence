@@ -1,7 +1,7 @@
 # Relatório de Comparação: Gabarito Danilo vs. ANTHROPIC
 
 * **Provedor Analisado:** ANTHROPIC
-* **Data da Comparação:** 06/11/2026, 22:53:55
+* **Data da Comparação:** 09/11/2026, 18:48:00
 * **Gabarito Utilizado:** `referencia/gabarito_danilo.csv`
 * **Arquivo Analisado:** `C:\Users\Danilus04\Documents\Faculdade\LeitorArtigo\resultados\anthropic\tabelas\tabela_revisao_sistematica.csv`
 * **Total de Artigos Comparados:** 23

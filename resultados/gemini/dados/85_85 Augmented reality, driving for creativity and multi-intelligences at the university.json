@@ -1,0 +1,140 @@
+{
+  "id": "85",
+  "nomeArquivo": "85 Augmented reality, driving for creativity and multi-intelligences at the university.pdf",
+  "titulo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad",
+  "triagem": {
+    "titulo_identificado": "REALIDAD AUMENTADA, IMPULSO DE LA CREATIVIDAD Y LAS MULTI-INTELIGENCIAS EN LA UNIVERSIDAD",
+    "ano_publicacao": 2024,
+    "idioma": "Español",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Publicado: 19/07/2024"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "El artículo está redactado en español."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "EDMETIC, Revista de Educación Mediática y TIC"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "El estudio analiza diversas aplicaciones de realidad aumentada (como Arloon Geometry, Star Chart, AR Pianist, etc.) orientadas a entornos educativos superiores y evaluadas en contextos de aprendizaje híbrido.",
+        "evidencia": "Para una correcta consecución de los objetivos, se teorizará, al menos, sobre un estudio de caso (Yin, 2017) de realidad aumentada por cada tipo de inteligencia a través de diversas aplicaciones que se podrían adaptar a diferentes ambientes híbridos de aprendizaje en estudios superiores."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Se recopilan datos empíricos de la aplicación de la TIM a través de un cuestionario psicométrico tipo Likert aplicado a estudiantes universitarios, evaluando su percepción sobre el fomento de las inteligencias múltiples mediante RA.",
+        "evidencia": "Para dar rigor a los objetos a analizar, han sido testeados mediante un cuestionario de Likert, superando la métrica de calidad (Tabla 2). ... Se ha de comentar que dicho cuestionario arrojó que un 69,6% creía plenamente que la realidad aumentada podría fomentar las inteligencias en la Universidad"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "La metodología asume un enfoque descriptivo-exploratorio y se basa en un proceso de teorización y en un cuestionario Likert al que han sido sometidos estudiantes universitarios..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artículo publicado en un periódico científico con fechas de recibido, aceptado y publicado (Recibido: 05/10/2023 Aceptado: 04/06/2024 Publicado: 19/07/2024)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Para cubrir con garantías los objetivos y contrastar el trabajo de campo, los casos seleccionados han sido auditados mediante un test de Likert como instrumento de evaluación pertinente"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "El artículo pasó por un proceso formal de revisión por pares indicado por las fechas de recepción y aceptación, sin ningún aviso de retracción."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:14:32.663Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo realiza uma operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) associada a aplicações de realidade aumentada (RA) no contexto universitário, mapeando casos específicos para cada uma das oito inteligências de Gardner (ex: Arloon Geometry para lógico-matemática, Google Translate para lingüística, Star Chart e 4d Anatomy para espacial, AR Pianist para musical, Hado para corporal-kinestésica, Linkreader-Aurasma para intrapersonal, Wallame para interpersonal e TaleBlazer para naturalista)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há uma fundamentação conceitual sólida baseada nos estudos de Howard Gardner (1995), conceituando claramente as inteligências abordadas e detalhando como a taxonomia das inteligências múltiplas se articula com o pensamento crítico e o desenvolvimento personalizado das capacidades dos alunos por meio da realidade aumentada."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo adota uma abordagem metodológica descritivo-exploratória baseada em estudos de caso e teorização, utilizando um questionário do tipo Likert aplicado a uma amostra de 23 alunos de último curso do Grado en Comunicación Digital. No entanto, a avaliação empírica limita-se à percepção dos estudantes sobre o potencial das ferramentas (validação heurística), carecendo de um delineamento experimental formal com grupo controle ou testes pré/pós-desempenho acadêmico."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa possui aplicação direcionada ao contexto educacional universitário real, envolvendo especificamente estudantes de graduação (Grado en Comunicación Digital del Centro Universitario San Isidoro, adscrito a la Universidad Pablo de Olavide) que atuaram como avaliadores heurísticos analisando o uso de aplicativos de realidade aumentada aplicados à docência superior."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O artigo discute teoricamente que a taxonomia de Gardner e o uso de realidades estendidas permitem aprendizagens personalizadas baseadas nas inteligências dominantes e latentes de cada aluno. Contudo, os aplicativos de RA analisados são ferramentas de mercado ou de propósito geral (como Google Translate, Star Chart, etc.) e o ambiente descrito não implementa sistemas adaptativos automatizados de recomendação ou tutoria personalizada em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad",
+    "autores": [
+      "Pablo Martín Ramallal",
+      "Andrea Bertola Garbellini",
+      "David Polo Serrano"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Cuestionario Likert de Percepción",
+        "descricao": "Instrumento psychométrico para evaluar la aceptación y la creencia de los estudiantes sobre la capacidad de la realidad aumentada para fomentar las inteligencias múltiples.",
+        "como_foi_utilizada": "Aplicado a una muestra de 23 estudiantes universitarios evaluadores heurísticos mediante una escala Likert de 5 puntos (desde totalmente en desacuerdo hasta totalmente de acuerdo)."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Cuestionario Likert de Percepción",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Lingüística",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Intrapersonal",
+          "Interpersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "El cuestionario evaluó aplicaciones específicas de realidad aumentada mapeadas directamente a cada una de las ocho inteligencias de Gardner, cuantificando el grado de acuerdo de los estudiantes sobre su efectividad pedagógica."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Cuestionario Likert de Percepción"
+        ],
+        "tecnica_computacional": "Análisis descriptivo-exploratorio de respuestas y evaluación heurística por parte de estudiantes expertos",
+        "mecanismo_adaptacao": "Validación de diversas aplicaciones móviles de Realidad Aumentada (como Arloon Geometry, Google Translate, Star Chart, AR Pianist, Hado, LinkReader, Wallame y TaleBlazer) para su integración personalizada en los planes formativos universitarios según la tipología de inteligencia."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Aplicación de RA para Inteligencia Espacial (4d Anatomy)",
+        "evidencia_ou_resultado": "Obtuvo la mayor valoración positiva de acuerdo (69,6% en el nivel máximo 5) entre los estudiantes evaluadores."
+      },
+      {
+        "adaptacao": "Aplicación de RA para Inteligencia Lingüística (Google Translate)",
+        "evidencia_ou_resultado": "65,2% de la máxima puntuación positiva, destacando por su simplicidad y eficacia en la traducción y mejora de la dicción."
+      }
+    ],
+    "beneficios": "La realidad aumentada mejora la participación en el aula, aumenta la motivación de los estudiantes, facilita procesos de aprendizaje personalizados mediante la teoría de las inteligencias múltiples, fomenta el pensamiento divergente y crítico, y aprovecha la ubiquidad de los teléfonos inteligentes sin requerir grandes inversiones económicas al utilizar herramientas gratuitas o de código abierto.",
+    "desafios_limitacoes": "La mayoría de los desarrollos son de índole comercial, las aplicaciones pueden ser falibles requiriendo monitorización, y existen retos tecnológicos asociados a la implementación de tecnologías inmersivas en la educación superior.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

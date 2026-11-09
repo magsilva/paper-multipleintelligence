@@ -1,0 +1,58 @@
+{
+  "id": "92",
+  "nomeArquivo": "92 The designing strategy of rpg gamelearning under the instruction of multiple intelligence theory.pdf",
+  "titulo": "The Designing Strategy of RPG Game-Learning Under the Instruction of Multiple Intelligence Theory",
+  "triagem": {
+    "titulo_identificado": "The Designing Strategy of RPG Game-Learning Under the Instruction of Multiple Intelligence Theory",
+    "ano_publicacao": 2007,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "October 10 – 13, 2007, Milwaukee, WI 37th ASEE/IEEE Frontiers in Education Conference"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "37th ASEE/IEEE Frontiers in Education Conference"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo discute o design de jogos de RPG educacionais (como o jogo 'Lost precious book') concebidos como ambientes de aprendizagem baseados em jogos.",
+        "evidencia": "This paper has analyzed the education superiority of role playing game-learning, and discussed its design flow from the perspective of multi-dimensional intelligence theory."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo é estritamente conceitual/teórico sobre diretrizes de design e estratégias baseadas na TIM, não apresentando extração, coleta ou análise de dados empíricos de estudantes.",
+        "evidencia": "This paper has analyzed the education superiority of role playing game-learning, and discussed its design flow from the perspective of multi-dimensional intelligence theory. Combing the design flow and the characteristics of role playing game, aiming at constructing an education game environment which can promote the development of Multiple intelligence, We find some designing strategy..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário propondo uma estratégia de design original para jogos educativos."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em Anais de Conferência formal revisada por pares (IEEE)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "O estudo é puramente conceitual/teórico sobre estratégias de design de jogos sob a instrução da Teoria das Inteligências Múltiplas, não apresentando validação empírica, testes práticos com usuários ou coleta de dados quantitativos/qualitativos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais da IEEE sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:16:24.727Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "102",
+  "nomeArquivo": "102 A Framework for Collaborative Artificial Intelligence in Marketing.pdf",
+  "titulo": "A Framework for Collaborative Artificial Intelligence in Marketing",
+  "triagem": {
+    "titulo_identificado": "A Framework for Collaborative Artificial Intelligence in Marketing",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Journal of Retailing 98 (2022) 209–223; Available online 9 March 2021 (publicação dentro do intervalo de 2000 a 2025)."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: \"We develop a conceptual framework for collaborative artificial intelligence (AI) in marketing\")."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "\"Journal of Retailing 98 (2022) 209–223\" (ScienceDirect, Elsevier)."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é um framework conceitual de marketing e varejo; não descreve nem utiliza um ambiente digital educacional (AVA, jogo educativo, software assistivo ou similar). O contexto é de marketing e consumo, não de aprendizagem.",
+        "evidencia": "\"We develop a conceptual framework for collaborative artificial intelligence (AI) in marketing, providing systematic guidance for how human marketers and consumers can team up with AI\". Não há menção a ambiente digital educacional."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora cite a Teoria das Inteligências Múltiplas (Gardner, 1983) e a adapte como 'multiple AI intelligences' (mecânica, pensamento, sentimento), não há coleta nem análise de dados de inteligências de estudantes em ambiente digital; a TIM é aplicada conceitualmente a IA e marketing, sem relação com ambientes de aprendizagem.",
+        "evidencia": "\"This view, first proposed by Huang and Rust (2018), considers that when humans have multiple intelligences (e.g., Gardner 1983), and AI is machines designed to mimic human intelligences, there are potential for developing AI to have multiple intelligences.\""
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de artigo conceitual de framework; não é revisão sistemática, mapeamento ou levantamento bibliográfico, embora contenha revisão de literatura como parte do argumento."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação em periódico científico revisado por pares (Journal of Retailing), não relatório técnico, artigo de opinião ou workshop."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "Trabalho puramente conceitual: \"We develop a conceptual framework for collaborative artificial intelligence (AI) in marketing\". Não apresenta validação empírica, testes práticos ou coleta de dados próprios; cita estudos de terceiros apenas como ilustração."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico (Journal of Retailing, DOI 10.1016/j.jretai.2021.03.001); não há aviso de retratação ou marca 'RETRACTED' no texto."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:42:01.389Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "53",
+  "nomeArquivo": "53  Using learning styles to personalize online learning.pdf",
+  "titulo": "USING LEARNING STYLES TO PERSONALIZE ONLINE LEARNING",
+  "triagem": {
+    "titulo_identificado": "USING LEARNING STYLES TO PERSONALIZE ONLINE LEARNING",
+    "ano_publicacao": 2009,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Retrieved April 4, 2008 from / Retrieved February 7, 2009 (indicando publicação em período anterior a 2025, compatível com o escopo)."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Classification: Research paper / E-mentor (mencionado no perfil da autora como veículo de publicação)."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo discute conceitualmente a adaptação em ambientes virtuais de aprendizagem (VLE/LMS) e planeja implementações futuras, mas não possui um ambiente digital educacional funcional implementado e testado onde a pesquisa empírica central de interação ocorreu.",
+        "evidencia": "In the pilot phase of research the algorithm will be implemented in a system used by the Warsaw School of Economics (www.e-sgh.pl), but plans are to test the solution in conjunction with other e-learning platforms such as Moodle."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de TIM exclusivamente através de questionário psicométrico estático/prévio (KS-TIW) aplicado a 220 estudantes, sem dados dinâmicos de interação em tempo real em um software educacional.",
+        "evidencia": "During the research study questionnaire data from 220 students was collected... questionnaire based on Howard Gardner’s Multiple Intelligence theory and Memletics Learning Styles Inventory has been elaborated. The questionnaire has the acronym KS-TIW"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "The paper presents the results of research aimed at collecting the data necessary for preparing personalised content of e-learning courses."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Classification: Research paper"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "During the research study questionnaire data from 220 students was collected."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "She presents the results of her research at numerous conferences and in scientific journals."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:10:01.328Z"
+}

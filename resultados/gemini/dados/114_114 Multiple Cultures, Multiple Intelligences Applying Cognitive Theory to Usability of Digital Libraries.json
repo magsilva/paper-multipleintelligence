@@ -1,0 +1,58 @@
+{
+  "id": "114",
+  "nomeArquivo": "114 Multiple Cultures, Multiple Intelligences Applying Cognitive Theory to Usability of Digital Libraries.pdf",
+  "titulo": "Multiple Cultures, Multiple Intelligences: Applying Cognitive Theory to Usability of Digital Libraries",
+  "triagem": {
+    "titulo_identificado": "Multiple Cultures, Multiple Intelligences: Applying Cognitive Theory to Usability of Digital Libraries",
+    "ano_publicacao": 2006,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Libri, 2006, vol. 56, pp. 227–238"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Libri (ISSN 0024-2667)"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda bibliotecas digitais de forma puramente teórica e conceitual, explorando a Teoria das Inteligências Múltiplas como um arcabouço para discussão, sem implementar, utilizar ou testar um ambiente digital educacional funcional.",
+        "evidencia": "This paper explores the possible application of multiple intelligence theory as a framework for exploring the cross-cultural usability of digital libraries."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo é um ensaio teórico/revisão que discute a aplicação potencial da Teoria das Inteligências Múltiplas na usabilidade de bibliotecas digitais, sem realizar coleta, extração ou análise de dados empíricos relacionados à TIM.",
+        "evidencia": "This paper explores the possible application of multiple intelligence theory as a framework for exploring the cross-cultural usability of digital libraries."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo propõe um marco teórico conceitual original (\"This paper reviews the state of research... An improved framework is proposed\"), não se enquadrando como uma revisão sistemática da literatura secundária."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Libri)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This paper explores the possible application of multiple intelligence theory as a framework for exploring the cross-cultural usability of digital libraries. (Estudo puramente teórico ou conceitual que não apresenta validação empírica ou coleta de dados)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico científico com processo de revisão por pares (editorial history: paper received 14 April 2006; accepted 12 September 2006) e sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:19:42.666Z"
+}

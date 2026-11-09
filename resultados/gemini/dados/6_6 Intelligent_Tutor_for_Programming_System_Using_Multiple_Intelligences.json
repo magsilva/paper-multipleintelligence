@@ -1,0 +1,145 @@
+{
+  "id": "6",
+  "nomeArquivo": "6 Intelligent_Tutor_for_Programming_System_Using_Multiple_Intelligences.pdf",
+  "titulo": "Intelligent Tutor for Programming System Using Multiple Intelligences",
+  "triagem": {
+    "titulo_identificado": "Intelligent Tutor for Programming System Using Multiple Intelligences",
+    "ano_publicacao": 2018,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "IEEE LATIN AMERICA TRANSACTIONS, VOL. 16, NO. 2, FEB. 2018"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está redigido no idioma espanhol."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "IEEE Latin America Transactions"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve e implementa um sistema tutor inteligente (STI) customizado para o ensino de programação orientada a objetos com suporte a múltiplos componentes e inteligências múltiplas.",
+        "evidencia": "El desarrollo de un STI para la aplicación de la POO utilizando las inteligencias múltiples puede tratarse como la representación conceptual que integra herramientas, metodologías, marcos de trabajo y una base de conocimiento de apoyo a la toma de decisiones para facilitar la formación en la programación..."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo extrai e analisa dados práticos de desempenho e interação (número de intentos incorrectos) no ambiente digital correlacionando-os empiricamente no experimento realizado com os estudantes.",
+        "evidencia": "El objetivo de los estudios es constatar cómo se afecta la variable cantidad de intentos incorrectos necesarios para resolver un problema al recibir la instrucción mediante el STI propuesto."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O estudo descreve uma proposta original com validação experimental própria ('Se realizó un experimento, sobre 115 estudiantes...')."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo científico publicado em periódico formal revisado por pares (IEEE Latin America Transactions)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica através de um experimento com 115 estudantes divididos em grupo experimental e controle."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "O artigo possui DOI formal (DOI:10.1109/TLA.2018.8327423) e não apresenta avisos de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:06:12.093Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) no sistema proposto (STI), utilizando questionários de tipos de inteligência, técnicas de mineração de dados e gerando um 'Mapa dinâmico de Inteligências Múltiplas en base a conceptos' para a personalização da aprendizagem em Programação Orientada a Objetos."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica baseia-se na literatura de Gardner e na TIM, conceituando a existência de inteligências múltiplas para alcançar melhorias na definición de perfiles no modelado de Sistemas Tutores Inteligentes (STI), detalhando os modelos do aluno, do tutor, do domínio e de inteligência artificial."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação empírica é evidente através de um experimento com 115 estudantes (divididos em grupo experimental de 61 e grupo controle de 54), utilizando métricas quantitativas de intentos incorrectos, testes de normalidade de Kolmogorov-Smirnov e a aplicação da prova não paramétrica U de Mann-Whitney."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu com estudantes reais de um contexto educacional formal (universidade, curso de Engenharia Informática da Universidad José Martí Pérez), utilizando laboratórios de computação habilitados e a plataforma de ensino voltada para a programação orientada a objetos."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente adapta ativamente a experiência do aluno por meio do modelo do tutor e da inteligência artificial, que determinam o método pedagógico de ensino adaptativo, a correta secuenciación dos recursos de aprendizagem e a planificación da rota de aprendizagem ideal baseada no perfil e modelo de aprendizagem de cada estudante."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Intelligent Tutor for Programming System Using Multiple Intelligences",
+    "autores": [
+      "I. T. Machín"
+    ],
+    "ano": 2018,
+    "inventario_metricas": [
+      {
+        "nome": "Intentos incorrectos necessários para resolver um problema",
+        "descricao": "Métrica que quantifica o número de vezes que um estudante erra antes de conseguir solucionar com sucesso um exercício de programação.",
+        "como_foi_utilizada": "Monitorada e coletada por meio de logs do sistema durante a resolução de 10 exercícios práticos ao longo de um semestre, servindo como critério de sucesso e eficácia da instrução."
+      },
+      {
+        "nome": "Perfil de estilos de aprendizagem e tipos de inteligência",
+        "descricao": "Identificação das preferências cognitivas e dos tipos predominantes de inteligência de acordo com a Teoria das Inteligências Múltiplas.",
+        "como_foi_utilizada": "Coletada através de questionários iniciais aplicados aos estudantes no registro da plataforma (cuestionario de estilos de aprendizaje e cuestionario de tipos de inteligencia)."
+      },
+      {
+        "nome": "Interações dos estudantes na plataforma (Trazas de uso)",
+        "descricao": "Registro de atividades como leitura de documentação, realização de tarefas, download de arquivos, participação em fóruns, chats e redes sociais.",
+        "como_foi_utilizada": "Coletada por meio de rastreamento de interações (logs do sistema) para alimentar o modelo do aluno e o mapa dinâmico."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de estilos de aprendizagem e tipos de inteligência",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O sistema utiliza o questionário de tipos de inteligência para mapear o perfil do aluno e gerar um mapa dinâmico de inteligências múltiplas baseado em conceitos, direcionando recursos multimídia ou colaborativos adequados às inteligências predominantes de cada estudante."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Perfil de estilos de aprendizagem e tipos de inteligência",
+          "Interações dos estudantes na plataforma"
+        ],
+        "tecnica_computacional": "Técnicas de mineração de dados, redes neurale e sistemas híbridos de inteligência artificial com base de conhecimento em regras",
+        "mecanismo_adaptacao": "O modelo do tutor seleciona o método pedagógico de ensino adaptativo, sequencia os recursos ou objetos de aprendizagem adequados e define o modo de apresentação (recursos multimídia ou colaborativos) para planejar a rota ótima de aprendizagem."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Seleção dinâmica do método pedagógico e sequenciamento de recursos com base nas Inteligências Múltiplas e no desempenho do aluno",
+        "evidencia_ou_resultado": "O grupo experimental exposto ao STI adaptativo necessitou, em média, de um menor número de intentos incorrectos para solucionar os problemas em comparação ao grupo de controle, comprovado estatisticamente pelo teste U de Mann-Whitney (rejeitando a hipótese de igualdade de médias)."
+      }
+    ],
+    "beneficios": "O STI proporcionou ensino personalizado, maior flexibilidade e adaptação a novos domínios, auxiliando a potenciar as inteligências dos estudantes, a capacidade criativa e a diminuição de erros na resolução de problemas de Programação Orientada a Objetos.",
+    "desafios_limitacoes": "Participação colaborativa deficiente relatada pelos sujeitos, reticência por parte dos professores em relação ao uso de STI, e falta de habilidades para o trabalho em equipe por parte de alguns docentes.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

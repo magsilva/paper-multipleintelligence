@@ -1,0 +1,58 @@
+{
+  "id": "106",
+  "nomeArquivo": "106 Two-stage multi-mode voltage control for distribution networks A deep reinforcement learning approach based on multiple intelligences.pdf",
+  "titulo": "Two-Stage Multi-Mode Voltage Control for Distribution Networks: A Deep Reinforcement Learning Approach Based on Multiple Intelligences",
+  "triagem": {
+    "titulo_identificado": "Two-Stage Multi-Mode Voltage Control for Distribution Networks: A Deep Reinforcement Learning Approach Based on Multiple Intelligences",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "IEEE TRANSACTIONS ON INDUSTRY APPLICATIONS, VOL. 60, NO. 4, JULY/AUGUST 2024; \"Date of publication 21 March 2024\""
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: \"Two-Stage Multi-Mode Voltage Control for Distribution Networks: A Deep Reinforcement Learning Approach Based on Multiple Intelligences\")."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: \"IEEE TRANSACTIONS ON INDUSTRY APPLICATIONS, VOL. 60, NO. 4, JULY/AUGUST 2024\"; \"Digital Object Identifier 10.1109/TIA.2024.3379489\"."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O ambiente de simulação é uma rede de distribuição elétrica (IEEE 33 nós) com algoritmos de controle de tensão. Não se trata de software educacional, AVA, jogo educativo ou software assistivo, nem há proposta pedagógica.",
+        "evidencia": "\"The proposed method is experimentally validated on an improved IEEE 33-node distribution system\" (Resumo). Não há menção a ambiente digital educacional."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O termo \"multiple intelligences\" refere-se a agentes de inteligência artificial (aprendizado por reforço multiagente), e não à Teoria das Inteligências Múltiplas de Gardner. Não há coleta ou análise de dados de inteligências de estudantes nem relação com a TIM.",
+        "evidencia": "\"a distributed control strategy based on deep reinforcement learning with multiple intelligences is applied to regulate the reactive power of the photovoltaic inverters\" (Resumo). O artigo não menciona Gardner nem a TIM."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário que propõe uma estratégia de controle e a valida experimentalmente: \"The proposed method is experimentally validated on an improved IEEE 33-node distribution system\"."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de periódico científico revisado por pares (IEEE Transactions on Industry Applications), com histórico de submissão e aceite: \"Manuscript received 24 September 2023; revised 16 December 2023; accepted 2 March 2024\". Não é relatório técnico, opinião ou workshop."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Contém validação empírica por simulação: \"The proposed method is experimentally validated on an improved IEEE 33-node distribution system, and the results show that it can effectively solve the voltage overrun problem\"; seção V, \"Case Study\"."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Publicação formal em periódico IEEE com processo de revisão por pares (\"revised 16 December 2023; accepted 2 March 2024\"). Não há aviso de retratação ou marca \"RETRACTED\" no documento."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:43:34.590Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "99",
+  "nomeArquivo": "99 Distributed learning using online learning and computer simulations for solid waste management.pdf",
+  "titulo": "Distributed learning using on-line learning and computer simulations for solid waste management",
+  "triagem": {
+    "titulo_identificado": "Distributed learning using on-line learning and computer simulations for solid waste management",
+    "ano_publicacao": 2005,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "July 7 – 9, 2005, Juan Dolio, Dominican Republic ITHET 6th Annual International Conference"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido integralmente no idioma inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "ITHET 6th Annual International Conference"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza um ambiente multimídia interativo em Flash, uma plataforma Moodle e uma simulação computacional (SiGReS) desenvolvida para atividades pedagógicas.",
+        "evidencia": "First, the course contents are provided using a distributed learning approach that includes support in CD and an Internet-based platform called Moodle. Second, a simulation of MSW as a system has been developed using Visual Basic."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora o artigo cite a Teoria das Inteligências Múltiplas de Howard Gardner na fundamentação teórica, ele não realiza coleta, extração ou análise de dados empíricos relacionados às inteligências dos estudantes.",
+        "evidencia": "The third venue is the use of the theory of multiple intelligences by Gardner [5] as part of the learning process... (O artigo apenas menciona a teoria conceitualmente na introdução/marco teórico, sem apresentar análise de dados de TIM)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper describes the courseware developed for a course on Municipal Solid Waste (MSW) for school teachers carried out in a university environment."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional revisada por pares (ITHET 6th Annual International Conference)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The simulation is being tested at present and experience from these early trials may indicate where changes are needed before a final release is made."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado pelo IEEE Xplore, sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:17:20.987Z"
+}

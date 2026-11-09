@@ -1,0 +1,58 @@
+{
+  "id": "41",
+  "nomeArquivo": "41 On the use of multi-agent systems for the monitoring of industrial systems.pdf",
+  "titulo": "On the use of multi-agent systems for the monitoring of industrial systems",
+  "triagem": {
+    "titulo_identificado": "On the use of multi-agent systems for the monitoring of industrial systems",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published online: 15 December 2015 / J Ind Eng Int (2016) 12:111–118"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em inglês"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal of Industrial Engineering International (J Ind Eng Int)"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda um sistema multi-agente para monitoramento de processos industriais (Tennessee Eastman process), não constituindo um ambiente digital educacional voltado para a aprendizagem.",
+        "evidencia": "The objective of the current paper is to present an intelligent system for complex process monitoring, based on artificial intelligence technologies... applied to a multivariate process monitoring (Tennessee Eastman process)."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo analisa dados de processos industriais ( Tennessee Eastman process) e falhas mecânicas/químicas, sem qualquer relação com a Teoria das Inteligências Múltiplas (TIM).",
+        "evidencia": "The used data represent 480 observations training for each fault and 800 tests for each faults... Fifteen preprogrammed faults IDV(1) to IDV(15) of TEP are given to represent different conditions of the process operation."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando uma nova abordagem de sistema multi-agente e sua avaliação em um processo industrial simulado."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo original de pesquisa revisado por pares publicado em periódico científico (J Ind Eng Int)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta simulação prática utilizando dados do processo Tennessee Eastman (TEP) com 480 observações de treinamento e 800 testes."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado com processo de revisão por pares e sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:08:24.808Z"
+}

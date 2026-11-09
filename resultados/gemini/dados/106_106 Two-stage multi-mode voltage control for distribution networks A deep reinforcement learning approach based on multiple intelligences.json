@@ -1,0 +1,58 @@
+{
+  "id": "106",
+  "nomeArquivo": "106 Two-stage multi-mode voltage control for distribution networks A deep reinforcement learning approach based on multiple intelligences.pdf",
+  "titulo": "Two-Stage Multi-Mode Voltage Control for Distribution Networks: A Deep Reinforcement Learning Approach Based on Multiple Intelligences",
+  "triagem": {
+    "titulo_identificado": "Two-Stage Multi-Mode Voltage Control for Distribution Networks: A Deep Reinforcement Learning Approach Based on Multiple Intelligences",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Date of publication 21 March 2024; date of current version 22 July 2024. Volume 60, Number 4, July/August 2024."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "IEEE TRANSACTIONS ON INDUSTRY APPLICATIONS"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda um sistema elétrico de distribuição de energia (redes elétricas/smart grids), e não um ambiente digital educacional.",
+        "evidencia": "The proposed method is experimentally validated on an improved IEEE 33-node distribution system..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O termo 'Multiple Intelligences' no título refere-se a múltiplos agentes inteligentes (reinforcement learning / smart grid control), e não à Teoria das Inteligências Múltiplas (TIM) de Howard Gardner aplicada à educação.",
+        "evidencia": "Then, a distributed control strategy based on deep reinforcement learning with multiple intelligences is applied to regulate the reactive power..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário propondo uma nova estratégia de controle de voltagem baseada em aprendizado por reforço."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (IEEE Transactions on Industry Applications)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The proposed method is experimentally validated on an improved IEEE 33-node distribution system..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Manuscript received 24 September 2023; revised 16 December 2023; accepted 2 March 2024. Sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:18:36.657Z"
+}

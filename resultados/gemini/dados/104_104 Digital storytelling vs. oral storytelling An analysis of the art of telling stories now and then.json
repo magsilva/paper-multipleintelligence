@@ -1,0 +1,58 @@
+{
+  "id": "104",
+  "nomeArquivo": "104 Digital storytelling vs. oral storytelling An analysis of the art of telling stories now and then.pdf",
+  "titulo": "Digital Storytelling vs. Oral Storytelling: An Analysis of the Art of Telling Stories Now and Then",
+  "triagem": {
+    "titulo_identificado": "Digital Storytelling vs. Oral Storytelling: An Analysis of the Art of Telling Stories Now and Then",
+    "ano_publicacao": 2020,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received January 22, 2020; Revised April 1, 2020; Accepted April 21, 2020"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Universal Journal of Educational Research 8(5A): 46-50, 2020"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo é um estudo teórico de revisão/análise conceitual que discute o storytelling digital de forma genérica, sem estar ambientado ou implementar um software ou ambiente digital educacional específico.",
+        "evidencia": "This paper presents an analysis that aims to create awareness among the teachers about the differences between the two types of storytelling and provide a review on the potentials of using digital storytelling in teaching and learning."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo apenas cita conceitualmente que o storytelling digital 'caters for multiple intelligences' com base na literatura, mas não realiza nenhuma extração, coleta ou análise empírica de dados relacionados à Teoria das Inteligências Múltiplas.",
+        "evidencia": "Digital storytelling is also effective for student learning as it caters for multiple intelligences (Gardner, 1983)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": true,
+        "evidencia": "This paper presents an analysis that aims to create awareness among the teachers about the differences between the two types of storytelling and provide a review on the potentials of using digital storytelling in teaching and learning."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Universal Journal of Educational Research)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "Estudo puramente conceitual/teórico e de revisão de literatura que não apresenta validação empírica própria, testes práticos ou coleta original de dados."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Copyright©2020 by authors, all rights reserved. Sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E01; Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:17:58.823Z"
+}

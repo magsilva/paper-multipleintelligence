@@ -1,0 +1,182 @@
+{
+  "id": "37",
+  "nomeArquivo": "37 A new recommendation method for pertinent collaborative learners based on their intelligence  and a fuzzy measure.pdf",
+  "titulo": "A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure",
+  "triagem": {
+    "titulo_identificado": "A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Int. J. Technology Enhanced Learning, Vol. 11, No. 3, 2019"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Int. J. Technology Enhanced Learning"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O artigo apresenta a plataforma IF4CL, um ambiente de aprendizagem completo estruturado para suportar individual, cooperativa e colaborativamente os estudantes com base em suas inteligências.",
+        "evidencia": "This section presents a prototype of the IF4CL framework. IF4CL is a learning platform that takes into account individual, cooperative, and collaborative learning based on the individual and collective learners’ intelligences."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo analisa dados práticos de desempenho e pontuações baseadas nas escalas MIDAS, correlacionando-as empiricamente e aplicando um operador de agregação (Choquet integral) para recomendação de colaboradores.",
+        "evidencia": "The learning performance of five students on the four criteria is given in Table 7... Applying the Choquet integral with the above fuzzy measures gives the results displayed in Table 8."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário propondo um novo método e protótipo de recomendação."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico (International Journal of Technology Enhanced Learning) com revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação por meio de um protótipo e um exemplo ilustrativo com dados numéricos de desempenho de estudantes."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico revisado por pares, sem qualquer aviso de retração."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:07:50.960Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma robusta e explícita a Teoria das Inteligências Múltiplas (TIM) e a Teoria Triárquica em um sistema de recomendação para aprendizagem colaborativa. Conforme descrito, 'We propose a novel recommendation approach for pertinent collaborative learners... based on the learners' collaboration according to the multiple and triarchic intelligence theories' (p. 279), integrando-as em critérios matemáticos e matrizes de modelagem do aluno."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, baseando-se explicitamente nas obras de Howard Gardner (1993, 1999, 2011) sobre as inteligências múltiplas e em Robert Sternberg (1985, 1997) sobre a inteligência triárquica. O artigo conceitua detalhadamente as dimensões abordadas, incluindo as 8 inteligências múltiplas e os 3 processos mentais da teoria triárquica (p. 3-5)."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo apresenta forte rigores matemáticos e metodológicos na formulação do algoritmo de recomendação (utilizando a integral de Choquet e medidas fuzzy), além de simulações numéricas detalhadas com exemplos ilustrativos (Tabelas 7, 8 e 9). No entanto, carece de uma avaliação empírica robusta com uma amostra real de estudantes em larga escala, limitando-se a um protótipo conceitual e testes de simulação."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "O artigo apresenta a arquitetura e interfaces de um protótipo de plataforma de aprendizagem chamado IF4CL ('This section presents a prototype of the IF4CL framework... a learning platform that takes into account individual, cooperative, and collaborative learning', p. 20), detalhando as visões de aluno, instrutor e tutor. Contudo, a aplicação prática restringe-se a cenários conceituais e exemplos ilustrativos, sem relatos de testes com turmas reais em ambientes educacionais formais."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente proposto possui mecanismos explícitos de adaptação e recomendação ativa baseados no perfil do aluno. O sistema utiliza os resultados do questionário MIDAS para calcular o perfil de inteligências múltiplas e triárquicas, recomendando parceiros de colaboração compatíveis e complementares através de uma função de agregação baseada na integral de Choquet (p. 14, 21-22)."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure",
+    "autores": [
+      "Saida Hank",
+      "Azeddine Chikh"
+    ],
+    "ano": 2019,
+    "inventario_metricas": [
+      {
+        "nome": "Similaridade de Múltiplas Inteligências (SIM_MI)",
+        "descricao": "Mede a proximidade ou semelhança entre os perfis de múltiplas inteligências de dois alunos (ativo e potencial colaborador).",
+        "como_foi_utilizada": "Calculada através da medida de similaridade de cosseno aplicada ao vetor de pontuações das 8 inteligências múltiplas obtidas pelo questionário MIDAS."
+      },
+      {
+        "nome": "Melhores Múltiplas Inteligências (B_MI)",
+        "descricao": "Avalia se o aluno colaborador possui pontuação superior ou igual à do aluno ativo nas inteligências específicas exigidas pela tarefa atual.",
+        "como_foi_utilizada": "Utiliza as pontuações das 8 inteligências múltiplas mapeadas pelo MIDAS e comparadas com os requisitos da tarefa 'i'."
+      },
+      {
+        "nome": "Melhor Inteligência Triárquica (B_TI)",
+        "descricao": "Avalia se o colaborador possui uma posição intelectual (analítica, prática ou criativa) superior à do aluno ativo, alinhada ao nível da taxonomia de Bloom da tarefa.",
+        "como_foi_utilizada": "Calculada através das escalas do MIDAS que mapeiam para inteligência analítica, prática e criativa, comparando o aluno colaborador com o aluno ativo."
+      },
+      {
+        "nome": "Nível de Colaboração (LEV_COL)",
+        "descricao": "Representa o nível de colaboração do aluno colaborador baseado em sua inteligência interpessoal.",
+        "como_foi_utilizada": "Extraída diretamente da componente de inteligência interpessoal (escala MIDAS) do perfil do aluno colaborador."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "SIM_MI",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "A métrica engloba todas as 8 inteligências múltiplas de Gardner para calcular a similaridade global de perfil entre os pares de alunos."
+      },
+      {
+        "metrica": "B_MI",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia diretamente para a inteligência específica exigida pelo tipo de tarefa de aprendizagem baseada na Teoria das Inteligências Múltiplas."
+      },
+      {
+        "metrica": "B_TI",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Relaciona-se com as dimensões de inteligência analítica, prática e criativa (Sternberg), cruzando escalas do MIDAS (como lógica geral e lógico-matemática) com os objetivos cognitivos de Bloom."
+      },
+      {
+        "metrica": "LEV_COL",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Mapeia especificamente a inteligência interpessoal de Gardner, que rege a capacidade de interagir, detectar e responder aos outros, servindo como critério de colaboração."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "SIM_MI",
+          "B_MI",
+          "B_TI",
+          "LEV_COL"
+        ],
+        "tecnica_computacional": "Integral de Choquet baseada em medida fuzzy (teoria de capacidade não-aditiva)",
+        "mecanismo_adaptacao": "Agregação multicritério ponderada que considera a importância individual de cada métrica e suas interações (complementaridade e redundância), gerando um ranking ordenado de colaboradores mais pertinentes para o aluno."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Recomendação de colaboradores utilizando a Integral de Choquet considerando interações entre critérios",
+        "evidencia_ou_resultado": "A abordagem demonstrou que a consideração da complementaridade entre critérios secundários (como nível de colaboração/interpessoal) e inteligências básicas (múltiplas e triárquicas) permite priorizar alunos com habilidades superiores de colaboração mesmo quando outros aspectos são ligeiramente inferiores, superando a média ponderada tradicional."
+      }
+    ],
+    "beneficios": "Do ponto de vista pedagógico, o sistema promove a aprendizagem colaborativa personalizada alinhada às diferenças individuais dos alunos fundamentada na Teoria das Inteligências Múltiplas e na Teoria Triárquica, integrando a taxonomia de Bloom. Do ponto de vista técnico, introduz um modelo de recomendação inovador baseado na Integral de Choquet e medidas fuzzy capaz de modelar interações complexas (como complementaridade e redundância) entre os critérios de recomendação.",
+    "desafios_limitacoes": "O artigo apresenta um protótipo conceitual e um exemplo ilustrativo, apontando como trabalho futuro a necessidade de validação empírica em larga escala em um ambiente de framework real, além da utilização de ontologias para garantir maior interoperabilidade na representação da inteligência.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

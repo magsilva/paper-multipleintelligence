@@ -1,0 +1,58 @@
+{
+  "id": "73",
+  "nomeArquivo": "73 Online multiple intelligence teaching tools (on-mitt) for enhancing interpersonal teaching activities.pdf",
+  "titulo": "Online multiple intelligence teaching tools (On-MITT) for enhancing interpersonal teaching activities",
+  "triagem": {
+    "titulo_identificado": "Online multiple intelligence teaching tools (On-MITT) for enhancing interpersonal teaching activities",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "AIP Conf. Proc. 1605, 786–791 (2014); doi: 10.1063/1.4887690 e '© 2014 AIP Publishing LLC'"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: 'The theories of Multiple Intelligence (MI) used in this paper apply to students with interpersonal intelligence')"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "'Proceedings of the 21st National Symposium on Mathematical Sciences (SKSM21) AIP Conf. Proc. 1605, 786-791 (2014)'"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Plataforma web funcional com atividades pedagógicas (jigsaw com login de estudantes, criação de grupos, quadro branco online e notas adesivas online), porém trata-se de protótipo inicial avaliado por docentes, sem implantação formal como AVA consolidado nem uso contínuo com estudantes em contexto real de ensino.",
+        "evidencia": "'On-MITT provides three main modules, which are interpersonal, visual-spatial and verbal linguistic.' e 'In class, students can directly log in using their id and see their group members as well as view the questions that have been posted.'"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Os dados coletados são questionário Likert aplicado a 20 docentes sobre facilidade de uso, entusiasmo, utilidade e autoconfiança (métricas de usabilidade e motivação docente), sem coleta de dados de inteligências dos estudantes e sem análise de logs ou desempenho relacionada à TIM. A única menção a aprendizes interpessoais é um item de percepção ('It will be good for interpersonal learners especially', média 4,43), que não constitui extração ou análise de dados empíricos de TIM.",
+        "evidencia": "'Motivation Survey Questionnaire is used as the instrument to measure four motivation variables: ease of use, enjoyment, usefulness and self-confidence.' e 'An evaluation of On-MITT has been completed by 20 lecturers of Malaysian Polytechnics.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário: 'The objective of this paper is to develop On-MITT prototype for interpersonal teaching activities' com avaliação empírica por 20 docentes, não sendo revisão sistemática ou mapeamento."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "O texto apresenta estrutura de artigo de pesquisa (introdução, materiais e métodos, resultados, conclusão e referências), não sendo relatório técnico, artigo de opinião ou publicação de workshop. O texto não declara explicitamente o processo de revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "'An evaluation of On-MITT has been completed by 20 lecturers of Malaysian Polytechnics.' e 'Table 3 shows the mean ranges from 4.00 to 4.48.' indicando coleta empírica e análise quantitativa."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Publicação formal em anais de conferência indexados com DOI (doi: 10.1063/1.4887690), sem nenhum aviso de retratação ou marca 'RETRACTED' no documento. O texto não descreve explicitamente o processo de revisão por pares."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:33:56.728Z"
+}

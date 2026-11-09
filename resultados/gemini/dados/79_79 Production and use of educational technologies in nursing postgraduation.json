@@ -1,0 +1,132 @@
+{
+  "id": "79",
+  "nomeArquivo": "79 Production and use of educational technologies in nursing postgraduation.pdf",
+  "titulo": "Produção e uso de tecnologias educacionais na pós-graduação em Enfermagem",
+  "triagem": {
+    "titulo_identificado": "Produção e uso de tecnologias educacionais na pós-graduação em Enfermagem",
+    "ano_publicacao": 2022,
+    "idioma": "Português",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Rev Bras Enferm. 2022;75(5):e20210510"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em língua portuguesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Revista Brasileira de Enfermagem (Reben)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo aborda o uso de diferentes tipos de tecnologias educacionais e ferramentas digitais (Google Classroom, Google Meet, sites e aplicativos) em contexto real de pós-graduação.",
+        "evidencia": "Para o desenvolvimento de cada atividade, os grupos de discentes realizaram reuniões, pesquisas, entrevista e consulta a experts na temática, com vistas à confecção de tecnologias educacionais."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo relata a experiência de aplicação prática e análise de atividades estruturadas à luz da Teoria das Inteligências Múltiplas, embora baseie-se em um relato de experiência sem métricas psicométricas formais isoladas.",
+        "evidencia": "A descrição da experiência está ancorada na TIM e baseou-se no entendimento de que cada indivíduo desenvolve tipos particulares de inteligências."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um relato de experiência de discentes sobre a produção e uso de tecnologias educacionais..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Revista Brasileira de Enfermagem)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo descreve a aplicação prática e a produção efetiva de tecnologias educacionais por discentes ao longo das disciplinas presenciais e remotas."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Submissão: 04-08-2021 Aprovação: 03-10-2021. Ausência de aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:13:40.791Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo descreve detalhadamente a operacionalização da Teoria das Inteligências Múltiplas (TIM) por meio da divisão dos discentes em grupos para desenvolver tecnologias educacionais que ativassem diferentes dimensões da TIM (linguística, lógico-matemática, musical, espacial, corporal-cinestésica, interpessoal, intrapessoal, naturalista e existencial). Foram produzidos jogos de dominó, vídeos educativos, paródias, mapas conceituais, encenações virtuais, quizzes interativos, cordéis e infográficos."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há uma fundamentação conceitual sólida baseada na literatura de Howard Gardner (Frames of Mind: The Theory of Multiple Intelligences). O texto conceitua claramente as inteligências abordadas e explica como as atividades pedagógicas foram estruturadas para estimular essas diferentes competências humanas durante o processo de ensino-aprendizagem."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo é um relato de experiência estruturado, detalhando o cenário (programa de pós-graduação), os participantes (discentes de doutorado), os procedimentos metodológicos presenciais e remotos, e critérios de avaliação (fichas com avaliações quantitativas e qualitativas). No entanto, carece de testes estatísticos formais ou de um desenho de grupo controle/experimental típico de estudos quantitativos rigorosos, o que limita parcialmente a avaliação empírica."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorreu em um contexto educacional real e autêntico: o Programa de Pós-graduação em Enfermagem da Universidade Federal de Pernambuco (PPG Enfermagem – UFPE), abrangendo tanto aulas presenciais quanto o ambiente virtual de aprendizagem/plataformas remotas (Google Classroom, Google Meet) durante a pandemia de COVID-19."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "Embora o ambiente e as propostas pedagógicas estimulem a personalização e a adaptação por meio da escolha diversificada de estratégias ativas alinhadas aos perfis e inteligências dos alunos, o estudo não implementa um sistema automatizado ou software de adaptação dinâmica/recomendação algorítmica individualizada, tratando-se de personalização mediada pela docência e escolha autônoma dos grupos."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 8.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Produção e uso de tecnologias educacionais na pós-graduação em Enfermagem",
+    "autores": [
+      "Priscila de Oliveira Cabral Melo",
+      "Ryanne Carolynne Marques Gomes Mendes",
+      "Francisca Márcia Pereira Linhares",
+      "Tatiane Gomes Guedes"
+    ],
+    "ano": 2022,
+    "inventario_metricas": [
+      {
+        "nome": "Avaliação de Apresentação (Quantitativa e Qualitativa)",
+        "descricao": "Métrica baseada em itens específicos de desempenho na apresentação de trabalhos e tecnologias educacionais.",
+        "como_foi_utilizada": "Utilização de fichas de avaliação contendo critérios como recursos utilizados na apresentação, postura, tom de voz, cumprimento do tempo e domínio do conteúdo, avaliados por docentes e discentes."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Avaliação de Apresentação (Quantitativa e Qualitativa)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Interpessoal",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "A avaliação abrangeu o uso da fala, tom de voz e domínio textual (inteligência linguística), a postura e dramatizações (corporal-cinestésica) e a comunicação em grupo e interação durante as apresentações (interpessoal)."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Avaliação de Apresentação (Quantitativa e Qualitativa)"
+        ],
+        "tecnica_computacional": "Regras de decisão qualitativas e quantitativas baseadas em fichas de avaliação aplicadas por docentes e discentes.",
+        "mecanismo_adaptacao": "Ajuste e direcionamento das estratégias pedagógicas e das tecnologias educacionais (jogos, vídeos, mapas conceituais, simulações) para contemplar diferentes perfis e estimular as múltiplas inteligências."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso de tecnologias educacionais diversificadas (jogos de dominó, vídeos educativos, paródias, mapas conceituais, simulações e quizzes interativos)",
+        "evidencia_ou_resultado": "Estímulo à criatividade, resolução de problemas, fixação de conteúdo, maior engajamento e aprimoramento da formação de mestres e doutores com foco no pensamento crítico e reflexivo."
+      }
+    ],
+    "beneficios": "Promoveu um processo de ensino-aprendizagem inovador, dinâmico e além do tradicionalismo; estimulou a autonomia, o protagonismo discente, a comunicação em grupo, a gestão do tempo, o pensamento crítico e a aplicabilidade de metodologias ativas tanto no ensino presencial quanto remoto.",
+    "desafios_limitacoes": "O estudo limitou-se ao relato de apenas um grupo de discentes que cursou as disciplinas; não utilizou instrumento de avaliação formal para identificar a percepção dos docentes; e as tecnologias educacionais produzidas ainda não haviam sido validadas e registradas no Portal eduCapes.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

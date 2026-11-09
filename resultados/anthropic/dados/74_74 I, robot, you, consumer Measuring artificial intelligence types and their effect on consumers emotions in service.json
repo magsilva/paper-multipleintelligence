@@ -1,0 +1,58 @@
+{
+  "id": "74",
+  "nomeArquivo": "74 I, robot, you, consumer Measuring artificial intelligence types and their effect on consumers emotions in service.pdf",
+  "titulo": "I, Robot, You, Consumer: Measuring Artificial Intelligence Types and their Effect on Consumers Emotions in Service",
+  "triagem": {
+    "titulo_identificado": "I, Robot, You, Consumer: Measuring Artificial Intelligence Types and their Effect on Consumers Emotions in Service",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "\"Journal of Service Research 2022, Vol. 25(4) 583–600\""
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: \"This research draws upon the increasing usage of AI in service.\")"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "\"Journal of Service Research 2022, Vol. 25(4) 583–600\" e \"journals.sagepub.com/home/jsr\" no cabeçalho"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O ambiente investigado são serviços de varejo (retail service) com AIs comerciais (Knorr meal planner, Olay advisor, Pepper robot, Stitchfix stylist, UnderArmour connected fitness, Victoria Beckham Messenger). Não há ambiente digital educacional, AVA, jogo educativo ou software assistivo com proposta pedagógica.",
+        "evidencia": "\"uses retail service as the research context\"; \"Accordingly, 6 AIs were considered: Knorr meal planner; Olay advisor; Pepper robot; Stitchfix personalized stylist; UnderArmour connected fitness; Victoria Beckham Messenger.\""
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "A Teoria das Inteligências Múltiplas (Gardner) é usada apenas como base conceitual para derivar categorias de inteligência de IA. Os dados coletados são percepções de consumidores sobre inteligências atribuídas a sistemas de IA comerciais, e não dados de inteligências de estudantes nem análise de desempenho ou interação educacional relacionada à TIM.",
+        "evidencia": "\"Table 1 summarizes the main HI types discussed in the literature\" (Gardner 1983 citado como fonte); \"Study 1 develops a scale for measuring five AI intelligences\"; a escala foi aplicada a consumidores sobre \"the AI intelligences (as developed in Study 1)\" e não a estudantes."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "\"Study 1 develops a scale for measuring five AI intelligences\"; \"Study 2 (field) investigates what emotions people develop\". Trata-se de estudo primário com coleta de dados, não revisão sistemática ou mapeamento."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de pesquisa empírica publicado em periódico (\"Journal of Service Research\"), com escalas, CFA, MANOVA e modelagem de equações estruturais; não é relatório técnico, artigo de opinião ou publicação de workshop."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "\"Study 2 validated the Scale from Study 1 on 300 adult customers\"; \"Respondents interacted with the AI while shopping, then filled out a survey\"; \"A structural equation model was run in SPSS-AMOS\"."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Publicação em periódico indexado com DOI (10.1177/10946705221103538) e número de volume/página no cabeçalho; não há aviso de retratação ou marca 'RETRACTED' no documento. A menção explícita de processo de peer-review não consta no texto extraído."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:34:12.228Z"
+}

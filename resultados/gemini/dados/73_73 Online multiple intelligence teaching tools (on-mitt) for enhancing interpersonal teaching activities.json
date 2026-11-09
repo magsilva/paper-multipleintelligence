@@ -1,0 +1,145 @@
+{
+  "id": "73",
+  "nomeArquivo": "73 Online multiple intelligence teaching tools (on-mitt) for enhancing interpersonal teaching activities.pdf",
+  "titulo": "Online Multiple Intelligence Teaching Tools (On-MITT) for Enhancing Interpersonal Teaching Activities",
+  "triagem": {
+    "titulo_identificado": "Online Multiple Intelligence Teaching Tools (On-MITT) for Enhancing Interpersonal Teaching Activities",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "RESEARCH ARTICLE | JULY 10 2014 / AIP Conf. Proc. 1605, 786-791 (2014)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "AIP Conference Proceedings"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve um protótipo de ambiente digital educacional customizado (On-MITT) contendo ferramentas e módulos interativos específicos (jigsaw, quadro branco online e notas adesivas online) voltados para atividades de ensino.",
+        "evidencia": "The objective of this paper is to develop On-MITT prototype for interpersonal teaching activities. This paper addressed initial prototype of this study."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo realiza avaliação empírica do protótipo com 20 docentes por meio de um questionário de pesquisa de motivação (Motivation Survey Questionnaire), coletando dados sobre facilidade de uso, diversão, utilidade e autoconfiança relacionados à ferramenta baseada em inteligência múltipla.",
+        "evidencia": "An evaluation of On-MITT has been completed by 20 lecturers of Malaysian Polytechnics. Motivation Survey Questionnaire is used as the instrument to measure four motivation variables: ease of use, enjoyment, usefulness and self-confidence."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário que apresenta o desenvolvimento de um protótipo e a avaliação empírica com questionário aplicado a participantes."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência científica revisada por pares (AIP Conference Proceedings)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e coleta de dados através de avaliação com 20 professores utilizando questionários."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em anais de conferência sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:12:32.662Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta a operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) por meio do desenvolvimento do protótipo On-MITT (Online Multiple Intelligence Teaching Tools), focando especificamente na inteligência interpessoal através de três ferramentas/atividades implementadas: 'Collaborative learning using jigsaw', 'Online whiteboard' e 'Online sticky notes'."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo possui fundamentação conceitual sólida baseada na literatura clássica de Howard Gardner (citando obras como 'Frames of Mind' e 'Multiple Intelligences: New Horizons'). O texto conceitua claramente as inteligências mencionadas, com ênfase na inteligência interpessoal e em como ela foi modelada e aplicada em atividades de aprendizagem colaborativa."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "A avaliação empírica do protótipo foi realizada com uma amostra de 20 professores de Politécnicas da Malásia utilizando um questionário de motivação (Motivation Survey Questionnaire) para medir variáveis como facilidade de uso, agrado, utilidade e autoconfiança. No entanto, o estudo carece de testes estatísticos formais mais robustos ou de um grupo controle/experimental com estudantes reais, limitando-se a estatísticas descritivas (médias e desvios padrão) das respostas dos docentes."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "Embora o sistema On-MITT seja voltado para o contexto educacional (destinado a politécnicas e professores), a avaliação empírica relatada no artigo foi conduzida com 20 educadores/professores avaliando a ferramenta, e não diretamente aplicada com estudantes em sala de aula real ou em um Ambiente Virtual de Aprendizagem (AVA) em larga escala."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O artigo não apresenta mecanismos automatizados de adaptação ou personalização ativa da experiência de aprendizagem com base no perfil individual do aluno (como recomendação dinâmica de conteúdos ou ajuste de rotas de ensino). O foco da ferramenta é fornecer recursos e ferramentas de apoio para que os educadores preparem conteúdos colaborativos para a inteligência interpessoal, sem adaptação algorítmica autônoma pelo sistema."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0.75,
+    "cq5_nota": 0,
+    "score_total": 6.75,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Online Multiple Intelligence Teaching Tools (On-MITT) for Enhancing Interpersonal Teaching Activities",
+    "autores": [
+      "Siti Nurul Mahfuzah Mohamad",
+      "Sazilah Salam",
+      "Norasiken Bakar",
+      "Linda Khoo Mei Sui"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Ease of Use",
+        "descricao": "Mede a percepção dos educadores sobre a facilidade de utilização das ferramentas de ensino online e o acesso simplificado às atividades via internet.",
+        "como_foi_utilizada": "Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert)."
+      },
+      {
+        "nome": "Enjoyment",
+        "descricao": "Mede o nível de prazer, empolgação e satisfação dos educadores ao utilizarem as ferramentas de ensino online em sala de aula.",
+        "como_foi_utilizada": "Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert)."
+      },
+      {
+        "nome": "Usefulness",
+        "descricao": "Mede a percepção de utilidade e valor prático das ferramentas no apoio e aprimoramento do processo de ensino e aprendizagem.",
+        "como_foi_utilizada": "Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert)."
+      },
+      {
+        "nome": "Self-Confidence",
+        "descricao": "Mede o aumento da autoconfiança e da motivação dos educadores para lecionar e adotar abordagens inovadoras.",
+        "como_foi_utilizada": "Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert)."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Ease of Use, Enjoyment, Usefulness, Self-Confidence",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "As métricas avaliam o impacto das ferramentas On-MITT focadas em atividades colaborativas e de interação social (como o método Jigsaw, whiteboards e sticky notes), que atendem diretamente a alunos e professores com forte inteligência interpessoal, promovendo empatia, comunicação e trabalho em grupo."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Número de grupos ou número de estudantes"
+        ],
+        "tecnica_computacional": "Regra de decisão e algoritmo de divisão automatizada de grupos a partir de parâmetros inseridos pelo educador.",
+        "mecanismo_adaptacao": "O sistema divide automaticamente os estudantes em grupos colaborativos para a realização da atividade Jigsaw e disponibiliza ferramentas específicas (quadro branco online e notas adesivas) alinhadas às necessidades de interação interpessoal."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Módulo Interpessoal com ferramentas de colaboração em tempo real (Jigsaw, Online Whiteboard e Online Sticky Notes)",
+        "evidencia_ou_resultado": "Os testes com 20 lecionadores demonstraram altos índices médios de aprovação em facilidade de uso (média de até 4.48), empolgação/enjoyment (média de até 4.76), utilidade (média de até 4.67) e autoconfiança (média de até 4.71), comprovando que a ferramenta apoia efetivamente a prática pedagógica voltada para a inteligência interpessoal."
+      }
+    ],
+    "beneficios": "O On-MITT facilitou a preparação de e-conteúdos por educadores com conhecimentos mínimos de TI, promoveu atividades centradas no aluno, estimulou a aprendizagem cooperativa e colaborativa (método Jigsaw, quadros brancos em tempo real e notas adesivas), e aumentou significativamente a motivação, o engajamento e a autoconfiança dos docentes.",
+    "desafios_limitacoes": "O escopo do estudo inicial do protótipo limitou-se estritamente às atividades de inteligência interpessoal, necessitando de expansão futura para contemplar as demais inteligências múltiplas de Gardner.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

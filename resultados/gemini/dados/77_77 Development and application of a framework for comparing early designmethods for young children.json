@@ -1,0 +1,58 @@
+{
+  "id": "77",
+  "nomeArquivo": "77 Development and application of a framework for comparing early designmethods for young children.pdf",
+  "titulo": "Development and application of a framework for comparing early design methods for young children",
+  "triagem": {
+    "titulo_identificado": "Development and application of a framework for comparing early design methods for young children",
+    "ano_publicacao": 2011,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Interacting with Computers 23 (2011) 70–84"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Interacting with Computers"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo propõe uma estrutura teórica e metodológica para comparar métodos de design com crianças, sem estar ambientado em um ambiente digital educacional (como AVA ou software de ensino).",
+        "evidencia": "This paper proposes a framework for comparing design methods based on relating characteristics of children with characteristics of design methods."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora utilize a Teoria das Inteligências Múltiplas como base conceitual para classificar habilidades em métodos de design, o estudo não realiza extração ou análise de dados empíricos relacionados à TIM dos participantes (coletando dados apenas sobre perfis gerais e testes de métodos de design em sessões focais).",
+        "evidencia": "To describe the versatile skills required for design, we based our work on the Theory of Multiple Intelligences, developed by Gardner (1983)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Subsequently, the paper describes a study that examines a hypothesis based on the framework."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Contents lists available at ScienceDirect - Interacting with Computers (Artigo revisado por pares)"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Thirteen groups of five 10-year-old children participated in the study (a total of 65 children)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received 18 December 2008; Received in revised form 9 October 2010; Accepted 15 October 2010"
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:13:23.998Z"
+}

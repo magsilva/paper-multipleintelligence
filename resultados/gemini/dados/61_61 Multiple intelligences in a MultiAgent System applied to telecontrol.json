@@ -1,0 +1,58 @@
+{
+  "id": "61",
+  "nomeArquivo": "61 Multiple intelligences in a MultiAgent System applied to telecontrol.pdf",
+  "titulo": "Multiple intelligences in a MultiAgent System applied to telecontrol",
+  "triagem": {
+    "titulo_identificado": "Multiple intelligences in a MultiAgent System applied to telecontrol",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2014 Elsevier Ltd. All rights reserved. / Available online 10 May 2014"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Expert Systems with Applications"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O ambiente descrito é um sistema de controle industrial para instalações baseadas em energia solar fotovoltaica (telecontrole de usinas solares), e não um ambiente digital educacional.",
+        "evidencia": "This software is designed for application in the field of industrial control systems for facilities based on solar photovoltaic energy sources."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "A menção a 'multiple intelligences' no artigo refere-se à arquitetura de inteligência artificial baseada em múltiplos agentes e múltiplos sistemas de inferência (redes neurais, sistemas especialistas e redes bayesianas) aplicados a engenharia, sem qualquer relação com a Teoria das Inteligências Múltiplas (TIM) de Howard Gardner ou análise de dados educacionais/cognitivos de estudantes.",
+        "evidencia": "This paper presents a control system, based on artificial intelligence technologies, that implements multiple intelligences. This system aims to support and improve automatic telecontrol of solar power plants..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando o desenvolvimento de um novo sistema (CARISMA) e testes empíricos de desempenho."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Expert Systems with Applications)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes de cenários em laboratório e campo (Section 5. Measurements and results)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico revisado por pares, sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:11:04.150Z"
+}

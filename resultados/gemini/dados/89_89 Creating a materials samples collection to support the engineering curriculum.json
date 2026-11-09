@@ -1,0 +1,58 @@
+{
+  "id": "89",
+  "nomeArquivo": "89 Creating a materials samples collection to support the engineering curriculum.pdf",
+  "titulo": "Creating a Materials Samples Collection to Support the Engineering Curriculum",
+  "triagem": {
+    "titulo_identificado": "Creating a Materials Samples Collection to Support the Engineering Curriculum",
+    "ano_publicacao": 2012,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Proceedings of the IATUL Conferences 2012 IATUL Proceedings"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente no idioma inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Proceedings of the IATUL Conferences. Paper 25."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo descreve o desenvolvimento de uma coleção física e de um banco de dados web para amostras de materiais em engenharia, sem configurar um ambiente digital educacional voltado para a Teoria das Inteligências Múltiplas.",
+        "evidencia": "Olin's online database was modelled after the University of Texas School of Architecture's Materials Lab site... The site was built in the Django framework"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda a criação de uma biblioteca de amostras de materiais e seu banco de dados digital, sem realizar extração ou análise de dados relacionados à Teoria das Inteligências Múltiplas (TIM).",
+        "evidencia": "Olin's library has embraced the college’s philosophy through the development of a realia, or learning objects collection that supports multiple intelligences. (Nota: apenas menciona o termo sem conduzir análise empírica de dados da TIM)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um relato de experiência / estudo primário sobre a criação de uma coleção de amostras de materiais."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado nos Anais da Conferência IATUL (Proceedings of the IATUL Conferences)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O artigo descreve um projeto prático implementado na biblioteca da Olin College com desenvolvimento real de banco de dados e coleção física."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em anais de conferência acadêmica, sem avisos de retração."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:15:46.339Z"
+}
