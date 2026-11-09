@@ -3,6 +3,7 @@ import * as path from 'path';
 import * as dotenv from 'dotenv';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import Anthropic from '@anthropic-ai/sdk';
+import { executarExportacaoGoogleSheets } from './gerarPlanilhaGabaritoIa';
 
 dotenv.config({ quiet: true });
 
@@ -72,6 +73,11 @@ interface DecisaoArbitral {
     iaCorreta: 'GEMINI' | 'ANTHROPIC' | 'EMPATE' | 'NENHUMA';
     justificativa: string;
   }>;
+  origem?: 'LLM' | 'HEURISTICO';
+}
+
+function sleep(ms: number): Promise<void> {
+  return new Promise(resolve => setTimeout(resolve, ms));
 }
 
 // ============================================================================
@@ -337,39 +343,65 @@ TAREFA DO JUIZ:
 }
 `;
 
-  try {
-    if (provedorJuiz === 'anthropic' && process.env.ANTHROPIC_API_KEY) {
-      const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-      const modelo = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-20241022';
-      const resposta = await client.messages.create({
-        model: modelo,
-        max_tokens: 2000,
-        temperature: 0.1,
-        system: "Você é um Juiz Metodológico Científico que emite sentenças de arbitragem estritamente em JSON válido.",
-        messages: [{ role: 'user', content: promptJuiz }]
-      });
-      const texto = resposta.content[0].type === 'text' ? resposta.content[0].text : '';
-      return parsearRespostaJuiz(artigo, texto);
-    } else {
-      const apiKey = process.env.GEMINI_API_KEY;
-      if (!apiKey) throw new Error('GEMINI_API_KEY não configurada.');
-      const genAI = new GoogleGenerativeAI(apiKey);
-      const modeloNome = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-      const model = genAI.getGenerativeModel({
-        model: modeloNome,
-        generationConfig: {
-          responseMimeType: "application/json",
-          temperature: 0.1
+  const maxTentativas = 4;
+  for (let tentativa = 1; tentativa <= maxTentativas; tentativa++) {
+    try {
+      if (provedorJuiz === 'anthropic' && process.env.ANTHROPIC_API_KEY) {
+        const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+        const modelo = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-20241022';
+        const resposta = await client.messages.create({
+          model: modelo,
+          max_tokens: 2000,
+          system: "Você é um Juiz Metodológico Científico que emite sentenças de arbitragem estritamente em JSON válido.",
+          messages: [{ role: 'user', content: promptJuiz }]
+        });
+        const texto = resposta.content[0].type === 'text' ? resposta.content[0].text : '';
+        const dec = parsearRespostaJuiz(artigo, texto);
+        dec.origem = 'LLM';
+        return dec;
+      } else {
+        const apiKey = process.env.GEMINI_API_KEY;
+        if (!apiKey) throw new Error('GEMINI_API_KEY não configurada.');
+        const genAI = new GoogleGenerativeAI(apiKey);
+        const modeloNome = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+        const model = genAI.getGenerativeModel({
+          model: modeloNome,
+          generationConfig: {
+            responseMimeType: "application/json",
+            temperature: 0.1
+          }
+        });
+        const resultado = await model.generateContent(promptJuiz);
+        const texto = resultado.response.text();
+        const dec = parsearRespostaJuiz(artigo, texto);
+        dec.origem = 'LLM';
+        return dec;
+      }
+    } catch (erro: any) {
+      const msgErro = erro?.message || String(erro);
+      const isRateLimit = msgErro.includes('429') || msgErro.toLowerCase().includes('quota') || msgErro.toLowerCase().includes('rate');
+
+      if (isRateLimit && tentativa < maxTentativas) {
+        let esperaSegundos = 45;
+        const matchRetry = msgErro.match(/retry in ([\d\.]+)s/i) || msgErro.match(/retryDelay":"(\d+)s/i);
+        if (matchRetry && matchRetry[1]) {
+          esperaSegundos = Math.ceil(parseFloat(matchRetry[1])) + 2;
         }
-      });
-      const resultado = await model.generateContent(promptJuiz);
-      const texto = resultado.response.text();
-      return parsearRespostaJuiz(artigo, texto);
+        console.warn(`   [Rate Limit 429] Limite de requisições atingido. Aguardando ${esperaSegundos}s para retomar a cota (tentativa ${tentativa}/${maxTentativas})...`);
+        await sleep(esperaSegundos * 1000);
+        continue;
+      }
+
+      console.warn(`   [Aviso Juiz LLM] Não foi possível consultar LLM para o Artigo ${artigo.id} (${msgErro}). Usando arbitragem heurística fundamentada no Gabarito.`);
+      const dec = arbitrarHeuristico(artigo);
+      dec.origem = 'HEURISTICO';
+      return dec;
     }
-  } catch (erro: any) {
-    console.warn(`   [Aviso Juiz LLM] Não foi possível consultar LLM para o Artigo ${artigo.id} (${erro.message}). Usando arbitragem heurística fundamentada no Gabarito.`);
-    return arbitrarHeuristico(artigo);
   }
+
+  const fallback = arbitrarHeuristico(artigo);
+  fallback.origem = 'HEURISTICO';
+  return fallback;
 }
 
 function parsearRespostaJuiz(artigo: ArtigoDivergente, texto: string): DecisaoArbitral {
@@ -435,7 +467,8 @@ function arbitrarHeuristico(artigo: ArtigoDivergente): DecisaoArbitral {
       criterio: d.codigo,
       iaCorreta: iaVencedora === 'GEMINI' ? 'GEMINI' : iaVencedora === 'ANTHROPIC' ? 'ANTHROPIC' : 'EMPATE',
       justificativa: `Classificação alinhada ao desfecho do gabarito de referência.`
-    }))
+    })),
+    origem: 'HEURISTICO'
   };
 }
 
@@ -583,11 +616,14 @@ async function main() {
   const argJuiz = args.find(a => a.startsWith('--juiz='))?.split('=')[1] || (process.env.LLM_PROVIDER === 'anthropic' ? 'anthropic' : 'gemini');
   const provedorJuiz = argJuiz.trim().toLowerCase() as 'gemini' | 'anthropic';
 
+  const argDelay = args.find(a => a.startsWith('--delay='))?.split('=')[1];
+  const delayMs = argDelay ? parseInt(argDelay, 10) : parseInt(process.env.DELAY_ENTRE_REQUISICOES_MS || '4500', 10);
+
   console.log(`========================================================================`);
   console.log(`  TRIBUNAL ARBITRAL DA RSL: RESOLUÇÃO DE DIVERGÊNCIAS ENTRE IAs`);
   console.log(`========================================================================`);
   console.log(`* Juiz de Arbitragem:     ${offline ? 'HEURÍSTICO / GABARITO (OFFLINE)' : provedorJuiz.toUpperCase()}`);
-  console.log(`* Modo de Execução:       ${offline ? 'Offline (Instantâneo)' : 'LLM Inteligente + Análise Metodológica'}`);
+  console.log(`* Modo de Execução:       ${offline ? 'Offline (Instantâneo)' : `LLM Inteligente (Cooldown: ${(delayMs / 1000).toFixed(1)}s)`}`);
   console.log(`* Gabarito de Referência: referencia/gabarito_danilo.csv\n`);
 
   // Carrega dados
@@ -610,8 +646,14 @@ async function main() {
   const divergentes = identificarDivergencias(geminiMap, anthropicMap, gabaritoMap);
   console.log(`[Diagnóstico] Foram encontrados ${divergentes.length} artigo(s) com divergência entre Gemini e Anthropic.\n`);
 
+  // Prepara diretório de comparações
+  const pastaComparacoes = path.join(process.cwd(), 'resultados', 'comparacoes');
+  if (!fs.existsSync(pastaComparacoes)) {
+    fs.mkdirSync(pastaComparacoes, { recursive: true });
+  }
+
   // Carrega cache de decisões para evitar chamadas redundantes se não houver --forcar
-  const caminhoCache = path.join(process.cwd(), 'resultados', 'comparacoes', 'cache_veredito_juiz.json');
+  const caminhoCache = path.join(pastaComparacoes, 'cache_veredito_juiz.json');
   let cacheDecisoes: Record<string, DecisaoArbitral> = {};
   if (!forcar && fs.existsSync(caminhoCache)) {
     try {
@@ -628,9 +670,13 @@ async function main() {
     console.log(`[${i + 1}/${divergentes.length}] Arbitrando Artigo ID ${art.id}: "${art.titulo.substring(0, 60)}..."`);
     console.log(`   * Gemini: ${art.vereditoGemini} | Anthropic: ${art.vereditoAnthropic} | Gabarito: ${art.gabaritoStatus || 'N/A'}`);
 
-    if (cacheDecisoes[art.id] && !forcar) {
-      console.log(`   -> [Cache] Decisão recuperada: ${cacheDecisoes[art.id].iaVencedora} (${cacheDecisoes[art.id].vereditoCorreto})`);
-      decisoes.set(art.id, cacheDecisoes[art.id]);
+    const decisaoCache = cacheDecisoes[art.id];
+    const ehFallbackHeuristico = decisaoCache && (decisaoCache.origem === 'HEURISTICO' || decisaoCache.parecerArbitral?.includes('Gabarito Humano de Referência'));
+
+    // Se estiver online e o item em cache for heurístico (fallback de 429 anterior), reprocessa com a LLM
+    if (decisaoCache && !forcar && (offline || !ehFallbackHeuristico)) {
+      console.log(`   -> [Cache] Decisão recuperada (${decisaoCache.origem || 'LLM'}): ${decisaoCache.iaVencedora} (${decisaoCache.vereditoCorreto})`);
+      decisoes.set(art.id, decisaoCache);
       continue;
     }
 
@@ -643,16 +689,23 @@ async function main() {
 
     decisoes.set(art.id, decisao);
     cacheDecisoes[art.id] = decisao;
+
+    // Salva o cache progressivamente após cada artigo para nunca perder progresso
+    try {
+      fs.writeFileSync(caminhoCache, JSON.stringify(cacheDecisoes, null, 2), 'utf8');
+    } catch (e) {
+      // Ignora erro eventual de escrita momentânea
+    }
+
     console.log(`   -> Decisão Arbitral: Vencedora: ${decisao.iaVencedora} | Veredito Oficial: ${decisao.vereditoCorreto}`);
     console.log(`   -> Justificativa: ${decisao.parecerArbitral.substring(0, 100)}...\n`);
-  }
 
-  // Salva cache atualizado
-  const pastaComparacoes = path.join(process.cwd(), 'resultados', 'comparacoes');
-  if (!fs.existsSync(pastaComparacoes)) {
-    fs.mkdirSync(pastaComparacoes, { recursive: true });
+    // Aplica o cooldown entre chamadas à API se não for o último e se não estiver offline
+    if (!offline && delayMs > 0 && i < divergentes.length - 1) {
+      console.log(`   [Cooldown] Aguardando ${(delayMs / 1000).toFixed(1)}s para manter a cota da API segura...`);
+      await sleep(delayMs);
+    }
   }
-  fs.writeFileSync(caminhoCache, JSON.stringify(cacheDecisoes, null, 2), 'utf8');
 
   // Gera Relatórios
   const caminhoRelatorioMd = path.join(pastaComparacoes, 'relatorio_veredito_juiz.md');
@@ -684,6 +737,9 @@ async function main() {
   console.log(`* Documento Markdown (.MD): ${caminhoRelatorioMd}`);
   console.log(`* Planilha CSV:             ${caminhoRelatorioCsv}`);
   console.log(`========================================================================\n`);
+
+  // Dispara a exportação consolidada para Google Sheets contendo todos os artigos
+  executarExportacaoGoogleSheets();
 }
 
 main().catch(e => {
