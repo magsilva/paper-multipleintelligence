@@ -10,47 +10,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente a janela temporal e extraíram evidências válidas."
+        "justificativa": "Ambas as IAs identificaram corretamente a janela temporal e extraíram evidências válidas.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente o periódico revisado por pares (Interacting with Computers)."
+        "justificativa": "Ambas validaram corretamente o periódico revisado por pares (Interacting with Computers).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic acertou ao classificar o nível como 'Bom' em vez de 'Excelente'. O sistema EDUCE é um protótipo de pesquisa aplicado em uma única escola e não um AVA formal consolidado em larga escala (como Moodle ou Canvas) ou plataforma comercial de grande porte."
+        "justificativa": "A Anthropic acertou ao classificar o nível como 'Bom' em vez de 'Excelente'. O sistema EDUCE é um protótipo de pesquisa aplicado em uma única escola e não um AVA formal consolidado em larga escala (como Moodle ou Canvas) ou plataforma comercial de grande porte.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic forneceu uma análise mais aprofundada sobre a natureza dos dados de interação e o uso do algoritmo Naïve Bayes, justificando adequadamente a retenção no nível 'Bom'."
+        "justificativa": "A Anthropic forneceu uma análise mais aprofundada sobre a natureza dos dados de interação e o uso do algoritmo Naïve Bayes, justificando adequadamente a retenção no nível 'Bom'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo possui revisão por pares em periódico idôneo."
+        "justificativa": "Ambas confirmaram que o artigo possui revisão por pares em periódico idôneo.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestaram corretamente a existência de validação empírica e estudo prático."
+        "justificativa": "Ambas atestaram corretamente a existência de validação empírica e estudo prático.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação."
+        "justificativa": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -65,47 +74,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo atende ao critério temporal."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "Gemini reconheceu a validade da publicação indexada pelo IEEE Xplore, enquanto Claude rejeitou erroneamente o artigo exigindo dados textuais adicionais que constam nas metainformações da plataforma de publicação."
+        "justificativa": "Gemini reconheceu a validade da publicação indexada pelo IEEE Xplore, enquanto Claude rejeitou erroneamente o artigo exigindo dados textuais adicionais que constam nas metainformações da plataforma de publicação.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o sistema adaptativo de e-learning atende ao critério de ambiente digital educacional."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o sistema adaptativo de e-learning atende ao critério de ambiente digital educacional.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "Ambas concordaram que o critério é atendido (atende = true), cumprindo a regra lógica de inclusão."
+        "justificativa": "Ambas concordaram que o critério é atendido (atende = true), cumprindo a regra lógica de inclusão.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas identificaram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo passou por processo formal de publicação."
+        "justificativa": "Ambas confirmaram que o artigo passou por processo formal de publicação.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram que o estudo possui validação empírica com testes práticos e participantes reais."
+        "justificativa": "Ambas constataram que o estudo possui validação empírica com testes práticos e participantes reais.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram a ausência de avisos de retração."
+        "justificativa": "Ambas verificaram a ausência de avisos de retração.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -120,47 +138,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo atende ao critério temporal (2018)."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo atende ao critério temporal (2018).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está redigido em espanhol."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está redigido em espanhol.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em periódico revisado por pares (IEEE Latin America Transactions)."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em periódico revisado por pares (IEEE Latin America Transactions).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs classificaram corretamente o ambiente digital educacional no nível 'Bom' (sistema tutor inteligente customizado)."
+        "justificativa": "Ambas as IAs classificaram corretamente o ambiente digital educacional no nível 'Bom' (sistema tutor inteligente customizado).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic está correta ao apontar que o estudo falha em coletar e analisar empiricamente dados relacionados à TIM dos estudantes, limitando-se a métricas gerais de desempenho (tentativas incorretas), o que classifica o artigo como 'Ruim' neste critério específico."
+        "justificativa": "A Anthropic está correta ao apontar que o estudo falha em coletar e analisar empiricamente dados relacionados à TIM dos estudantes, limitando-se a métricas gerais de desempenho (tentativas incorretas), o que classifica o artigo como 'Ruim' neste critério específico.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não é um estudo secundário."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não é um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que não se trata de relatório técnico ou artigo sem revisão."
+        "justificativa": "Ambas as IAs concordaram corretamente que não se trata de relatório técnico ou artigo sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente a existência de validação empírica/experimento."
+        "justificativa": "Ambas as IAs reconheceram corretamente a existência de validação empírica/experimento.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram que o artigo não possui aviso de retratação."
+        "justificativa": "Ambas as IAs confirmaram que o artigo não possui aviso de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -175,47 +202,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo atende ao critério temporal."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram corretamente que o idioma é o inglês."
+        "justificativa": "Ambas as IAs confirmaram corretamente que o idioma é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente a publicação em anais de conferência revisados por pares."
+        "justificativa": "Ambas as IAs identificaram corretamente a publicação em anais de conferência revisados por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs classificaram corretamente como 'Excelente' devido ao uso do AVA Moodle em contexto real."
+        "justificativa": "Ambas as IAs classificaram corretamente como 'Excelente' devido ao uso do AVA Moodle em contexto real.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic classificou com maior precisão o nível como 'Bom', reconhecendo que o estudo analisa dados práticos de desempenho e interação correlacionados à TIM, sem exagerar para 'Excelente' (que exigiria EDM avançada ou algoritmos preditivos em tempo real, ausentes no estudo)."
+        "justificativa": "A Anthropic classificou com maior precisão o nível como 'Bom', reconhecendo que o estudo analisa dados práticos de desempenho e interação correlacionados à TIM, sem exagerar para 'Excelente' (que exigiria EDM avançada ou algoritmos preditivos em tempo real, ausentes no estudo).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas constataram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas afastaram corretamente a exclusão por E02."
+        "justificativa": "Ambas afastaram corretamente a exclusão por E02.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente a presença de validação empírica com 82 alunos."
+        "justificativa": "Ambas identificaram corretamente a presença de validação empírica com 82 alunos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação."
+        "justificativa": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -230,47 +266,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o estudo foi publicado em 2024, atendendo ao intervalo temporal de I01."
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo foi publicado em 2024, atendendo ao intervalo temporal de I01.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram adequadamente a publicação em anais de conferência revisados por pares (IEEE)."
+        "justificativa": "Ambas constataram adequadamente a publicação em anais de conferência revisados por pares (IEEE).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Excelente' (Moodle LMS em contexto real)."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Excelente' (Moodle LMS em contexto real).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic Claude foi mais preciso ao classificar o nível como 'Excelente', justificando com base na mineração de dados educacionais (EDM), uso de validação cruzada 10-fold e testes estatísticos (teste t), que correspondem exatamente aos requisitos do nível Excelente do protocolo."
+        "justificativa": "O Anthropic Claude foi mais preciso ao classificar o nível como 'Excelente', justificando com base na mineração de dados educacionais (EDM), uso de validação cruzada 10-fold e testes estatísticos (teste t), que correspondem exatamente aos requisitos do nível Excelente do protocolo.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram corretamente que o estudo possui revisão por pares formal (IEEE)."
+        "justificativa": "Ambas verificaram corretamente que o estudo possui revisão por pares formal (IEEE).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram com evidências sólidas que o estudo possui validação empírica e testes práticos."
+        "justificativa": "Ambas confirmaram com evidências sólidas que o estudo possui validação empírica e testes práticos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestaram corretamente a ausência de avisos de retratação."
+        "justificativa": "Ambas atestaram corretamente a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -285,12 +330,14 @@
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini está correto ao apontar que a indicação de direitos autorais e ISBN da IEEE demonstra publicação em anais de conferência revisados por pares."
+        "justificativa": "O Gemini está correto ao apontar que a indicação de direitos autorais e ISBN da IEEE demonstra publicação em anais de conferência revisados por pares.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic classificou de forma mais realista o nível como 'Bom', visto que o software é um courseware específico e não um AVA formal completo ou plataforma adaptativa em larga escala."
+        "justificativa": "O Anthropic classificou de forma mais realista o nível como 'Bom', visto que o software é um courseware específico e não um AVA formal completo ou plataforma adaptativa em larga escala.",
+        "iaCorreta": "ANTHROPIC"
       }
     ]
   },
@@ -305,47 +352,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo atende ao critério temporal."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está em inglês."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas reconheceram corretamente a publicação em anais de conferência revisados por pares."
+        "justificativa": "Ambas reconheceram corretamente a publicação em anais de conferência revisados por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas justificaram corretamente que o ambiente SIGVerse é uma plataforma de simulação robótica sem proposta pedagógica educacional."
+        "justificativa": "Ambas justificaram corretamente que o ambiente SIGVerse é uma plataforma de simulação robótica sem proposta pedagógica educacional.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram com precisão que o termo 'multiple intelligences' no artigo refere-se a arquiteturas de controle de robôs e não à Teoria das Inteligências Múltiplas (TIM) de Gardner."
+        "justificativa": "Ambas identificaram com precisão que o termo 'multiple intelligences' no artigo refere-se a arquiteturas de controle de robôs e não à Teoria das Inteligências Múltiplas (TIM) de Gardner.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini avaliou corretamente que E01 é falso (pois o artigo é um estudo primário). O Claude contradisse a si mesmo ao afirmar que se trata de estudo primário, mas marcou E01 como 'atende=true' (sendo que E01 afere se o estudo é secundário/revisão)."
+        "justificativa": "O Gemini avaliou corretamente que E01 é falso (pois o artigo é um estudo primário). O Claude contradisse a si mesmo ao afirmar que se trata de estudo primário, mas marcou E01 como 'atende=true' (sendo que E01 afere se o estudo é secundário/revisão).",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas julgaram adequadamente."
+        "justificativa": "Ambas julgaram adequadamente.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas julgaram adequadamente que o estudo possui testes práticos simulados."
+        "justificativa": "Ambas julgaram adequadamente que o estudo possui testes práticos simulados.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação."
+        "justificativa": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -360,12 +416,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic fez uma análise mais prudente e precisa ao classificar o ambiente como 'Bom' em vez de 'Excelente', visto que o LMS utilizado é uma plataforma institucional genérica da instituição e não um AVA formal consolidado de uso público-geral (como Moodle ou Canvas explicitamente instalados para o estudo), embora cumpra perfeitamente o requisito de ambiente digital educacional."
+        "justificativa": "A Anthropic fez uma análise mais prudente e precisa ao classificar o ambiente como 'Bom' em vez de 'Excelente', visto que o LMS utilizado é uma plataforma institucional genérica da instituição e não um AVA formal consolidado de uso público-geral (como Moodle ou Canvas explicitamente instalados para o estudo), embora cumpra perfeitamente o requisito de ambiente digital educacional.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao identificar que o estudo de fato coleta e utiliza dados referentes à Teoria das Inteligências Múltiplas (Gardner) por meio de questionários estruturados, integrando-os com os dados dinâmicos do LMS. A alegação da Anthropic de que a TIM foi totalmente omitida nos resultados é infundada frente ao escopo metodológico do trabalho."
+        "justificativa": "O Gemini acertou ao identificar que o estudo de fato coleta e utiliza dados referentes à Teoria das Inteligências Múltiplas (Gardner) por meio de questionários estruturados, integrando-os com os dados dinâmicos do LMS. A alegação da Anthropic de que a TIM foi totalmente omitida nos resultados é infundada frente ao escopo metodológico do trabalho.",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -436,12 +494,14 @@
       {
         "criterio": "I04",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini está correto ao apontar que o sistema técnico de reconhecimento de gestos e realidade mista não constitui um ambiente digital educacional funcional com proposta pedagógica, mas sim uma ferramenta técnica de HCI."
+        "justificativa": "O Gemini está correto ao apontar que o sistema técnico de reconhecimento de gestos e realidade mista não constitui um ambiente digital educacional funcional com proposta pedagógica, mas sim uma ferramenta técnica de HCI.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo não coleta nem analisa dados empíricos relacionados à Teoria das Inteligências Múltiplas, falhando no critério I05."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo não coleta nem analisa dados empíricos relacionados à Teoria das Inteligências Múltiplas, falhando no critério I05.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -456,12 +516,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic comprovou corretamente que o estudo ocorreu em ambiente de sala de aula presencial convencional, sem a utilização de software educacional, AVA, jogo ou plataforma digital de aprendizagem exigida pelo critério."
+        "justificativa": "O Anthropic comprovou corretamente que o estudo ocorreu em ambiente de sala de aula presencial convencional, sem a utilização de software educacional, AVA, jogo ou plataforma digital de aprendizagem exigida pelo critério.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic demonstrou de forma precisa que as variáveis analisadas medem o desempenho geral em apreciação musical (como ressonância emocional e história da música), sem coletar ou analisar dados empíricos referentes às dimensões da Teoria das Inteligências Múltiplas dos estudantes."
+        "justificativa": "O Anthropic demonstrou de forma precisa que as variáveis analisadas medem o desempenho geral em apreciação musical (como ressonância emocional e história da música), sem coletar ou analisar dados empíricos referentes às dimensões da Teoria das Inteligências Múltiplas dos estudantes.",
+        "iaCorreta": "ANTHROPIC"
       }
     ],
     "origem": "LLM"
@@ -477,47 +539,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2024, atendendo ao intervalo temporal."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2024, atendendo ao intervalo temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o periódico possui revisão por pares."
+        "justificativa": "Ambas confirmaram que o periódico possui revisão por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic demonstrou maior rigor analítico ao constatar que o 'Adaptive Learning system' é uma proposta teórica em desenvolvimento e não um ambiente digital educacional funcional avaliado na prática."
+        "justificativa": "A Anthropic demonstrou maior rigor analítico ao constatar que o 'Adaptive Learning system' é uma proposta teórica em desenvolvimento e não um ambiente digital educacional funcional avaliado na prática.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente a aplicação da escala psicométrica de inteligências múltiplas (Multiple Intelligence Scale) antes e depois do treinamento."
+        "justificativa": "Ambas identificaram corretamente a aplicação da escala psicométrica de inteligências múltiplas (Multiple Intelligence Scale) antes e depois do treinamento.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o estudo não é secundário."
+        "justificativa": "Ambas concordaram corretamente que o estudo não é secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o estudo foi publicado em periódico formal com revisão por pares."
+        "justificativa": "Ambas concordaram que o estudo foi publicado em periódico formal com revisão por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que há coleta de dados empíricos com pré e pós-testes."
+        "justificativa": "Ambas concordaram que há coleta de dados empíricos com pré e pós-testes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram a ausência de avisos de retratação."
+        "justificativa": "Ambas constataram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -533,12 +604,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O estudo lista ferramentas na proposta do modelo (PPICE), mas não relata sua implementação prática ou execução com estudantes em um ambiente digital funcional. A Anthropic corretamente classificou o nível como 'Ruim'."
+        "justificativa": "O estudo lista ferramentas na proposta do modelo (PPICE), mas não relata sua implementação prática ou execução com estudantes em um ambiente digital funcional. A Anthropic corretamente classificou o nível como 'Ruim'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Teoria das Inteligências Múltiplas é utilizada apenas de forma conceitual na base do modelo. Não houve coleta de dados de inteligências dos estudantes, sendo os únicos dados coletados pertencentes à avaliação do modelo por especialistas. A Anthropic acertou ao classificar como 'Ruim'."
+        "justificativa": "A Teoria das Inteligências Múltiplas é utilizada apenas de forma conceitual na base do modelo. Não houve coleta de dados de inteligências dos estudantes, sendo os únicos dados coletados pertencentes à avaliação do modelo por especialistas. A Anthropic acertou ao classificar como 'Ruim'.",
+        "iaCorreta": "ANTHROPIC"
       }
     ]
   },
@@ -553,12 +626,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Claude avaliou com mais precisão a natureza da plataforma (um repositório/web de vídeos didáticos sem fluxo de aprendizagem contínuo ou interatividade complexa de AVA), justificando adequadamente a atribuição do nível 'Médio' em vez de 'Bom'."
+        "justificativa": "O Claude avaliou com mais precisão a natureza da plataforma (um repositório/web de vídeos didáticos sem fluxo de aprendizagem contínuo ou interatividade complexa de AVA), justificando adequadamente a atribuição do nível 'Médio' em vez de 'Bom'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O estudo codifica a presença da TIM nos vídeos e não coleta dados diretos de estudantes ou logs de interação, mas ambas as IAs concordaram corretamente que o critério é atendido (atende=true), sendo a classificação do Claude mais coerente com a definição de extração de conteúdo."
+        "justificativa": "O estudo codifica a presença da TIM nos vídeos e não coleta dados diretos de estudantes ou logs de interação, mas ambas as IAs concordaram corretamente que o critério é atendido (atende=true), sendo a classificação do Claude mais coerente com a definição de extração de conteúdo.",
+        "iaCorreta": "ANTHROPIC"
       }
     ]
   },
@@ -573,47 +648,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que a publicação ocorreu em 2022, atendendo ao período de corte."
+        "justificativa": "Ambas identificaram corretamente que a publicação ocorreu em 2022, atendendo ao período de corte.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente o periódico revisado por pares (Computational Intelligence and Neuroscience)."
+        "justificativa": "Ambas identificaram corretamente o periódico revisado por pares (Computational Intelligence and Neuroscience).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic foi mais preciso ao reconhecer a existência de um fluxo de simulação virtual gamificado (nível Médio), enquanto o Gemini classificou de forma muito restritiva como Ruim, ignorando a descrição do ambiente de ensino virtual apresentado no estudo."
+        "justificativa": "O Anthropic foi mais preciso ao reconhecer a existência de um fluxo de simulação virtual gamificado (nível Médio), enquanto o Gemini classificou de forma muito restritiva como Ruim, ignorando a descrição do ambiente de ensino virtual apresentado no estudo.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo falha em I05 por não coletar, extrair ou analisar dados empíricos relacionados à Teoria das Inteligências Múltiplas."
+        "justificativa": "Ambas concordaram corretamente que o artigo falha em I05 por não coletar, extrair ou analisar dados empíricos relacionados à Teoria das Inteligências Múltiplas.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo possui peer-review em periódico formal."
+        "justificativa": "Ambas confirmaram que o artigo possui peer-review em periódico formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram que o estudo possui dados empíricos e testes práticos (embora não voltados para a TIM)."
+        "justificativa": "Ambas identificaram que o estudo possui dados empíricos e testes práticos (embora não voltados para a TIM).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram que o artigo não está retratado."
+        "justificativa": "Ambas constataram que o artigo não está retratado.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -628,12 +712,14 @@
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o estudo se limita a testes computacionais em Python sobre datasets, sem implementar um ambiente digital educacional funcional em uso prático (atende=false, nível Ruim)."
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo se limita a testes computacionais em Python sobre datasets, sem implementar um ambiente digital educacional funcional em uso prático (atende=false, nível Ruim).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini foi mais rigoroso e correto ao perceber que o dataset psicológico é apenas uma base de dados secundária utilizada para testar um algoritmo matemático de otimização de parâmetros (HFPSGWO), sem realizar uma análise empírica real focada na Teoria das Inteligências Múltiplas."
+        "justificativa": "O Gemini foi mais rigoroso e correto ao perceber que o dataset psicológico é apenas uma base de dados secundária utilizada para testar um algoritmo matemático de otimização de parâmetros (HFPSGWO), sem realizar uma análise empírica real focada na Teoria das Inteligências Múltiplas.",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -703,47 +789,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente a data de publicação dentro do intervalo permitido."
+        "justificativa": "Ambas as IAs identificaram corretamente a data de publicação dentro do intervalo permitido.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente o periódico revisado por pares."
+        "justificativa": "Ambas validaram corretamente o periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram adequadamente o ambiente digital educacional como 'Bom' (software educacional interativo customizado)."
+        "justificativa": "Ambas classificaram adequadamente o ambiente digital educacional como 'Bom' (software educacional interativo customizado).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic acertou ao classificar o nível como 'Médio', visto que a coleta de dados da TIM foi feita via questionário psicométrico auto-declarado (pré e pós-teste) e não por logs ou rastreamento de interações dinâmicas em tempo real (exigido para o nível 'Bom')."
+        "justificativa": "A Anthropic acertou ao classificar o nível como 'Médio', visto que a coleta de dados da TIM foi feita via questionário psicométrico auto-declarado (pré e pós-teste) e não por logs ou rastreamento de interações dinâmicas em tempo real (exigido para o nível 'Bom').",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas descartaram corretamente que seja um estudo secundário."
+        "justificativa": "Ambas descartaram corretamente que seja um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas descartaram corretamente enquadramento em relatórios técnicos ou workshops sem revisão."
+        "justificativa": "Ambas descartaram corretamente enquadramento em relatórios técnicos ou workshops sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a existência de validação empírica e desenho experimental."
+        "justificativa": "Ambas confirmaram a existência de validação empírica e desenho experimental.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram a ausência de retratação."
+        "justificativa": "Ambas constataram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -759,47 +854,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado no período adequado (2020)."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado no período adequado (2020).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas confirmaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram adequadamente que o artigo foi publicado em periódico revisado por pares."
+        "justificativa": "Ambas constataram adequadamente que o artigo foi publicado em periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom' (software educacional interativo customizado)."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom' (software educacional interativo customizado).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Claude identificou corretamente que o estudo utiliza a TIM apenas como princípio de design do software, sem coletar dados ou analisar empiricamente as inteligências dos estudantes, falhando no critério I05."
+        "justificativa": "O Claude identificou corretamente que o estudo utiliza a TIM apenas como princípio de design do software, sem coletar dados ou analisar empiricamente as inteligências dos estudantes, falhando no critério I05.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas concordaram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo possui peer-review formal."
+        "justificativa": "Ambas confirmaram que o artigo possui peer-review formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestaram que o estudo possui validação empírica com participantes."
+        "justificativa": "Ambas atestaram que o estudo possui validação empírica com participantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram a ausência de retratação."
+        "justificativa": "Ambas verificaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -814,47 +918,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está dentro do período de publicação exigido."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está dentro do período de publicação exigido.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente o periódico revisado por pares."
+        "justificativa": "Ambas identificaram corretamente o periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom' (jogo educacional customizado para tablet)."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom' (jogo educacional customizado para tablet).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic acertou ao apontar que o estudo utiliza a TIM apenas como base conceitual para o aplicativo, mas não coleta ou analisa dados empíricos das inteligências dos estudantes (focando apenas em eye-tracking para atenção). O Gemini confundiu a métrica de atenção com dados de TIM."
+        "justificativa": "A Anthropic acertou ao apontar que o estudo utiliza a TIM apenas como base conceitual para o aplicativo, mas não coleta ou analisa dados empíricos das inteligências dos estudantes (focando apenas em eye-tracking para atenção). O Gemini confundiu a métrica de atenção com dados de TIM.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que se trata de um estudo primário."
+        "justificativa": "Ambas identificaram corretamente que se trata de um estudo primário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que não se trata de relatório técnico ou artigo sem peer-review."
+        "justificativa": "Ambas confirmaram que não se trata de relatório técnico ou artigo sem peer-review.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram que o estudo possui validação empírica e coleta de dados."
+        "justificativa": "Ambas constataram que o estudo possui validação empírica e coleta de dados.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram a ausência de retratação."
+        "justificativa": "Ambas verificaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -869,47 +982,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo foi publicado em 2019, dentro da janela temporal exigida (2000-2025)."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo foi publicado em 2019, dentro da janela temporal exigida (2000-2025).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo foi publicado em periódico revisado por pares (Comunicar)."
+        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo foi publicado em periódico revisado por pares (Comunicar).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs classificaram corretamente o ambiente digital educacional como 'Bom', identificando o software customizado baseado em jogos."
+        "justificativa": "Ambas as IAs classificaram corretamente o ambiente digital educacional como 'Bom', identificando o software customizado baseado em jogos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini interpretou corretamente que o estudo coleta e analisa dados práticos de desempenho nos minijogos do software TOI, correlacionando-os empiricamente às dimensões da TIM. O Claude cometeu um erro de rigor excessivo e má interpretação ao desconsiderar a ligação explícita entre os minijogos e as inteligências da TIM mapeadas no estudo."
+        "justificativa": "O Gemini interpretou corretamente que o estudo coleta e analisa dados práticos de desempenho nos minijogos do software TOI, correlacionando-os empiricamente às dimensões da TIM. O Claude cometeu um erro de rigor excessivo e má interpretação ao desconsiderar a ligação explícita entre os minijogos e as inteligências da TIM mapeadas no estudo.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não é uma revisão secundária."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não é uma revisão secundária.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo passou por revisão por pares formal."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo passou por revisão por pares formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo possui validação empírica e coleta de dados com participantes."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo possui validação empírica e coleta de dados com participantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo não está retração."
+        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo não está retração.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -925,47 +1047,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconhecem corretamente que o artigo atende ao critério temporal (publicado em 2019)."
+        "justificativa": "Ambas as IAs reconhecem corretamente que o artigo atende ao critério temporal (publicado em 2019).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que o artigo está redigido em inglês."
+        "justificativa": "Ambas concordam que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam a publicação em periódico revisado por pares."
+        "justificativa": "Ambas confirmam a publicação em periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic foi mais rigoroso e preciso ao classificar o ambiente como 'Bom' em vez de 'Excelente', visto que se trata de um protótipo conceitual preliminar e não de um AVA formal consolidado ou plataforma adaptativa implementada em contexto real."
+        "justificativa": "O Anthropic foi mais rigoroso e preciso ao classificar o ambiente como 'Bom' em vez de 'Excelente', visto que se trata de um protótipo conceitual preliminar e não de um AVA formal consolidado ou plataforma adaptativa implementada em contexto real.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic acertou ao identificar que os dados apresentados nas tabelas são estritamente hipotéticos/ilustrativos para demonstrar o algoritmo matemático, sem haver coleta de dados empíricos com estudantes reais."
+        "justificativa": "O Anthropic acertou ao identificar que os dados apresentados nas tabelas são estritamente hipotéticos/ilustrativos para demonstrar o algoritmo matemático, sem haver coleta de dados empíricos com estudantes reais.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas concordam corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que o artigo não viola E02."
+        "justificativa": "Ambas concordam que o artigo não viola E02.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic acertou ao aplicar o critério E03, visto que o estudo carece de validação empírica real, limitando-se a uma demonstração teórica/metodológica com exemplos numéricos artificiais."
+        "justificativa": "O Anthropic acertou ao aplicar o critério E03, visto que o estudo carece de validação empírica real, limitando-se a uma demonstração teórica/metodológica com exemplos numéricos artificiais.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam que o artigo não possui aviso de retração."
+        "justificativa": "Ambas confirmam que o artigo não possui aviso de retração.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -980,47 +1111,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente as datas de submissão, aceite e publicação dentro do escopo temporal."
+        "justificativa": "Ambas identificaram corretamente as datas de submissão, aceite e publicação dentro do escopo temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente o periódico científico revisado por pares."
+        "justificativa": "Ambas identificaram corretamente o periódico científico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic Claude acertou ao classificar o nível como 'Médio', pois o próprio artigo aponta que se trata de um protótipo inicial com funcionalidades voltadas ao agrupamento e que o processo de aprendizagem propriamente dito é trabalho futuro, não caracterizando ainda um AVA completo ou ambiente de nível 'Bom'."
+        "justificativa": "O Anthropic Claude acertou ao classificar o nível como 'Médio', pois o próprio artigo aponta que se trata de um protótipo inicial com funcionalidades voltadas ao agrupamento e que o processo de aprendizagem propriamente dito é trabalho futuro, não caracterizando ainda um AVA completo ou ambiente de nível 'Bom'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente como 'Médio', identificando o uso do questionário psicométrico estático (MIDAS) para coleta dos dados de inteligências múltiplas."
+        "justificativa": "Ambas classificaram corretamente como 'Médio', identificando o uso do questionário psicométrico estático (MIDAS) para coleta dos dados de inteligências múltiplas.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o estudo passou por revisão por pares em periódico."
+        "justificativa": "Ambas confirmaram que o estudo passou por revisão por pares em periódico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram corretamente que há validação empírica/prototipagem e aplicação de questionários, não sendo puramente teórico."
+        "justificativa": "Ambas verificaram corretamente que há validação empírica/prototipagem e aplicação de questionários, não sendo puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram a ausência de avisos de retratação."
+        "justificativa": "Ambas constataram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1035,47 +1175,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em 2015, atendendo ao intervalo temporal."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em 2015, atendendo ao intervalo temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente a publicação em periódico revisado por pares."
+        "justificativa": "Ambas validaram corretamente a publicação em periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital como 'Bom', identificando o uso do jogo educacional Naraba World."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital como 'Bom', identificando o uso do jogo educacional Naraba World.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic está correta ao classificar o critério como 'Médio', pois os dados de TIM foram obtidos via questionário psicométrico estático (escala Likert baseada em Prieto e Ferrándiz) e não por análise de logs de interação ou mineração de dados no software, o que invalidaria a classificação 'Bom' dada pelo Gemini."
+        "justificativa": "A Anthropic está correta ao classificar o critério como 'Médio', pois os dados de TIM foram obtidos via questionário psicométrico estático (escala Likert baseada em Prieto e Ferrándiz) e não por análise de logs de interação ou mineração de dados no software, o que invalidaria a classificação 'Bom' dada pelo Gemini.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que não se trata de estudo secundário."
+        "justificativa": "Ambas confirmaram que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o estudo possui revisão por pares formal."
+        "justificativa": "Ambas confirmaram que o estudo possui revisão por pares formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o estudo possui validação empírica (estudo de caso com grupo experimental e controle)."
+        "justificativa": "Ambas confirmaram que o estudo possui validação empírica (estudo de caso com grupo experimental e controle).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo não está retraído."
+        "justificativa": "Ambas confirmaram que o artigo não está retraído.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1090,47 +1239,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo está dentro do período de publicação exigido (2016)."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo está dentro do período de publicação exigido (2016).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente a publicação em periódico científico revisado por pares."
+        "justificativa": "Ambas validaram corretamente a publicação em periódico científico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom', identificando o desenvolvimento de um sistema móvel customizado com módulos de aprendizagem."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como 'Bom', identificando o desenvolvimento de um sistema móvel customizado com módulos de aprendizagem.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic foi mais precisa ao classificar o nível como 'Médio', reconhecendo que a coleta de dados de TIM baseou-se em exames/questionários prévios de perfil e não em mineração de logs dinâmicos em tempo real dentro do software (exigido para níveis superiores), apesar de ambos concordarem corretamente que o critério é atendido."
+        "justificativa": "A Anthropic foi mais precisa ao classificar o nível como 'Médio', reconhecendo que a coleta de dados de TIM baseou-se em exames/questionários prévios de perfil e não em mineração de logs dinâmicos em tempo real dentro do software (exigido para níveis superiores), apesar de ambos concordarem corretamente que o critério é atendido.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas constataram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo não se enquadra nas restrições de relatórios técnicos ou artigos sem revisão."
+        "justificativa": "Ambas confirmaram corretamente que o artigo não se enquadra nas restrições de relatórios técnicos ou artigos sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram de forma correta que o estudo possui validação empírica e testes práticos."
+        "justificativa": "Ambas identificaram de forma correta que o estudo possui validação empírica e testes práticos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram corretamente a ausência de avisos de retração."
+        "justificativa": "Ambas verificaram corretamente a ausência de avisos de retração.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1145,12 +1303,14 @@
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não utiliza ambiente digital educacional, avaliando o critério como Ruim (atende: false) devido à aplicação de testes impressos tradicionais."
+        "justificativa": "Ambas as IAs concordaram corretamente que o estudo não utiliza ambiente digital educacional, avaliando o critério como Ruim (atende: false) devido à aplicação de testes impressos tradicionais.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao notar que, no contexto de uma RSL focada em tecnologias educacionais, um estudo puramente tradicional baseado em papel e caneta não cumpre o escopo de extração empírica de TIM integrada a ambientes digitais, classificando corretamente como Ruim (atende: false)."
+        "justificativa": "O Gemini acertou ao notar que, no contexto de uma RSL focada em tecnologias educacionais, um estudo puramente tradicional baseado em papel e caneta não cumpre o escopo de extração empírica de TIM integrada a ambientes digitais, classificando corretamente como Ruim (atende: false).",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -1165,37 +1325,44 @@
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao reconhecer que publicações em volumes seriados da Springer (Studies in Computational Intelligence) passam por processo de revisão editorial/por pares e são aceitáveis para o critério, enquanto o Claude rejeitou indevidamente por ser um capítulo de livro."
+        "justificativa": "O Gemini acertou ao reconhecer que publicações em volumes seriados da Springer (Studies in Computational Intelligence) passam por processo de revisão editorial/por pares e são aceitáveis para o critério, enquanto o Claude rejeitou indevidamente por ser um capítulo de livro.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o estudo atende ao critério I04 no nível 'Bom', apresentando ferramentas e ambientes digitais educacionais funcionais."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o estudo atende ao critério I04 no nível 'Bom', apresentando ferramentas e ambientes digitais educacionais funcionais.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concluíram corretamente que o estudo falha em I05 (nível Ruim), pois os dados empíricos coletados referem-se exclusivamente ao modelo de Felder-Silverman e não à Teoria das Inteligências Múltiplas."
+        "justificativa": "Ambas as IAs concluíram corretamente que o estudo falha em I05 (nível Ruim), pois os dados empíricos coletados referem-se exclusivamente ao modelo de Felder-Silverman e não à Teoria das Inteligências Múltiplas.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o estudo não é secundário."
+        "justificativa": "Ambas concordam corretamente que o estudo não é secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que não se trata de relatório técnico sem revisão."
+        "justificativa": "Ambas concordam que não se trata de relatório técnico sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que há validação empírica e testes práticos."
+        "justificativa": "Ambas concordam que há validação empírica e testes práticos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que não há avisos de retratação."
+        "justificativa": "Ambas concordam que não há avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1210,47 +1377,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo atende ao critério temporal."
+        "justificativa": "Ambas concordaram corretamente que o artigo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo está em inglês."
+        "justificativa": "Ambas concordaram corretamente que o artigo está em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini foi mais assertivo ao validar o paper como publicação científica válida, superando a dúvida excessiva da Claude sobre o veículo."
+        "justificativa": "O Gemini foi mais assertivo ao validar o paper como publicação científica válida, superando a dúvida excessiva da Claude sobre o veículo.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini aplicou corretamente a regra: se o ambiente digital educacional funcional não foi de fato utilizado para a coleta/interação da pesquisa (sendo planos futuros), o nível é 'Ruim' (atende: false). A Claude contradisse sua própria argumentação ao dar 'atende: true' para um sistema que ela mesma admitiu ser apenas uma etapa futura/sem fluxo contínuo."
+        "justificativa": "O Gemini aplicou corretamente a regra: se o ambiente digital educacional funcional não foi de fato utilizado para a coleta/interação da pesquisa (sendo planos futuros), o nível é 'Ruim' (atende: false). A Claude contradisse sua própria argumentação ao dar 'atende: true' para um sistema que ela mesma admitiu ser apenas uma etapa futura/sem fluxo contínuo.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que há coleta de dados de estilos/inteligências por questionário (nível Médio, atende: true)."
+        "justificativa": "Ambas concordaram que há coleta de dados de estilos/inteligências por questionário (nível Médio, atende: true).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que não é um estudo secundário."
+        "justificativa": "Ambas concordaram corretamente que não é um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que não se enquadra nas exclusões de E02."
+        "justificativa": "Ambas concordaram corretamente que não se enquadra nas exclusões de E02.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que houve coleta empírica (questionário com 220 estudantes), afastando a exclusão por ser puramente teórico."
+        "justificativa": "Ambas identificaram corretamente que houve coleta empírica (questionário com 220 estudantes), afastando a exclusão por ser puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o artigo não é retratado."
+        "justificativa": "Ambas concordaram que o artigo não é retratado.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1265,17 +1441,20 @@
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "Gemini reconheceu corretamente que livros editados e capítulos de livros acadêmicos com processo editorial configuram publicações científicas revisadas por pares válidas para o escopo da RSL."
+        "justificativa": "Gemini reconheceu corretamente que livros editados e capítulos de livros acadêmicos com processo editorial configuram publicações científicas revisadas por pares válidas para o escopo da RSL.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs acertaram ao identificar que o artigo não realiza extração ou análise empírica de dados de TIM (nível Ruim), tratando o tema de forma puramente conceitual e de design."
+        "justificativa": "Ambas as IAs acertaram ao identificar que o artigo não realiza extração ou análise empírica de dados de TIM (nível Ruim), tratando o tema de forma puramente conceitual e de design.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o estudo é puramente teórico/conceitual preliminar, sem testes práticos ou coleta de dados empíricos, incorrendo na exclusão por E03."
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo é puramente teórico/conceitual preliminar, sem testes práticos ou coleta de dados empíricos, incorrendo na exclusão por E03.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -1291,47 +1470,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo foi publicado em 2018, atendendo ao intervalo de 2000 a 2025."
+        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo foi publicado em 2018, atendendo ao intervalo de 2000 a 2025.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação no periódico revisado por pares 'International Journal of Fuzzy Systems'."
+        "justificativa": "Ambas confirmaram a publicação no periódico revisado por pares 'International Journal of Fuzzy Systems'.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Claude foi mais preciso ao classificar o ambiente como 'Médio' (protótipo/ferramenta com proposta pedagógica sem uso real consolidado por estudantes), enquanto o Gemini foi excessivamente generoso ao classificá-lo como 'Bom'."
+        "justificativa": "O Claude foi mais preciso ao classificar o ambiente como 'Médio' (protótipo/ferramenta com proposta pedagógica sem uso real consolidado por estudantes), enquanto o Gemini foi excessivamente generoso ao classificá-lo como 'Bom'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs acertaram ao concluir que o artigo falha no critério I05, pois a Teoria das Inteligências Múltiplas (TIM) é mencionada apenas no escopo de trabalhos futuros e propostas conceituais, sem qualquer coleta ou análise empírica de dados de inteligência dos estudantes."
+        "justificativa": "Ambas as IAs acertaram ao concluir que o artigo falha no critério I05, pois a Teoria das Inteligências Múltiplas (TIM) é mencionada apenas no escopo de trabalhos futuros e propostas conceituais, sem qualquer coleta ou análise empírica de dados de inteligência dos estudantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas corretamente descartaram que o estudo seja uma revisão secundária."
+        "justificativa": "Ambas corretamente descartaram que o estudo seja uma revisão secundária.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo passou por revisão por pares em periódico oficial."
+        "justificativa": "Ambas confirmaram que o artigo passou por revisão por pares em periódico oficial.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas apontaram corretamente que existe validação técnica parcial (anotação de códigos Java), o que afasta a exclusão absoluta por E03, embora o artigo falhe na validação empírica da TIM (exigida em I05)."
+        "justificativa": "Ambas apontaram corretamente que existe validação técnica parcial (anotação de códigos Java), o que afasta a exclusão absoluta por E03, embora o artigo falhe na validação empírica da TIM (exigida em I05).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de avisos de retratação."
+        "justificativa": "Ambas confirmaram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1346,17 +1534,20 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Claude avaliou corretamente que o sistema possui natureza predominantemente administrativa e gerencial, sem fluxo contínuo de aprendizagem pedagógica digital."
+        "justificativa": "O Claude avaliou corretamente que o sistema possui natureza predominantemente administrativa e gerencial, sem fluxo contínuo de aprendizagem pedagógica digital.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O estudo falha em extrair ou analisar empiricamente dados das dimensões da TIM, utilizando apenas dados de desempenho físico genéricos e aplicando SVM sobre eles, o que torna o critério falso."
+        "justificativa": "O estudo falha em extrair ou analisar empiricamente dados das dimensões da TIM, utilizando apenas dados de desempenho físico genéricos e aplicando SVM sobre eles, o que torna o critério falso.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo possui aviso explícito de retratação ('RETRACTED ARTICLE')."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo possui aviso explícito de retratação ('RETRACTED ARTICLE').",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1371,47 +1562,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente o ano de publicação (2023), estando dentro do intervalo permitido (2000-2025)."
+        "justificativa": "Ambas as IAs identificaram corretamente o ano de publicação (2023), estando dentro do intervalo permitido (2000-2025).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas verificaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação em periódico científico revisado por pares (The Qualitative Report)."
+        "justificativa": "Ambas confirmaram a publicação em periódico científico revisado por pares (The Qualitative Report).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic foi mais precisa ao analisar que, embora utilize um AVA formal (OpenLearning), o foco do estudo é o design instrucional relatado pelos educadores e não o uso contínuo por estudantes, justificando o nível 'Bom' em vez de 'Excelente'."
+        "justificativa": "A Anthropic foi mais precisa ao analisar que, embora utilize um AVA formal (OpenLearning), o foco do estudo é o design instrucional relatado pelos educadores e não o uso contínuo por estudantes, justificando o nível 'Bom' em vez de 'Excelente'.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o estudo atende ao critério de análise empírica da TIM através de dados qualitativos obtidos por meio de entrevistas com os criadores dos módulos."
+        "justificativa": "Ambas concordaram corretamente que o estudo atende ao critério de análise empírica da TIM através de dados qualitativos obtidos por meio de entrevistas com os criadores dos módulos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que se trata de um estudo primário empírico, não sendo uma revisão sistemática."
+        "justificativa": "Ambas identificaram corretamente que se trata de um estudo primário empírico, não sendo uma revisão sistemática.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestaram corretamente que o artigo passou por revisão por pares em periódico acadêmico."
+        "justificativa": "Ambas atestaram corretamente que o artigo passou por revisão por pares em periódico acadêmico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram que há validação empírica e coleta de dados (entrevistas qualitativas), afastando a exclusão por ser puramente teórico."
+        "justificativa": "Ambas constataram que há validação empírica e coleta de dados (entrevistas qualitativas), afastando a exclusão por ser puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram a ausência de avisos de retratação."
+        "justificativa": "Ambas verificaram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1426,12 +1626,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic classificou com maior precisão o ambiente (Excelente), detalhando a infraestrutura real utilizada (Moodle + Sloodle + OpenSim) e a validação prática com estudantes universitários."
+        "justificativa": "A Anthropic classificou com maior precisão o ambiente (Excelente), detalhando a infraestrutura real utilizada (Moodle + Sloodle + OpenSim) e a validação prática com estudantes universitários.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic demonstrou rigor metodológico correto ao constatar que o estudo apenas emprega a TIM no design conceitual das atividades, mas falha em coletar qualquer dado empírico sobre as inteligências dos estudantes, invalidando o critério I05."
+        "justificativa": "A Anthropic demonstrou rigor metodológico correto ao constatar que o estudo apenas emprega a TIM no design conceitual das atividades, mas falha em coletar qualquer dado empírico sobre as inteligências dos estudantes, invalidando o critério I05.",
+        "iaCorreta": "ANTHROPIC"
       }
     ]
   },
@@ -1446,47 +1648,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs concordaram corretamente que o artigo atende ao critério temporal (publicado em 2018)."
+        "justificativa": "Ambas as IAs concordaram corretamente que o artigo atende ao critério temporal (publicado em 2018).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "GEMINI",
-        "justificativa": "Claude confundiu o idioma principal do corpo do texto (que é espanhol, conforme o próprio trecho citado por Claude demonstra) e indicou incorretamente que estava em inglês, enquanto Gemini reconheceu o contexto adequado."
+        "justificativa": "Claude confundiu o idioma principal do corpo do texto (que é espanhol, conforme o próprio trecho citado por Claude demonstra) e indicou incorretamente que estava em inglês, enquanto Gemini reconheceu o contexto adequado.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o artigo foi publicado em periódico revisado por pares (IEEE Latin America Transactions)."
+        "justificativa": "Ambas concordaram que o artigo foi publicado em periódico revisado por pares (IEEE Latin America Transactions).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "GEMINI",
-        "justificativa": "Ambas classificaram como 'Bom', reconhecendo o desenvolvimento de um sistema tutor inteligente customizado."
+        "justificativa": "Ambas classificaram como 'Bom', reconhecendo o desenvolvimento de um sistema tutor inteligente customizado.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "Gemini identificou corretamente que o STI utiliza dados de questionários de inteligência combinados com mineração de dados para o diagnóstico e adaptação pedagógica. Claude errou ao interpretar que o modelo de inteligências múltiplas foi puramente ilustrativo."
+        "justificativa": "Gemini identificou corretamente que o STI utiliza dados de questionários de inteligência combinados com mineração de dados para o diagnóstico e adaptação pedagógica. Claude errou ao interpretar que o modelo de inteligências múltiplas foi puramente ilustrativo.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que se trata de estudo primário."
+        "justificativa": "Ambas identificaram corretamente que se trata de estudo primário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que não se trata de relatório técnico ou artigo sem peer-review."
+        "justificativa": "Ambas concordaram que não se trata de relatório técnico ou artigo sem peer-review.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que há validação empírica com experimento prático envolvendo estudantes."
+        "justificativa": "Ambas confirmaram que há validação empírica com experimento prático envolvendo estudantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestaram que o artigo não possui aviso de retratação."
+        "justificativa": "Ambas atestaram que o artigo não possui aviso de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1501,12 +1712,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic identificou corretamente que a intervenção ocorre em um laboratório físico com braços robóticos e placas de hardware, sem constituir um ambiente digital educacional funcional conforme definido no protocolo (I04)."
+        "justificativa": "A Anthropic identificou corretamente que a intervenção ocorre em um laboratório físico com braços robóticos e placas de hardware, sem constituir um ambiente digital educacional funcional conforme definido no protocolo (I04).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic pontuou com precisão que o estudo não coleta dados específicos das dimensões da Teoria das Inteligências Múltiplas, utilizando-a apenas como diretriz pedagógica, o que torna o critério I05 falso (nível Ruim)."
+        "justificativa": "A Anthropic pontuou com precisão que o estudo não coleta dados específicos das dimensões da Teoria das Inteligências Múltiplas, utilizando-a apenas como diretriz pedagógica, o que torna o critério I05 falso (nível Ruim).",
+        "iaCorreta": "ANTHROPIC"
       }
     ],
     "origem": "LLM"
@@ -1522,47 +1735,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2014, atendendo ao intervalo de 2000 a 2025."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2014, atendendo ao intervalo de 2000 a 2025.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas concordaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo foi publicado em anais de conferência revisados por pares (AIP Conference Proceedings)."
+        "justificativa": "Ambas identificaram corretamente que o artigo foi publicado em anais de conferência revisados por pares (AIP Conference Proceedings).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram o ambiente digital educacional (On-MITT) no nível 'Bom', reconhecendo-o como uma ferramenta/protótipo web funcional com atividades pedagógicas."
+        "justificativa": "Ambas classificaram o ambiente digital educacional (On-MITT) no nível 'Bom', reconhecendo-o como uma ferramenta/protótipo web funcional com atividades pedagógicas.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic foi metodologicamente rigoroso ao identificar que a coleta de dados feita apenas com 20 docentes focando em usabilidade e motivação geral (sem dados de inteligências dos estudantes ou análise da TIM) não satisfaz o critério I05, classificando-o corretamente como Ruim (atende: false)."
+        "justificativa": "O Anthropic foi metodologicamente rigoroso ao identificar que a coleta de dados feita apenas com 20 docentes focando em usabilidade e motivação geral (sem dados de inteligências dos estudantes ou análise da TIM) não satisfaz o critério I05, classificando-o corretamente como Ruim (atende: false).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas identificaram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas reconheceram corretamente que o artigo possui peer-review formal em anais de conferência."
+        "justificativa": "Ambas reconheceram corretamente que o artigo possui peer-review formal em anais de conferência.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente que o estudo apresenta validação empírica (avaliação com docentes), não sendo puramente teórico."
+        "justificativa": "Ambas constataram corretamente que o estudo apresenta validação empírica (avaliação com docentes), não sendo puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de avisos de retratação."
+        "justificativa": "Ambas confirmaram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1577,22 +1799,26 @@
       {
         "criterio": "I01",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini considerou adequadamente o escopo temporal com base nas referências e contexto do artigo, enquanto o Claude penalizou o estudo incorretamente por falta de metadados textuais explícitos."
+        "justificativa": "O Gemini considerou adequadamente o escopo temporal com base nas referências e contexto do artigo, enquanto o Claude penalizou o estudo incorretamente por falta de metadados textuais explícitos.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O artigo possui claramente o formato de um estudo acadêmico revisado por pares, conforme apontado pelo Gemini."
+        "justificativa": "O artigo possui claramente o formato de um estudo acadêmico revisado por pares, conforme apontado pelo Gemini.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs acertaram ao identificar que o artigo falha no critério I05, uma vez que a Teoria das Inteligências Múltiplas é citada apenas de forma conceitual, sem extração ou análise empírica de dados de inteligência dos alunos."
+        "justificativa": "Ambas as IAs acertaram ao identificar que o artigo falha no critério I05, uma vez que a Teoria das Inteligências Múltiplas é citada apenas de forma conceitual, sem extração ou análise empírica de dados de inteligência dos alunos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao classificar E03 como falso, visto que o artigo descreve o desenvolvimento prático de um ambiente digital educacional ('The Audio Game'), não sendo puramente teórico ou conceitual sem nenhuma materialização prática."
+        "justificativa": "O Gemini acertou ao classificar E03 como falso, visto que o artigo descreve o desenvolvimento prático de um ambiente digital educacional ('The Audio Game'), não sendo puramente teórico ou conceitual sem nenhuma materialização prática.",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -1607,47 +1833,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o artigo está dentro do período temporal estipulado."
+        "justificativa": "Ambas concordam corretamente que o artigo está dentro do período temporal estipulado.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas concordam corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificam corretamente a publicação em periódico revisado por pares (Interacting with Computers)."
+        "justificativa": "Ambas identificam corretamente a publicação em periódico revisado por pares (Interacting with Computers).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluem corretamente que o artigo não possui ambiente digital educacional, falhando em I04 (nível Ruim), o que sela a rejeição."
+        "justificativa": "Ambas concluem corretamente que o artigo não possui ambiente digital educacional, falhando em I04 (nível Ruim), o que sela a rejeição.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic está correta ao apontar que houve coleta e análise estatística de dados de Inteligências Múltiplas por meio do TIMI (nível Médio). O Gemini falhou ao afirmar erroneamente que o estudo usou a TIM apenas de forma conceitual sem coleta de dados."
+        "justificativa": "A Anthropic está correta ao apontar que houve coleta e análise estatística de dados de Inteligências Múltiplas por meio do TIMI (nível Médio). O Gemini falhou ao afirmar erroneamente que o estudo usou a TIM apenas de forma conceitual sem coleta de dados.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificam corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas classificam corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificam corretamente que o estudo possui revisão por pares formal."
+        "justificativa": "Ambas classificam corretamente que o estudo possui revisão por pares formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam corretamente que o estudo possui validação empírica com crianças."
+        "justificativa": "Ambas confirmam corretamente que o estudo possui validação empírica com crianças.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam corretamente que o artigo não está retratado."
+        "justificativa": "Ambas confirmam corretamente que o artigo não está retratado.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1662,47 +1897,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério temporal."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente sobre o idioma português."
+        "justificativa": "Ambas concordam corretamente sobre o idioma português.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam corretamente a publicação em periódico revisado por pares."
+        "justificativa": "Ambas confirmam corretamente a publicação em periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram adequadamente o uso de ferramentas digitais e AVAs no nível Bom."
+        "justificativa": "Ambas classificaram adequadamente o uso de ferramentas digitais e AVAs no nível Bom.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic identificou corretamente que o estudo não coleta dados práticos ou psicométricos das inteligências dos estudantes (tratando a TIM apenas de forma conceitual), justificando a atribuição do nível Ruim (atende: false). O Gemini falhou ao aceitar o critério sem evidências de coleta de dados de TIM."
+        "justificativa": "A Anthropic identificou corretamente que o estudo não coleta dados práticos ou psicométricos das inteligências dos estudantes (tratando a TIM apenas de forma conceitual), justificando a atribuição do nível Ruim (atende: false). O Gemini falhou ao aceitar o critério sem evidências de coleta de dados de TIM.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas identificaram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas reconheceram que o estudo possui peer-review formal."
+        "justificativa": "Ambas reconheceram que o estudo possui peer-review formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas atestam corretamente que há aplicação prática."
+        "justificativa": "Ambas atestam corretamente que há aplicação prática.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam a ausência de retratação."
+        "justificativa": "Ambas confirmam a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1717,47 +1961,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal (ano de 2008)."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal (ano de 2008).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas concordaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação revisada por pares em anais de conferência IEEE (ICALT)."
+        "justificativa": "Ambas confirmaram a publicação revisada por pares em anais de conferência IEEE (ICALT).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas avaliaram corretamente o ambiente digital educacional como 'Bom', justificando pelo desenvolvimento de uma ferramenta autoral interativa para dispositivos móveis."
+        "justificativa": "Ambas avaliaram corretamente o ambiente digital educacional como 'Bom', justificando pelo desenvolvimento de uma ferramenta autoral interativa para dispositivos móveis.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic acertou ao constatar que a arquitetura fuzzy mencionada não é respaldada por dados empíricos de TIM coletados de estudantes na prática, tratando-se de proposta metodológica/trabalho futuro, o que resulta em 'Ruim' (não atende)."
+        "justificativa": "A Anthropic acertou ao constatar que a arquitetura fuzzy mencionada não é respaldada por dados empíricos de TIM coletados de estudantes na prática, tratando-se de proposta metodológica/trabalho futuro, o que resulta em 'Ruim' (não atende).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que não se trata de estudo secundário."
+        "justificativa": "Ambas identificaram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que não se enquadra nas exclusões de relatórios técnicos ou workshops sem revisão."
+        "justificativa": "Ambas confirmaram que não se enquadra nas exclusões de relatórios técnicos ou workshops sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o artigo apresenta testes práticos da ferramenta de autoria."
+        "justificativa": "Ambas concordaram que o artigo apresenta testes práticos da ferramenta de autoria.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram a ausência de avisos de retratação."
+        "justificativa": "Ambas constataram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1772,12 +2025,14 @@
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs classificaram corretamente o critério I04 como 'Bom', identificando o uso de jogos educacionais customizados e integrados a uma plataforma móvel/framework adaptativo."
+        "justificativa": "Ambas as IAs classificaram corretamente o critério I04 como 'Bom', identificando o uso de jogos educacionais customizados e integrados a uma plataforma móvel/framework adaptativo.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini foi mais assertivo ao reconhecer que o ecossistema apresentado (coleta de sinais biológicos e eventos de jogo via framework AdaptEd para formação de perfil cognitivo) atende ao nível Bom de extração e análise empírica de TIM, corroborando o gabarito humano, enquanto o Claude penalizou excessivamente o estudo por limitações na apresentação de resultados avançados que pertencem a escopos complementares."
+        "justificativa": "O Gemini foi mais assertivo ao reconhecer que o ecossistema apresentado (coleta de sinais biológicos e eventos de jogo via framework AdaptEd para formação de perfil cognitivo) atende ao nível Bom de extração e análise empírica de TIM, corroborando o gabarito humano, enquanto o Claude penalizou excessivamente o estudo por limitações na apresentação de resultados avançados que pertencem a escopos complementares.",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -1792,12 +2047,14 @@
       {
         "criterio": "I04",
         "ia_correta": "GEMINI",
-        "justificativa": "A Gemini identificou corretamente que o método propõe um sistema adaptativo baseado em objetos de aprendizagem e ciclos de Kolb, o que se enquadra na definição de software assistivo/adaptativo ou simulador/método funcional (nível Bom)."
+        "justificativa": "A Gemini identificou corretamente que o método propõe um sistema adaptativo baseado em objetos de aprendizagem e ciclos de Kolb, o que se enquadra na definição de software assistivo/adaptativo ou simulador/método funcional (nível Bom).",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I05",
         "ia_correta": "GEMINI",
-        "justificativa": "A Gemini compreendeu que a experimentação computacional utilizando perfis de estudantes simulados e validação via algoritmos de otimização atende à análise empírica descrita no protocolo para testes de algoritmos adaptativos modelados na TIM."
+        "justificativa": "A Gemini compreendeu que a experimentação computacional utilizando perfis de estudantes simulados e validação via algoritmos de otimização atende à análise empírica descrita no protocolo para testes de algoritmos adaptativos modelados na TIM.",
+        "iaCorreta": "GEMINI"
       }
     ]
   },
@@ -1812,47 +2069,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal (2002)."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal (2002).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente a publicação nos anais de conferência revisados por pares (ICCE'02 / IEEE)."
+        "justificativa": "Ambas confirmaram corretamente a publicação nos anais de conferência revisados por pares (ICCE'02 / IEEE).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas avaliaram adequadamente o ambiente digital educacional como 'Bom', justificando tratar-se de um protótipo funcional com contas distintas e recursos de aprendizagem."
+        "justificativa": "Ambas avaliaram adequadamente o ambiente digital educacional como 'Bom', justificando tratar-se de um protótipo funcional com contas distintas e recursos de aprendizagem.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que o artigo falha em I05 (Nível Ruim), pois a TIM é apenas mencionada como proposta futura de design e não há coleta/análise empírica de dados de inteligências dos alunos."
+        "justificativa": "Ambas concluíram corretamente que o artigo falha em I05 (Nível Ruim), pois a TIM é apenas mencionada como proposta futura de design e não há coleta/análise empírica de dados de inteligências dos alunos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o estudo não é um estudo secundário (atende=false)."
+        "justificativa": "Ambas concordam corretamente que o estudo não é um estudo secundário (atende=false).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o estudo possui revisão por pares em anais de conferência (atende=false)."
+        "justificativa": "Ambas concordam corretamente que o estudo possui revisão por pares em anais de conferência (atende=false).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic está correto ao apontar que o estudo não é puramente teórico/conceitual, pois houve o desenvolvimento e implementação real de um protótipo de software funcional (com código, banco de dados e arquitetura), embora falhe nos requisitos específicos de análise de dados de TIM (I05). O Gemini classificou equivocadamente o estudo como puramente conceitual (E03=true)."
+        "justificativa": "O Anthropic está correto ao apontar que o estudo não é puramente teórico/conceitual, pois houve o desenvolvimento e implementação real de um protótipo de software funcional (com código, banco de dados e arquitetura), embora falhe nos requisitos específicos de análise de dados de TIM (I05). O Gemini classificou equivocadamente o estudo como puramente conceitual (E03=true).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmam corretamente que o artigo não está retratado (atende=false)."
+        "justificativa": "Ambas confirmam corretamente que o artigo não está retratado (atende=false).",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1867,12 +2133,14 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic classificou corretamente o nível como 'Médio', argumentando de forma consistente que as aplicações de realidade aumentada são avaliadas como casos isolados por meio de questionários e grupos focais, sem formar um fluxo de aprendizagem contínuo ou um ambiente virtual de aprendizagem formal (o que afasta o nível 'Bom' atribuído equivocadamente pelo Gemini)."
+        "justificativa": "A Anthropic classificou corretamente o nível como 'Médio', argumentando de forma consistente que as aplicações de realidade aumentada são avaliadas como casos isolados por meio de questionários e grupos focais, sem formar um fluxo de aprendizagem contínuo ou um ambiente virtual de aprendizagem formal (o que afasta o nível 'Bom' atribuído equivocadamente pelo Gemini).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo atende ao critério I05 no nível 'Médio', baseando-se em coleta de percepções via questionário Likert acerca do potencial da realidade aumentada para fomentar as inteligências múltiplas."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o estudo atende ao critério I05 no nível 'Médio', baseando-se em coleta de percepções via questionário Likert acerca do potencial da realidade aumentada para fomentar as inteligências múltiplas.",
+        "iaCorreta": "EMPATE"
       }
     ]
   },
@@ -1887,47 +2155,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2021, atendendo ao intervalo exigido (2000-2025)."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2021, atendendo ao intervalo exigido (2000-2025).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas as IAs confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs pontuaram corretamente que o artigo foi publicado em periódico/anais revisados por pares (Journal of Physics: Conference Series)."
+        "justificativa": "Ambas as IAs pontuaram corretamente que o artigo foi publicado em periódico/anais revisados por pares (Journal of Physics: Conference Series).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic realizou uma análise mais precisa e detalhada do ambiente digital educacional (plataforma web desenvolvida para ensino de aquecimento global), classificando-o corretamente com base nas evidências de funcionalidades do sistema."
+        "justificativa": "A Anthropic realizou uma análise mais precisa e detalhada do ambiente digital educacional (plataforma web desenvolvida para ensino de aquecimento global), classificando-o corretamente com base nas evidências de funcionalidades do sistema.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic está correta ao apontar que o estudo não analisa empiricamente dados de TIM dos estudantes, mas apenas realiza validação de design com especialistas utilizando o modelo de Rasch. O Gemini confundiu a validação de especialistas com a análise de dados de inteligências dos alunos."
+        "justificativa": "A Anthropic está correta ao apontar que o estudo não analisa empiricamente dados de TIM dos estudantes, mas apenas realiza validação de design com especialistas utilizando o modelo de Rasch. O Gemini confundiu a validação de especialistas com a análise de dados de inteligências dos alunos.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o estudo é primário e não uma revisão sistemática."
+        "justificativa": "Ambas identificaram corretamente que o estudo é primário e não uma revisão sistemática.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente que o estudo não se enquadra nas exclusões de relatórios técnicos ou artigos sem revisão por pares."
+        "justificativa": "Ambas classificaram corretamente que o estudo não se enquadra nas exclusões de relatórios técnicos ou artigos sem revisão por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente que há validação empírica (especialistas), afastando a exclusão por ser puramente teórico."
+        "justificativa": "Ambas constataram corretamente que há validação empírica (especialistas), afastando a exclusão por ser puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação do artigo."
+        "justificativa": "Ambas confirmaram a ausência de retratação do artigo.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -1943,47 +2220,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo está dentro do período temporal aceito (2012)."
+        "justificativa": "Ambas identificaram corretamente que o artigo está dentro do período temporal aceito (2012).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente a publicação nos anais de conferência revisados por pares (IATUL)."
+        "justificativa": "Ambas identificaram corretamente a publicação nos anais de conferência revisados por pares (IATUL).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic acertou ao classificar o banco de dados online em Django como 'Médio' (ferramenta web funcional com busca por tags/propriedades). O Gemini errou ao misturar o critério I04 com o escopo de TIM, exigindo incorretamente que o ambiente digital em si fosse dedicado à Teoria das Inteligências Múltiplas."
+        "justificativa": "A Anthropic acertou ao classificar o banco de dados online em Django como 'Médio' (ferramenta web funcional com busca por tags/propriedades). O Gemini errou ao misturar o critério I04 com o escopo de TIM, exigindo incorretamente que o ambiente digital em si fosse dedicado à Teoria das Inteligências Múltiplas.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas acertaram ao concluir que o artigo não atende ao critério I05, visto que a menção à TIM é estritamente conceitual e filosófica, sem coleta ou análise empírica de dados de inteligência dos estudantes."
+        "justificativa": "Ambas acertaram ao concluir que o artigo não atende ao critério I05, visto que a menção à TIM é estritamente conceitual e filosófica, sem coleta ou análise empírica de dados de inteligência dos estudantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o estudo não é secundário."
+        "justificativa": "Ambas concordaram corretamente que o estudo não é secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que não se trata de literatura cinzenta sem peer-review."
+        "justificativa": "Ambas concordaram corretamente que não se trata de literatura cinzenta sem peer-review.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o estudo possui validação prática/implementação (criação da coleção física e banco de dados)."
+        "justificativa": "Ambas concordaram que o estudo possui validação prática/implementação (criação da coleção física e banco de dados).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo não está retratado."
+        "justificativa": "Ambas confirmaram que o artigo não está retratado.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2070,47 +2356,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está dentro do período temporal exigido (2016)."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo está dentro do período temporal exigido (2016).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao reconhecer que o código de direitos autorais e metadados da IEEE comprova a publicação em anais de conferência revisados por pares. O Claude foi excessivamente rigoroso e incorreto ao penalizar a ausência do nome textual da conferência no extrato do PDF."
+        "justificativa": "O Gemini acertou ao reconhecer que o código de direitos autorais e metadados da IEEE comprova a publicação em anais de conferência revisados por pares. O Claude foi excessivamente rigoroso e incorreto ao penalizar a ausência do nome textual da conferência no extrato do PDF.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo falha em I04 (nível Ruim), pois aborda jogos de entretenimento comercial e jogadores, e não um ambiente digital educacional/serious game funcional com foco em aprendizes."
+        "justificativa": "Ambas as IAs avaliaram corretamente que o artigo falha em I04 (nível Ruim), pois aborda jogos de entretenimento comercial e jogadores, e não um ambiente digital educacional/serious game funcional com foco em aprendizes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o estudo atende a I05 em nível Médio, coletando dados de TIM por meio de questionário psicométrico (MIPQ)."
+        "justificativa": "Ambas as IAs identificaram corretamente que o estudo atende a I05 em nível Médio, coletando dados de TIM por meio de questionário psicométrico (MIPQ).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o estudo possui caráter de pesquisa primária e não se enquadra nas exclusões de E02."
+        "justificativa": "Ambas concordaram que o estudo possui caráter de pesquisa primária e não se enquadra nas exclusões de E02.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram que houve coleta de dados empíricos (survey com 308 participantes), afastando a exclusão por ser puramente teórico."
+        "justificativa": "Ambas identificaram que houve coleta de dados empíricos (survey com 308 participantes), afastando a exclusão por ser puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação."
+        "justificativa": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2126,32 +2421,38 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em 2015, atendendo ao intervalo temporal."
+        "justificativa": "Ambas as IAs identificaram corretamente que o artigo foi publicado em 2015, atendendo ao intervalo temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram corretamente que o texto está em inglês."
+        "justificativa": "Ambas confirmaram corretamente que o texto está em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic foi mais precisa ao notar que, embora o cabeçalho aponte para anais IEEE, o nome explícito da conferência não está presente no texto do PDF."
+        "justificativa": "A Anthropic foi mais precisa ao notar que, embora o cabeçalho aponte para anais IEEE, o nome explícito da conferência não está presente no texto do PDF.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic aplicou corretamente a regra de que o ambiente deve ser funcional; como o estudo apresenta apenas um modelo de arquitetura de informação e telas de design sem implementação prática com usuários ('Further research could focus on...'), o nível é Ruim (atende: false). O Gemini contradisse sua própria justificativa ao dar nível 'Médio' para um estudo sem implementação."
+        "justificativa": "A Anthropic aplicou corretamente a regra de que o ambiente deve ser funcional; como o estudo apresenta apenas um modelo de arquitetura de informação e telas de design sem implementação prática com usuários ('Further research could focus on...'), o nível é Ruim (atende: false). O Gemini contradisse sua própria justificativa ao dar nível 'Médio' para um estudo sem implementação.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo não coleta nem analisa dados práticos de inteligências dos estudantes, falhando no critério I05 (nível Ruim)."
+        "justificativa": "Ambas concordaram corretamente que o artigo não coleta nem analisa dados práticos de inteligências dos estudantes, falhando no critério I05 (nível Ruim).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o estudo se enquadra na exclusão E03 por ser puramente teórico/conceitual sem validação empírica ou testes práticos descritos."
+        "justificativa": "Ambas identificaram corretamente que o estudo se enquadra na exclusão E03 por ser puramente teórico/conceitual sem validação empírica ou testes práticos descritos.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2167,47 +2468,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério de ano de publicação (2011)."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério de ano de publicação (2011).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação em anais de conferência revisados por pares (IEEE)."
+        "justificativa": "Ambas confirmaram a publicação em anais de conferência revisados por pares (IEEE).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas acertaram ao julgar que o artigo não atende ao critério (nível Ruim), pois trata-se de um framework estratégico/conceitual sem AVA funcional implementado."
+        "justificativa": "Ambas acertaram ao julgar que o artigo não atende ao critério (nível Ruim), pois trata-se de um framework estratégico/conceitual sem AVA funcional implementado.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas acertaram ao julgar que o artigo não atende ao critério (nível Ruim), pois não há coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM)."
+        "justificativa": "Ambas acertaram ao julgar que o artigo não atende ao critério (nível Ruim), pois não há coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo não é um estudo secundário (falso para E01)."
+        "justificativa": "Ambas concordaram corretamente que o artigo não é um estudo secundário (falso para E01).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que o artigo possui revisão por pares formal em anais IEEE (falso para E02)."
+        "justificativa": "Ambas concordaram que o artigo possui revisão por pares formal em anais IEEE (falso para E02).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic Claude foi mais preciso ao notar que houve coleta de dados empíricos qualitativos (visitas de campo e grupos focais), o que impede que o artigo seja classificado como 'puramente teórico ou conceitual sem coleta de dados' (portanto E03 é falso). O Gemini classificou equivocadamente E03 como verdadeiro."
+        "justificativa": "O Anthropic Claude foi mais preciso ao notar que houve coleta de dados empíricos qualitativos (visitas de campo e grupos focais), o que impede que o artigo seja classificado como 'puramente teórico ou conceitual sem coleta de dados' (portanto E03 é falso). O Gemini classificou equivocadamente E03 como verdadeiro.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente a ausência de avisos de retratação (falso para E04)."
+        "justificativa": "Ambas constataram corretamente a ausência de avisos de retratação (falso para E04).",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2223,47 +2533,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal."
+        "judgement": "Ambas as IAs identificaram corretamente que o artigo atende ao critério temporal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas confirmaram corretamente o idioma inglês."
+        "judgement": "Ambas confirmaram corretamente o idioma inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas constataram a publicação em anais de conferência revisados por pares (IEEE / ITHET)."
+        "judgement": "Ambas constataram a publicação em anais de conferência revisados por pares (IEEE / ITHET).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic classificou corretamente como 'Excelente' fundamentando-se no uso do AVA formal Moodle em contexto real de curso para professores, extraindo evidências textuais mais precisas e contextualizadas do que o Gemini."
+        "justificativa": "A Anthropic classificou corretamente como 'Excelente' fundamentando-se no uso do AVA formal Moodle em contexto real de curso para professores, extraindo evidências textuais mais precisas e contextualizadas do que o Gemini.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas as IAs foram unânimes e corretas em apontar que o estudo falha em atender ao critério I05 (nível Ruim), pois a Teoria das Inteligências Múltiplas é mencionada apenas de forma conceitual, sem coleta ou análise empírica de dados de inteligência dos estudantes."
+        "judgement": "Ambas as IAs foram unânimes e corretas em apontar que o estudo falha em atender ao critério I05 (nível Ruim), pois a Teoria das Inteligências Múltiplas é mencionada apenas de forma conceitual, sem coleta ou análise empírica de dados de inteligência dos estudantes.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas concluíram corretamente que não se trata de estudo secundário."
+        "judgement": "Ambas concluíram corretamente que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas atestaram corretamente que o artigo possui peer-review em anais de conferência."
+        "judgement": "Ambas atestaram corretamente que o artigo possui peer-review em anais de conferência.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas identificaram corretamente que o estudo apresenta validação prática inicial."
+        "judgement": "Ambas identificaram corretamente que o estudo apresenta validação prática inicial.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "judgement": "Ambas confirmaram a ausência de retratação."
+        "judgement": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2279,47 +2598,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2024, atendendo ao intervalo exigido."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo foi publicado em 2024, atendendo ao intervalo exigido.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês."
+        "justificativa": "Ambas identificaram corretamente que o artigo está redigido em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação em periódico científico revisado por pares."
+        "justificativa": "Ambas confirmaram a publicação em periódico científico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic foi mais rigoroso e correto ao apontar que a descrição técnica de arquitetura de Big Data (Hadoop/MapReduce) sem uma aplicação educacional funcional ou AVA interativo não atende à definição de ambiente digital educacional exigida pelo critério."
+        "justificativa": "O Anthropic foi mais rigoroso e correto ao apontar que a descrição técnica de arquitetura de Big Data (Hadoop/MapReduce) sem uma aplicação educacional funcional ou AVA interativo não atende à definição de ambiente digital educacional exigida pelo critério.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs constataram com exatidão que o estudo não coleta nem analisa dados referentes aos perfis de inteligência dos alunos, tratando a TIM de forma puramente conceitual."
+        "justificativa": "Ambas as IAs constataram com exatidão que o estudo não coleta nem analisa dados referentes aos perfis de inteligência dos alunos, tratando a TIM de forma puramente conceitual.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram que o estudo é um artigo de periódico e não um trabalho de workshop ou relatório sem revisão."
+        "justificativa": "Ambas identificaram que o estudo é um artigo de periódico e não um trabalho de workshop ou relatório sem revisão.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram que há coleta de dados empíricos (questionários e entrevistas), afastando a exclusão por ser puramente teórico."
+        "justificativa": "Ambas verificaram que há coleta de dados empíricos (questionários e entrevistas), afastando a exclusão por ser puramente teórico.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de avisos de retratação."
+        "justificativa": "Ambas confirmaram a ausência de avisos de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2335,7 +2663,8 @@
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic está correto ao classificar o nível como 'Médio'. O estudo utilizou um questionário psicométrico auto-declarado (escala Likert de 1 a 5, com 74 perguntas) para medir as inteligências múltiplas, sem capturar dados dinâmicos de interação ou logs em tempo real (o que exigiria o nível 'Bom'). O Gemini equivocou-se ao elevar o nível para 'Bom' sem evidências de rastreamento de logs ou interações dinâmicas no software."
+        "justificativa": "O Anthropic está correto ao classificar o nível como 'Médio'. O estudo utilizou um questionário psicométrico auto-declarado (escala Likert de 1 a 5, com 74 perguntas) para medir as inteligências múltiplas, sem capturar dados dinâmicos de interação ou logs em tempo real (o que exigiria o nível 'Bom'). O Gemini equivocou-se ao elevar o nível para 'Bom' sem evidências de rastreamento de logs ou interações dinâmicas no software.",
+        "iaCorreta": "ANTHROPIC"
       }
     ],
     "origem": "LLM"
@@ -2351,22 +2680,26 @@
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O artigo apenas discute ferramentas de IA de forma conceitual na literatura, sem que os autores tenham implementado ou avaliado um ambiente educacional funcional próprio no estudo. Conforme as regras, menção meramente conceitual sem ambiente funcional atende a=false (nível Ruim)."
+        "justificativa": "O artigo apenas discute ferramentas de IA de forma conceitual na literatura, sem que os autores tenham implementado ou avaliado um ambiente educacional funcional próprio no estudo. Conforme as regras, menção meramente conceitual sem ambiente funcional atende a=false (nível Ruim).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "pesquisador": "Ambas concordaram corretamente que o artigo não atende ao I05, pois o próprio texto afirma a ausência de coleta de dados empíricos."
+        "pesquisador": "Ambas concordaram corretamente que o artigo não atende ao I05, pois o próprio texto afirma a ausência de coleta de dados empíricos.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O estudo baseia-se puramente em extensa revisão da literatura e síntese crítica para propor um framework, caracterizando estudo secundário/teórico sem dados primários, o que ativa a exclusão E01."
+        "justificativa": "O estudo baseia-se puramente em extensa revisão da literatura e síntese crítica para propor um framework, caracterizando estudo secundário/teórico sem dados primários, o que ativa a exclusão E01.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "pesquisador": "Ambas as IAs reconheceram corretamente que o estudo é puramente conceitual/teórico sem validação empírica direta, ativando a exclusão E03."
+        "pesquisador": "Ambas as IAs reconheceram corretamente que o estudo é puramente conceitual/teórico sem validação empírica direta, ativando a exclusão E03.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2382,47 +2715,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o artigo atende ao critério temporal (2019)."
+        "justificativa": "Ambas concordam corretamente que o artigo atende ao critério temporal (2019).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que o artigo está em inglês."
+        "justificativa": "Ambas concordam que o artigo está em inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que foi publicado em anais revisados por pares (EPJ Web of Conferences)."
+        "justificativa": "Ambas concordam que foi publicado em anais revisados por pares (EPJ Web of Conferences).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic está correto ao apontar que o planetário físico e suas projeções não constituem um ambiente digital educacional validado conforme a exigência do critério I04."
+        "justificativa": "O Anthropic está correto ao apontar que o planetário físico e suas projeções não constituem um ambiente digital educacional validado conforme a exigência do critério I04.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o artigo não realiza coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM)."
+        "justificativa": "Ambas concordam corretamente que o artigo não realiza coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "O Anthropic identificou adequadamente a natureza de visão geral teórica baseada em literatura, embora o artigo se encaixe mais propriamente na exclusão por E03 (estudo puramente teórico sem validação empírica)."
+        "justificativa": "O Anthropic identificou adequadamente a natureza de visão geral teórica baseada em literatura, embora o artigo se encaixe mais propriamente na exclusão por E03 (estudo puramente teórico sem validação empírica).",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que E02 é falso."
+        "justificativa": "Ambas concordam que E02 é falso.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam corretamente que o estudo é teórico/conceitual sem validação empírica ou coleta de dados, violando E03."
+        "justificativa": "Ambas concordam corretamente que o estudo é teórico/conceitual sem validação empírica ou coleta de dados, violando E03.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordam que o artigo não é retratado."
+        "justificativa": "Ambas concordam que o artigo não é retratado.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2438,47 +2780,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo atende ao critério de ano de publicação (2006)."
+        "justificativa": "Ambas identificaram corretamente que o artigo atende ao critério de ano de publicação (2006).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram o idioma inglês."
+        "justificativa": "Ambas confirmaram o idioma inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente o periódico revisado por pares ('Libri')."
+        "justificativa": "Ambas validaram corretamente o periódico revisado por pares ('Libri').",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas pontuaram corretamente como Nível Ruim, pois o artigo não implementa ou avalia um ambiente digital educacional funcional, tratando o tema de forma puramente teórica."
+        "justificativa": "Ambas pontuaram corretamente como Nível Ruim, pois o artigo não implementa ou avalia um ambiente digital educacional funcional, tratando o tema de forma puramente teórica.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas pontuaram corretamente como Nível Ruim, visto que não há coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM)."
+        "justificativa": "Ambas pontuaram corretamente como Nível Ruim, visto que não há coleta ou análise empírica de dados da Teoria das Inteligências Múltiplas (TIM).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini acertou ao não penalizar o artigo por E01. O Claude cometeu um erro ao confundir a fundamentação teórica/revisão narrativa inicial com uma revisão secundária formal (RSL/Mapeamento)."
+        "justificativa": "O Gemini acertou ao não penalizar o artigo por E01. O Claude cometeu um erro ao confundir a fundamentação teórica/revisão narrativa inicial com uma revisão secundária formal (RSL/Mapeamento).",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que o artigo não viola E02."
+        "justificativa": "Ambas concluíram corretamente que o artigo não viola E02.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo viola E03 por se tratar de um estudo puramente conceitual/teórico sem validação empírica própria."
+        "justificativa": "Ambas identificaram corretamente que o artigo viola E03 por se tratar de um estudo puramente conceitual/teórico sem validação empírica própria.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a ausência de retratação."
+        "justificativa": "Ambas confirmaram a ausência de retratação.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2606,47 +2957,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram corretamente que o artigo atende ao critério de período de publicação."
+        "justificativa": "Ambas concordaram corretamente que o artigo atende ao critério de período de publicação.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês."
+        "justificativa": "Ambas identificaram corretamente que o idioma do artigo é o inglês.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "GEMINI",
-        "justificativa": "O Gemini identificou corretamente que a linha de copyright da IEEE atesta a publicação em anais de conferência revisados por pares, enquanto o Claude falhou ao exigir o nome explícito da conferência no cabeçalho."
+        "justificativa": "O Gemini identificou corretamente que a linha de copyright da IEEE atesta a publicação em anais de conferência revisados por pares, enquanto o Claude falhou ao exigir o nome explícito da conferência no cabeçalho.",
+        "iaCorreta": "GEMINI"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas avaliaram corretamente o ambiente digital educacional como 'Bom' devido ao desenvolvimento do jogo customizado 'East Learning'."
+        "justificativa": "Ambas avaliaram corretamente o ambiente digital educacional como 'Bom' devido ao desenvolvimento do jogo customizado 'East Learning'.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas acertaram ao classificar o critério como 'Ruim' (atende=false), pois o estudo não coleta ou analisa dados relacionados às dimensões da TIM dos alunos, focando apenas em testes gerais de proficiência linguística."
+        "justificativa": "Ambas acertaram ao classificar o critério como 'Ruim' (atende=false), pois o estudo não coleta ou analisa dados relacionados às dimensões da TIM dos alunos, focando apenas em testes gerais de proficiência linguística.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário."
+        "justificativa": "Ambas concluíram corretamente que não se trata de um estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas identificaram corretamente que o artigo passou por processo de publicação formal."
+        "justificativa": "Ambas identificaram corretamente que o artigo passou por processo de publicação formal.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas constataram corretamente que o artigo possui validação empírica com grupos experimentais."
+        "justificativa": "Ambas constataram corretamente que o artigo possui validação empírica com grupos experimentais.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas verificaram corretamente que o artigo não está retração."
+        "justificativa": "Ambas verificaram corretamente que o artigo não está retração.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"
@@ -2662,47 +3022,56 @@
       {
         "criterio": "I01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério de ano de publicação."
+        "justificativa": "Ambas as IAs reconheceram corretamente que o artigo atende ao critério de ano de publicação.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas validaram corretamente o idioma (espanhol)."
+        "justificativa": "Ambas validaram corretamente o idioma (espanhol).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram a publicação em periódico revisado por pares."
+        "justificativa": "Ambas confirmaram a publicação em periódico revisado por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como nível 'Bom' (sistema tutor inteligente)."
+        "justificativa": "Ambas classificaram corretamente o ambiente digital educacional como nível 'Bom' (sistema tutor inteligente).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "I05",
         "ia_correta": "ANTHROPIC",
-        "justificativa": "A Anthropic identificou corretamente que o artigo menciona a TIM apenas conceitualmente no modelo, sem analisar empiricamente dados relacionados às inteligências dos estudantes nos resultados experimentais. O Gemini assumiu erroneamente que a mineração de dados descrita abordava a TIM."
+        "justificativa": "A Anthropic identificou corretamente que o artigo menciona a TIM apenas conceitualmente no modelo, sem analisar empiricamente dados relacionados às inteligências dos estudantes nos resultados experimentais. O Gemini assumiu erroneamente que a mineração de dados descrita abordava a TIM.",
+        "iaCorreta": "ANTHROPIC"
       },
       {
         "criterio": "E01",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas concordaram que não se trata de estudo secundário."
+        "justificativa": "Ambas concordaram que não se trata de estudo secundário.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E02",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo possui rigor de publicação revisada por pares."
+        "justificativa": "Ambas confirmaram que o artigo possui rigor de publicação revisada por pares.",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E03",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas reconheceram que o estudo possui validação empírica (experimento com 115 alunos)."
+        "justificativa": "Ambas reconheceram que o estudo possui validação empírica (experimento com 115 alunos).",
+        "iaCorreta": "EMPATE"
       },
       {
         "criterio": "E04",
         "ia_correta": "EMPATE",
-        "justificativa": "Ambas confirmaram que o artigo não está retornado."
+        "justificativa": "Ambas confirmaram que o artigo não está retornado.",
+        "iaCorreta": "EMPATE"
       }
     ],
     "origem": "LLM"

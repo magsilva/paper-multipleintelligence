@@ -1,9 +1,9 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import * as dotenv from 'dotenv';
+import { execSync } from 'child_process';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import Anthropic from '@anthropic-ai/sdk';
-import { executarExportacaoGoogleSheets } from './gerarPlanilhaGabaritoIa';
 
 dotenv.config({ quiet: true });
 
@@ -71,6 +71,7 @@ interface DecisaoArbitral {
   decisaoPorCriterio: Array<{
     criterio: string;
     iaCorreta: 'GEMINI' | 'ANTHROPIC' | 'EMPATE' | 'NENHUMA';
+    ia_correta?: string;
     justificativa: string;
   }>;
   origem?: 'LLM' | 'HEURISTICO';
@@ -418,7 +419,12 @@ function parsearRespostaJuiz(artigo: ArtigoDivergente, texto: string): DecisaoAr
       vereditoCorreto: p.veredito_correto === 'Aprovado' ? 'Aprovado' : 'Rejeitado',
       concordaComGabarito: typeof p.concorda_com_gabarito === 'boolean' ? p.concorda_com_gabarito : (p.veredito_correto === (artigo.gabaritoStatus === 'Aceito' ? 'Aprovado' : 'Rejeitado')),
       parecerArbitral: p.parecer_arbitral || 'Decisão baseada na estrita aderência ao protocolo metodológico.',
-      decisaoPorCriterio: Array.isArray(p.decisao_por_criterio) ? p.decisao_por_criterio : []
+      decisaoPorCriterio: Array.isArray(p.decisao_por_criterio) ? p.decisao_por_criterio.map((d: any) => ({
+        criterio: d.criterio,
+        iaCorreta: d.iaCorreta || d.ia_correta || 'EMPATE',
+        ia_correta: d.ia_correta || d.iaCorreta || 'EMPATE',
+        justificativa: d.justificativa || ''
+      })) : []
     };
   } catch {
     return arbitrarHeuristico(artigo);
@@ -567,7 +573,8 @@ function gerarRelatorioMarkdown(
     if (dec?.decisaoPorCriterio && dec.decisaoPorCriterio.length > 0) {
       md += `**Detalhamento por Critério:**\n`;
       for (const d of dec.decisaoPorCriterio) {
-        md += `- **${d.criterio}**: IA Correta = **${d.iaCorreta}** — ${d.justificativa}\n`;
+        const iaVenceuCrit = d.iaCorreta || (d as any).ia_correta || 'EMPATE';
+        md += `- **${d.criterio}**: IA Correta = **${iaVenceuCrit}** — ${d.justificativa}\n`;
       }
       md += `\n`;
     }
@@ -739,7 +746,11 @@ async function main() {
   console.log(`========================================================================\n`);
 
   // Dispara a exportação consolidada para Google Sheets contendo todos os artigos
-  executarExportacaoGoogleSheets();
+  try {
+    execSync('npx ts-node scripts/gerarPlanilhaGabaritoIa.ts', { stdio: 'inherit' });
+  } catch (e) {
+    console.warn('[Aviso] Não foi possível executar a exportação automática para o Google Sheets.', e);
+  }
 }
 
 main().catch(e => {
