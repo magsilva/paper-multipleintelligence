@@ -1,22 +1,22 @@
 # Relatório Comparativo: GEMINI vs. ANTHROPIC
 
-* **Data da Comparação:** 09/11/2026, 18:48:10
-* **Total de Artigos Analisados:** 97
-* **Concordância de Veredito:** **77.3%** (75/97)
+* **Data da Comparação:** 16/11/2026, 19:40:28
+* **Total de Artigos Analisados:** 99
+* **Concordância de Veredito:** **77.8%** (77/99)
 
 ## 1. Concordância por Critério Específico
 
 | Critério | Concordâncias | Taxa (%) |
 | :--- | :---: | :---: |
-| **I01** | 96/97 | 99.0% |
-| **I02** | 97/97 | 100.0% |
-| **I03** | 89/97 | 91.8% |
-| **I04** | 83/97 | 85.6% |
-| **I05** | 74/97 | 76.3% |
-| **E01** | 93/97 | 95.9% |
-| **E02** | 97/97 | 100.0% |
-| **E03** | 92/97 | 94.8% |
-| **E04** | 97/97 | 100.0% |
+| **I01** | 98/99 | 99.0% |
+| **I02** | 99/99 | 100.0% |
+| **I03** | 91/99 | 91.9% |
+| **I04** | 85/99 | 85.9% |
+| **I05** | 76/99 | 76.8% |
+| **E01** | 95/99 | 96.0% |
+| **E02** | 99/99 | 100.0% |
+| **E03** | 94/99 | 94.9% |
+| **E04** | 99/99 | 100.0% |
 
 ## 2. Tabela Detalhada Artigo por Artigo
 
@@ -60,6 +60,7 @@
 | 36 | What do K-12 students feel when dealing with technology and engineering issues? Gardner’s multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Sim [Médio] | Sim [Médio] | Excluído | - |
 | 37 | A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure | Aprovado | Rejeitado | ❌ Não | Sim [Excelente] | Sim [Bom] | Sim [Bom] | Não [Ruim] | - | - |
 | 38 | Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Médio] | Sim [Médio] | Sim [Médio] | - | - |
+| 40 | Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Médio] | Sim [Médio] | - | - |
 | 41 | On the use of multi-agent systems for the monitoring of industrial systems | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
 | 43 | Videogames: Multisensory Incentives Boosting Multiple Intelligences in Primary Education | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Médio] | - | - |
 | 44 | DESIGN OF A MOBILE E-LEARNING FORECASTING SYSTEM BASED ON A CASE STUDY USING MULTIPLE INTELLIGENCE ANALYSIS | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Excelente] | Sim [Médio] | Aceito | - |
@@ -75,6 +76,7 @@
 | 58 | A teaching management system for physical education in colleges and universities using the theory of multiple intelligences and SVM | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Sim [Médio] | Sim [Bom] | Não [Ruim] | Excluído | - |
 | 60 | Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Bom] | Sim [Médio] | Sim [Médio] | - | - |
 | 61 | Multiple intelligences in a MultiAgent System applied to telecontrol | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
+| 62 | Enhancing business students’ self-efficacy and learning outcomes: A multiple intelligences and technology approach | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Médio] | - | - |
 | 65 | A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching. | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Excelente] | Sim [Médio] | Não [Ruim] | Aceito | GEMINI |
 | 66 | Intelligent Tutor for Programming System Using Multiple Intelligences | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Bom] | Não [Ruim] | - | - |
 | 67 | Applying active learning by contextualizing robotic applications to historical heritage | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Não [Ruim] | Sim [Médio] | Não [Ruim] | Excluído | ANTHROPIC |
