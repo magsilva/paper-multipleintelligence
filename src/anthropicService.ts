@@ -60,7 +60,7 @@ export class AnthropicService implements ILlmService {
 
   /**
    * Extrai com segurança o objeto JSON da resposta em texto do Claude,
-   * tolerando vírgulas extras, formatações em markdown ou truncamentos parciais.
+   * tolerando vírgulas extras, formatações em markdown, caracteres de controle não escapados ou truncamentos parciais.
    */
   private extrairJsonSeguro<T>(textoBruto: string): T {
     const tentarParse = (str: string): T => {
@@ -92,23 +92,74 @@ export class AnthropicService implements ILlmService {
       } catch {}
     }
 
-    // 4. Se truncado, tenta fechar colchetes e chaves pendentes
+    // 4. Algoritmo avançado de reparo: sanitiza caracteres de controle dentro de strings,
+    // remove quebras de linha literais, fecha strings inacabadas e fecha a pilha de chaves/colchetes
     if (primeiro !== -1) {
-      let candidate = textoBruto.substring(primeiro).trim();
-      // Remove possível vírgula pendente no final
-      candidate = candidate.replace(/,\s*$/, '');
-      const openBraces = (candidate.match(/\{/g) || []).length;
-      const closeBraces = (candidate.match(/\}/g) || []).length;
-      const openBrackets = (candidate.match(/\[/g) || []).length;
-      const closeBrackets = (candidate.match(/\]/g) || []).length;
-
-      let suffix = '';
-      for (let i = 0; i < (openBrackets - closeBrackets); i++) suffix += ']';
-      for (let i = 0; i < (openBraces - closeBraces); i++) suffix += '}';
-
       try {
-        return tentarParse(candidate + suffix);
-      } catch {}
+        let str = textoBruto.substring(primeiro).trim();
+        const mdEnd = str.lastIndexOf('```');
+        if (mdEnd !== -1) str = str.substring(0, mdEnd).trim();
+
+        let inString = false;
+        let isEscaped = false;
+        const stack: string[] = [];
+        let reparado = '';
+
+        for (let i = 0; i < str.length; i++) {
+          const char = str[i];
+          if (inString) {
+            if (isEscaped) {
+              reparado += char;
+              isEscaped = false;
+            } else if (char === '\\') {
+              reparado += char;
+              isEscaped = true;
+            } else if (char === '"') {
+              reparado += char;
+              inString = false;
+            } else if (char === '\n') {
+              reparado += '\\n';
+            } else if (char === '\r') {
+              reparado += '\\r';
+            } else if (char === '\t') {
+              reparado += '\\t';
+            } else {
+              reparado += char;
+            }
+          } else {
+            if (char === '"') {
+              inString = true;
+              reparado += char;
+            } else if (char === '{') {
+              stack.push('}');
+              reparado += char;
+            } else if (char === '[') {
+              stack.push(']');
+              reparado += char;
+            } else if (char === '}' || char === ']') {
+              if (stack.length > 0 && stack[stack.length - 1] === char) {
+                stack.pop();
+              }
+              reparado += char;
+            } else {
+              reparado += char;
+            }
+          }
+        }
+
+        if (inString) reparado += '"';
+        reparado = reparado.replace(/,\s*([\]}])/g, '$1');
+        reparado = reparado.replace(/,\s*$/, '');
+
+        while (stack.length > 0) {
+          reparado += stack.pop();
+        }
+        reparado = reparado.replace(/,\s*([\]}])/g, '$1');
+
+        return tentarParse(reparado);
+      } catch (errReparo: any) {
+        // segue para mensagem detalhada de erro
+      }
     }
 
     throw new Error(`Não foi possível converter a resposta do Claude em JSON válido: ${textoBruto.substring(0, 300)}...`);

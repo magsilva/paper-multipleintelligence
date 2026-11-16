@@ -50,30 +50,102 @@ export class GeminiService implements ILlmService {
     throw new Error('Falha após múltiplas tentativas com a API.');
   }
   private extrairJsonSeguro<T>(textoBruto: string): T {
+    const tentarParse = (str: string): T => {
+      const limpo = str.replace(/,\s*([\]}])/g, '$1');
+      return JSON.parse(limpo) as T;
+    };
+
+    // 1. Tenta parse direto
     try {
-      // 1. Tenta parse direto
-      return JSON.parse(textoBruto.trim()) as T;
-    } catch {
-      // 2. Extrai de bloco de código ```json ... ``` se presente
-      const matchBloco = textoBruto.match(/```(?:json)?\s*([\s\S]*?)\s*```/);
-      if (matchBloco && matchBloco[1]) {
-        try {
-          return JSON.parse(matchBloco[1].trim()) as T;
-        } catch {
-          // segue para busca de chaves
-        }
-      }
+      return tentarParse(textoBruto.trim());
+    } catch {}
 
-      // 3. Extrai entre o primeiro { e o último }
-      const primeiro = textoBruto.indexOf('{');
-      const ultimo = textoBruto.lastIndexOf('}');
-      if (primeiro !== -1 && ultimo > primeiro) {
-        const substring = textoBruto.substring(primeiro, ultimo + 1);
-        return JSON.parse(substring) as T;
-      }
-
-      throw new Error(`Não foi possível converter a resposta da IA em JSON válido: ${textoBruto.substring(0, 200)}...`);
+    // 2. Extrai de bloco de código ```json ... ``` se presente
+    const matchBloco = textoBruto.match(/```(?:json)?\s*([\s\S]*?)\s*```/);
+    if (matchBloco && matchBloco[1]) {
+      try {
+        return tentarParse(matchBloco[1].trim());
+      } catch {}
     }
+
+    // 3. Extrai entre o primeiro { e o último }
+    const primeiro = textoBruto.indexOf('{');
+    const ultimo = textoBruto.lastIndexOf('}');
+    if (primeiro !== -1 && ultimo > primeiro) {
+      const substring = textoBruto.substring(primeiro, ultimo + 1);
+      try {
+        return tentarParse(substring);
+      } catch {}
+    }
+
+    // 4. Algoritmo avançado de reparo
+    if (primeiro !== -1) {
+      try {
+        let str = textoBruto.substring(primeiro).trim();
+        const mdEnd = str.lastIndexOf('```');
+        if (mdEnd !== -1) str = str.substring(0, mdEnd).trim();
+
+        let inString = false;
+        let isEscaped = false;
+        const stack: string[] = [];
+        let reparado = '';
+
+        for (let i = 0; i < str.length; i++) {
+          const char = str[i];
+          if (inString) {
+            if (isEscaped) {
+              reparado += char;
+              isEscaped = false;
+            } else if (char === '\\') {
+              reparado += char;
+              isEscaped = true;
+            } else if (char === '"') {
+              reparado += char;
+              inString = false;
+            } else if (char === '\n') {
+              reparado += '\\n';
+            } else if (char === '\r') {
+              reparado += '\\r';
+            } else if (char === '\t') {
+              reparado += '\\t';
+            } else {
+              reparado += char;
+            }
+          } else {
+            if (char === '"') {
+              inString = true;
+              reparado += char;
+            } else if (char === '{') {
+              stack.push('}');
+              reparado += char;
+            } else if (char === '[') {
+              stack.push(']');
+              reparado += char;
+            } else if (char === '}' || char === ']') {
+              if (stack.length > 0 && stack[stack.length - 1] === char) {
+                stack.pop();
+              }
+              reparado += char;
+            } else {
+              reparado += char;
+            }
+          }
+        }
+
+        if (inString) reparado += '"';
+        reparado = reparado.replace(/,\s*([\]}])/g, '$1');
+        reparado = reparado.replace(/,\s*$/, '');
+
+        while (stack.length > 0) {
+          reparado += stack.pop();
+        }
+        reparado = reparado.replace(/,\s*([\]}])/g, '$1');
+
+        return tentarParse(reparado);
+      } catch {}
+    }
+
+    throw new Error(`Não foi possível converter a resposta da IA em JSON válido: ${textoBruto.substring(0, 300)}...`);
   }
 
   /**
