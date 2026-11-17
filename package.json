@@ -26,7 +26,11 @@
     "reanalisar": "node leitorArtigo.ts --forcar",
     "reanalisar:gemini": "node leitorArtigo.ts --provedor=gemini --forcar",
     "forcar": "node leitorArtigo.ts --forcar",
-    "balanco": "node scripts/verificarBalancoArtigos.js"
+    "balanco": "node scripts/verificarBalancoArtigos.js",
+    "snowballing": "node scripts/snowballing.ts",
+    "snowballing:coletar": "node scripts/snowballing.ts --apenas-coleta",
+    "snowballing:triar": "node scripts/snowballing.ts --apenas-triagem",
+    "snowballing:pdfs": "node scripts/snowballing.ts --baixar-pdfs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.4.0",
