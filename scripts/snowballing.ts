@@ -1410,6 +1410,23 @@ async function enriquecerResumosCandidatosTematicos(candidatos: CandidatoDedupli
 // Etapa 4: Salvamento de Tabelas CSV e Relatório Consolidado em Markdown
 // ============================================================================
 
+function escreverArquivoSeguro(caminho: string, conteudo: string) {
+  try {
+    fs.writeFileSync(caminho, conteudo, 'utf8');
+  } catch (err: any) {
+    if (err?.code === 'EPERM' || err?.code === 'EBUSY') {
+      if (process.env.SNOWBALLING_ALT_DIR) {
+        fs.mkdirSync(process.env.SNOWBALLING_ALT_DIR, { recursive: true });
+        fs.writeFileSync(path.join(process.env.SNOWBALLING_ALT_DIR, path.basename(caminho)), conteudo, 'utf8');
+      } else {
+        console.warn(`   [Aviso] Não foi possível atualizar '${path.basename(caminho)}' (arquivo pode estar aberto no Excel).`);
+      }
+    } else {
+      throw err;
+    }
+  }
+}
+
 function salvarArquivosSaida(
   dirSaida: string,
   modoSemente: string,
@@ -1455,7 +1472,7 @@ function salvarArquivosSaida(
       formatarCampoCsv(qtdBack + qtdFwd)
     ].join(';'));
   }
-  fs.writeFileSync(path.join(dirSaida, 'artigos_semente.csv'), '\uFEFF' + linhasSementes.join('\n'), 'utf8');
+  escreverArquivoSeguro(path.join(dirSaida, 'artigos_semente.csv'), '\uFEFF' + linhasSementes.join('\n'));
 
   // 2. candidatos_brutos.csv
   const cabBrutos = [
@@ -1492,7 +1509,7 @@ function salvarArquivosSaida(
       formatarCampoCsv(b.idRslConhecido ?? '')
     ].join(';'));
   }
-  fs.writeFileSync(path.join(dirSaida, 'candidatos_brutos.csv'), '\uFEFF' + linhasBrutos.join('\n'), 'utf8');
+  escreverArquivoSeguro(path.join(dirSaida, 'candidatos_brutos.csv'), '\uFEFF' + linhasBrutos.join('\n'));
 
   // 3. candidatos_deduplicados.csv
   const cabDedup = [
@@ -1533,7 +1550,7 @@ function salvarArquivosSaida(
       formatarCampoCsv(d.urlBuscaScholar)
     ].join(';'));
   }
-  fs.writeFileSync(path.join(dirSaida, 'candidatos_deduplicados.csv'), '\uFEFF' + linhasDedup.join('\n'), 'utf8');
+  escreverArquivoSeguro(path.join(dirSaida, 'candidatos_deduplicados.csv'), '\uFEFF' + linhasDedup.join('\n'));
 
   // 4. triagem_snowballing.csv (Ordenando Promissores no topo, seguidos por co-citação)
   const cabTriagem = [
@@ -1612,7 +1629,7 @@ function salvarArquivosSaida(
       formatarCampoCsv(t?.justificativa || '')
     ].join(';'));
   }
-  fs.writeFileSync(path.join(dirSaida, 'triagem_snowballing.csv'), '\uFEFF' + linhasTriagem.join('\n'), 'utf8');
+  escreverArquivoSeguro(path.join(dirSaida, 'triagem_snowballing.csv'), '\uFEFF' + linhasTriagem.join('\n'));
 
   // 5. relatorio_snowballing.md
   const totalBrutos = candidatosBrutos.length;
@@ -1705,28 +1722,288 @@ function salvarArquivosSaida(
   md += `- \`resultados/snowballing/candidatos_deduplicados.csv\`: Os ${totalUnicosNovos} candidatos únicos inéditos ordenados por relevância de co-citação.\n`;
   md += `- \`resultados/snowballing/triagem_snowballing.csv\`: Planilha completa com o julgamento critério a critério (\`I01..I05\`, \`E01..E04\`) e links para download.\n`;
 
-  fs.writeFileSync(path.join(dirSaida, 'relatorio_snowballing.md'), md, 'utf8');
+  escreverArquivoSeguro(path.join(dirSaida, 'relatorio_snowballing.md'), md);
 }
 
 // ============================================================================
-// Download Opcional de PDFs Open Access para Fase 2
+// Download Opcional de PDFs Open Access e Relatório de Pendentes para Fase 2
 // ============================================================================
+
+interface StatusDownloadCandidato {
+  candidato: CandidatoDeduplicado;
+  nomeArquivoSugerido: string;
+  baixado: boolean;
+  tamanhoKb?: number;
+  categoriaPendencia?: 'FALHA_LINK_ABERTO' | 'SEM_LINK_ABERTO';
+  motivo: string;
+}
+
+function gerarNomeArquivoPdfSnowballing(p: CandidatoDeduplicado): string {
+  const nomeLimpo = p.titulo
+    .replace(/[<>:"/\\|?*\x00-\x1F]/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim()
+    .slice(0, 90);
+  return `${p.idCandidato} ${nomeLimpo}.pdf`;
+}
+
+function salvarRelatorioPendentesDownload(
+  dirSaida: string,
+  dirPdfs: string,
+  statusLista: StatusDownloadCandidato[]
+) {
+  const baixados = statusLista.filter(s => s.baixado);
+  const pendentes = statusLista.filter(s => !s.baixado);
+  const falhasLinkAberto = pendentes.filter(s => s.categoriaPendencia === 'FALHA_LINK_ABERTO');
+  const semLinkAberto = pendentes.filter(s => s.categoriaPendencia === 'SEM_LINK_ABERTO');
+
+  // 1. Planilha CSV (artigos_pendentes_download.csv)
+  const cabCsv = [
+    'ID_Candidato',
+    'Status_Download',
+    'Categoria_Pendencia',
+    'Motivo_Falha',
+    'Nome_Arquivo_Sugerido',
+    'Titulo',
+    'Ano',
+    'Veiculo',
+    'Autores',
+    'DOI',
+    'URL_PDF_Aberto',
+    'URL_DOI',
+    'URL_Busca_Scholar'
+  ].join(';');
+
+  const linhasCsv = [cabCsv];
+  for (const item of pendentes) {
+    const c = item.candidato;
+    linhasCsv.push([
+      formatarCampoCsv(c.idCandidato),
+      formatarCampoCsv('Pendente'),
+      formatarCampoCsv(
+        item.categoriaPendencia === 'FALHA_LINK_ABERTO'
+          ? 'Possui Link Aberto (Falhou no Script)'
+          : 'Sem Link Aberto (Base Fechada / Paywall)'
+      ),
+      formatarCampoCsv(item.motivo),
+      formatarCampoCsv(item.nomeArquivoSugerido),
+      formatarCampoCsv(c.titulo),
+      formatarCampoCsv(c.ano ?? ''),
+      formatarCampoCsv(c.veiculo),
+      formatarCampoCsv(c.autores),
+      formatarCampoCsv(c.doi),
+      formatarCampoCsv(c.urlPdfAberto),
+      formatarCampoCsv(c.urlDoi),
+      formatarCampoCsv(c.urlBuscaScholar)
+    ].join(';'));
+  }
+  escreverArquivoSeguro(
+    path.join(dirSaida, 'artigos_pendentes_download.csv'),
+    '\uFEFF' + linhasCsv.join('\n')
+  );
+
+  // 2. Relatório Markdown (artigos_pendentes_download.md)
+  let md = `# Artigos Pendentes de Download Manual — Snowballing\n\n`;
+  md += `**Data da Verificação:** ${new Date().toLocaleString('pt-BR')}\n`;
+  md += `**Pasta de Destino dos PDFs:** \`artigos/\` *(salvar com o prefixo \`SNOW-XXXX\`)*\n\n`;
+
+  md += `## Resumo do Download dos Candidatos Promissores\n\n`;
+  md += `| Status | Quantidade | Descrição |\n`;
+  md += `| :--- | :---: | :--- |\n`;
+  md += `| **Total de Candidatos Promissores** | **${statusLista.length}** | Aprovados na Triagem (Fase 1) para leitura integral |\n`;
+  md += `| ✅ **PDFs Já Presentes em \`artigos/\`** | **${baixados.length}** | Já salvos e prontos na pasta \`artigos/\` |\n`;
+  md += `| ⚠️ **Pendentes com Link Aberto (Falha no Script)** | **${falhasLinkAberto.length}** | Possuem link Open Access, mas exigem abertura pelo navegador (anti-bot, página HTML ou SSL) |\n`;
+  md += `| 🔒 **Pendentes sem Link Aberto (Paywall / Bases)** | **${semLinkAberto.length}** | Sem link direto nas APIs; buscar via DOI / Periódicos CAPES / Google Scholar |\n`;
+  md += `| **Total Pendente para Busca Manual** | **${pendentes.length}** | Artigos que precisam ser baixados e salvos em \`artigos/\` |\n\n`;
+
+  md += `---\n\n`;
+  md += `## 1. Possuem Link Aberto, mas Falharam no Download Automático (${falhasLinkAberto.length} Artigos)\n\n`;
+  md += `> **Dica:** Estes artigos têm acesso aberto registrado, mas o servidor bloqueou o script automático (ou apontou para uma página web intermediária). Basta clicar em **[Abrir Link PDF/Página]** ou **[Abrir DOI]** pelo navegador para baixar.\n\n`;
+
+  if (falhasLinkAberto.length === 0) {
+    md += `*Nenhum artigo pendente nesta categoria.*\n\n`;
+  } else {
+    md += `| ID | Ano | Título | Veículo | Motivo da Falha no Script | Links para Baixar | Nome Sugerido p/ Salvar o PDF |\n`;
+    md += `| :---: | :---: | :--- | :--- | :--- | :--- | :--- |\n`;
+    for (const item of falhasLinkAberto) {
+      const c = item.candidato;
+      const links: string[] = [];
+      if (c.urlPdfAberto) links.push(`[Abrir Link PDF/Página](${c.urlPdfAberto})`);
+      if (c.urlDoi) links.push(`[Abrir DOI](${c.urlDoi})`);
+      links.push(`[Google Scholar](${c.urlBuscaScholar})`);
+      md += `| **${c.idCandidato}** | ${c.ano ?? '-'} | ${c.titulo} | ${c.veiculo || '-'} | ${item.motivo} | ${links.join(' \\| ')} | \`${item.nomeArquivoSugerido}\` |\n`;
+    }
+    md += `\n`;
+  }
+
+  md += `---\n\n`;
+  md += `## 2. Sem Link de PDF Aberto nas APIs — Bases Fechadas / Paywall (${semLinkAberto.length} Artigos)\n\n`;
+  md += `> **Dica:** Estes artigos são de editoras fechadas (IEEE, Springer, Sage, Taylor & Francis, IGI Global) ou não possuem URL de PDF aberto cadastrada no OpenAlex/Semantic Scholar. Utilize o **[Google Scholar]** (para verificar versões no ResearchGate/arXiv/repositórios) ou o **[Abrir DOI]** via acesso institucional (CAPES/CAFe).\n\n`;
+
+  if (semLinkAberto.length === 0) {
+    md += `*Nenhum artigo pendente nesta categoria.*\n\n`;
+  } else {
+    md += `| ID | Ano | Título | Veículo / Editora | Autores | Links para Busca | Nome Sugerido p/ Salvar o PDF |\n`;
+    md += `| :---: | :---: | :--- | :--- | :--- | :--- | :--- |\n`;
+    for (const item of semLinkAberto) {
+      const c = item.candidato;
+      const links: string[] = [];
+      if (c.urlDoi) links.push(`[Abrir DOI](${c.urlDoi})`);
+      links.push(`[Google Scholar](${c.urlBuscaScholar})`);
+      md += `| **${c.idCandidato}** | ${c.ano ?? '-'} | ${c.titulo} | ${c.veiculo || '-'} | ${c.autores || '-'} | ${links.join(' \\| ')} | \`${item.nomeArquivoSugerido}\` |\n`;
+    }
+    md += `\n`;
+  }
+
+  md += `---\n\n`;
+  md += `## 3. Artigos Snowballing Já Presentes em \`artigos/\` (${baixados.length} Artigos)\n\n`;
+  if (baixados.length === 0) {
+    md += `*Nenhum PDF \`SNOW-XXXX\` encontrado ainda em \`artigos/\`.*\n`;
+  } else {
+    md += `| ID | Ano | Arquivo Salvo em \`artigos/\` | Tamanho |\n`;
+    md += `| :---: | :---: | :--- | :---: |\n`;
+    for (const item of baixados) {
+      const c = item.candidato;
+      const tam = item.tamanhoKb ? `${item.tamanhoKb} KB` : 'OK';
+      md += `| **${c.idCandidato}** | ${c.ano ?? '-'} | \`${item.nomeArquivoSugerido}\` | ${tam} |\n`;
+    }
+  }
+
+  escreverArquivoSeguro(path.join(dirSaida, 'artigos_pendentes_download.md'), md);
+}
 
 async function baixarPdfsCandidatosPromissores(
   promissores: CandidatoDeduplicado[],
-  dirPdfs: string
-): Promise<number> {
-  if (!fs.existsSync(dirPdfs)) fs.mkdirSync(dirPdfs, { recursive: true });
-  let baixados = 0;
+  dirPdfs: string,
+  dirSaida: string,
+  executarDownloadRede: boolean
+): Promise<{ baixados: number; pendentes: number; statusLista: StatusDownloadCandidato[] }> {
+  if (!fs.existsSync(dirPdfs)) {
+    try {
+      fs.mkdirSync(dirPdfs, { recursive: true });
+    } catch {}
+  }
+
+  // Se existir a pasta legada 'resultados/snowballing/pdfs/', migra automaticamente qualquer PDF de lá para 'artigos/'
+  const dirLegado = path.join(dirSaida, 'pdfs');
+  if (fs.existsSync(dirLegado) && path.resolve(dirLegado) !== path.resolve(dirPdfs)) {
+    for (const arq of fs.readdirSync(dirLegado)) {
+      if (!arq.toLowerCase().endsWith('.pdf')) continue;
+      const orig = path.join(dirLegado, arq);
+      const dest = path.join(dirPdfs, arq);
+      try {
+        if (!fs.existsSync(dest)) {
+          fs.copyFileSync(orig, dest);
+        }
+        fs.unlinkSync(orig);
+      } catch {}
+    }
+    try {
+      if (fs.readdirSync(dirLegado).length === 0) {
+        fs.rmdirSync(dirLegado);
+      }
+    } catch {}
+  }
+
+  // Mapeia arquivos PDF que já existem em 'artigos/' (e eventual remanescente em 'resultados/snowballing/pdfs/')
+  const listarPdfsComCaminho = (pasta: string): Array<{ nome: string; caminho: string }> => {
+    if (!fs.existsSync(pasta)) return [];
+    return fs
+      .readdirSync(pasta)
+      .filter(f => f.toLowerCase().endsWith('.pdf'))
+      .map(f => ({ nome: f, caminho: path.join(pasta, f) }));
+  };
+
+  const arquivosDisponiveis = [
+    ...listarPdfsComCaminho(dirPdfs),
+    ...(fs.existsSync(dirLegado) && path.resolve(dirLegado) !== path.resolve(dirPdfs) ? listarPdfsComCaminho(dirLegado) : [])
+  ];
+
+  const statusLista: StatusDownloadCandidato[] = [];
 
   for (const p of promissores) {
-    if (!p.urlPdfAberto) continue;
-    const nomeLimpo = p.titulo.replace(/[<>:"/\\|?*\x00-\x1F]/g, ' ').replace(/\s+/g, ' ').trim().slice(0, 90);
-    const nomeArquivo = `${p.idCandidato} ${nomeLimpo}.pdf`;
-    const destino = path.join(dirPdfs, nomeArquivo);
+    const nomeArquivo = gerarNomeArquivoPdfSnowballing(p);
+    const destinoPadrao = path.join(dirPdfs, nomeArquivo);
 
-    if (fs.existsSync(destino)) {
-      baixados++;
+    // 1. Procura por prefixo SNOW-XXXX ou similaridade de título (caso o PDF tenha sido salvo sem prefixo)
+    const existenteMatch = arquivosDisponiveis.find(item => {
+      if (item.nome === nomeArquivo) return true;
+      if (item.nome.toUpperCase().startsWith(`${p.idCandidato.toUpperCase()} `) || item.nome.toUpperCase().startsWith(`${p.idCandidato.toUpperCase()}_`)) {
+        return true;
+      }
+      // Se for um PDF sem ID numérico inicial (1..117), verifica se o nome bate com o título do candidato
+      if (!/^\d+\s/.test(item.nome)) {
+        const sim = calcularSimilaridadeTitulos(item.nome.replace(/\.pdf$/i, ''), p.titulo);
+        if (sim >= 0.65) return true;
+      }
+      return false;
+    });
+
+    if (existenteMatch && fs.existsSync(existenteMatch.caminho)) {
+      let caminhoFinal = existenteMatch.caminho;
+      let nomeFinal = existenteMatch.nome;
+
+      // Se estava sem o prefixo SNOW-XXXX ou na pasta legada, tenta padronizar em 'artigos/'
+      if (caminhoFinal !== destinoPadrao && !nomeFinal.toUpperCase().startsWith(`${p.idCandidato.toUpperCase()} `)) {
+        try {
+          fs.renameSync(caminhoFinal, destinoPadrao);
+          caminhoFinal = destinoPadrao;
+          nomeFinal = nomeArquivo;
+        } catch {}
+      }
+
+      const stats = fs.statSync(caminhoFinal);
+      const tamanhoKb = Math.round(stats.size / 1024);
+      if (executarDownloadRede) {
+        console.log(`   [Já Baixado]  ${nomeFinal} (${tamanhoKb} KB)`);
+      }
+      statusLista.push({
+        candidato: p,
+        nomeArquivoSugerido: nomeFinal,
+        baixado: true,
+        tamanhoKb,
+        motivo: 'Baixado com sucesso'
+      });
+      continue;
+    }
+
+    if (!p.urlPdfAberto) {
+      const motivo = 'Sem link de PDF aberto nas APIs (Paywall / Acesso Institucional)';
+      if (executarDownloadRede) {
+        console.log(`   [Sem Link OA] ${p.idCandidato} — ${motivo}`);
+      }
+      statusLista.push({
+        candidato: p,
+        nomeArquivoSugerido: nomeArquivo,
+        baixado: false,
+        categoriaPendencia: 'SEM_LINK_ABERTO',
+        motivo
+      });
+      continue;
+    }
+
+    const diagnosticarMotivoUrlAberta = (url: string): string => {
+      const u = url.toLowerCase();
+      if (u.includes('doi.org/')) {
+        return 'Link OpenAlex aponta para a página web do DOI (HTML) em vez do arquivo .pdf direto';
+      }
+      if (u.includes('sciencedirect.com') || u.includes('mdpi.com') || u.includes('dialnet.') || u.includes('iafor.org')) {
+        return 'Servidor da editora bloqueia download automatizado por script (proteção anti-bot / exige navegador)';
+      }
+      if (u.includes('/article/download/') || u.includes('ajol.info') || u.includes('naerjournal') || u.includes('revistas.')) {
+        return 'Redirecionamento para página visualizadora da revista (OJS) ou certificado SSL intermediário';
+      }
+      return 'Download automático barrado pelo servidor externo (abrir link pelo navegador)';
+    };
+
+    if (!executarDownloadRede) {
+      statusLista.push({
+        candidato: p,
+        nomeArquivoSugerido: nomeArquivo,
+        baixado: false,
+        categoriaPendencia: 'FALHA_LINK_ABERTO',
+        motivo: diagnosticarMotivoUrlAberta(p.urlPdfAberto)
+      });
       continue;
     }
 
@@ -1734,25 +2011,69 @@ async function baixarPdfsCandidatosPromissores(
       const controller = new AbortController();
       const timeout = setTimeout(() => controller.abort(), 25000);
       const resp = await fetch(p.urlPdfAberto, {
-        headers: { 'User-Agent': USER_AGENT_POLITE },
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36',
+          'Accept': 'application/pdf,application/octet-stream;q=0.9,*/*;q=0.8'
+        },
         signal: controller.signal
       });
       clearTimeout(timeout);
 
-      if (resp.ok) {
-        const buffer = Buffer.from(await resp.arrayBuffer());
-        if (buffer.length > 1024 && buffer.subarray(0, 5).toString('ascii') === '%PDF-') {
-          fs.writeFileSync(destino, buffer);
-          console.log(`   [PDF Baixado] ${nomeArquivo} (${(buffer.length / 1024).toFixed(0)} KB)`);
-          baixados++;
-        }
+      if (!resp.ok) {
+        const motivo = `Servidor retornou erro HTTP ${resp.status} (${diagnosticarMotivoUrlAberta(p.urlPdfAberto)})`;
+        console.log(`   [Falhou]      ${p.idCandidato} — ${motivo}`);
+        statusLista.push({
+          candidato: p,
+          nomeArquivoSugerido: nomeArquivo,
+          baixado: false,
+          categoriaPendencia: 'FALHA_LINK_ABERTO',
+          motivo
+        });
+        continue;
       }
-    } catch {
-      // Ignora falhas individuais de download (links quebrados de repositórios externos)
+
+      const buffer = Buffer.from(await resp.arrayBuffer());
+      if (buffer.length > 1024 && buffer.subarray(0, 5).toString('ascii') === '%PDF-') {
+        fs.writeFileSync(destinoPadrao, buffer);
+        const tamanhoKb = Math.round(buffer.length / 1024);
+        console.log(`   [PDF Baixado] ${nomeArquivo} (${tamanhoKb} KB)`);
+        statusLista.push({
+          candidato: p,
+          nomeArquivoSugerido: nomeArquivo,
+          baixado: true,
+          tamanhoKb,
+          motivo: 'Baixado com sucesso'
+        });
+      } else {
+        const contentType = resp.headers.get('content-type') || 'HTML/Texto';
+        const motivo = `Link abriu página web (${contentType.split(';')[0]}) em vez de entregar o PDF direto`;
+        console.log(`   [Falhou]      ${p.idCandidato} — ${motivo}`);
+        statusLista.push({
+          candidato: p,
+          nomeArquivoSugerido: nomeArquivo,
+          baixado: false,
+          categoriaPendencia: 'FALHA_LINK_ABERTO',
+          motivo
+        });
+      }
+    } catch (err: any) {
+      const motivo = diagnosticarMotivoUrlAberta(p.urlPdfAberto);
+      console.log(`   [Falhou]      ${p.idCandidato} — ${motivo}`);
+      statusLista.push({
+        candidato: p,
+        nomeArquivoSugerido: nomeArquivo,
+        baixado: false,
+        categoriaPendencia: 'FALHA_LINK_ABERTO',
+        motivo
+      });
     }
   }
 
-  return baixados;
+  salvarRelatorioPendentesDownload(dirSaida, dirPdfs, statusLista);
+
+  const qtdBaixados = statusLista.filter(s => s.baixado).length;
+  const qtdPendentes = statusLista.filter(s => !s.baixado).length;
+  return { baixados: qtdBaixados, pendentes: qtdPendentes, statusLista };
 }
 
 // ============================================================================
@@ -1912,17 +2233,7 @@ async function main() {
     return;
   }
 
-  // 5. Enriquecimento de abstracts ausentes para candidatos com aderência temática
-  const qtdEnriquecidos = await enriquecerResumosCandidatosTematicos(candidatosDeduplicados);
-  if (qtdEnriquecidos > 0) {
-    console.log(`[OK] ${qtdEnriquecidos} resumo(s) adicional(is) recuperado(s) via Semantic Scholar / Crossref.\n`);
-  }
-
-  // 6. Triagem de Critérios da Revisão (I01..I05 e E01..E04)
-  console.log(`------------------------------------------------------------------------`);
-  console.log(`[Fase 3] Triagem de Critérios da Revisão (I01..I05 e E01..E04)`);
-  console.log(`------------------------------------------------------------------------`);
-
+  // 5. Carrega cache da Triagem IA antes do enriquecimento para evitar chamadas de rede desnecessárias
   const promptResumo = fs.readFileSync(caminhoPromptResumo, 'utf8');
   let cacheTriagemObj: Record<string, ResultadoTriagemSnowballing> = {};
   if (!forcarTriagem && fs.existsSync(caminhoCacheTriagem)) {
@@ -1932,6 +2243,20 @@ async function main() {
       cacheTriagemObj = {};
     }
   }
+
+  // Enriquecimento de abstracts ausentes apenas se o cache da IA estiver vazio ou se --forcar-triagem foi passado
+  const temCacheTriagem = Object.keys(cacheTriagemObj).length > 0;
+  if (forcarTriagem || !temCacheTriagem) {
+    const qtdEnriquecidos = await enriquecerResumosCandidatosTematicos(candidatosDeduplicados);
+    if (qtdEnriquecidos > 0) {
+      console.log(`[OK] ${qtdEnriquecidos} resumo(s) adicional(is) recuperado(s) via Semantic Scholar / Crossref.\n`);
+    }
+  }
+
+  // 6. Triagem de Critérios da Revisão (I01..I05 e E01..E04)
+  console.log(`------------------------------------------------------------------------`);
+  console.log(`[Fase 3] Triagem de Critérios da Revisão (I01..I05 e E01..E04)`);
+  console.log(`------------------------------------------------------------------------`);
 
   const resultadosTriagem = new Map<string, ResultadoTriagemSnowballing>();
   const candidatosParaIa: CandidatoDeduplicado[] = [];
@@ -1992,13 +2317,23 @@ async function main() {
     c => resultadosTriagem.get(c.chaveUnica)?.vereditoPreliminar === 'Promissor'
   );
 
-  if (baixarPdfs && promissores.length > 0) {
-    console.log(`\n------------------------------------------------------------------------`);
-    console.log(`[Fase 4] Baixando PDFs Open Access dos Candidatos Promissores...`);
-    console.log(`------------------------------------------------------------------------`);
-    const dirPdfs = path.join(dirSaida, 'pdfs');
-    const qtdBaixados = await baixarPdfsCandidatosPromissores(promissores, dirPdfs);
-    console.log(`[OK] ${qtdBaixados} arquivo(s) PDF disponível(is) em 'resultados/snowballing/pdfs/'.`);
+  const dirPdfs = path.join(process.cwd(), 'artigos');
+  let resumoPdfs = { baixados: 0, pendentes: promissores.length };
+
+  if (promissores.length > 0) {
+    if (baixarPdfs) {
+      console.log(`\n------------------------------------------------------------------------`);
+      console.log(`[Fase 4] Baixando PDFs Open Access dos Candidatos Promissores em 'artigos/'...`);
+      console.log(`------------------------------------------------------------------------`);
+    }
+    const res = await baixarPdfsCandidatosPromissores(promissores, dirPdfs, dirSaida, baixarPdfs);
+    resumoPdfs = { baixados: res.baixados, pendentes: res.pendentes };
+    if (baixarPdfs) {
+      console.log(`\n[OK] ${res.baixados} arquivo(s) PDF SNOW-* disponível(is) na pasta 'artigos/'.`);
+      console.log(`[Atenção] ${res.pendentes} artigo(s) pendente(s) listado(s) para busca manual em:`);
+      console.log(`   -> resultados/snowballing/artigos_pendentes_download.md`);
+      console.log(`   -> resultados/snowballing/artigos_pendentes_download.csv`);
+    }
   }
 
   console.log(`\n========================================================================`);
@@ -2009,6 +2344,8 @@ async function main() {
   console.log(`* Candidatos Inéditos Deduplicados:          ${candidatosDeduplicados.length}`);
   console.log(`* Avaliados Profundamente pela IA:           ${candidatosParaIa.length}`);
   console.log(`* Candidatos PROMISSORES (Aprovados Fase 1): ${promissores.length}`);
+  console.log(`  - PDFs Baixados Automaticamente:           ${resumoPdfs.baixados}`);
+  console.log(`  - PDFs Pendentes p/ Download Manual:       ${resumoPdfs.pendentes}`);
   console.log(`========================================================================`);
   console.log(`Arquivos gerados em 'resultados/snowballing/':`);
   console.log(`  1. artigos_semente.csv`);
@@ -2016,6 +2353,8 @@ async function main() {
   console.log(`  3. candidatos_deduplicados.csv`);
   console.log(`  4. triagem_snowballing.csv`);
   console.log(`  5. relatorio_snowballing.md`);
+  console.log(`  6. artigos_pendentes_download.md`);
+  console.log(`  7. artigos_pendentes_download.csv`);
   console.log(`========================================================================\n`);
 }
 

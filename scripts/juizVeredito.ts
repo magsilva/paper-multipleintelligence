@@ -156,8 +156,8 @@ function carregarDadosJson(pasta: string): Map<string, DossieArtigoJson> {
     try {
       const conteudo = fs.readFileSync(path.join(pasta, arq), 'utf8');
       const json: DossieArtigoJson = JSON.parse(conteudo);
-      const idMatch = arq.match(/^(\d+)_/);
-      const id = json.id || (idMatch ? idMatch[1] : '');
+      const idMatch = arq.match(/^(SNOW-\d+|\d+)_/i);
+      const id = String(json.id || (idMatch ? idMatch[1] : '')).toUpperCase();
       if (id) {
         mapa.set(id, json);
       }
@@ -181,7 +181,14 @@ function identificarDivergencias(
   const divergentes: ArtigoDivergente[] = [];
 
   const ids = Array.from(new Set([...geminiMap.keys(), ...anthropicMap.keys()]))
-    .sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+    .sort((idA, idB) => {
+      const isSnowA = /^SNOW-\d+$/i.test(idA);
+      const isSnowB = /^SNOW-\d+$/i.test(idB);
+      if (!isSnowA && !isSnowB) return parseInt(idA, 10) - parseInt(idB, 10);
+      if (isSnowA && !isSnowB) return 1;
+      if (!isSnowA && isSnowB) return -1;
+      return parseInt(idA.replace(/^SNOW-/i, ''), 10) - parseInt(idB.replace(/^SNOW-/i, ''), 10);
+    });
 
   for (const id of ids) {
     const gem = geminiMap.get(id);

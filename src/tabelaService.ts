@@ -360,9 +360,20 @@ export class TabelaService {
     }
 
     return lista.sort((a, b) => {
-      const numA = parseInt(a.id, 10);
-      const numB = parseInt(b.id, 10);
-      if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+      const isSnowA = /^SNOW-\d+$/i.test(a.id);
+      const isSnowB = /^SNOW-\d+$/i.test(b.id);
+      if (!isSnowA && !isSnowB) {
+        const numA = parseInt(a.id, 10);
+        const numB = parseInt(b.id, 10);
+        if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+      }
+      if (isSnowA && !isSnowB) return 1;
+      if (!isSnowA && isSnowB) return -1;
+      if (isSnowA && isSnowB) {
+        const numA = parseInt(a.id.replace(/^SNOW-/i, ''), 10);
+        const numB = parseInt(b.id.replace(/^SNOW-/i, ''), 10);
+        if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+      }
       return a.nomeArquivo.localeCompare(b.nomeArquivo);
     });
   }

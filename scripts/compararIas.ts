@@ -56,6 +56,22 @@ function normalizarBooleano(valor?: string): boolean | null {
   return null;
 }
 
+function compararIdsArtigos(idA: string, idB: string): number {
+  const isSnowA = /^SNOW-\d+$/i.test(idA);
+  const isSnowB = /^SNOW-\d+$/i.test(idB);
+  if (!isSnowA && !isSnowB) {
+    const numA = parseInt(idA, 10);
+    const numB = parseInt(idB, 10);
+    if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+  }
+  if (isSnowA && !isSnowB) return 1;
+  if (!isSnowA && isSnowB) return -1;
+  if (isSnowA && isSnowB) {
+    return parseInt(idA.replace(/^SNOW-/i, ''), 10) - parseInt(idB.replace(/^SNOW-/i, ''), 10);
+  }
+  return idA.localeCompare(idB);
+}
+
 function carregarCsvTabela(caminhoCsv: string): Map<string, ArtigoCsvResumo> {
   const mapa = new Map<string, ArtigoCsvResumo>();
   if (!fs.existsSync(caminhoCsv)) return mapa;
@@ -74,7 +90,7 @@ function carregarCsvTabela(caminhoCsv: string): Map<string, ArtigoCsvResumo> {
     if (colunas.length < 5) continue;
 
     const id = colunas[0].trim();
-    if (!id || isNaN(parseInt(id, 10))) continue;
+    if (!id || (isNaN(parseInt(id, 10)) && !/^SNOW-\d+$/i.test(id))) continue;
 
     const arquivo = colunas[1] || '';
     const titulo = colunas[2] || '';
@@ -122,7 +138,7 @@ function carregarGabarito(caminhoCsv: string): Map<string, ItemGabarito> {
     const colunas = parseLinhaCsv(linhas[i], ',');
     if (colunas.length < 2) continue;
     const id = colunas[0].trim();
-    if (!id || isNaN(parseInt(id, 10))) continue;
+    if (!id || (isNaN(parseInt(id, 10)) && !/^SNOW-\d+$/i.test(id))) continue;
     const statusBruto = (colunas[11] || '').trim().toLowerCase();
     const status: 'Aceito' | 'Excluído' = 
       statusBruto.includes('aceit') || statusBruto.includes('aprov') ? 'Aceito' : 'Excluído';
@@ -163,7 +179,7 @@ function main() {
 
   const idsEmComum = Array.from(dadosIa1.keys())
     .filter(id => dadosIa2.has(id))
-    .sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+    .sort(compararIdsArtigos);
 
   if (idsEmComum.length === 0) {
     console.log(`[Aviso] Nenhum artigo em comum processado entre ${ia1} e ${ia2}.`);

@@ -260,9 +260,8 @@ async function main() {
   console.log(`\n------------------------------------------------------------------------`);
   console.log(`[Consolidação] Atualizando tabelas mestre Markdown e planilhas CSV...`);
   const listaConsolidada = Array.from(mapaDossies.values()).sort((a, b) => {
-    const numA = parseInt(a.id, 10);
-    const numB = parseInt(b.id, 10);
-    if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+    const cmp = ArtigoService.compararIds(a.id, b.id);
+    if (cmp !== 0) return cmp;
     return a.nomeArquivo.localeCompare(b.nomeArquivo);
   });
 

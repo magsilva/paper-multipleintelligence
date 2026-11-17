@@ -41,7 +41,7 @@ Guia rápido dos comandos disponíveis no projeto e fluxo para testar **Google G
 | `npm run snowballing` | Executa o pipeline completo de Snowballing (Backward e Forward) sobre os artigos aprovados na revisão + triagem de critérios (`I01..I05`, `E01..E04`). |
 | `npm run snowballing:coletar` | Executa apenas a coleta de referências e citações (OpenAlex / Semantic Scholar / Crossref) e deduplicação, sem chamar a IA. |
 | `npm run snowballing:triar` | Executa a triagem de critérios sobre os candidatos já coletados em cache. |
-| `npm run snowballing:pdfs` | Executa o Snowballing e baixa automaticamente os PDFs Open Access dos candidatos aprovados em `resultados/snowballing/pdfs/`. |
+| `npm run snowballing:pdfs` | Executa o Snowballing, baixa automaticamente os PDFs Open Access direto em `artigos/` (com prefixo `SNOW-XXXX`) e atualiza a lista de pendentes em `resultados/snowballing/artigos_pendentes_download.md`. |
 
 ---
 

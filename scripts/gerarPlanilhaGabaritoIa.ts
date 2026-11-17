@@ -52,7 +52,7 @@ interface DecisaoArbitral {
 }
 
 interface LinhaConsolidada {
-  id: number;
+  id: string;
   titulo: string;
   ano: string;
   idioma: string;
@@ -117,22 +117,38 @@ function formatarCsvCampo(texto: any): string {
   return `"${str}"`;
 }
 
-function carregarDiretorioJson(dir: string): Map<number, DossieArtigoJson> {
-  const mapa = new Map<number, DossieArtigoJson>();
+function compararIdsArtigos(idA: string, idB: string): number {
+  const isSnowA = /^SNOW-\d+$/i.test(idA);
+  const isSnowB = /^SNOW-\d+$/i.test(idB);
+  if (!isSnowA && !isSnowB) {
+    const numA = parseInt(idA, 10);
+    const numB = parseInt(idB, 10);
+    if (!isNaN(numA) && !isNaN(numB)) return numA - numB;
+  }
+  if (isSnowA && !isSnowB) return 1;
+  if (!isSnowA && isSnowB) return -1;
+  if (isSnowA && isSnowB) {
+    return parseInt(idA.replace(/^SNOW-/i, ''), 10) - parseInt(idB.replace(/^SNOW-/i, ''), 10);
+  }
+  return idA.localeCompare(idB);
+}
+
+function carregarDiretorioJson(dir: string): Map<string, DossieArtigoJson> {
+  const mapa = new Map<string, DossieArtigoJson>();
   if (!fs.existsSync(dir)) return mapa;
 
   for (const arq of fs.readdirSync(dir)) {
     if (!arq.endsWith('.json')) continue;
     try {
       const conteudo: DossieArtigoJson = JSON.parse(fs.readFileSync(path.join(dir, arq), 'utf8'));
-      const idMatch = arq.match(/^(\d+)_/);
+      const idMatch = arq.match(/^(SNOW-\d+|\d+)_/i);
       const rawId = conteudo.id || (idMatch ? idMatch[1] : null);
       if (rawId !== null && rawId !== undefined) {
-        const numId = parseInt(String(rawId), 10);
-        if (!isNaN(numId)) {
+        const strId = String(rawId).trim().toUpperCase();
+        if (/^(\d+|SNOW-\d+)$/i.test(strId)) {
           // Se já existir, dá preferência ao arquivo sem sufixo "(1)"
-          if (!mapa.has(numId) || !arq.includes('(1)')) {
-            mapa.set(numId, conteudo);
+          if (!mapa.has(strId) || !arq.includes('(1)')) {
+            mapa.set(strId, conteudo);
           }
         }
       }
@@ -143,8 +159,8 @@ function carregarDiretorioJson(dir: string): Map<number, DossieArtigoJson> {
   return mapa;
 }
 
-function carregarGabarito(caminhoCsv: string): Map<number, ItemGabarito> {
-  const mapa = new Map<number, ItemGabarito>();
+function carregarGabarito(caminhoCsv: string): Map<string, ItemGabarito> {
+  const mapa = new Map<string, ItemGabarito>();
   if (!fs.existsSync(caminhoCsv)) return mapa;
 
   const linhas = fs.readFileSync(caminhoCsv, 'utf8')
@@ -165,7 +181,7 @@ function carregarGabarito(caminhoCsv: string): Map<number, ItemGabarito> {
     }
     const statusBruto = (colunas[11] || '').trim().toLowerCase();
     const status: 'Aceito' | 'Excluído' = statusBruto.includes('aceit') || statusBruto.includes('aprov') ? 'Aceito' : 'Excluído';
-    mapa.set(numId, { id: numId, titulo, criterios, status });
+    mapa.set(String(numId), { id: numId, titulo, criterios, status });
   }
   return mapa;
 }
@@ -202,20 +218,20 @@ export function executarExportacaoGoogleSheets() {
     }
   }
 
-  // Normaliza chaves do cache do juiz para números inteiros
-  const cacheJuizPorNumero = new Map<number, DecisaoArbitral>();
+  // Normaliza chaves do cache do juiz (IDs numéricos e SNOW-XXXX)
+  const cacheJuizPorNumero = new Map<string, DecisaoArbitral>();
   for (const [k, v] of Object.entries(cacheJuiz)) {
-    const num = parseInt(k, 10);
-    if (!isNaN(num)) cacheJuizPorNumero.set(num, v);
+    const idNorm = k.trim().toUpperCase();
+    if (/^(\d+|SNOW-\d+)$/i.test(idNorm)) cacheJuizPorNumero.set(idNorm, v);
   }
 
-  // Coleta TODOS os IDs numéricos únicos existentes
+  // Coleta TODOS os IDs únicos existentes (1..117 seguidos de SNOW-XXXX)
   const todosIds = Array.from(new Set([
     ...geminiDados.keys(),
     ...anthropicDados.keys(),
     ...gabaritoMap.keys(),
     ...cacheJuizPorNumero.keys()
-  ])).sort((a, b) => a - b);
+  ])).sort(compararIdsArtigos);
 
   console.log(`* Artigos únicos identificados para exportação: ${todosIds.length}`);
   console.log(`* Artigos com parecer no Tribunal Arbitral:    ${cacheJuizPorNumero.size}`);
