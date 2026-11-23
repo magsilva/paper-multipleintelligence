@@ -2344,7 +2344,7 @@ async function main() {
   console.log(`* Candidatos Inéditos Deduplicados:          ${candidatosDeduplicados.length}`);
   console.log(`* Avaliados Profundamente pela IA:           ${candidatosParaIa.length}`);
   console.log(`* Candidatos PROMISSORES (Aprovados Fase 1): ${promissores.length}`);
-  console.log(`  - PDFs Baixados Automaticamente:           ${resumoPdfs.baixados}`);
+  console.log(`  - PDFs Já Presentes em 'artigos/':         ${resumoPdfs.baixados}`);
   console.log(`  - PDFs Pendentes p/ Download Manual:       ${resumoPdfs.pendentes}`);
   console.log(`========================================================================`);
   console.log(`Arquivos gerados em 'resultados/snowballing/':`);
