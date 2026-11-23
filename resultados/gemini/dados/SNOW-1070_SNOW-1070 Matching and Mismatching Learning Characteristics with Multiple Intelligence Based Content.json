@@ -1,0 +1,173 @@
+{
+  "id": "SNOW-1070",
+  "nomeArquivo": "SNOW-1070 Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content.pdf",
+  "titulo": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+  "triagem": {
+    "titulo_identificado": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+    "ano_publicacao": 2004,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Publicado em 2004 (conforme referências de publicações anteriores dos autores citadas no texto e padrão de anais de conferência AH'2004)."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Publicado em anais de conferência (Proceedings of the 3’rd International Conference on Adaptive Hypermedia and Adaptive Web-based systems - AH’2004)."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza o EDUCE, um sistema tutor inteligente adaptativo customizado que apresenta conteúdos baseados na Teoria das Inteligências Múltiplas e oferece múltiplos recursos de aprendizagem e estratégias de apresentação.",
+        "evidencia": "EDUCE is an adaptive intelligent educational system that addresses these challenges by using Gardner’s theory of Multiple Intelligences (MI) as the basis for dynamically modelling learning characteristics and for designing instructional material."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo extrai e analisa dados empíricos detalhados de interação, perfis dinâmicos de inteligências múltiplas (gerados por algoritmo Naïve Bayes a partir de logs e escolhas), histórico de navegação, ganho de aprendizagem por pré e pós-testes e atividade de aprendizagem.",
+        "evidencia": "Other information also stored in the student model includes the navigation history, the time spent on each learning unit, answers to interactive questions and feedback given by the student on navigation choices... The dynamic student model is generated from a set of navigational and temporal features that act as behavioural indicators of the student’s learning characteristics."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando um experimento empírico original ('This paper describes the results of an empirical study')."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo completo publicado em anais de conferência científica revisada por pares, não sendo relatório técnico ou artigo de opinião."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com 47 estudantes em ambiente escolar ('47 boys from one mixed ability school participated in the study')."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formal publicado em conferência acadêmica sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:34:36.268Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) de forma concreta através do sistema EDUCE. O software utiliza quatro inteligências (Logical/Mathematical, Verbal/Linguistic, Visual/Spatial e Musical/Rhythmic) para criar conjuntos distintos de recursos de aprendizagem para cada unidade de ensino, validados por especialistas."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação conceitual baseia-se solidamente na literatura de Gardner/TIM e no MIDAS MI inventory para determinar o perfil estático dos alunos. O artigo conceitua claramente as inteligências abordadas e detalha como foram modeladas no estudo e empregadas no design instrucional."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação empírica é explicitamente detalhado, envolvendo 47 estudantes, delineamento misto entre/dentro dos sujeitos, pré-testes e pós-testes para medir o ganho de aprendizagem relativo, além de análises estatísticas formais utilizando ANOVA mista bi-fatorial."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu em contexto educacional real e autêntico com estudantes reais (47 meninos de 12 a 14 anos) integrados ao currículo e horário normal de aulas de uma escola, utilizando uma plataforma funcional de ensino baseada na web (EDUCE)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema EDUCE demonstra forte capacidade de adaptação e personalização ao perfil do aluno, ajustando ativamente a experiência por meio de estratégias de apresentação (mais preferidos vs. menos preferidos) e níveis de escolha (Single, Inventory, Dynamic), este último utilizando um modelo dinâmico baseado em interações e no algoritmo Naïve Bayes."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+    "autores": [
+      "Declan Kelly",
+      "Brendan Tangney"
+    ],
+    "ano": 2004,
+    "inventario_metricas": [
+      {
+        "nome": "Relative Learning Gain",
+        "descricao": "Ganho relativo de aprendizagem calculado pela diferença entre a pontuação do pós-teste e do pré-teste dividida pela pontuação do pré-teste.",
+        "como_foi_utilizada": "Testes de conhecimento (pré-teste e pós-teste) compostos por 10 questões de múltipla escolha aplicados antes e depois da utilização dos tutoriais no sistema EDUCE."
+      },
+      {
+        "nome": "Learning Activity Level",
+        "descricao": "Medida da atividade de aprendizagem baseada no perfil de navegação e na porcentagem de recursos disponíveis utilizados.",
+        "como_foi_utilizada": "Logs de sistema contendo rastreamento de painéis visitados, número de recursos utilizados, reutilização de recursos específicos e direção da navegação."
+      },
+      {
+        "nome": "MIDAS MI Inventory Score",
+        "descricao": "Perfil estático das inteligências múltiplas do estudante avaliando suas preferências dominantes.",
+        "como_foi_utilizada": "Questionário psicométrico (MIDAS MI Inventory) respondido pelos alunos antes de iniciarem os tutoriais."
+      },
+      {
+        "nome": "Prior Ability",
+        "descricao": "Conhecimento prévio do aluno na disciplina.",
+        "como_foi_utilizada": "Notas obtidas em testes de classe anteriores fornecidos pela escola."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Relative Learning Gain",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "O ganho de aprendizagem foi mensurado em tutoriais de ciências que continham materiais instrucionais divididos com base nas quatro inteligências (verbal/linguística, lógico-matemática, visual/espacial e musical/rítmica)."
+      },
+      {
+        "metrica": "Learning Activity Level",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "A atividade de navegação reflete como os estudantes interagem com os diferentes recursos baseados em inteligências múltiplas (seja acessando materiais preferidos ou não preferidos)."
+      },
+      {
+        "metrica": "MIDAS MI Inventory Score",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "Mapeia diretamente a inteligência dominante do aluno de acordo com a Teoria das Inteligências Múltiplas, categorizando o perfil estático para personalização de conteúdo."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "MIDAS MI Inventory Score"
+        ],
+        "tecnica_computacional": "Regras de decisão baseadas no perfil estático de inteligências múltiplas",
+        "mecanismo_adaptacao": "Apresentação inicial de um recurso de aprendizagem específico (correspondente ao mais ou menos preferido) em um sistema de escolha única ou com inventário de retorno."
+      },
+      {
+        "metricas_usadas": [
+          "Navigational and temporal features (logs de interação)"
+        ],
+        "tecnica_computacional": "Algoritmo de Naive Bayes (motor preditivo do EDUCE)",
+        "mecanismo_adaptacao": "Atualização dinâmica do modelo do aluno para determinar automaticamente os recursos mais e menos preferidos com base no comportamento online e direcionar a apresentação inicial do conteúdo."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Estratégia de apresentação direcionando alunos para materiais menos preferidos (Least Preferred Presentation Strategy)",
+        "evidencia_ou_resultado": "O ganho relativo médio de aprendizagem na condição menos preferida (M=76.2) foi estatisticamente e significativamente maior do que na condição mais preferida (M=38.9), especialmente beneficiando alunos com baixos níveis de atividade de aprendizagem."
+      }
+    ],
+    "beneficios": "O estudo demonstrou que sistemas adaptativos baseados em inteligências múltiplas podem influenciar positivamente o desempenho de alunos com baixos níveis de atividade acadêmica ao desafiá-los com conteúdos fora de sua zona de conforto (recursos não preferidos), promovendo maior ganho de aprendizagem.",
+    "desafios_limitacoes": "O tamanho da amostra foi restrito a 47 meninos de uma única escola, com divisão desigual entre os grupos experimentais (especialmente no grupo dinâmico com 9 participantes), e os efeitos dos níveis de escolha (Single, Inventory, Dynamic) não apresentaram significância estatística conclusiva.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

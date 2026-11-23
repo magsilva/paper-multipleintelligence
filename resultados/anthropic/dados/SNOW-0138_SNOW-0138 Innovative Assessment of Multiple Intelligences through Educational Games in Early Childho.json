@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-0138",
+  "nomeArquivo": "SNOW-0138 Innovative Assessment of Multiple Intelligences through Educational Games in Early Childho.pdf",
+  "titulo": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+  "triagem": {
+    "titulo_identificado": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+    "ano_publicacao": 2025,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": false,
+        "evidencia": "Cabeçalho: 'Journal Evaluation in Education (JEE) Vol. 6, No. 4, October 2025'; datas: 'Accepted Oct 16, 2025 OnlineFirst Oct 30, 2025'. A publicação é posterior a janeiro de 2025, fora da janela de inclusão (jan/2000 a jan/2025)."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O texto integral está redigido em inglês, por exemplo: 'The landscape of early childhood education (ECE) is undergoing significant changes, emphasizing the need for more comprehensive evaluation methods'."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Journal Evaluation in Education (JEE), Vol. 6, No. 4, October 2025, pp. 1211~1219, ISSN: 2716-4160, DOI: 10.37251/jee.v6i4.1917'."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Trata-se de jogos educativos (edugames) integrados ao currículo de uma instituição de educação infantil, com atividades pedagógicas (quebra-cabeças, atividades de desenho, narrativas interativas, tarefas cooperativas). Não há detalhamento técnico nem nome do software, e o uso de tablets é mencionado de forma pontual, o que impede classificação superior a 'Bom'.",
+        "evidencia": "'The study focused on a specific early childhood school institution where edugames were integrated into the curriculum.' e 'Educators and developers collaborated to choose games targeting logical-mathematical intelligence (e.g., puzzles), spatial intelligence (e.g., drawing activities), and linguistic intelligence (e.g., interactive storytelling).'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo registra desempenho e interação das crianças durante o uso dos jogos e correlaciona essas observações às dimensões da TIM (espacial, linguística, interpessoal, corporal-cinestésica e lógico-matemática). Ressalva: os dados são observacionais e qualitativos, sem logs automatizados, métricas de tempo/acertos ou análise estatística, o que impede classificação 'Excelente'.",
+        "evidencia": "'For instance, children excelling in tasks that required spatial reasoning were identified as having strong spatial intelligence, while those who demonstrated empathy and collaboration in group-based tasks were noted for their interpersonal intelligence.' e 'The observation data revealed that children with strong bodily-kinesthetic intelligence displayed superior motor skills when interacting with the games.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo se apresenta como estudo primário qualitativo: 'This study adopts a qualitative research design with a case study approach. Data were collected through semi-structured interviews with educators and edugame developers, classroom observations of students using the games, and document analysis.'"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de artigo de pesquisa com metodologia e resultados empíricos, não de relatório técnico, artigo de opinião ou publicação de workshop. Não há menção explícita a peer review no PDF; o histórico editorial ('Received Jun 23, 2025; Revised Sep 17, 2025; Accepted Oct 16, 2025') indica processo editorial formal."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Trecho descrevendo coleta empírica: 'The study will involve three primary groups of participants... The second group includes 20 children aged 4-6 years from the selected PAUD institution.' e 'classroom observations will be conducted'. Os resultados apresentam relatos de observação e entrevistas."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação, marca 'RETRACTED' ou indicação de despublicação no PDF. Publicação formal no periódico JEE, com histórico editorial ('Received', 'Revised', 'Accepted', 'OnlineFirst'), sem menção explícita a peer review no texto."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I01"
+  },
+  "processadoEm": "2026-11-23T12:28:19.978Z"
+}

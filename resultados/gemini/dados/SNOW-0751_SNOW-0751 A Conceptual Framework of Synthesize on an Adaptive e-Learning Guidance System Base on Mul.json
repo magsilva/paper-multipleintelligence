@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-0751",
+  "nomeArquivo": "SNOW-0751 A Conceptual Framework of Synthesize on an Adaptive e-Learning Guidance System Base on Mul.pdf",
+  "titulo": "A Conceptual Framework of Synthesize on an Adaptive e-Learning Guidance System Base on Multiple Intelligence",
+  "triagem": {
+    "titulo_identificado": "A Conceptual Framework of Synthesize on an Adaptive e-Learning Guidance System Base on Multiple Intelligence",
+    "ano_publicacao": 2013,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International Journal of Information and Electronics Engineering, Vol. 3, No. 6, November 2013"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Information and Electronics Engineering"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo apresenta apenas uma proposta de modelo conceitual, sem um ambiente ou software educacional funcional implementado.",
+        "evidencia": "This paper presented the part of conceptual model only. The next investigation by the author of this research will focus on development of the prototype and testing of group samples..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Como o estudo é puramente conceitual, não há coleta, extração ou análise de dados empíricos de inteligências dos estudantes em ambiente digital.",
+        "evidencia": "This paper presented the part of conceptual model only. The next investigation by the author of this research will focus on development of the prototype and testing of group samples..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo de proposta de modelo conceitual original (estudo primário), não de uma revisão sistemática."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico revisado por pares (International Journal of Information and Electronics Engineering)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This paper presented the part of conceptual model only."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-23T11:34:12.844Z"
+}

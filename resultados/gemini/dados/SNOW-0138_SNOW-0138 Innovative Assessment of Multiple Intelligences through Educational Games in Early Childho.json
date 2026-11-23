@@ -1,0 +1,170 @@
+{
+  "id": "SNOW-0138",
+  "nomeArquivo": "SNOW-0138 Innovative Assessment of Multiple Intelligences through Educational Games in Early Childho.pdf",
+  "titulo": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+  "triagem": {
+    "titulo_identificado": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+    "ano_publicacao": 2025,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received Jun 23, 2025 ... OnlineFirst Oct 30, 2025"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal Evaluation in Education (JEE)"
+      },
+      "I04": {
+        "atenede": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo investiga o uso de jogos educacionais customizados (edugames) integrados ao currículo de educação infantil para avaliar múltiplas inteligências.",
+        "evidencia": "One such solution is the use of educational games (edugames), which offer an interactive and engaging platform for assessing multiple intelligences in a way that aligns with children's developmental needs [7].",
+        "atende": true
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo analisa dados práticos de desempenho e interação obtidos por meio de observações em sala de, entrevistas e análises documentais correlacionando-os empiricamente às dimensões da TIM.",
+        "evidencia": "Data were collected through semi-structured interviews with educators and edugame developers, classroom observations of students using the games, and document analysis."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This study adopts a qualitative research design with a case study approach."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Journal Evaluation in Education)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The data was collected through a combination of interviews with educators, observations of children interacting with edugames, and document analysis."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico com processo de submissão, revisão e aceite (Received Jun 23, 2025, Accepted Oct 16, 2025), sem aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:30:35.719Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) por meio de jogos educacionais (edugames) integrados ao currículo, avaliando explicitamente domínios como logical-mathematical, spatial, linguistic, interpersonal e bodily-kinesthetic. Conforme o texto: 'Educators and developers collaborated to choose games targeting logical-mathematical intelligence (e.g., puzzles), spatial intelligence (e.g., drawing activities), and linguistic intelligence (e.g., interactive storytelling)'."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta uma fundamentação conceitual sólida baseada na teoria de Howard Gardner (1983). O referencial teórico discute como a inteligência é multifacetada e abrange diversas dimensões, contrapondo-se à visão tradicional. Conforme destacado: 'Howard Gardner’s theory of multiple intelligences (1983) introduces a more holistic view of human intelligence, proposing that intelligence is multifaceted and encompasses a wide array of abilities...'"
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A pesquisa adota um delineamento qualitativo robusto baseado em estudo de caso, detalhando os participantes (5 professores, 20 crianças de 4-6 anos e 2 desenvolvedores de jogos), além de múltiplos métodos de coleta de dados (entrevistas semiestruturadas, observações em sala de aula e análise de documentos) com análise temática rigorosa e estratégias explícitas para garantir a confiabilidade."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O estudo foi realizado em um contexto educacional real e formal, especificamente em uma instituição de educação infantil (PAUD - Early Childhood Education), envolvendo interações práticas reais com estudantes utilizando jogos educacionais em tablets e computadores, conforme relatado: 'The study focused on a specific early childhood school institution where edugames were integrated into the curriculum'."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O ambiente atual descrito no estudo carece de mecanismos automatizados de adaptação, sendo apontado justamente como uma limitação e recomendação futura. O texto menciona que 'some children became frustrated with tasks that were perceived as too challenging, suggesting a need for greater differentiation and adaptability within the games to cater to varying skill levels' e que 'future versions of the edugames should include adaptive features, allowing the difficulty level to adjust based on a child’s individual progress'."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+    "autores": [
+      "Jauharotur Rihlah",
+      "Afib Rulyansah",
+      "Andini Hardiningrum",
+      "Savira Zaniar"
+    ],
+    "ano": 2025,
+    "inventario_metricas": [
+      {
+        "nome": "Spatial Reasoning and Manipulation",
+        "descricao": "Capability to visualize objects in three dimensions, manipulate shapes, and navigate virtual environments.",
+        "como_foi_utilizada": "Classroom observations of children solving puzzles, drawing, and interacting with visual tasks in edugames."
+      },
+      {
+        "nome": "Linguistic and Language Development",
+        "descricao": "Proficiency in storytelling, vocabulary selection, and language-based interactions.",
+        "como_foi_utilizada": "Observations and teacher assessments of children participating in interactive storytelling activities where they select words or phrases."
+      },
+      {
+        "nome": "Interpersonal and Social Skills",
+        "descricao": "Abilities related to empathy, collaboration, leadership, and assisting peers in group-based activities.",
+        "como_foi_utilizada": "Qualitative classroom observations during cooperative tasks in edugames, noting leadership and peer support."
+      },
+      {
+        "nome": "Bodily-Kinesthetic and Motor Skills",
+        "descricao": "Physical coordination, fine motor control, and manipulation of items on screen or through physical gestures.",
+        "como_foi_utilizada": "Observations of physical interactions with tablets, such as dragging objects or performing gestures."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Spatial Reasoning and Manipulation",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Directly evaluates the visual-spatial domain by measuring how well children visualize objects and navigate virtual environments."
+      },
+      {
+        "metrica": "Linguistic and Language Development",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Assesses verbal proficiency and language comprehension through interactive storytelling and vocabulary selection tasks."
+      },
+      {
+        "metrica": "Interpersonal and Social Skills",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Maps to interpersonal intelligence by observing collaboration, empathy, and leadership roles assumed during group gameplay."
+      },
+      {
+        "metrica": "Bodily-Kinesthetic and Motor Skills",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Measures physical coordination and fine motor control through screen manipulation, gestures, and interactive movements."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Spatial Reasoning and Manipulation",
+          "Linguistic and Language Development",
+          "Interpessoal",
+          "Corporal-Cinestésica"
+        ],
+        "tecnica_computacional": "Qualitative thematic analysis and teacher-led observation rules (manual decision making)",
+        "mecanismo_adaptacao": "System logs and teacher assessment records used to track progress over time; identification of needs for future adaptive features such as automatic difficulty adjustment."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integration of edugames targeting diverse intelligence domains (puzzles, drawing, interactive storytelling, cooperative tasks)",
+        "evidencia_ou_resultado": "Provided high engagement and enthusiasm among children while allowing educators to assess skills often overlooked by traditional testing methods."
+      }
+    ],
+    "beneficios": "Edugames offered a more inclusive, dynamic, and accurate assessment approach compared to traditional methods, successfully engaging young children and providing real-time formative insights into cognitive, spatial, linguistic, and social abilities.",
+    "desafios_limitacoes": "Challenges included limited technological infrastructure (tablet availability and internet connectivity), a learning curve for teachers, the need to balance screen time with non-digital activities, and the current lack of automated adaptive game features causing frustration for children facing overly difficult tasks.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

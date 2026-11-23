@@ -1,6 +1,6 @@
 # Artigos Pendentes de Download Manual — Snowballing
 
-**Data da Verificação:** 17/11/2026, 11:28:26
+**Data da Verificação:** 23/11/2026, 08:21:57
 **Pasta de Destino dos PDFs:** `artigos/` *(salvar com o prefixo `SNOW-XXXX`)*
 
 ## Resumo do Download dos Candidatos Promissores

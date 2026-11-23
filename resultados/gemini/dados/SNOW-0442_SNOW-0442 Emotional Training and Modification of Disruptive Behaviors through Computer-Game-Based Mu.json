@@ -1,0 +1,175 @@
+{
+  "id": "SNOW-0442",
+  "nomeArquivo": "SNOW-0442 Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Mu.pdf",
+  "titulo": "Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Music Therapy in Secondary Education",
+  "triagem": {
+    "titulo_identificado": "Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Music Therapy in Secondary Education",
+    "ano_publicacao": 2020,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received: 11 January 2020; Accepted: 3 March 2020; Published: 5 March 2020"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "The article is written entirely in English."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Applied Sciences (MDPI)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza um jogo educacional computadorizado customizado (Musichao) com atividades pedagógicas e interativas estruturadas em blocos curriculares.",
+        "evidencia": "As described by the measuring instruments used to obtain the variable measured results, a computer run interactive tool was also put into use. This tool, 'Musichao, The Musical Educational Game', was the original idea, which was also elaborated and designed by one of the authors well before the study..."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo coleta dados sobre múltiplas inteligências e inteligência emocional através de questionários e testes psicométricos estáticos/validados (Seven Intelligences Test), sem extração dinâmica de logs do software.",
+        "evidencia": "The first results reflected, are those of the Seven Intelligences Test, based on the multiple perspectives of Gardner's publications."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This project aims to analyze the benefits of music therapy in the comprehensive training of students with disruptive behaviors (n = 6)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Article published in Applied Sciences with peer-review history (Received, Accepted, Published dates)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The research was carried out throughout an entire academic year with a sample of six students from their fourth year in compulsory secondary education..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Published in an peer-reviewed journal with no retraction notice."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:32:51.471Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas através do uso do videogame educacional musical 'Musichao', que apresenta uma interface com 59 questões organizadas em cinco blocos respondendo a diferentes conteúdos curriculares e estimulando dimensões como a musical, linguística/verbal, lógico-matemática, interpessoal e intrapessoal, conforme evidenciado na seção 2.2.2 e avaliado pelo 'Seven Intelligences Test' (seção 3.1)."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "Embora o estudo cite explicitamente as publicações de Howard Gardner sobre as Inteligências Múltiplas e utilize o 'Seven Intelligences Test' baseado em sua teoria (seção 3.1), a fundamentação conceitual detalhada e a modelagem aprofundada de cada uma das inteligências são secundárias no texto, cujo foco principal recae sobre a inteligência emocional (modelo de Goleman e Salovey-Mayer) e musicoterapia."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta rigor metodológico claro, utilizando um delineamento pré-test/pós-test de grupo único com 6 participantes, aplicação de testes padronizados e validados (como o Global Emotional Intelligence Test e Teste das Sete Inteligências), análise estatística por meio do software SPSS v.23 aplicando o teste de Wilcoxon para amostras relacionadas e o cálculo do tamanho de efeito (dMR), detalhados na seção 2.4 e nas tabelas de resultados."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa foi conduzida em um contexto educacional real e autêntico, envolvendo uma amostra de estudantes do 4º ano do ensino secundário obrigatório (4th of ESO) em uma escola secundária localizada em um ambiente semiurbano na província da Corunha, Espanha, durante um ano letivo completo (seção 2.1 e 2.3)."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O ambiente digital ('Musichao') oferece recursos interativos como botões de 'conhecer mais' e 'escutar' e adaptação curricular para o nível de ensino, além de feedback imediato de acertos e erros (seção 2.2.2). No entanto, o sistema não realiza adaptações automatizadas e dinâmicas avançadas ou rotas personalizadas baseadas em um perfil algorítmico individual do aluno em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 1.25,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 8,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Music Therapy in Secondary Education",
+    "autores": [
+      "Rocío Chao-Fernández",
+      "Vicenta Gisbert-Caudeli",
+      "Rubén Vázquez-Sánchez"
+    ],
+    "ano": 2020,
+    "inventario_metricas": [
+      {
+        "nome": "The Seven Intelligences Test",
+        "descricao": "Questionário de 35 itens para avaliar em termos gerais a pontuação de cada uma das inteligências múltiplas de Gardner.",
+        "como_foi_utilizada": "Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção."
+      },
+      {
+        "nome": "Global Emotional Intelligence Test",
+        "descricao": "Questionário de 8 itens com múltipla escolha para avaliar inteligência emocional global, convergindo inteligência intra e interpessoal.",
+        "como_foi_utilizada": "Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção."
+      },
+      {
+        "nome": "Self-motivation test",
+        "descricao": "Avalia a autoconfiança e a capacidade de se motivar para buscar objetivos.",
+        "como_foi_utilizada": "Questionário de 23 itens dicotômicos (sim/não) aplicado via testes psicométricos."
+      },
+      {
+        "nome": "Self-awareness test",
+        "descricao": "Mede o conhecimento ou reconhecimento das próprias emoções.",
+        "como_foi_utilizada": "Questionário de 16 itens dicotômicos (sim/não) avaliado antes e depois."
+      },
+      {
+        "nome": "Self-control test",
+        "descricao": "Mede a capacidade de controlar emoções e adaptá-las ao momento e circunstâncias.",
+        "como_foi_utilizada": "Questionário de 19 itens dicotômicos (sim/não) aplicado pelo orientador."
+      },
+      {
+        "nome": "Social skills test",
+        "descricao": "Avalia o comportamento do participante em cinco dimensões: habilidade, inadequação, inibição, agressividade e ansiedade.",
+        "como_foi_utilizada": "Questionário de 20 itens avaliado pelo orientador escolar antes e depois."
+      },
+      {
+        "nome": "Métricas de Jogo (Aciertos, Errores, Contestaciones)",
+        "descricao": "Contagem de respostas corretas, erros e total de respostas geradas durante a interação com o jogo educativo.",
+        "como_foi_utilizada": "Registros de logs do sistema/interface do jogo 'Musichao' visualizados pelo professor em cada sessão."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "The Seven Intelligences Test",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "O teste mapeia diretamente todas as inteligências múltiplas de Gardner, tendo demonstrado melhorias estatisticamente significativas nas inteligências linguística, lógico-matemática, musical, interpessoal e intrapessoal através da terapia musical baseada em jogos."
+      },
+      {
+        "metrica": "Métricas de Jogo (Respostas, Aciertos e Errores)",
+        "inteligencias_relacionadas": [
+          "Musical",
+          "Lógico-Matemática",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A interação com o jogo de música estimula o processamento de linguagem musical (inteligência musical), resolução de problemas acadêmicos curriculares (lógico-matemática) e colaboração grupal (interpessoal)."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Erros e acertos no jogo",
+          "Desempenho em testes de inteligência emocional e comportamental"
+        ],
+        "tecnica_computacional": "Regras de decisão pedagógica em ambiente lúdico e adaptação curricular de conteúdos para o 4º ano do ensino secundário (4th ESO).",
+        "mecanismo_adaptacao": "O jogo digital 'Musichao' aplica penalidades mecânicas (voltar duas casas em caso de erro), feedback instantâneo de pontuação (+10 para acertos, -10 para erros), e disponibiliza botões de suporte interativo como 'Conocer más' e 'Escuchar' fragmentos musicais para apoiar a aprendizagem e reduzir comportamentos disruptivos."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integração do videogame musical 'Musichao' combinada com técnicas de musicoterapia e trabalho em grupo estruturado.",
+        "evidencia_ou_resultado": "Aumento significativo no desenvolvimento das inteligências múltiplas e subcomponentes da inteligência emocional (média de melhoria de 16,84 pontos na inteligência emocional global), diminuição de comportamentos agressivos/inadequados e melhora nas habilidades sociais e de autocontrole."
+      }
+    ],
+    "beneficios": "Melhoria significativa nas inteligências múltiplas (linguística, lógico-matemática, musical, interpessoal e intrapessoal), aumento da inteligência emocional global, redução de comportamentos agressivos e inadequados, aumento de habilidades sociais e engajamento motivacional por meio de TICs.",
+    "desafios_limitacoes": "Desenho pré-experimental sem grupo controle devido ao tamanho reduzido da amostra de alunos em risco de evasão escolar, ausência de significância estatística em comportamentos de inibição e ansiedade, e presença de variáveis intervenientes não medidas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

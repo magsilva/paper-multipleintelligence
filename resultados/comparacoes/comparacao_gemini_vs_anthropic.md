@@ -1,22 +1,22 @@
 # Relatório Comparativo: GEMINI vs. ANTHROPIC
 
-* **Data da Comparação:** 16/11/2026, 19:40:28
-* **Total de Artigos Analisados:** 99
-* **Concordância de Veredito:** **77.8%** (77/99)
+* **Data da Comparação:** 23/11/2026, 09:53:13
+* **Total de Artigos Analisados:** 117
+* **Concordância de Veredito:** **77.8%** (91/117)
 
 ## 1. Concordância por Critério Específico
 
 | Critério | Concordâncias | Taxa (%) |
 | :--- | :---: | :---: |
-| **I01** | 98/99 | 99.0% |
-| **I02** | 99/99 | 100.0% |
-| **I03** | 91/99 | 91.9% |
-| **I04** | 85/99 | 85.9% |
-| **I05** | 76/99 | 76.8% |
-| **E01** | 95/99 | 96.0% |
-| **E02** | 99/99 | 100.0% |
-| **E03** | 94/99 | 94.9% |
-| **E04** | 99/99 | 100.0% |
+| **I01** | 111/117 | 94.9% |
+| **I02** | 117/117 | 100.0% |
+| **I03** | 109/117 | 93.2% |
+| **I04** | 101/117 | 86.3% |
+| **I05** | 94/117 | 80.3% |
+| **E01** | 113/117 | 96.6% |
+| **E02** | 116/117 | 99.1% |
+| **E03** | 110/117 | 94.0% |
+| **E04** | 117/117 | 100.0% |
 
 ## 2. Tabela Detalhada Artigo por Artigo
 
@@ -24,10 +24,9 @@
 | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 | 1 | Adapting to intelligence profile in an adaptive educational system | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Bom] | Sim [Bom] | Sim [Bom] | Aceito | - |
 | 2 | A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Médio] | Sim [Bom] | Aceito | GEMINI |
-| 03 | The Research and Application of Education Game Design Model in Teaching Chinese as a Foreign Language | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
 | 3 | The Research and Application of Education Game Design Model in Teaching Chinese as a Foreign Language | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
-| 04 | Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | Sim [Bom] | - | - |
-| 06 | Intelligent Tutor for Programming System Using Multiple Intelligences | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Bom] | Não [Ruim] | - | - |
+| 4 | Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | Sim [Excelente] | - | - |
+| 5 | An Artificial Neural Networks based Software System for Improved Learning Experience | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Médio] | - | - |
 | 6 | Intelligent Tutor for Programming System Using Multiple Intelligences | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Bom] | Não [Ruim] | - | - |
 | 7 | An adaptive e-learning system based on Gardner's eight intelligence theory | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | Aceito | - |
 | 8 | Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | Sim [Excelente] | Aceito | - |
@@ -38,6 +37,7 @@
 | 13 | Piano Playing Gesture Recognition Based on Multiple Intelligences Theory | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Sim [Médio] | Não [Ruim] | Não [Ruim] | - | - |
 | 14 | Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Bom] | Aceito | - |
 | 15 | Exploring the Teaching Reform of Music Appreciation Course in Polytechnic Institutions Combined with Students’ Memory Characteristics | Aprovado | Rejeitado | ❌ Não | Sim [Médio] | Não [Ruim] | Sim [Bom] | Não [Ruim] | - | - |
+| 16 | Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Excelente] | Sim [Médio] | - | - |
 | 17 | Educational Practices to Enhance Learners' Intrinsic Motivation — Based on the Learning Process of Medical Students in a Specialized Creative Integration Project | Aprovado | Rejeitado | ❌ Não | Sim [Médio] | Não [Ruim] | Sim [Médio] | Sim [Médio] | Excluído | ANTHROPIC |
 | 18 | Research on the Aesthetic Value of Piano Playing Art Based on Multiple Intelligences Theory | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
 | 19 | Multiple Intelligence Informed Resources for Addressing Sustainable Development Goals in Management Engineering | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Sim [Médio] | Sim [Médio] | - | - |
@@ -60,6 +60,7 @@
 | 36 | What do K-12 students feel when dealing with technology and engineering issues? Gardner’s multiple intelligence theory implications in technology lessons for motivating engineering vocations at Spanish Secondary School | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Sim [Médio] | Sim [Médio] | Excluído | - |
 | 37 | A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure | Aprovado | Rejeitado | ❌ Não | Sim [Excelente] | Sim [Bom] | Sim [Bom] | Não [Ruim] | - | - |
 | 38 | Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Médio] | Sim [Médio] | Sim [Médio] | - | - |
+| 39 | Optimization of Self-Learning in Computer Engineering Courses: An Intelligent Software System Supported by Artificial Neural Network and Vortex Optimization Algorithm | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | - | - |
 | 40 | Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Excelente] | Sim [Médio] | Sim [Médio] | - | - |
 | 41 | On the use of multi-agent systems for the monitoring of industrial systems | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
 | 43 | Videogames: Multisensory Incentives Boosting Multiple Intelligences in Primary Education | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Médio] | - | - |
@@ -121,3 +122,20 @@
 | 114 | Multiple Cultures, Multiple Intelligences: Applying Cognitive Theory to Usability of Digital Libraries | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
 | 115 | Design of Real-Time Cloud Sharing Algorithm for Second Classroom Activities in Higher Vocational Education based on Intelligent Terminal Equipment | Rejeitado | Rejeitado | ✅ Sim | Sim [Médio] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
 | 117 | Model for evaluation of multiple abilities programming problems in online massive environments | Rejeitado | Rejeitado | ✅ Sim | Sim [Excelente] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-0013 | Automatic e-content sequencing system for personalised learning environments by using fuzzy AHP based on multiple intelligences | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Bom] | Sim [Bom] | Sim [Médio] | - | - |
+| SNOW-0023 | Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Médio] | Sim [Médio] | - | - |
+| SNOW-0034 | The Study on the Effect of Educational Games for the Development of Students’ Logic-mathematics of Multiple Intelligence | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-0115 | Development of a Mobile Application for Assessing Multiple Intelligences in Primary School Students | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Médio] | Sim [Médio] | Sim [Médio] | - | - |
+| SNOW-0138 | Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Bom] | - | - |
+| SNOW-0163 | The Effect of Artificial Intelligence-Based E-Learning Environment on Students' Attitudes Towards Science Course | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Bom] | - | - |
+| SNOW-0172 | Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente | Aprovado | Rejeitado | ❌ Não | Sim [Médio] | Não [Ruim] | Sim [Bom] | Sim [Médio] | - | - |
+| SNOW-0349 | The parents' Opinions regarding the Usefulness of Establishing the Configuration of the Profile of Intelligence of the Pupils, Using a Digital Application based on the Content of the Theory of Multiple Intelligences | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Sim [Médio] | - | - |
+| SNOW-0385 | Enhancing the Achievement in Physics’ Motion Concept through Online Multiple Intelligence Learning Approach | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Bom] | Sim [Bom] | - | - |
+| SNOW-0442 | Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Music Therapy in Secondary Education | Aprovado | Aprovado | ✅ Sim | Sim [Bom] | Sim [Bom] | Sim [Médio] | Sim [Médio] | - | - |
+| SNOW-0591 | THE DEVELOPMENT OF ASSISTIVE COURSEWARE FOR YOUNG LOW VISION LEARNERS BASED ON MULTIPLE INTELLIGENCE THEORY | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-0646 | Desafios na construção de um ambiente adaptativo baseado em Inteligências Múltiplas com apoio de gamificação | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-0751 | A Conceptual Framework of Synthesize on an Adaptive e-Learning Guidance System Base on Multiple Intelligence | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-0881 | Study of the Theory of Multiple Intelligences on Fundamental Computer Education | Rejeitado | Rejeitado | ✅ Sim | Não [Ruim] | Não [Ruim] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-1022 | MILO – A Proposal of Multiple Intelligences Learning Objects | Rejeitado | Rejeitado | ✅ Sim | Sim [Bom] | Sim [Bom] | Não [Ruim] | Não [Ruim] | - | - |
+| SNOW-1070 | Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content | Aprovado | Rejeitado | ❌ Não | Sim [Bom] | Sim [Excelente] | Sim [Excelente] | Sim [Bom] | - | - |
+| SNOW-1087 | Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System | Aprovado | Aprovado | ✅ Sim | Sim [Excelente] | Sim [Bom] | Sim [Bom] | Sim [Bom] | - | - |

@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-0034",
+  "nomeArquivo": "SNOW-0034 The Study on the Effect of Educational Games for the Development of Students’ Logic-Mathem.pdf",
+  "titulo": "The Study on the Effect of Educational Games for the Development of Students’ Logic-mathematics of Multiple Intelligence",
+  "triagem": {
+    "titulo_identificado": "The Study on the Effect of Educational Games for the Development of Students’ Logic-mathematics of Multiple Intelligence",
+    "ano_publicacao": 2012,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Physics Procedia 33 ( 2012 ) 1749 – 1752"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está integralmente redigido em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2012 International Conference on Medical Physics and Biomedical Engineering / Physics Procedia"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O artigo discute múltiplos jogos educacionais customizados e softwares de simulação/jogos interativos (ex: 'The Starlit Sky Education', 'Simulate Life', 'Fantasy Westward Journey') com propostas pedagógicas.",
+        "evidencia": "A batch of single-alone edition subject educational game software and game study platform has come to the fore over the past few years in our country, such as, 'the students' wisdom world' ... 'learning from Lei Feng' ... 'The Starlit Sky Education'..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é puramente conceitual/teórico sobre a relação entre jogos educacionais e a Teoria das Inteligências Múltiplas, sem realizar coleta, extração ou análise de dados empíricos de estudantes.",
+        "evidencia": "Firstly, in this article, we expound the theory of the educational games and multiple intelligence and analyze the relationship between them. Then, further, we elaborate educational games' effect on the development of students' multiple intelligence..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo de discussão teórica e propostas de estratégias (estudo primário/ensaio teórico), não sendo uma revisão sistemática ou mapeamento da literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado nos anais da 2012 International Conference on Medical Physics and Biomedical Engineering (Physics Procedia), passando por processo formal de revisão por pares indicado no cabeçalho ('Selection and/or peer review under responsibility of...')."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "Estudo puramente teórico ou conceitual que não apresenta validação empírica, testes práticos com sujeitos ou coleta de dados quantitativos/qualitativos próprios: 'Firstly, in this article, we expound the theory of the educational games and multiple intelligence and analyze the relationship between them.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "O artigo possui informações de publicação formal em periódico científico/anais de conferência e não apresenta nenhum aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-23T11:29:25.125Z"
+}

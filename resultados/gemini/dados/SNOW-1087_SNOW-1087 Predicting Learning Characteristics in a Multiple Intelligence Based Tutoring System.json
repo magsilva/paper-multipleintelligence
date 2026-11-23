@@ -1,0 +1,190 @@
+{
+  "id": "SNOW-1087",
+  "nomeArquivo": "SNOW-1087 Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System.pdf",
+  "titulo": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+  "triagem": {
+    "titulo_identificado": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+    "ano_publicacao": 2004,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "J.C. Lester et al. (Eds.): ITS 2004, LNCS 3220, pp. 678–688, 2004. © Springer-Verlag Berlin Heidelberg 2004"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "ITS 2004, LNCS 3220 (Conference proceedings / Lecture Notes in Computer Science)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "Trata-se de um Intelligent Tutoring System (EDUCE) funcional implementado com múltiplos recursos educacionais baseados na Teoria das Inteligências Múltiplas e testado em contexto real.",
+        "evidencia": "EDUCE is an Intelligent Tutoring System for which a set of learning resources has been developed using the principles of Multiple Intelligences. It can dynamically identify user learning characteristics and adaptively provide a customised learning material tailored to the learner."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Analisa dados práticos de desempenho e interação (logs, tempo, escolhas) no ambiente digital correlacionando-os empiricamente às dimensões da TIM por meio de um mecanismo preditivo baseado no algoritmo Naive Bayes.",
+        "evidencia": "Data involving 25 female students from a previous experimental research study was used to evaluate the accuracy of the predictive engine. Each student interacted with EDUCE for approximately 40 minutes giving a total of 3381 observations over the entire group. 840 of these interactions were selections for a particular type of resource."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper introduces the predictive engine used within EDUCE. It describes the input representation model and the learning mechanism employed."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional com processo formal de revisão por pares (ITS 2004)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Data involving 25 female students from a previous experimental research study was used to evaluate the accuracy of the predictive engine."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais oficiais de conferência (Springer LNCS) sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T12:11:04.798Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) no sistema EDUCE, que utiliza quatro inteligências (Verbal/Linguística, Visual/Espacial, Lógica/Matemática e Musical/Rítmica) para desenvolver quatro categorias de conteúdo e recursos educacionais variados."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há uma fundamentação conceitual sólida baseada no conceito de Gardner, conceituando claramente as inteligências abordadas e explicando como foram modeladas no sistema e na arquitetura pedagógica."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui rigor metodológico, detalhando a amostra (25 estudantes), o volume de dados coletados (3381 observações), abordagens de modelagem individual e métricas de acurácia baseadas em classificadores probabilísticos (Naïve Bayes)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O sistema foi aplicado em um contexto educacional real e em ambiente computacional interativo (EDUCE) com estudantes interagindo por sessões prolongadas (aproximadamente 40 minutos por aluno)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente possui alta capacidade de adaptação e personalização baseada em aprendizado de máquina, identificando dinamicamente as características de aprendizagem e prevendo preferências de recursos para customizar a trajetória do aluno."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+    "autores": [
+      "Declan Kelly",
+      "Brendan Tangney"
+    ],
+    "ano": 2004,
+    "inventario_metricas": [
+      {
+        "nome": "NormalTime",
+        "descricao": "Indica se o estudante passou mais de 2 segundos visualizando o recurso.",
+        "como_foi_utilizada": "Coletado via interações do aluno com o computador, classificado como Sim ou Não com base no tempo limite otimizado."
+      },
+      {
+        "nome": "LongTime",
+        "descricao": "Indica se o estudante passou mais de 15 segundos engajado com o recurso.",
+        "como_foi_utilizada": "Coletado via logs de interação do sistema para medir engajamento prolongado, classificado como Sim ou Não."
+      },
+      {
+        "nome": "FirstChoice",
+        "descricao": "Indica se o estudante visualizou o recurso em primeiro lugar na unidade.",
+        "como_foi_utilizada": "Registrado pelo histórico de navegação no início de cada unidade de aprendizado (Sim ou Não)."
+      },
+      {
+        "nome": "OnlyOne",
+        "descricao": "Indica se o recurso foi o único visualizado pelo aluno na unidade.",
+        "como_foi_utilizada": "Extraído dos caminhos de navegação do aluno para identificar exclusividade de uso (Sim ou Não)."
+      },
+      {
+        "nome": "Repeat",
+        "descricao": "Indica se o aluno visualizou o recurso mais de uma vez.",
+        "como_foi_utilizada": "Rastreado através de revisitas aos painéis de recursos dentro da unidade (Sim ou Não)."
+      },
+      {
+        "nome": "QuestAtt",
+        "descricao": "Indica se o aluno visualizou o recurso e tentou responder a uma questão interativa.",
+        "como_foi_utilizada": "Cruzamento entre visualização de recursos e tentativas de respostas a perguntas (Sim ou Não)."
+      },
+      {
+        "nome": "QuestRight",
+        "descricao": "Indica se o aluno visualizou o recurso e acertou a questão interativa.",
+        "como_foi_utilizada": "Cruzamento entre visualização de recursos e acertos nas questões de transferência/avaliação (Sim ou Não)."
+      },
+      {
+        "nome": "Resource",
+        "descricao": "O tipo de recurso instrucional baseado na Teoria das Inteligências Múltiplas.",
+        "como_foi_utilizada": "Classe alvo mapeada para Verbal/Linguística (VL), Lógico-Matemática (LM), Visual/Espacial (VS) e Musical/Rítmica (MR)."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Resource (Verbal/Linguística)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mede o uso e a preferência por materiais baseados em texto, explicações verbais e leitura."
+      },
+      {
+        "metrica": "Resource (Lógico-Matemática)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede o uso de recursos focados em raciocínio lógico, números e estruturação sistemática de conceitos científicos."
+      },
+      {
+        "metrica": "Resource (Visual/Espacial)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Mede a preferência por imagens, diagramas e animações na apresentação de conteúdos."
+      },
+      {
+        "metrica": "Resource (Musical/Rítmica)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Mede o engajamento com recursos que utilizam áudio, ritmo e composições sonoras para transmitir o conteúdo."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "NormalTime",
+          "LongTime",
+          "FirstChoice",
+          "OnlyOne",
+          "Repeat",
+          "QuestAtt",
+          "QuestRight"
+        ],
+        "tecnica_computacional": "Classificador Naive Bayes operando online sem informações prévias",
+        "mecanismo_adaptacao": "Previsão dinâmica no início de cada unidade de aprendizado sobre qual tipo de recurso preferido (baseado em Inteligências Múltiplas) o aluno irá utilizar e personalização da apresentação do material de estudo."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Previsão dinâmica do recurso preferido com base no histórico recente de interações.",
+        "evidencia_ou_resultado": "O sistema foi capaz de prever com 75% de acurácia que o aluno utilizaria o recurso predito como preferido. Quando o aluno utilizou o recurso predito, em 78% das vezes ele foi o primeiro a ser visitado."
+      }
+    ],
+    "beneficios": "O estudo demonstrou que é possível modelar características de aprendizagem de forma dinâmica e online sem necessidade de questionários psicométricos prévios e demorados. A acurácia subiu para 84% ao remover outliers (estudantes sem padrões discerníveis), mostrando que perfis baseados na Teoria das Inteligências Múltiplas podem ser efetivamente rastreados por motores preditivos baseados em Naive Bayes.",
+    "desafios_limitacoes": "Alguns estudantes apresentaram processos de seleção complexos e sem padrões discerníveis (outliers), tornando difícil prever qual recurso seria escolhido primeiro (acurácia menor para a ordem inicial de visualização em casos específicos). O conjunto de dados por usuário é inicialmente esparso.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

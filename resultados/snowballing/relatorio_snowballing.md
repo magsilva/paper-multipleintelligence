@@ -1,6 +1,6 @@
 # Relatório Consolidado de Snowballing (Backward & Forward) — RSL
 
-**Data da Execução:** 17/11/2026, 11:28:25
+**Data da Execução:** 23/11/2026, 08:21:56
 **Metodologia:** Diretrizes de Wohlin (2014) combinadas com o Protocolo de Triagem (I01–I05 / E01–E04) e `RegrasService`.
 **Conjunto-Semente Utilizado:** `VEREDITO` (**29 artigos aprovados na revisão**)
 

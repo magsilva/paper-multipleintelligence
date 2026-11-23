@@ -1,0 +1,295 @@
+{
+  "id": "39",
+  "nomeArquivo": "39 Optimization of self‐learning in Computer Engineering courses  An intelligent.pdf",
+  "titulo": "Optimization of Self-Learning in Computer Engineering Courses: An Intelligent Software System Supported by Artificial Neural Network and Vortex Optimization Algorithm",
+  "triagem": {
+    "titulo_identificado": "Optimization of Self-Learning in Computer Engineering Courses: An Intelligent Software System Supported by Artificial Neural Network and Vortex Optimization Algorithm",
+    "ano_publicacao": 2017,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received 14 August 2016; accepted 5 December 2016. ... © 2017 Wiley Periodicals, Inc. Comput Appl Eng Educ 25:142–156, 2017"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: 'This study is based on two essential objectives. Firstly, it aims to introduce an intelligent software system...')."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Comput Appl Eng Educ 25:142–156, 2017' (periódico científico, Wiley Periodicals, DOI 10.1002/cae.21787)."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "Plataforma web adaptativa (ASP.Net MVC, responsiva) com ambientes separados para admin, professores e estudantes, banco de dados de 27 tabelas, fluxo de aprendizagem com materiais selecionados por IA, implementada e testada em contexto real de ensino durante um semestre com 130 alunos de três disciplinas.",
+        "evidencia": "'The system has been developed as an ASP.Net MVC Web application, which has a responsive interface... it employs three types of environments designed separately for admins, teachers, and students.' e 'the materials received by a student are chosen by the Artificial Intelligence based infrastructure.'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Dados de inteligências múltiplas (RIMI, escala de 1 a 5) são processados por ANN treinada com VOA para inferir níveis dos 8 tipos de TIM; há também dados de interação no software (feedback 'I Approve/No Idea/Disapprove' por material) analisados por tipo de inteligência (Figura 11). Não há logs contínuos de desempenho ou validação estatística formal, o que limita o nível.",
+        "evidencia": "'In order to achieve appropriate material matching according to each student's multiple intelligence levels, the system apply a special test to students... The Rogers Indicator of Multiple Intelligences—RIMI' e 'It is clear that each material may belong to more than one intelligence type. So pertinence evaluation has been done according to received values for all materials in the context of three different feedbacks. Figure 11 provides the results obtained with the pertinence evaluation.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário: desenvolve um sistema, realiza avaliação técnica (Tabela 3) e avaliação experimental com 130 estudantes (Tabela 4). Não é revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de artigo de periódico científico (Computer Applications in Engineering Education), não de relatório técnico, artigo de opinião ou publicação de workshop. O texto não menciona explicitamente o processo de revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Estudo com validação empírica: 'a technical evaluation has been done previously' (Tabela 3, comparação ANN-VOA vs. PSO, GA, CS, FA, BA) e 'In order to evaluate the success of the software system... a general evaluation has been performed along one term... a total of 130 students' (Tabela 4 e Figura 11)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. Informações de publicação formal: 'Received 14 August 2016; accepted 5 December 2016', publicado em Wiley Periodicals (DOI 10.1002/cae.21787). O texto não descreve explicitamente o processo de peer-review."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T12:23:59.891Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "A TIM é operacionalizada de forma concreta e explícita no sistema. Os estudantes respondem ao 'Rogers Indicator of Multiple Intelligences' (RIMI), com 7 afirmações por inteligência, totalizando 56 afirmações, e a rede neural produz 8 saídas, uma para cada inteligência (linguística, musical, lógico-matemática, espacial, corporal-cinestésica, intrapessoal, interpessoal e naturalista). Os materiais são cadastrados pelos professores com pontuações de 0 a 100 em cada uma das oito inteligências, e a recomendação compara o perfil do aluno com o perfil de cada material (seção 'Artificial Intelligence Infrastructure by ANN and VOA'). Na Figura 5 e na Figura 9, os controles deslizantes de 'Multiple Intelligence Levels' ilustram essa modelagem em variáveis do software."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "A fundamentação em Gardner é citada (Gardner, 1983, Frames of Mind, ref. [24]; ref. [63]) e as oito inteligências são listadas na seção 'Gardner's Theory of Multiple Intelligences', com a afirmação de que cada indivíduo possui pelo menos oito inteligências distintas. Porém, a conceituação é breve e superficial: não há definição analítica de cada inteligência, nem discussão crítica sobre a teoria, suas limitações ou debates da literatura. Também não é explicado em detalhe por que ou como cada inteligência foi modelada nas afirmações do RIMI, o que torna a abrangência teórica apenas preliminar."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo descreve o delineamento experimental com grupos experimental (n=65) e controle (n=65), com 130 estudantes de 2º ano de computação, em três disciplinas (Programação Orientada a Objetos, Estruturas de Dados e Modelos, Redes de Computadores). Há critérios de composição de grupos (estudantes com desempenho acadêmico semelhante), critérios de aprovação (média ≥ 60) e medidas descritivas na Tabela 4 (aprovados/total, média, mediana e desvio padrão). Também há avaliação de pertinência e questionário de satisfação com 14 afirmações em escala Likert (n=65). Contudo, não são apresentados testes estatísticos inferenciais (p-valor, teste t, ANOVA ou tamanho de efeito), nem há descrição de randomização, de pré-teste ou de controle de variáveis confundidoras. Além disso, o questionário não foi validado psicometricamente. A rigorosidade é, portanto, parcial."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorreu com estudantes reais, de cursos de Engenharia de Computação de nível universitário, durante um semestre letivo, em três disciplinas técnicas regulares, com aulas presenciais complementadas pelo sistema. A plataforma é um sistema web funcional (ASP.NET MVC, responsivo, com banco SQL Server de 27 tabelas) que oferece conteúdos de curso organizados por semanas, avaliações e acompanhamento de alunos (Figuras 5, 6 e 7). Embora não seja um AVA comercial como Moodle ou Canvas, trata-se de plataforma funcional de ensino utilizada em contexto formal, atendendo ao critério."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente adapta ativamente o conteúdo ao perfil do aluno. A rede neural treinada pelo VOA estima os níveis das oito inteligências do estudante, e o sistema compara esse perfil com o perfil de cada material. Um 'choosing percentage' é calculado considerando similaridade de níveis, diferenças entre valores da mesma inteligência, número de visualizações e singularidade do tipo de material, e o material com maior percentual é apresentado (seção 'Artificial Intelligence Infrastructure by ANN and VOA'). Essa é uma recomendação dinâmica de conteúdo, que muda conforme o perfil atualizado. A avaliação de pertinência (Figura 11, com 'Approved', 'No Idea' e 'Disapprove' por material) e as opiniões dos alunos reforçam a eficácia da personalização."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 1.25,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 7.75,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Optimization of Self-Learning in Computer Engineering Courses: An Intelligent Software System Supported by Artificial Neural Network and Vortex Optimization Algorithm",
+    "autores": [
+      "Utku Kose",
+      "Ahmet Arslan"
+    ],
+    "ano": 2017,
+    "inventario_metricas": [
+      {
+        "nome": "Escala de Inteligências Múltiplas (RIMI - Rogers Indicator of Multiple Intelligences)",
+        "descricao": "Questionário psicométrico do tipo survey com 56 afirmações (7 por inteligência), respondidas em escala Likert de 5 pontos (1 Rarely a 5 Almost always). Mede a predominância relativa de cada uma das oito inteligências do estudante.",
+        "como_foi_utilizada": "Aplicada aos estudantes do grupo experimental dentro da plataforma (tela 'RIMI - Test' com navegação por statement e botões de resposta). As respostas são a entrada da rede neural (56 neurônios na camada de entrada) para estimar o perfil de inteligências do aluno."
+      },
+      {
+        "nome": "Níveis de inteligência por tipo (0 a 100)",
+        "descricao": "Pontuação estimada para cada uma das oito inteligências, indicando o grau de predominância do estudante ou a adequação de um material a cada tipo de inteligência.",
+        "como_foi_utilizada": "Saída da ANN (8 neurônios na camada de saída) treinada pelo VOA. Os níveis do aluno são comparados com os níveis definidos pelo professor em cada material (também na escala 0-100) para calcular o percentual de escolha do material. Os valores aparecem no painel 'Active Multiple Intelligence Levels' do acompanhamento do estudante."
+      },
+      {
+        "nome": "Erro Quadrático Médio (MSE) de treinamento e validação",
+        "descricao": "Métrica de erro entre a saída obtida e a saída desejada do modelo, calculada como média dos quadrados das diferenças (Equação 5).",
+        "como_foi_utilizada": "Usada na avaliação técnica offline com três conjuntos de amostra (181, 210 e 240 linhas) para comparar o treinamento da ANN pelo VOA com PSO, GA, CS, FA e BA (Tabela 3). Não foi coletada em uso real com estudantes."
+      },
+      {
+        "nome": "Nota final do curso e situação de aprovação",
+        "descricao": "Desempenho acadêmico agregado, composto por 40% da nota de prova (visa) e 60% da nota de exame final; aprovação com nota maior ou igual a 60.",
+        "como_foi_utilizada": "Teste de conhecimento institucional usado no grupo experimental (65 alunos) e no grupo controle (65 alunos) em três disciplinas: Programação Orientada a Objetos, Estruturas de Dados e Modelos e Redes de Computadores. Os dados foram reportados como número de aprovados, média, mediana e desvio padrão (Tabela 4)."
+      },
+      {
+        "nome": "Feedback de pertinência do material",
+        "descricao": "Avaliação subjetiva do estudante sobre a adequação de cada material recebido ao seu interesse e às suas inteligências dominantes, com três opções: Approve, No Idea e Disapprove.",
+        "como_foi_utilizada": "Botões exibidos na interface do estudante antes de passar para o próximo material. Os votos foram contabilizados por tipo de inteligência (Figura 11), servindo como medida indireta da acurácia da escolha de materiais pelo mecanismo ANN-VOA."
+      },
+      {
+        "nome": "Número de visualizações do material",
+        "descricao": "Contagem de quantas vezes um material foi exibido, usada como fator de exposição e de diversidade na seleção.",
+        "como_foi_utilizada": "Registro de log do sistema. O número de visualizações é um dos fatores considerados no cálculo do percentual de escolha do material, junto com a singularidade do tipo de material."
+      },
+      {
+        "nome": "Questionário de satisfação e percepção do estudante",
+        "descricao": "Instrumento de autorrelato com 14 afirmações em escala Likert de 5 pontos (1 Totalmente discordo a 5 Totalmente concordo), cobrindo prazer, interesse, facilidade de aprendizagem, melhoria do desempenho, usabilidade e utilidade do software.",
+        "como_foi_utilizada": "Aplicado aos 65 alunos do grupo experimental ao final do semestre, com 65 respondentes (Tabela 5)."
+      },
+      {
+        "nome": "Comentários abertos dos estudantes",
+        "descricao": "Dados qualitativos sobre percepções, sugestões e sentimentos em relação ao processo de aprendizagem.",
+        "como_foi_utilizada": "Frases escritas pelos estudantes logo após o preenchimento do questionário. Foram listadas como citações ilustrativas e usadas para discussão, sem análise de conteúdo sistemática."
+      },
+      {
+        "nome": "Painel de acompanhamento do estudante (Student Tracking)",
+        "descricao": "Indicadores de acompanhamento pelo professor, como total de estudantes, número de testes RIMI concluídos, disciplinas cursadas e disciplinas realizadas.",
+        "como_foi_utilizada": "Tela do professor que mostra estes contadores e os níveis de inteligência de cada aluno (Figura 7). Não há análise estatística específica desses indicadores no artigo."
+      },
+      {
+        "nome": "Tempo decorrido (Elapsed Time) e data/hora de uso",
+        "descricao": "Registro de tempo de permanência em um material ou sessão de estudo.",
+        "como_foi_utilizada": "Aparece apenas nas capturas de tela das interfaces do professor e do estudante (Figuras 5 e 6). O artigo não reporta análise desses dados."
+      },
+      {
+        "nome": "Parâmetros de treinamento do VOA (número de partículas, iterações, vorticidade e taxa de eliminação)",
+        "descricao": "Configurações do algoritmo de otimização usado para ajustar pesos e vieses da ANN, em formato vetorial.",
+        "como_foi_utilizada": "Valores padrão definidos na Tabela 2 (50 partículas, 2000 iterações, vorticidade inicial 0,50, máximo e mínimo 7,0 e -7,0, e taxa de eliminação 50). Foram usados no treinamento da ANN e não são métricas de desempenho do aluno."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escala de Inteligências Múltiplas (RIMI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Instrumento que operacionaliza diretamente a TIM de Gardner. Cada uma das oito inteligências é medida por sete afirmações, o que permite estimar o perfil individual. Por exemplo, a afirmação 44 ('I can see patterns and relationships...') está associada à inteligência lógico-matemática ou espacial, e as demais afirmações foram distribuídas entre as oito inteligências."
+      },
+      {
+        "metrica": "Níveis de inteligência por tipo (0 a 100)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Representação numérica do perfil de inteligências do estudante e do material. Permite comparar a predominância do aluno em cada inteligência com a do conteúdo, o que torna a TIM operacional na seleção de materiais. Os autores afirmam que o sistema personaliza materiais por inteligência, como textos com mais elementos linguísticos ou materiais musicais."
+      },
+      {
+        "metrica": "Feedback de pertinência do material",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Os votos de aprovação foram agregados por tipo de inteligência do material. Os autores reportam 164 aprovações para linguística, 55 para musical, 141 para lógico-matemática, 102 para espacial, 46 para corporal-cinestésica, 71 para intrapessoal, 80 para interpessoal e 70 para naturalista. Essa distribuição indica em quais inteligências a adequação percebida foi maior ou menor, mas o artigo não discute a diferença entre elas."
+      },
+      {
+        "metrica": "Erro Quadrático Médio (MSE) de treinamento e validação",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com inteligências múltiplas. É uma métrica técnica que avalia a qualidade do modelo ANN-VOA na predição dos níveis de inteligência, sendo uma condição para que a TIM seja operacionalizada com precisão."
+      },
+      {
+        "metrica": "Nota final do curso e situação de aprovação",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há mapeamento direto com a TIM. É um indicador de desempenho acadêmico geral. O artigo não relaciona os ganhos de nota a inteligências específicas, o que representa uma lacuna para a análise de adaptação segundo a TIM."
+      },
+      {
+        "metrica": "Número de visualizações do material",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com inteligências. É um fator de exposição e diversificação usado no algoritmo de escolha de materiais, para evitar repetições e favorecer a singularidade do tipo de material."
+      },
+      {
+        "metrica": "Questionário de satisfação e percepção do estudante",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Parte das afirmações trata de motivação, autoconfiança e autoconhecimento do estudante (ex.: 'I feel encouraged for my next courses'), o que se associa às dimensões intrapessoal e interpessoal. A maioria dos itens, porém, é sobre usabilidade e satisfação, sem relação direta com a TIM."
+      },
+      {
+        "metrica": "Comentários abertos dos estudantes",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Os comentários sobre desejo de interação com outros usuários e de recursos sociais remetem à inteligência interpessoal, que é a capacidade de se relacionar com os outros. Esse aspecto é apontado como sugestão de melhoria, não como resultado medido."
+      },
+      {
+        "metrica": "Painel de acompanhamento do estudante (Student Tracking)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "O painel dá ao professor visibilidade do perfil intrapessoal e dos demais perfis de inteligência do aluno, permitindo acompanhamento individualizado. Não há análise dos dados específicos desse painel no artigo."
+      },
+      {
+        "metrica": "Tempo decorrido (Elapsed Time) e data/hora de uso",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação com a TIM. É um dado de registro de atividade, sem interpretação no artigo."
+      },
+      {
+        "metrica": "Parâmetros de treinamento do VOA",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação com a TIM. São configurações de algoritmo de otimização, e não medidas do estudante."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escala de Inteligências Múltiplas (RIMI)",
+          "Níveis de inteligência por tipo (0 a 100)"
+        ],
+        "tecnica_computacional": "Rede Neural Artificial (arquitetura 56-30-30-8, função sigmoidal, camada de entrada com 7 afirmações por inteligência) treinada pelo algoritmo de otimização Vortex Optimization Algorithm (VOA), com erro quadrático médio como função objetivo, em substituição ao backpropagation.",
+        "mecanismo_adaptacao": "Estimação do perfil de inteligências do estudante a partir das respostas ao RIMI. O professor pode ajustar os dados de treinamento e o teste, e a rede é retreinada com atualizações. A saída substitui a simples contagem de pontos, o que caracteriza uma avaliação inteligente das respostas."
+      },
+      {
+        "metricas_usadas": [
+          "Níveis de inteligência por tipo (0 a 100)",
+          "Níveis de inteligência atribuídos ao material pelo professor (0 a 100)"
+        ],
+        "tecnica_computacional": "Regra de similaridade e diferença entre vetores de oito inteligências, comparando o perfil instantâneo do aluno com o de cada material. Os valores de similaridade e de diferença por tipo são combinados em um percentual de escolha calculado para cada material qualificado.",
+        "mecanismo_adaptacao": "Seleção do material que será exibido ao estudante dentro do fluxo de autoaprendizagem. O material com maior percentual de escolha é apresentado, e os empates são resolvidos de forma aleatória. A personalização varia conforme o perfil de inteligências do aluno."
+      },
+      {
+        "metricas_usadas": [
+          "Número de visualizações do material",
+          "Tipo de material (singularidade)"
+        ],
+        "tecnica_computacional": "Regra de ponderação heurística incluída no cálculo do percentual de escolha, que considera a frequência de exibição e a singularidade do tipo de material (texto, imagem, interativo, vídeo, som).",
+        "mecanismo_adaptacao": "Diversificação da oferta de materiais, reduzindo a repetição de um mesmo conteúdo e favorecendo formatos variados, o que aumenta a chance de atender diferentes inteligências. O artigo não detalha os pesos dessa ponderação."
+      },
+      {
+        "metricas_usadas": [
+          "Feedback de pertinência do material (Approve, No Idea, Disapprove)"
+        ],
+        "tecnica_computacional": "Agregação estatística dos votos por material e por tipo de inteligência, para avaliar a acurácia da correspondência entre material e estudante.",
+        "mecanismo_adaptacao": "Não há indicação clara de retroalimentação automática do modelo com esses votos. Ele é usado para avaliar o sistema (avaliação de pertinência), e não para ajustar a seleção em tempo real."
+      },
+      {
+        "metricas_usadas": [
+          "Erro Quadrático Médio (MSE)"
+        ],
+        "tecnica_computacional": "Otimização por VOA (população de partículas com vorticidade, atualização de pesos e vieses da ANN, eliminação de partículas normais e reposicionamento aleatório) com critério de parada de 2000 iterações.",
+        "mecanismo_adaptacao": "Ajuste contínuo dos pesos da ANN a cada sessão de treinamento, realizado após atualizações de dados de teste, de treinamento ou manuais pelo professor. A adaptação ocorre no nível do modelo de estimação e não no conteúdo exibido diretamente ao aluno."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Treinamento da ANN com VOA para estimar as oito inteligências a partir do RIMI, em vez de backpropagation ou contagem simples de pontos",
+        "evidencia_ou_resultado": "Na avaliação técnica com três amostras (Tabela 3), o ANN-VOA obteve os menores erros de treinamento e validação em todas as amostras, por exemplo MSE de treinamento de 1,7560e-3 na amostra 1, contra 1,8662e-3 do CS e 2,9803e-2 do PSO. Nas amostras 2 e 3, as diferenças em relação ao CS foram pequenas, mas a favor do VOA."
+      },
+      {
+        "adaptacao": "Seleção de materiais por similaridade de perfil de inteligências (material versus estudante), com percentual de escolha",
+        "evidencia_ou_resultado": "Nas avaliações de pertinência, os materiais foram majoritariamente aprovados (por exemplo, 164 aprovações e 6 desaprovações para inteligência linguística; 141 aprovações e 3 desaprovações para lógico-matemática; 102 aprovações e 5 desaprovações para espacial)."
+      },
+      {
+        "adaptacao": "Uso do sistema adaptativo em disciplinas técnicas e abstratas (Programação Orientada a Objetos, Estruturas de Dados e Modelos e Redes de Computadores"
+      }
+    ]
+  }
+}

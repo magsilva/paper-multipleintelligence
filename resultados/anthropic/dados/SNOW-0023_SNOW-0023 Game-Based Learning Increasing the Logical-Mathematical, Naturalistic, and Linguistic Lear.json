@@ -1,0 +1,248 @@
+{
+  "id": "SNOW-0023",
+  "nomeArquivo": "SNOW-0023 Game-Based Learning Increasing the Logical-Mathematical, Naturalistic, and Linguistic Lear.pdf",
+  "titulo": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+  "triagem": {
+    "titulo_identificado": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+    "ano_publicacao": 2018,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received on 03 May 2017; revised on 21 September 2017; accepted on 5 October 2017; published on 15 January 2018"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês (ex.: 'Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students'; 'The present paper focuses on the description of the Game to Learn Project')"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "JOURNAL OF NEW APPROACHES IN EDUCATIONAL RESEARCH Vol. 7. No. 1. January 2018. pp. 31–39 ISSN: 2254-7339 DOI: 10.7821/naer.2018.1.248"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Os alunos jogaram videogames educacionais e jogos digitais selecionados, de bases educacionais online, integrados ao currículo em sessões semanais de uma hora durante oito meses, com atividades pedagógicas funcionais (cálculo, leitura, ortografia, vocabulário, ciências). Não se trata de AVA formal consolidado nem de jogo customizado para o estudo, o que impede o nível Excelente e caracteriza o nível Bom.",
+        "evidencia": "'The experience took eight months, dedicating one hour per week to playing with a selection of user-friendly and easily accessible educational videogames and/or digital games, the contents of which are connected with the curriculum'; 'teachers were offered a set of videogames available online on educational databases'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Os dados sobre as inteligências lógico-matemática, naturalista e linguística foram coletados por meio de instrumento Likert de 30 indicadores (1 a 4), preenchido pelos professores antes e depois do projeto, e analisados por estatística descritiva, correlações bivariadas e ANOVA. Não há logs, tempo, acertos ou navegação registrados no software, portanto não há dados dinâmicos de interação, o que caracteriza o nível Médio.",
+        "evidencia": "'Teachers assessed the level achieved by primary education students (N=119) in each learning category, before and after participating in the project, by means of a qualitative instrument'; 'The teachers determined the level reached by students in each intelligence, with a 1-to-4 Likert scale (1=very low; 2=low; 3=high; 4=very high)'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Não se trata de estudo secundário: o artigo apresenta pesquisa empírica própria com 119 estudantes ('The sample included 119 primary education students belonging to 12 classrooms'), não sendo revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de artigo de periódico com estrutura de pesquisa (Methodology, Participant sample, Results, Discussion), não relatório técnico, artigo de opinião ou publicação de workshop. Não há menção explícita a 'peer review', mas há datas de recebimento, revisão e aceitação: 'Received on 03 May 2017; revised on 21 September 2017; accepted on 5 October 2017'."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta coleta e análise empírica: 'Teachers assessed the level achieved by primary education students (N=119)'; 'Finally, after corresponding analysis through descriptive statistical techniques, bivariate correlations, and ANOVA, the results showed significant differences'."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. O artigo consta como publicado formalmente em periódico com datas de recebimento, revisão e aceitação ('accepted on 5 October 2017; published on 15 January 2018') e DOI 10.7821/naer.2018.1.248."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T12:26:21.196Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O artigo não desenvolve um software próprio com dimensões da TIM modeladas em suas variáveis ou dinâmica. Utiliza micro-videogames existentes em bases educacionais online (Tabela 1), agrupados por disciplina e 'conteúdo', e associa cada jogo a uma inteligência ('Connection with intelligences'), por exemplo 'La carrera del cálculo mental' à lógico-matemática e 'Sopa de letras' à linguística. A operacionalização da TIM ocorre sobretudo na seleção e classificação dos jogos e na avaliação docente com 30 indicadores (seção 4.3), e não na concepção do ambiente. Como a implementação é preliminar e indireta, atribui-se grau parcial."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "O estudo cita Gardner (2012) como base e define as três inteligências investigadas: a lógico-matemática como 'capacidade associada aos processos de organização lógica e matemática' (seção 3), a naturalista como 'capacidade de distinguir, classificar e utilizar elementos do ambiente' (seção 3.1) e a linguística como 'capacidade de gerenciar e estruturar significados e funções das palavras' (seção 3.2). Contudo, a fundamentação depende em grande parte de fontes secundárias e de autores como Antunes (2011), Amstrong (2009, grafado com erro) e Prieto e Ballester (2003), sem discussão aprofundada da teoria de Gardner nem das demais inteligências. A fundamentação é clara, porém incompleta, e a modelagem conceitual no estudo é apenas parcialmente explicitada."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo apresenta um delineamento pré-teste/pós-teste (Fase 1 em novembro e Fase 2 em maio, Figura 1), descrição da amostra (N=119, 12 turmas, 7 escolas, distribuição por sexo e série), instrumento com Alfa de Cronbach de 0,928 e análise fatorial exploratória (KMO entre 0,834 e 0,931), além de ANOVA e teste t. Há, porém, falhas relevantes: o grupo controle tem apenas 12 sujeitos e é usado apenas para 'validar a informação', sem delineamento comparativo robusto; não há randomização; a avaliação é feita pelos próprios professores de forma subjetiva; e há inconsistências, como o N declarado de 119 e o total de 130 na Tabela 2, além de percentuais de série/sexo que não fecham. Os resultados inferenciais são apresentados de forma pouco clara. Por isso, o rigor é relevante, mas não plenamente comprovado."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorre com estudantes reais do ensino fundamental (primary education) em 12 turmas de 7 centros escolares em Valência, Espanha, ao longo de oito meses, com uma hora semanal de jogos integrada ao currículo de Matemática, Língua Espanhola e Conhecimento do Meio (seção 4.1). Há colaboração do Serviço de Formação de Professores da Conselharia de Educação, o que confere caráter formal e autêntico à experiência. O estudo não utiliza um AVA como Moodle ou Canvas, mas emprega plataformas funcionais de ensino online (sites do Ministério da Educação, vedoque.com, supersaber.com etc.), o que atende ao critério de aplicação real em contexto educacional formal."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "Não há mecanismo de personalização ou adaptação ao perfil do aluno. Os jogos são selecionados pelos professores por disciplina e conteúdo (seção 4.1), e todos os alunos de uma turma recebem a mesma atividade, sem recomendação individualizada, ajuste dinâmico de dificuldade, alteração de rotas ou tutoria personalizada. As diferenças por sexo são analisadas apenas estatisticamente (seção 5.2) e não são utilizadas para adaptar a experiência. O critério não é atendido."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0,
+    "score_total": 5,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+    "autores": [
+      "M. Esther del Moral Pérez",
+      "Alba P. Guzmán Duque",
+      "L. Carlota Fernández García"
+    ],
+    "ano": 2018,
+    "inventario_metricas": [
+      {
+        "nome": "Nível de inteligência linguística (escala docente de 10 indicadores)",
+        "descricao": "Avaliação do nível do estudante em competências de linguagem oral e escrita, leitura, ortografia, vocabulário e gosto por leitura, rimas, trocadilhos e narrativas, medido em escala Likert de 4 pontos (1=muito baixo; 2=baixo; 3=alto; 4=muito alto).",
+        "como_foi_utilizada": "Coletada por professores por meio do Evaluation Questionnaire de Prieto e Ballester (2003), aplicado na Fase I (pré-teste, novembro) e na Fase II (pós-teste, maio). Os 10 indicadores foram analisados em distribuição percentual por nível, médias, desvios-padrão e testes ANOVA. Não há logs de sistema, sensores ou testes de conhecimento automatizados."
+      },
+      {
+        "nome": "Nível de inteligência lógico-matemática (escala docente de 10 indicadores)",
+        "descricao": "Avaliação de competências de resolução de problemas, cálculo, aritmética, categorização de objetos e processos cognitivos de nível superior, incluindo gosto por quebra-cabeças, jogos de estratégia e perguntas sobre funcionamento das coisas.",
+        "como_foi_utilizada": "Coletada por professores com a mesma escala Likert de 4 pontos, nas Fases I e II. Os dados foram tratados como distribuição percentual, média e desvio-padrão, com ANOVA por série e sexo. Indicadores significativos incluíram perguntas sobre funcionamento das coisas (p<.016) e interesse nas missões matemáticas (p<.006)."
+      },
+      {
+        "nome": "Nível de inteligência naturalista (escala docente de 10 indicadores)",
+        "descricao": "Avaliação de pensamento científico, experimentação, investigação, observação, previsão de resultados e conhecimento sobre ciências naturais.",
+        "como_foi_utilizada": "Coletada por professores com a mesma escala Likert, nas Fases I e II. Analisada por distribuição percentual, médias e ANOVA. Indicadores significativos incluíram comparar e classificar objetos (p<.036) e interesse por simulações com materiais (p<.051)."
+      },
+      {
+        "nome": "Consistência interna (Alfa de Cronbach)",
+        "descricao": "Medida de confiabilidade que indica o grau de correlação entre os itens de um instrumento.",
+        "como_foi_utilizada": "Calculada para o instrumento validado, obtendo alfa de 0,928 para os constructos."
+      },
+      {
+        "nome": "Validade de construto (KMO, teste de esfericidade de Bartlett e variância explicada)",
+        "descricao": "Indicadores da adequação da análise fatorial e da unidimensionalidade de cada construto.",
+        "como_foi_utilizada": "Análise de componentes principais por inteligência: linguística (KMO=.931; 62,952% da variância), lógico-matemática (KMO=.834; 76,352%) e naturalista (KMO=.927; 65,810%). Todas com Bartlett p<.000 e fator único."
+      },
+      {
+        "nome": "Distribuição percentual por nível (Muito baixo, Baixo, Alto, Muito alto)",
+        "descricao": "Proporção de estudantes em cada nível de cada indicador, em cada fase.",
+        "como_foi_utilizada": "Derivada das respostas docentes e apresentada nas Tabelas 3, 4 e 5 para comparar a Fase I com a Fase II."
+      },
+      {
+        "nome": "Médias e desvios-padrão por grupo e fase",
+        "descricao": "Medidas de tendência central e dispersão das três inteligências, por grupo experimental (GE) e grupo controle (GC).",
+        "como_foi_utilizada": "Apresentadas na Tabela 6 e na Figura 2. GE: linguística 2,60 para 2,95; lógico-matemática 2,59 para 2,94; naturalista 2,52 para 2,91. GC: linguística 2,75 para 2,57; lógico-matemática 2,48 para 2,87; naturalista 2,48 para 2,85."
+      },
+      {
+        "nome": "Variáveis demográficas e de agrupamento (sexo, série, idade, escola)",
+        "descricao": "Características dos participantes usadas para contextualizar a amostra e testar diferenças entre subgrupos.",
+        "como_foi_utilizada": "Questionário de caracterização da amostra (N=119 no texto; a Tabela 2 soma 130). Usadas em ANOVA para diferenças por série e sexo. Idade de 5 a 9 anos e distribuição entre 7 centros escolares de Valência."
+      },
+      {
+        "nome": "Exposição ao tratamento (sessões semanais de jogo)",
+        "descricao": "Carga de intervenção com microvideojogos educacionais, usada como variável de tratamento do GBL.",
+        "como_foi_utilizada": "Uma hora por semana durante oito meses, em 12 turmas, com jogos selecionados pelos professores (Tabela 1) e organizados por disciplina (matemática, língua espanhola e conhecimento do meio). Não há registro automático de tempo de jogo, progresso ou desempenho dentro dos jogos."
+      },
+      {
+        "nome": "Diferença entre grupos experimental e controle (teste t de Student)",
+        "descricao": "Comparação de médias entre GE e GC para verificar se a intervenção gerou diferença.",
+        "como_foi_utilizada": "Aplicado com nível de confiança de 95%. Os autores relatam que os grupos não diferem de forma considerável, o que enfraquece a inferência de efeito causal da intervenção."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Nível de inteligência linguística (escala docente de 10 indicadores)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mapeamento direto e explícito. Os indicadores avaliam competências de linguagem oral e escrita, leitura, ortografia e vocabulário, conforme a definição de Gardner (2012) e Antunes (2011). Os autores associam os jogos de língua (Scribblenauts, RPGs, narrativas em voz) a esse domínio, o que reforça a relação teórica."
+      },
+      {
+        "metrica": "Nível de inteligência lógico-matemática (escala docente de 10 indicadores)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Relação explícita com a Lógico-Matemática, que os autores ligam ao raciocínio lógico, ao cálculo, à categorização, à resolução de problemas e à hierarquização. A dimensão espacial/visual é mencionada na fundamentação (visual-spatial intelligence, Antunes, 2011), mas não é medida de forma isolada."
+      },
+      {
+        "metrica": "Nível de inteligência naturalista (escala docente de 10 indicadores)",
+        "inteligencias_relacionadas": [
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeamento direto. Os indicadores medem classificação de elementos do ambiente, observação, experimentação, pensamento científico e conhecimento de fauna, flora, corpo humano e geografia, conforme Ferrando et al. (2005)."
+      },
+      {
+        "metrica": "Consistência interna e validade de construto",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não se relacionam diretamente a uma inteligência. São propriedades psicométricas que sustentam a validade do instrumento que mede as três inteligências."
+      },
+      {
+        "metrica": "Distribuição percentual por nível",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Forma de apresentar a evolução dos níveis de cada inteligência entre as fases, sem medir uma inteligência distinta."
+      },
+      {
+        "metrica": "Médias e desvios-padrão por grupo e fase",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Resumo quantitativo do escore médio em cada uma das três inteligências, por grupo e fase."
+      },
+      {
+        "metrica": "Variáveis demográficas e de agrupamento",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não mensuram inteligências. Servem para contextualizar a amostra e analisar diferenças por sexo e série. Os autores discutem diferenças por sexo, por exemplo meninos em linguística (rimas) e meninas em lógico-matemática (perguntas), mas sem fundamentação teórica específica sobre Gardner."
+      },
+      {
+        "metrica": "Exposição ao tratamento (sessões semanais de jogo)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Variável de intervenção que se relaciona às três inteligências, pois os jogos foram selecionados de acordo com o conteúdo associado a cada uma (Tabela 1). O tempo de exposição não é medido como habilidade de inteligência."
+      },
+      {
+        "metrica": "Diferença entre grupo experimental e grupo controle",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Comparação dos escores das três inteligências entre GE e GC, usada para estimar o efeito do GBL sobre cada uma. Os resultados do teste t são inconclusivos segundo os próprios autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Nível de inteligência linguística (escala docente)",
+          "Nível de inteligência lógico-matemática (escala docente)",
+          "Nível de inteligência naturalista (escala docente)"
+        ],
+        "tecnica_computacional": "Não se aplica. O artigo não descreve algoritmo de IA, modelo do estudante, regra de inferência ou sistema adaptativo. A análise é estatística (descritiva, correlações bivariadas, ANOVA e teste t no SPSS 23) e ocorre após a intervenção, não durante ela.",
+        "mecanismo_adaptacao": "Não há adaptação automática do ambiente às métricas. As métricas foram usadas apenas no diagnóstico (pré-teste) e na avaliação (pós-teste). A seleção e a aplicação dos microvideojogos ficaram a cargo dos professores, de acordo com a disciplina e o conteúdo (Tabela 1, Figura 1)."
+      },
+      {
+        "metricas_usadas": [
+          "Variáveis demográficas (sexo e série)"
+        ],
+        "tecnica_computacional": "Não se aplica. Análise de variância (ANOVA) para identificar diferenças por série e sexo nos indicadores.",
+        "mecanismo_adaptacao": "Não há personalização implementada. Os resultados por sexo e série são apresentados como evidência de diferenças de perfil, mas não geram ajuste de conteúdo, dificuldade ou recomendação no ambiente."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Seleção de microvideojogos por disciplina e inteligência alvo, com uso semanal de uma hora durante oito meses. Matemática (cálculo, numeração), língua (ortografia, vocabulário, leitura) e conhecimento do meio (fauna, corpo humano, geografia) em 12 turmas.",
+        "evidencia_ou_resultado": "Segundo os autores, a Fase II superou a Fase I nas médias das três inteligências no GE (linguística 2,60 para 2,95; lógico-matemática 2,59 para 2,94; naturalista 2,52 para 2,91). Entre os indicadores de maior destaque: ortografia com 47,7% em nível alto na Fase II; enjoyment das atividades de conhecimento do meio com 89,7% em alto e muito alto; interesse nas missões matemáticas dos jogos com 77,6% em alto e muito alto. Esses resultados são descritivos e não comprovam causalidade, pois o teste t não encontrou diferença considerável entre GE e GC."
+      },
+      {
+        "adaptacao": "Uso de jogos com narrativa, personagens atraentes e recompensa por velocidade e acerto (contagem de tempo e recompensas), associados a desafios de cálculo e vocabulário.",
+        "evidencia_ou_resultado": "Os autores atribuem o ganho em linguística e lógico-matemática à motivação gerada por personagens, histórias e recompensas. Indicadores significativos por ANOVA incluem escrever melhor que a média (p<.001), vocabulário mais alto (p<.001), boa ortografia (p<.000), perguntas sobre funcionamento das coisas (p<.016) e interesse nas missões matemáticas (p<.006). Esta é uma interpretação dos autores, sem controle experimental específico."
+      }
+    ],
+    "beneficios": "Os autores relatam melhora descritiva nas três inteligências (linguística, lógico-matemática e naturalista) do GE entre as fases, com aumento da proporção de estudantes nos níveis alto e muito alto. Também relatam maior motivação e engajamento associados à narrativa, aos personagens e às recompensas dos jogos, e a aceitação do GBL por professores e estudantes. Tecnicamente, destacam a utilidade de jogos digitais gratuitos e acessíveis em plataformas educacionais públicas e de ONGs. Pedagogicamente, afirmam que o GBL pode complementar o currículo e desenvolver múltiplas inteligências de forma integrada.",
+    "desafios_limitacoes": "Os autores reconhecem a necessidade de formação docente para integrar os jogos à sala de aula e para resolver problemas que surgem nesse processo. Limitações identificadas na leitura crítica: (1) avaliação exclusivamente docente por escala Likert, sem medidas objetivas, logs ou testes de desempenho; (2) ausência de adaptação automática e de modelo do estudante; (3) o teste t não encontrou diferença considerável entre GE e GC, o que enfraquece a atribuição causal ao GBL, apesar da afirmação de ganhos; (4) GC com apenas 12 sujeitos; (5) inconsistência entre o N=119 do texto e o total de 130 da Tabela 2; (6) inconsistência entre as médias citadas no texto (2,74; 2,68; 2,66) e as da Tabela 6; (7) ausência de desenho pré-experimental controlado e de randomização; (8) possível viés de expectativa dos professores, que aplicaram a intervenção e avaliaram os alunos; (9) ausência de medida direta de inteligência espacial/visual, apesar de sua menção na fundamentação; (10) validade externa restrita a uma região da Espanha (Valência).",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

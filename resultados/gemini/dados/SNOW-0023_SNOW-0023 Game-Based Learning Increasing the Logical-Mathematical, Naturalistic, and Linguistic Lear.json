@@ -1,0 +1,155 @@
+{
+  "id": "SNOW-0023",
+  "nomeArquivo": "SNOW-0023 Game-Based Learning Increasing the Logical-Mathematical, Naturalistic, and Linguistic Lear.pdf",
+  "titulo": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+  "triagem": {
+    "titulo_identificado": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+    "ano_publicacao": 2018,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published on 15 January 2018"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "JOURNAL OF NEW APPROACHES IN EDUCATIONAL RESEARCH"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza uma seleção de jogos educacionais e micro-videogames online voltados para conteúdos curriculares e desenvolvimento da TIM em sala de aula.",
+        "evidencia": "For this purpose, teachers were offered a set of videogames available online on educational databases (See Table 1), hosted at the Ministry of Education, Culture and Sport website as well as on other websites of publishing companies"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de TIM através de um questionário de avaliação com escala Likert aplicado por professores antes e depois da intervenção, sem extração de logs dinâmicos do software.",
+        "evidencia": "Teachers assessed the level achieved by primary education students (N=119) in each learning category, before and after participating in the project, by means of a qualitative instrument."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "The present paper focuses on the description of the Game to Learn Project, which has as its aim not only to promote the use of serious games... but also to analyse whether this methodology results in increased learning."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Journal of New Approaches in Educational Research, Vol. 7. No. 1. January 2018. pp. 31–39... Received on 03 May 2017; revised on 21 September 2017; accepted on 5 October 2017; published on 15 January 2018"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Teachers assessed the level achieved by primary education students (N=119) in each learning category, before and after participating in the project, by means of a qualitative instrument."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico revisado por pares, sem nenhum aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:29:00.349Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) através do projeto 'Game to Learn', utilizando uma seleção específica de micro-videogames e jogos digitais categorizados para desenvolver dimensões particulares: lógica-matemática, linguística e naturalista. A Tabela 1 detalha como cada jogo se conecta com os conteúdos curriculares e as respectivas inteligências."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O referencial conceitual é solidamente fundamentado na literatura de Howard Gardner (2012) e em autores da área de Aprendizagem Baseada em Jogos (GBL). O artigo conceitua claramente as três inteligências abordadas (lógica-matemática, naturalista e linguística) e descreve os 30 indicadores extraídos do instrumento validado de Prieto e Ballester (2003) para medir essas dimensões."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui alto rigor metodológico. O estudo descreve detalhadamente a amostra (N=119 alunos no grupo experimental e grupo controle), utiliza um instrumento validado (alfa de Cronbach de 0.928) com 30 indicadores em escala Likert (pré-teste e pós-teste), além de aplicar técnicas estatísticas formais como análise de componentes principais, estatística descritiva, correlações bivariadas, teste t de Student e ANOVA via SPSS."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A intervenção foi aplicada em um contexto educacional real e autêntico, envolvendo 119 alunos do ensino fundamental distribuídos em 12 salas de aula de 7 centros educacionais em Valênci, Espanha, durante um período de oito meses, com sessões semanais utilizando plataformas e portais educacionais online."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O ambiente e a metodologia descritos utilizam jogos educativos e micro-videogames pré-selecionados por professores para uso em sala de aula, mas o artigo não relata mecanismos de adaptação ou personalização dinâmica automatizada (como recomendação algorítmica de conteúdos ou ajuste dinâmico de rotas e dificuldade pelo próprio sistema)."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0,
+    "score_total": 8.5,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+    "autores": [
+      "M. Esther del Moral Pérez",
+      "Alba P. Guzmán Duque",
+      "L. Carlota Fernández García"
+    ],
+    "ano": 2018,
+    "inventario_metricas": [
+      {
+        "nome": "Indicadores de Inteligência Linguística",
+        "descricao": "30 indicadores qualitativos (10 por inteligência) avaliando competências comunicativas, linguagem falada e escrita, leitura, ortografia e vocabulário.",
+        "como_foi_utilizada": "Questionário de avaliação com escala Likert de 1 a 4 aplicado por professores antes e depois da intervenção."
+      },
+      {
+        "nome": "Indicadores de Inteligência Lógico-Matemática",
+        "descricao": "Indicadores voltados para resolução de problemas, cálculo, aritmética, categorização de objetos e processos cognitivos superiores.",
+        "como_foi_utilizada": "Questionário de avaliação com escala Likert de 1 a 4 preenchido por professores nas fases de pré-teste e pós-teste."
+      },
+      {
+        "nome": "Indicadores de Inteligência Naturalista",
+        "descricao": "Indicadores focados no pensamento científico, experimentação, investigação e estudo das ciências.",
+        "como_foi_utilizada": "Questionário de avaliação com escala Likert de 1 a 4 aplicado por professores em estudo pré e pós-intervenção."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Indicadores de Inteligência Linguística",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Mapeia a capacidade de gerenciar e estruturar significados e funções de palavras específicas e da linguagem como um todo, avaliada por meio de jogos de vocabulário, ortografia e narrativas."
+      },
+      {
+        "metrica": "Indicadores de Inteligência Lógico-Matemática",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mapeia a organização lógica e matemática, cálculo rápido, resolução de problemas e categorização, estimulada por micro-jogos de matemática e quebra-cabeças."
+      },
+      {
+        "metrica": "Indicadores de Inteligência Naturalista",
+        "inteligencias_relacionadas": [
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia a habilidade de distinguir, classificar e utilizar elementos do ambiente, animais, plantas e corpo humano, utilizando simuladores e jogos de experimentação."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Indicadores de Inteligência Lógico-Matemática",
+          "Indicadores de Inteligência Naturalista",
+          "Indicadores de Inteligência Linguística"
+        ],
+        "tecnica_computacional": "Seleção pedagógica de micro-jogos digitais e sérios alinhados ao currículo escolar e categorizados por inteligência múltipla, aplicados em sessões semanais de uma hora.",
+        "mecanismo_adaptacao": "Atribuição de jogos específicos de acordo com a área de conhecimento (Matemática, Língua Espanhola e Conhecimento do Meio) para estimular competências específicas com o apoio de sistemas de recompensa e elementos narrativos."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso de micro-jogos baseados em aprendizagem baseada em jogos (GBL) focados em cálculo, vocabulário e ciências.",
+        "evidencia_ou_resultado": "Aumento generalizado estatisticamente significativo nos níveis de aprendizagem em inteligência lógico-matemática, naturalista e linguística após a intervenção de oito meses."
+      }
+    ],
+    "beneficios": "Aumento significativo da motivação dos alunos, engajamento através de sistemas de recompensa, desenvolvimento simultâneo de múltiplas inteligências e reforço de aprendizagens conceituais e procedimentais nas áreas de matemática, língua e meio ambiente.",
+    "desafios_limitacoes": "Necessidade de formação adequada dos professores para integrar os recursos digitais no ambiente de sala de aula e gerenciar possíveis problemas técnicos ou operacionais.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

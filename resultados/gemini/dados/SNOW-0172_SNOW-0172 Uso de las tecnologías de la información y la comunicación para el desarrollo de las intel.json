@@ -1,0 +1,200 @@
+{
+  "id": "SNOW-0172",
+  "nomeArquivo": "SNOW-0172 Uso de las tecnologías de la información y la comunicación para el desarrollo de las intel.pdf",
+  "titulo": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+  "triagem": {
+    "titulo_identificado": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+    "ano_publicacao": 2025,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Acosta-Cotes, L. y Salamanca-Leguizamón, C. (2025). Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente. Revista UNIMAR, 43(2), 143-163."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido integralmente em espanhol."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Revista UNIMAR"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo aborda o uso de TIC em instituições educativas com aplicação de questionários/encuestas e análise de práticas em ambientes escolares, mas não utiliza um software ou AVA educacional próprio contínuo desenvolvido ou testado como intervenção principal.",
+        "evidencia": "Se aplicó una encuesta a cada docente, con el fin de identificar los contextos en los que se implementan las secuencias didácticas con uso de las TIC en la práctica integración lúdico-creativa."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O artigo analisa dados práticos obtidos através de questionários e categorias qualitativas/quantitativas sobre o uso de recursos TIC e sua relação específica com o desenvolvimento das inteligências múltiplas na prática docente.",
+        "evidencia": "Para el análisis y la evaluación de la información, se construyó una rejilla con las siguientes categorías: herramientas, recursos, aportes de las TIC a las inteligencias, competencia digital y propósitos y limitaciones del uso de las TIC en ambientes de aprendizaje."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "La investigación tuvo como objetivo caracterizar el uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la práctica de integración lúdica y creativa de un programa de Licenciatura en Educación Infantil. La metodología se enmarcó en un enfoque cualitativo con un diseño de investigación-acción."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Revista UNIMAR, 43(2), 143-163. Fecha de recepción: 6 de septiembre de 2024, Fecha de revisión: 14 de marzo de 2025, Fecha de aprobación: 4 de junio de 2025."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "La población objeto de estudio estuvo conformada por diez profesores de instituciones educativas privadas y oficiales y diez estudiantes practicantes. Se aplicó una encuesta y una rejilla..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico científico revisado por pares, sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:31:35.905Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma clara a Teoria das Inteligências Múltiplas (TIM) ao relacionar o uso das TIC com dimensões específicas do desenvolvimento infantil, detalhando os aportes para habilidades lingüísticas, pensamiento lógico-matemático, razonamiento espacial y psicomotor, inteligencia musical, intrapersonal e interpersonal (conforme demonstrado nas tabelas de análise de discurso e triangulação)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação conceitual baseia-se solidamente na literatura de Gardner (citando contribuições neurocientíficas de que 'cada persona posee todas las inteligencias, pero funcionan de una manera diferente y única al resolver problemas, crear productos') e articula claramente como essas inteligências foram mapeadas e discutidas no contexto educacional."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo adota um rigor metodológico consistente, fundamentado em um enfoque qualitativo com desenho de investigación-acción, descrevendo detalhadamente a população (10 docentes e 10 estudantes em prática de 10 instituições, além de 199 crianças), instrumentos validados por expertos (encuestas com perguntas fechadas e abertas, listas de chequeo e matrizes FODA) e análise estatística descritiva via SPSS combinada com análise de conteúdo."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu estritamente em contextos educacionais reais, envolvendo instituições de ensino públicas e privadas e programas de Licenciatura em Educación Infantil, investigando diretamente a realidade de salas de aula com professores e estagiários em exercício."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O estudo aborda a personalização de forma parcial ou indireta. Embora discuta conceitualmente que as ferramentas digitais podem 'adaptarse a las necesidades de cada estudiante' e menciona a 'personalización' nas categorias da inteligência intrapersonal, a investigação foca predominantemente na caracterización do uso geral de ferramentas e recursos pelos professores e na percepção de seus aportes, sem implementar ou avaliar um sistema tecnológico de adaptação ativa em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  },
+  "extracao": {
+    "titulo_artigo": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+    "autores": [
+      "Liliana Acosta Cotes",
+      "Carolina Salamanca Leguizamón"
+    ],
+    "ano": 2025,
+    "inventario_metricas": [
+      {
+        "nome": "Frecuencia de uso de herramientas tecnológicas",
+        "descricao": "Métrica cuantitativa para medir la disponibilidad y el uso regular (computador, tablet, celular, video beam, televisor, parlantes, internet, software) por parte de docentes y practicantes.",
+        "como_foi_utilizada": "Listas de chequeo en encuestas estructuradas analizadas mediante estadística descriptiva (SPSS) y porcentajes."
+      },
+      {
+        "nome": "Frecuencia de uso de recursos tecnológicos",
+        "descricao": "Indicador del tipo de recursos digitales empleados (redes sociales, videos, PowerPoint, páginas web, apps, interactivos, simuladores, LMS).",
+        "como_foi_utilizada": "Listas de chequeo aplicadas a docentes y estudiantes practicantes en encuestas escritas."
+      },
+      {
+        "nome": "Competencias digitales en los estudiantes",
+        "descricao": "Nivel de dominio y conocimiento en habilidades digitales como navegar, buscar y seleccionar información, compartir contenido y analizar críticamente contenido digital.",
+        "como_foi_utilizada": "Evaluación porcentual mediante listas de chequeo y análisis cuantitativo."
+      },
+      {
+        "nome": "Propósitos del uso de las TIC en el aula",
+        "descricao": "Categorización de los objetivos pedagógicos perseguidos al integrar tecnología (motivación, lúdica, atención, ampliación de conocimiento, personalización).",
+        "como_foi_utilizada": "Preguntas cerradas y abiertas evaluadas mediante estadística descriptiva y análisis de contenido."
+      },
+      {
+        "nome": "Aportes de las TIC a las Inteligencias Múltiples (IM)",
+        "descricao": "Percepción cualitativa sobre el impacto de las TIC en el desarrollo de habilidades específicas asociadas a las inteligencias múltiples.",
+        "como_foi_utilizada": "Preguntas abiertas analizadas a través de análisis de contenido discursivo y codificación temática."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Habilidades lingüísticas y comunicativas)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Uso de videos, cuentos animados y aplicaciones interactivas para incrementar el vocabulario, mejorar la pronunciación, la escritura, la lectura y la comprensión lectora."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Pensamiento lógico-matemático)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Empleo de software y recursos interactivos para facilitar el aprendizaje matemático, incrementar la motivación, el razonamiento y el reconocimiento de cantidades y patrones."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Razonamiento espacial y psicomotor)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Estímulo de la memoria visual, la atención, la coordinación y el desarrollo psicomotor mediante simulaciones y tutoriales para manualidades."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Inteligencia musical)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Uso de plataformas como YouTube (canciones, rondas) para fomentar la creatividad, exploración, sensibilidad, escucha activa y coreografías."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Desarrollo de identidad y autonomía personal)",
+        "inteligencias_relacionadas": [
+          "Intrapersonal"
+        ],
+        "como_se_relaciona": "Estimulación de la seguridad, autoexpresión, personalización, responsabilidad, toma de decisiones, reflexión y autoevaluación a través de juegos y videos."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Capacidad de convivencia y relaciones sociales)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Fortalecimiento del aprendizaje colaborativo, la interacción social, la comunicación asertiva, la cooperación, la empatía y el liderazgo mediante juegos de mesa digitales y trabajos en grupo."
+      },
+      {
+        "metrica": "Aportes de las TIC a las Inteligencias Múltiples (Reconocimiento de su entorno)",
+        "inteligencias_relacionadas": [
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Fomento de la curiosidad y experiencias enriquecedoras mediante la simulación de contextos reales y educación ambiental."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Frecuencia de uso de herramientas tecnológicas",
+          "Frecuencia de uso de recursos tecnológicos"
+        ],
+        "tecnica_computacional": "Reglas de decisión docente basadas en la disponibilidad de infraestructura (estrategias off-line y descargas previas ante la carencia de internet).",
+        "mecanismo_adaptacao": "Combinación creativa de TIC con recursos tradicionales y adaptación de contenidos para su uso sin conexión a internet (descarga previa de videos de YouTube y juegos)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso de videos de YouTube (canciones, rondas y cuentos tradicionales)",
+        "evidencia_ou_resultado": "Destacados por su alta accesibilidad y por facilitar el aprendizaje, la memorización, la comprensión lectora y el estímulo multisensorial cuando se usan bajo la orientación docente."
+      },
+      {
+        "adaptacao": "Gamificación digital y juegos virtuales",
+        "evidencia_ou_resultado": "Estrategia pedagógica efectiva que se adapta al desarrollo cognitivo infantil, transversalizando áreas, estimulando la atención, la motivación y múltiples inteligencias."
+      },
+      {
+        "adaptacao": "Combinación de TIC con recursos tradicionales y actividades off-line",
+        "evidencia_ou_resultado": "Mitigación exitosa de la falta de conectividad e infraestructura mediante la creatividad de los docentes en formación, promoviendo habilidades manuales y creativas."
+      }
+    ],
+    "beneficios": "Enriquecimiento del proceso educativo, fomento de la motivación, la lúdica, la atención, el aprendizaje activo y colaborativo, y el desarrollo integral de las inteligencias múltiples y competencias digitales en la educación infantil.",
+    "desafios_limitacoes": "Escasez de herramientas y recursos tecnológicos en las aulas, falta de acceso continuo a internet (brecha digital de acceso y uso), bajo nivel de habilidades digitales en algunos docentes, y resistencia institucional o limitaciones de políticas educativas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

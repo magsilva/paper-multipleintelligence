@@ -1,0 +1,95 @@
+# Dossiê RSL: Artigo ID 4 - Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique
+
+* **Arquivo:** `4 Boosting_Performance_Classification_of_Multiple_Intelligence_Learning_Styles_in_Learning_Management_System_Using_Feature_Extraction_Technique.pdf`
+* **Título Oficial:** Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique
+* **Autores:** Gerzon Jokomen Maulany, Paulus Insap Santosa, Indriana Hidayah
+* **Ano:** 2024
+* **Data do Processamento:** 2026-11-23T12:20:37.355Z
+
+---
+
+## 1. Passada 1: Triagem de Inclusão e Exclusão
+
+* **Veredito da Triagem:** **Aprovado**
+
+### Critérios de Inclusão (I01 - I05)
+- **I01** (✅ Sim): "2024 International Conference on ICT for Smart Society (ICISS) | 979-8-3503-8965-4/24/$31.00 ©2024 IEEE | DOI: 10.1109/ICISS62896.2024.10751454"
+- **I02** (✅ Sim): O texto integral está redigido em inglês (ex.: "The demand for personalized and adaptive learning according to learner needs and preferences is based on the learner model").
+- **I03** (✅ Sim): Cabeçalho lateral: "2024 International Conference on ICT for Smart Society (ICISS)", com DOI 10.1109/ICISS62896.2024.10751454 e publicação IEEE.
+- **I04** (✅ Sim) [Nível: **Excelente** - O ambiente é um AVA formal e consolidado (Moodle) utilizado em contexto real de ensino (Programa de Formação de Professores, PPG, na Universidade Musamus, com 66 estudantes em curso online de três meses). Os dados são extraídos de logs de interação no Moodle.]: "The LMS is used by students of the Professional Teacher Education Study Programme (PPG) at Musamus University in Merauke, Papua. The learning was conducted over three months." e "The first step was to create a multiple intelligence dataset based on identifying students' activities in e-learning (activity log files in Moodle)."
+- **I05** (✅ Sim) [Nível: **Excelente** - Os logs de interação no Moodle (tempo e quantidade de acessos por atividade) são correlacionados às classes de inteligência múltipla obtidas pelo Multiple Intelligences Inventory, com mineração/classificação por algoritmos de aprendizado de máquina (K-NN, RF, SVM), validação por 10-fold cross-validation e testes estatísticos formais (Wilcoxon signed-rank com correção de Bonferroni). Ressalva: os logs são agregados em período de três meses, não em tempo real.]: "Table I shows that the data processing dataset contains sixty-six instances with twenty-two attributes supporting five classes of multiple intelligences." e "Significance testing uses non-parametric tests, namely Wilcoxon signed-rank and posthoc tests with Bonferroni correction."
+
+### Critérios de Exclusão (E01 - E04)
+- **E01** (✅ Não): Trata-se de estudo primário: "This research uses data analysis methods, including data collection from learning interactions with the module-based Learning Management System (LMS)". Não é revisão sistemática, mapeamento ou levantamento bibliográfico.
+- **E02** (✅ Não): Trabalho de pesquisa com estrutura completa (introdução, trabalhos relacionados, método, resultados e conclusão), publicado em anais de conferência IEEE com DOI, não sendo relatório técnico, artigo de opinião nem publicação de workshop.
+- **E03** (✅ Não): Estudo com validação empírica e coleta de dados: "Of the 69 students who attended the online course, 66 formed the sample." e "The experimental results show that the SVM classification performance accuracy reaches 83.33% on the dataset using SVD".
+- **E04** (✅ Não): Não há aviso de retratação ou marca 'RETRACTED' no documento; o cabeçalho indica publicação em conferência IEEE com DOI (10.1109/ICISS62896.2024.10751454). O texto não descreve explicitamente o processo de revisão por pares, apenas a publicação formal em anais.
+
+---
+
+## 2. Passada 2: Critérios de Qualidade (Score: 7.00 / 10.0)
+
+| Critério | Peso | Grau (0/0.5/1.0) | Nota Obtida | Justificativa e Evidência do Artigo |
+| :--- | :---: | :---: | :---: | :--- |
+| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 1 | 2.50 | O estudo operacionaliza explicitamente a TIM em variáveis do ambiente. A Tabela I associa cada classe de inteligência a componentes do LMS Moodle (Assignment, Forum, Book/Material, URL, Folder, OU Blog, Questionnaire) e a 22 atributos de tempo (_T) e quantidade de acessos (_N), como 'Att01_T: The time that is allocated for formulating concepts and problem-solving strategies' e 'Att06_N: Number of access to interacting and engaging in learning simulation activities'. Os registros de logs do Moodle são transformados nessas dimensões de inteligência. Ressalva: a modelagem cobre cinco inteligências (lógico-matemática, verbal-linguística, visual-espacial, interpessoal e intrapessoal), e o mapeamento atividade-inteligência não é validado empiricamente de forma independente. |
+| **CQ 2 – Abrangência teórica** | 2,5 | 0.5 | 1.25 | A fundamentação cita Gardner [15] e apresenta as nove inteligências com seus estilos de aprendizagem associados (Introdução: 'Visual-spatial, Individuals tend to learn best by looking at drawings...'), com apoio de Armstrong [16]. Porém, o estudo reduz o modelo para cinco classes sem justificativa teórica robusta para excluir musical, corporal-cinestésica, naturalista e existencial, e a discussão sobre a classe cinestésica é confusa ('This sets it apart from previous research in terms of the implementation of kinesthetic classes'). Há também imprecisões de atribuição, como 'Harward Gardner' e a atribuição do inventário a Walter Mckenzie, além de citações inconsistentes (por exemplo, o modelo VARK atribuído à referência [13]). |
+| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 0.5 | 1.00 | A avaliação empírica é quantitativa e apresenta descrição da amostra ('Of the 69 students who attended the online course, 66 formed the sample'), validação cruzada de 10 dobras com amostragem estratificada, métricas de acurácia, precisão, recall e F1, e testes estatísticos formais (Shapiro-Wilk, Wilcoxon signed-rank e pós-teste com correção de Bonferroni, Tabela VI). Contudo, não há grupo controle, pré/pós-teste nem comparação com intervenção educacional, e existem ambiguidades, como a divisão 80/20 combinada com validação de 10 dobras e a descrição de 'Att01_N' como a única variável normal, sem detalhamento suficiente do teste aplicado. |
+| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 1 | 1.50 | A aplicação ocorre em contexto educacional formal e real: 'The LMS is used by students of the Professional Teacher Education Study Programme (PPG) at Musamus University in Merauke, Papua. The learning was conducted over three months.' O LMS é baseado em módulos, pertencente à Direktorat Jenderal GTK, e os dados são logs de interação de estudantes reais com o Moodle, um AVA funcional. |
+| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 0.5 | 0.75 | O estudo declara como motivação a personalização e a adaptação ao aluno ('The concept of Personalised/Adaptive Learning arises due to the needs and different characteristics of the learners' e 'Teaching methods and learning materials are customized to the learner's learning style'). Entretanto, o trabalho se restringe à detecção (classificação) do estilo de aprendizagem. Não há implementação de recomendação de conteúdos, alteração de interfaces, ajuste de dificuldade ou tutoria personalizada, sendo a adaptação abordada apenas como motivação e possível aplicação futura. |
+| **TOTAL PONDERADO** | **10,0** | - | **7.00** | **Atingiu Corte: Sim** |
+
+---
+
+## 3. Passada 3: Extração de Dados Aprofundada
+
+### 3.1 Inventário Detalhado de Métricas e Instrumentos
+
+| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
+| :--- | :--- | :--- |
+| **Tempo em atividades de Tarefa (Assignment) - Att01_T e Att10_T** | Duração, em tempo, da interação do aprendiz com atividades de tarefa, associada à formulação de conceitos, estratégias de resolução de problemas, conclusão de tarefas, planejamento de ações e reflexão. | Coletada a partir de logs de interação do LMS baseado em Moodle (registros de tempo, contexto do evento, componente, nome do evento e descrição). Usada como atributo de entrada dos classificadores para a classe Lógico-Matemática (Att01_T) e Intrapessoal (Att10_T). |
+| **Número de acessos a Tarefas (Assignment) - Att01_N e Att10_N** | Quantidade de acessos do aprendiz às atividades de tarefa para resolver problemas, concluir atividades e refletir. | Extraída de logs do Moodle (contagem de eventos de acesso). Usada como atributo de entrada para as classes Lógico-Matemática e Intrapessoal. |
+| **Tempo em Fóruns - Att02_T, Att06_T e Att08_T** | Duração de participação em fóruns para construção colaborativa de modelos de solução, simulação de aprendizagem e discussão das causas de problemas. | Logs de interação do Moodle no componente Fórum, com o tempo calculado por atividade. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal. |
+| **Número de acessos a Fóruns - Att02_N, Att06_N e Att08_N** | Quantidade de acessos a fóruns para desenvolvimento de modelos de solução, interação em simulações e colaboração/discussão. | Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal. |
+| **Tempo em Material/Livro - Att03_T** | Duração do estudo de materiais de aprofundamento do conteúdo. | Logs do componente Book/Material do Moodle. Usada como atributo de entrada para a classe Verbal-Linguística. |
+| **Número de acessos a Material/Livro - Att03_N** | Quantidade de acessos a materiais de aprofundamento. | Contagem de eventos nos logs do Moodle. Usada para a classe Verbal-Linguística. |
+| **Tempo em URL (guias de estudo, áudio e leituras) - Att04_T, Att07_T e Att09_T** | Duração de estudo de guias de estudo, leitura de instruções, acesso a arquivos de áudio, gravações de aulas e resultados de discussões. | Logs do componente URL do Moodle. Att04_T usada para Verbal-Linguística, Att07_T para Espacial/Visual (gravações) e Att09_T para Interpessoal. |
+| **Número de acessos a URL (guias, áudio, gravações e discussões) - Att04_N, Att07_N e Att09_N** | Quantidade de acessos a recursos do tipo URL, incluindo áudio, instruções, gravações e resultados de discussões. | Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Verbal-Linguística, Espacial/Visual e Interpessoal. |
+| **Tempo em Pasta/Material (PPT e PDF) - Att05_T** | Duração do estudo de materiais em formatos PPT e PDF. | Logs do componente Folder/Material do Moodle. Usada como atributo de entrada para a classe Espacial/Visual. |
+| **Número de acessos a Pasta/Material (PPT e PDF) - Att05_N** | Quantidade de acessos a materiais em PPT e PDF. | Contagem de eventos nos logs do Moodle. Usada para a classe Espacial/Visual. |
+| **Tempo em Blog OU e Questionário - Att06_T (componente) e Att11_T** | Duração de participação em atividades de simulação, questionários e introspecção/autoavaliação em blog. | Logs dos componentes OU Blog e Questionário do Moodle. Att11_T usada para a classe Intrapessoal e Att06_T para a classe Espacial/Visual. |
+| **Número de acessos a Blog OU e Questionário - Att11_N** | Frequência de atividades de autoavaliação e introspecção. | Contagem de eventos de acesso ao OU Blog nos logs do Moodle. Usada para a classe Intrapessoal. |
+| **Questionário de Inventário de Inteligências Múltiplas (MII)** | Instrumento psicométrico autorreportado, desenvolvido por Walter McKenzie com base na teoria de Gardner, para identificar a inteligência dominante do aprendiz. | Aplicado aos aprendizes para obter o rótulo de classe (inteligência dominante) usado como variável-alvo na rotulagem do conjunto de dados. Não foi usado como atributo preditor. |
+| **Métricas de desempenho do classificador (acurácia, precisão, revocação e F1-score)** | Indicadores estatísticos de desempenho de classificação multiclasse derivados da matriz de confusão. | Calculadas em Python 3.10.12 e RapidMiner 10.1, com validação por 10-fold cross-validation estratificada. Usadas para comparar K-NN, RF e SVM nos conjuntos original, com ICA e com SVD. Teste de Wilcoxon signed-rank com correção de Bonferroni para comparações pareadas. |
+
+### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+
+| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
+| :--- | :--- | :--- |
+| **Tempo e acessos em Tarefas (Att01_T, Att01_N, Att10_T, Att10_N)** | Lógico-Matemática, Intrapessoal | Atividades de resolução de problemas e formulação de estratégias associam-se à inteligência lógico-matemática (Att01). Planejamento de ações e reflexão sobre a própria execução associam-se à inteligência intrapessoal (Att10). O mapeamento é uma inferência dos autores a partir do design das atividades, e não uma validação psicológica direta. |
+| **Tempo e acessos em Fóruns de problemas (Att02_T, Att02_N)** | Lógico-Matemática | A construção colaborativa de modelos e soluções para problemas é tratada pelos autores como indicador de raciocínio lógico-matemático, embora o fórum seja um espaço social. |
+| **Tempo e acessos em Material/Livro e URL de leitura e áudio (Att03_T, Att03_N, Att04_T, Att04_N)** | Verbal-Linguística | O estudo de textos, guias de leitura, instruções e arquivos de áudio representa a preferência por informação verbal escrita e falada, conforme a definição da inteligência linguística adotada no artigo. |
+| **Tempo e acessos em Pasta/Material PPT e PDF (Att05_T, Att05_N)** | Espacial/Visual | O consumo de apresentações e documentos visuais associa-se à preferência por representações visuais, como diagramas e slides. |
+| **Tempo e acessos em Fóruns de simulação, OU Blog e Questionário (Att06_T, Att06_N)** | Espacial/Visual | A interação com simulações de aprendizagem é tratada como engajamento com experiências simuladas e representações espaciais, o que se aproxima da inteligência visual-espacial. |
+| **Tempo e acessos em URL de gravações de aulas (Att07_T, Att07_N)** | Espacial/Visual | O acesso a gravações audiovisuais é associado pelos autores à aprendizagem visual, pela combinação de imagem e movimento. |
+| **Tempo e acessos em Fóruns de colaboração e URL de discussões (Att08_T, Att08_N, Att09_T, Att09_N)** | Interpessoal | A participação em discussões coletivas e a revisão de resultados de discussões refletem a preferência por aprender em grupo e pela interação social, característica da inteligência interpessoal. |
+| **Tempo e acessos em OU Blog de introspecção e autoavaliação (Att11_T, Att11_N)** | Intrapessoal | A introspecção e a autoavaliação registradas no blog representam a autorreflexão e o trabalho individual, características da inteligência intrapessoal. |
+| **Inventário de Inteligências Múltiplas (MII)** | Lógico-Matemática, Verbal-Linguística, Espacial/Visual, Interpessoal, Intrapessoal | Instrumento que define a inteligência dominante usada como rótulo de classe. Os autores utilizam cinco classes e não as nove inteligências de Gardner. As classes Musical, Corporal-Cinestésica e Naturalista não foram operacionalizadas, e a Existencial também não aparece. Os autores afirmam diferenciar Intrapessoal e Interpessoal, mas não justificam a ausência de classes cinestésica e musical além de mencioná-la de forma pouco clara. |
+
+### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
+
+| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| :--- | :--- | :--- |
+| **Tempo e acessos em Tarefas, Fóruns, Material/Livro, URL, Pasta/Material, OU Blog e Questionário (Att01 a Att11)** | Pré-processamento (limpeza, redução, transformação e integração), separação 80/20 em treino e teste, reamostragem híbrida SMOTE-Tomek, extração de atributos por ICA e SVD, e classificação por K-NN, Random Forest e SVM com validação cruzada 10-fold. | Não há mecanismo de adaptação implementado no ambiente. O pipeline classifica a inteligência dominante do aprendiz para uso futuro em personalização, mas o artigo não descreve nenhuma alteração de conteúdo, interface ou trilha de aprendizagem. A personalização é apresentada apenas como motivação e trabalho futuro. |
+
+### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+
+- **Classificação SVM com redução de dimensionalidade por SVD (DS_SMOTE_Tomek+SVD), que representa a melhor configuração do estudo**: Acurácia de 83,33%, precisão de 83%, revocação de 83% e F1-score de 83%. Os autores afirmam superar os resultados anteriores de SVM (75,55%) em 10,30%, valor que não coincide com a diferença aritmética de 7,78 pontos percentuais. Não há adaptação pedagógica validada empiricamente.
+- **Classificação SVM com ICA (DS_SMOTE_Tomek+ICA)**: Acurácia de 80,56%, precisão de 81%, revocação de 81% e F1-score de 80%. Os autores relatam aumento de 6,63% sobre o SVM anterior, valor que também diverge da diferença aritmética de 5,01 pontos percentuais.
+- **Classificação Random Forest com SVD (DS_SMOTE_Tomek+SVD)**: Acurácia de 80,11%, precisão de 84%, revocação de 80% e F1-score de 81%. Os autores relatam aumento de 9,25% sobre o RF anterior, valor que diverge da diferença aritmética de 6,78 pontos percentuais. Não foram confirmados ganhos de aprendizagem ou engajamento.
+- **Aplicação de SMOTE-Tomek para tratar o desbalanceamento de classes**: O conjunto de treino passou de 54 para 83 instâncias, o que equilibrou as classes. Não houve ganho de classificação sem extração de atributos: o RF e o SVM sem extração ficaram abaixo dos resultados anteriores, e o K-NN registrou 62,22%.
+
+### 3.5 Síntese Pedagógica e Técnica
+
+* **Benefícios Reportados:** Os autores reportam que as técnicas de extração de atributos (ICA e SVD) melhoraram o desempenho de classificação de estilos de aprendizagem por inteligências múltiplas em comparação com o trabalho anterior de Rasheed e Wahid, especialmente para SVM e RF. Também relatam que a reamostragem SMOTE-Tomek mitigou o desbalanceamento e que a abordagem é orientada a dados, o que pode apoiar a personalização da aprendizagem a partir de logs do LMS, sem questionários. Benefícios pedagógicos como engajamento ou desempenho acadêmico não foram medidos.
+* **Desafios e Limitações:** Amostra pequena (66 estudantes do Programa de Formação Pedagógica de Professores, Universidade Musamus, Merauke, com 54 instâncias de treino e 12 de teste). Desbalanceamento de classes, com a classe Intrapessoal originalmente com 21 instâncias. Dimensionalidade de 22 atributos, que os autores consideram ainda alta. Rotulagem baseada em questionário autorreportado (MII). Ajuste manual de hiperparâmetros, sem busca em grade. Ausência de mecanismo de adaptação implementado e de validação pedagógica. Inconsistências nos percentuais de melhoria relatados em relação às diferenças aritméticas das tabelas. Os autores também reconhecem que muitos atributos de suporte ainda precisam ser adicionados.
+* **Neurodivergência e Acessibilidade:** Não abordado
