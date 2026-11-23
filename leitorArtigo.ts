@@ -166,12 +166,15 @@ async function main() {
       console.log(`[Modo Forçar] Ignorando cache local para reavaliar artigo com a IA.`);
     }
 
+    let chamouApiNesteArtigo = false;
+
     try {
       // -------------------------------------------------------------
       // PASSADA 1: Triagem de Inclusão e Exclusão
       // -------------------------------------------------------------
       if (!dossie.triagem?.criterios_inclusao?.I01) {
         console.log(`-> [Passada 1] Extraindo evidências de Inclusão e Exclusão com ${llm.nomeProvedor}...`);
+        chamouApiNesteArtigo = true;
         const triagemRaw = await llm.executarPassada1Triagem(artigo, promptTriagem);
         dossie.triagem = triagemRaw;
         if (triagemRaw.titulo_identificado) {
@@ -202,6 +205,7 @@ async function main() {
       // -------------------------------------------------------------
       if (!dossie.qualidade?.CQ1) {
         console.log(`-> [Passada 2] Avaliando Critérios de Qualidade (CQ1..CQ5) com ${llm.nomeProvedor}...`);
+        chamouApiNesteArtigo = true;
         const qualidadeRaw = await llm.executarPassada2Qualidade(artigo, promptQualidade);
         dossie.qualidade = qualidadeRaw;
         await delay(3000);
@@ -226,6 +230,7 @@ async function main() {
       // -------------------------------------------------------------
       if (!dossie.extracao?.inventario_metricas) {
         console.log(`-> [Passada 3] Extraindo Inventário de Métricas, TIM e Adaptações com ${llm.nomeProvedor}...`);
+        chamouApiNesteArtigo = true;
         const extracaoRaw = await llm.executarPassada3Extracao(artigo, promptExtracao);
         dossie.extracao = extracaoRaw;
         if (extracaoRaw.titulo_artigo) {
@@ -249,8 +254,8 @@ async function main() {
       console.error(`[Erro] Falha ao processar artigo '${artigo.nomeArquivo}':`, error.message || error);
     }
 
-    // Intervalo de segurança para cota de API
-    if (i < artigosParaProcessar.length - 1) {
+    // Intervalo de segurança para cota de API (apenas quando houve chamada real à API)
+    if (chamouApiNesteArtigo && i < artigosParaProcessar.length - 1) {
       console.log(`Aguardando ${delayMs / 1000}s para controle de cota da API...`);
       await delay(delayMs);
     }
