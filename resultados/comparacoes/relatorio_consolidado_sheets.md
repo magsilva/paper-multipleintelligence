@@ -1,6 +1,6 @@
 # Relatório Consolidado Pós-Veredito da RSL
 
-**Data da Geração:** 23/11/2026, 09:59:14
+**Data da Geração:** 27/11/2026, 09:33:23
 
 ## 1. Estatísticas Gerais da Triagem
 
