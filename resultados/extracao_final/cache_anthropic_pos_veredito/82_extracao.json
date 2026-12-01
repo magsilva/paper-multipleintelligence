@@ -1,0 +1,223 @@
+{
+  "id": "82",
+  "extracao": {
+    "titulo_artigo": "Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory",
+    "autores": [
+      "Krisztián Pomázi",
+      "László Gazdi",
+      "Bertalan Radostyán",
+      "Máté Szabó",
+      "Luca Szegletes",
+      "Bertalan Forstner"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Sinais de EEG (ondas alfa, beta baixa e theta)",
+        "descricao": "Atividade elétrica cerebral captada por eletroencefalograma. Ondas alfa associadas ao desempenho cognitivo, beta baixa à atenção e theta à carga mental e à fadiga cognitiva crescente.",
+        "como_foi_utilizada": "Coletada por sensores biofeedback integrados ao framework (AdaptEd) durante o gameplay e enviada em segundo plano ao servidor como eventos dinâmicos. Os autores indicam que serviria para estimar carga mental, atenção e fadiga, mas não apresentam análise experimental dos dados."
+      },
+      {
+        "nome": "Frequência cardíaca (Heart Rate)",
+        "descricao": "Número de batimentos por unidade de tempo, indicador fisiológico geral de esforço e ativação.",
+        "como_foi_utilizada": "Coletada por sensores biofeedback durante os jogos e transmitida ao servidor como evento dinâmico. Os autores afirmam que o valor isolado é menos preciso que a variabilidade."
+      },
+      {
+        "nome": "Variabilidade da frequência cardíaca (HRV)",
+        "descricao": "Variação entre intervalos sucessivos de batimentos; a potência na banda média (MF, 0,07-0,15 Hz) diminui com o aumento da carga mental.",
+        "como_foi_utilizada": "Usada como indicador mais preciso de esforço mental em relação à frequência cardíaca bruta. Coletada pelos sensores do framework e enviada ao servidor. Não há resultados quantitativos reportados."
+      },
+      {
+        "nome": "Tamanho da pupila",
+        "descricao": "Diâmetro pupilar, indicador fisiológico associado à carga cognitiva e ao esforço de processamento.",
+        "como_foi_utilizada": "Listada entre os dados coletados pelos sensores biofeedback do framework e enviados ao servidor. Não é explicitado seu uso na análise."
+      },
+      {
+        "nome": "Carga mental (mental workload)",
+        "descricao": "Esforço cognitivo exigido pela tarefa, inferido a partir de indicadores fisiológicos (HRV, EEG, pupila).",
+        "como_foi_utilizada": "Medida durante a execução das tarefas de cada campo de inteligência para fornecer dados adicionais na escolha dos problemas ótimos. Também proposta para detectar trapaças, mas sem validação empírica."
+      },
+      {
+        "nome": "Atenção (índice derivado de beta baixa)",
+        "descricao": "Nível de foco e engajamento do sujeito durante a tarefa.",
+        "como_foi_utilizada": "Exibida em tempo real na interface do jogo (barra 'attention', Fig. 3) e no painel do supervisor. Derivada de EEG (beta baixa)."
+      },
+      {
+        "nome": "Meditação (índice de relaxamento)",
+        "descricao": "Indicador de estado de relaxamento/calma do usuário, normalmente derivado de EEG.",
+        "como_foi_utilizada": "Apresentado como barra 'meditation' na interface de jogo (Fig. 3). Não há descrição do cálculo nem análise dos valores."
+      },
+      {
+        "nome": "Taxa de acerto (success rate)",
+        "descricao": "Proporção de respostas corretas do usuário em uma sessão ou conjunto de problemas, indicador direto de desempenho.",
+        "como_foi_utilizada": "Exibida em tempo real na interface do jogo (Fig. 3) e derivada dos parâmetros de saída do jogo (previousCorrect e correctAnswer), armazenados no perfil cognitivo no servidor."
+      },
+      {
+        "nome": "Parâmetros de saída do jogo (stepNumber, previousCorrect, correctAnswer, isGameEnded, disksWithCoords)",
+        "descricao": "Variáveis de estado e desempenho geradas pelo jogo a cada problema: número do passo atual, correção da resposta anterior, solução correta, fim do jogo e disposição dos próximos elementos.",
+        "como_foi_utilizada": "Enviadas como eventos de jogo ao servidor (Tabela 2, exemplo do jogo Short-term 2D visual memory), para cálculos e análises posteriores."
+      },
+      {
+        "nome": "Eventos de interação (toque, deslize e início de sessão)",
+        "descricao": "Registros de ações motoras e de início de atividade do usuário na interface sensível ao toque.",
+        "como_foi_utilizada": "Eventos de touch e swipe e de início de sessão de jogo são enviados em segundo plano ao servidor durante o gameplay, para monitoramento e análise."
+      },
+      {
+        "nome": "Classificação de esforço cognitivo (SVM linear)",
+        "descricao": "Saída de um classificador de máquina de vetores de suporte linear que estima o esforço cognitivo do usuário a partir dos dados coletados.",
+        "como_foi_utilizada": "Aplicado aos jogos N-back para otimizar o nível de jogo e a dificuldade. Treinado individualmente para cada usuário, a partir do supervisor ou do próprio jogo. Indicado na interface pelo marcador 'SVM 2' (Fig. 3). O processo de treinamento é tratado em outro estudo, não detalhado neste artigo."
+      },
+      {
+        "nome": "Parâmetros de entrada configuráveis do jogo (ex.: showDuration, diskNumStep, minDiskNum, maxDiskNum, duration)",
+        "descricao": "Variáveis de configuração que controlam a dificuldade e a apresentação do jogo (tempo de exibição, quantidade de elementos, visibilidade de pistas e de respostas corretas).",
+        "como_foi_utilizada": "Definidos pelo supervisor ou baixados do servidor com base nas últimas sessões e no perfil armazenado do usuário (Tabela 1, jogo Short-term 2D visual memory). Constituem o principal mecanismo de ajuste do ambiente."
+      },
+      {
+        "nome": "Perfil cognitivo com padrão estatístico de grupo (autopadronização)",
+        "descricao": "Representação numérica dos resultados do usuário em cada campo de inteligência, comparada a um padrão calculado para um grupo selecionado de usuários com habilidades semelhantes.",
+        "como_foi_utilizada": "Armazenado no servidor e usado para contextualizar o desempenho individual. Exemplo citado: uma criança de 8 anos com discalculia é comparada a crianças de habilidades semelhantes, e não ao grupo total. Não há dados empíricos apresentados."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Taxa de acerto e parâmetros de saída dos jogos (N-back com números, Pin Code, Counting)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Os jogos lógico-matemáticos (memória de sequências numéricas, operações aritméticas encadeadas e N-back numérico) medem habilidade com números, raciocínio e memória de trabalho, conforme definido pelos autores para o campo lógico-matemático. O desempenho nesses jogos é a principal evidência para esse campo."
+      },
+      {
+        "metrica": "Taxa de acerto e parâmetros de saída dos jogos (N-back com caracteres, Master Mind, Cypher, Anagram)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Os jogos verbal-linguísticos exigem manipulação de palavras, letras e idiomas (formação de palavras, decodificação de textos e deduções sobre letras). O acerto mede a facilidade com palavras e linguagem, segundo a definição adotada pelos autores."
+      },
+      {
+        "metrica": "Taxa de acerto e parâmetros de saída dos jogos (N-back com formas, Picture Memory, Short-term 2D visual memory, Space Plane Relation)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Os jogos visuoespaciais avaliam memória de posições, julgamento espacial, visualização de objetos 3D a partir de vistas 2D e memória visual de curto prazo. O desempenho reflete a capacidade de visualização e de julgamento espacial."
+      },
+      {
+        "metrica": "Taxa de acerto e parâmetros de saída dos jogos (N-back com sons, Simon says)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Os jogos musical-rítmicos exigem reprodução de sequências de sons e vozes e memória de padrões auditivos. O desempenho indica sensibilidade a sons, música e ritmo, de acordo com a definição dos autores."
+      },
+      {
+        "metrica": "Eventos de interação (toque e deslize)",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Relação indireta e fraca: os eventos registram a coordenação motora fina ao interagir com a tela. O artigo não estabelece essa correspondência, que é uma interpretação desta análise e não um mapeamento feito pelos autores."
+      },
+      {
+        "metrica": "EEG (alfa, beta baixa e theta), frequência cardíaca, HRV, tamanho da pupila e carga mental",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Métricas fisiológicas transversais, que indicam carga mental, atenção e fadiga durante qualquer campo de inteligência. Não são mapeadas a campos específicos da TIM. Os autores as utilizam como suporte para interpretar o desempenho nos quatro campos medidos, e reconhecem que os campos podem ser intercorrelacionados e influenciar uns aos outros."
+      },
+      {
+        "metrica": "Atenção, meditação e taxa de acerto exibidas na interface",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Indicadores de estado do usuário durante o jogo, sem vínculo direto com campos de inteligência. Servem para monitoramento em tempo real pelo supervisor."
+      },
+      {
+        "metrica": "Classificação de esforço cognitivo (SVM linear)",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Métrica derivada transversal, aplicada aos jogos N-back (que pertencem a diferentes campos), para estimar esforço cognitivo e calibrar dificuldade. Não há mapeamento a um campo específico, embora o N-back seja usado em três campos."
+      },
+      {
+        "metrica": "Perfil cognitivo com padrão estatístico de grupo",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística",
+          "Espacial/Visual",
+          "Musical"
+        ],
+        "como_se_relaciona": "O perfil armazena resultados nos quatro campos medidos e os compara a um padrão de grupo com habilidades semelhantes. Assim, a TIM é operacionalizada como um conjunto de escores separados por campo, com normalização contextual. Interpessoal, intrapessoal, corporal-cinestésica e naturalista não são medidas."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Taxa de acerto",
+          "Parâmetros de saída do jogo (previousCorrect, correctAnswer, stepNumber)",
+          "Perfil cognitivo armazenado"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada no histórico de jogadas e no perfil armazenado (o artigo não especifica o algoritmo de regra).",
+        "mecanismo_adaptacao": "Os parâmetros de entrada do jogo (por exemplo, showCorrectAnswer, showDuration, minDiskNum, maxDiskNum, diskNumStep) são baixados do servidor ou definidos pelo supervisor para a próxima sequência de desafios, ajustando a dificuldade e o suporte oferecido."
+      },
+      {
+        "metricas_usadas": [
+          "Sinais de EEG",
+          "Frequência cardíaca",
+          "HRV",
+          "Tamanho da pupila",
+          "Carga mental"
+        ],
+        "tecnica_computacional": "Classificador SVM linear (Support Vector Machine) treinado individualmente para cada usuário, que estima o esforço cognitivo.",
+        "mecanismo_adaptacao": "Otimização do nível de jogo e da dificuldade nos jogos N-back. O treinamento pode ser disparado pelo aplicativo do supervisor ou pelo próprio jogo, conforme o artigo. Indicador SVM exibido na interface (Fig. 3)."
+      },
+      {
+        "metricas_usadas": [
+          "Atenção (beta baixa)",
+          "Carga mental",
+          "Eventos de interação (toque, deslize, início de sessão)",
+          "Taxa de acerto"
+        ],
+        "tecnica_computacional": "Monitoramento em tempo real e ajuste manual pelo supervisor (intervenção humana assistida por dados); sem algoritmo automático descrito.",
+        "mecanismo_adaptacao": "Aplicativo do supervisor, executado em tablet ou smartphone separado, exibe a atividade do usuário em tempo real e permite ajustar o jogo em execução (fine-tuning)."
+      },
+      {
+        "metricas_usadas": [
+          "Carga mental",
+          "Perfil cognitivo com padrão de grupo",
+          "Taxa de acerto por campo de inteligência"
+        ],
+        "tecnica_computacional": "Escolha de problemas ótimos com base na carga mental medida, combinada à normalização estatística por grupo de usuários com habilidades semelhantes (autopadronização).",
+        "mecanismo_adaptacao": "Seleção de tarefas e problemas por campo de inteligência e posicionamento do resultado do usuário no contexto de seu grupo de referência, em vez de um padrão geral. Proposto pelos autores; não há resultados de implementação."
+      },
+      {
+        "metricas_usadas": [
+          "Carga mental",
+          "Sinais fisiológicos (EEG, HRV)"
+        ],
+        "tecnica_computacional": "Análise da relação entre carga mental medida e desempenho declarado (proposta; sem algoritmo detalhado).",
+        "mecanismo_adaptacao": "Detecção de trapaça ou de fatores não mensuráveis diretamente pelo desempenho. Trata-se de uma proposta de trabalho futuro, sem validação."
+      },
+      {
+        "metricas_usadas": [
+          "Parâmetros de saída do jogo",
+          "Eventos de interação",
+          "Perfil cognitivo"
+        ],
+        "tecnica_computacional": "Armazenamento e visualização no servidor, com cálculos posteriores para análise.",
+        "mecanismo_adaptacao": "Não há adaptação automática descrita; os dados servem de base para o perfil e para estudos futuros. A meta declarada é construir um aproximador universal capaz de estimar o desempenho de um perfil em um problema já categorizado, mas isso não foi implementado."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Ajuste de dificuldade dos jogos N-back por classificação SVM do esforço cognitivo, combinado à regulação dos parâmetros de entrada do jogo.",
+        "evidencia_ou_resultado": "Não há resultados empíricos. Os autores apenas indicam que a técnica foi usada para otimizar nível e dificuldade, e que o treinamento do classificador é tema de outra pesquisa em andamento. Não há ganhos de aprendizagem, engajamento ou desempenho comprovados."
+      },
+      {
+        "adaptacao": "Personalização por perfil cognitivo com comparação a grupo de referência semelhante (autopadronização).",
+        "evidencia_ou_resultado": "Apresentado como a principal contribuição conceitual, com exemplo ilustrativo (criança de 8 anos com discalculia comparada a crianças de habilidades semelhantes). Não há validação experimental nem dados de desempenho."
+      },
+      {
+        "adaptacao": "Monitoramento em tempo real e ajuste manual pelo supervisor.",
+        "evidencia_ou_resultado": "Descrito como funcionalidade do sistema, sem avaliação de efeito sobre aprendizagem ou engajamento."
+      },
+      {
+        "adaptacao": "Não foram identificadas adaptações com ganhos comprovados.",
+        "evidencia_ou_resultado": "A seção de avaliação (IV) descreve os jogos e os parâmetros, mas não apresenta resultados quantitativos. Os próprios autores afirmam que a medição de workload e o classificador são temas de estudos futuros."
+      }
+    ],
+    "beneficios": "Os autores apontam como benefícios: personalização do ensino conforme habilidades e talentos; redução do esforço e do estresse do aprendizado; medição automatizada e numérica de quatro campos da TIM (lógico-matemático, linguístico, visuoespacial e musical-rítmico) por jogos adaptados a dispositivos móveis; coleta combinada de sinais fisiológicos (EEG, HRV, frequência cardíaca, pupila) e de desempenho; monitoramento em tempo real pelo supervisor; geração de perfil cognitivo armazenado no servidor; e base para autopadronização e estudos futuros. Em termos técnicos, destacam a arquitetura de quatro papéis (supervisor, jogo, framework e servidor) e o uso de eventos dinâmicos em segundo plano.",
+    "desafios_limitacoes": "O artigo não apresenta avaliação empírica dos resultados. Limitações reportadas ou implícitas: ausência de dados experimentais sobre eficácia; o treinamento do classificador SVM é remetido a outro estudo; o 'aproximador universal' e a escala absoluta tipo QI são objetivos futuros; a detecção de trapaça é proposta sem validação; os campos interpessoal, intrapessoal, corporal-cinestésica e naturalista não são medidos; os campos da TIM podem ser intercorrelacionados, o que pode afetar a validade da separação; a medição fisiológica depende de sensores e de interpretação de sinais (ex.: HRV) que o artigo não valida para este contexto; e a necessidade de automação é motivada pela impossibilidade de o professor personalizar individualmente.",
+    "neurodivergencia_acessibilidade": "Abordagem limitada e tangencial: o artigo cita, como exemplo ilustrativo do método de autopadronização, uma criança de 8 anos com discalculia comparada a crianças de habilidades semelhantes. Não há discussão sistemática sobre TEA, TDAH, dislexia ou outras condições, nem sobre adaptações de acessibilidade para deficiências sensoriais ou motoras."
+  }
+}
