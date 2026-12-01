@@ -1,0 +1,505 @@
+import * as fs from 'fs';
+import * as path from 'path';
+import * as dotenv from 'dotenv';
+import { GoogleGenerativeAI } from '@google/generative-ai';
+import Anthropic from '@anthropic-ai/sdk';
+import { ArtigoService, LlmFactory } from '../src/index.ts';
+import type { ArtigoInfo, DossieArtigo, ExtracaoResultado, ILlmService } from '../src/index.ts';
+
+dotenv.config({ quiet: true });
+
+// ============================================================================
+// Tipagens
+// ============================================================================
+
+interface ExtracaoConsolidadaDossie {
+  id: string;
+  titulo: string;
+  nomeArquivo: string;
+  origemAnthropic: 'CACHE_PASSADA3' | 'NOVA_EXTRACAO' | 'FALHA';
+  origemGemini: 'CACHE_PASSADA3' | 'NOVA_EXTRACAO' | 'FALHA';
+  complementadoPeloGemini: boolean;
+  notasConsolidacao: string;
+  extracaoAnthropic?: ExtracaoResultado;
+  extracaoGemini?: ExtracaoResultado;
+  extracaoConsolidada: ExtracaoResultado;
+  dataConsolidacao: string;
+}
+
+// ============================================================================
+// Utilitários
+// ============================================================================
+
+const delay = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
+
+function parseLinhaCsv(linha: string, delimitador: string): string[] {
+  const resultado: string[] = [];
+  let atual = '';
+  let dentroDeAspas = false;
+
+  for (let i = 0; i < linha.length; i++) {
+    const char = linha[i];
+    if (char === '"') {
+      if (dentroDeAspas && linha[i + 1] === '"') {
+        atual += '"';
+        i++;
+      } else {
+        dentroDeAspas = !dentroDeAspas;
+      }
+    } else if (char === delimitador && !dentroDeAspas) {
+      resultado.push(atual.trim());
+      atual = '';
+    } else {
+      atual += char;
+    }
+  }
+  resultado.push(atual.trim());
+  return resultado.map(c => c.replace(/^"|"$/g, '').trim());
+}
+
+function escaparCsv(valor: string): string {
+  const limpo = (valor || '').replace(/\r?\n/g, ' | ').replace(/\s+/g, ' ').trim();
+  return `"${limpo.replace(/"/g, '""')}"`;
+}
+
+function carregarIdsAceitosVeredito(caminhoCsv: string): Array<{ id: string; titulo: string }> {
+  if (!fs.existsSync(caminhoCsv)) {
+    throw new Error(`Arquivo de veredito final não encontrado: ${caminhoCsv}. Execute 'npm run veredito' / 'npm run exportar:sheets' antes.`);
+  }
+
+  const linhas = fs.readFileSync(caminhoCsv, 'utf8')
+    .replace(/^\uFEFF/, '')
+    .split(/\r?\n/)
+    .filter(l => l.trim().length > 0);
+
+  if (linhas.length < 2) return [];
+
+  const delim = linhas[0].includes(';') ? ';' : ',';
+  const cabecalho = parseLinhaCsv(linhas[0], delim);
+  const idxId = cabecalho.findIndex(c => c.toLowerCase().includes('id'));
+  const idxTitulo = cabecalho.findIndex(c => c.toLowerCase().includes('titulo'));
+  const idxStatus = cabecalho.findIndex(c => c.toLowerCase().includes('status'));
+
+  const aceitos: Array<{ id: string; titulo: string }> = [];
+  for (let i = 1; i < linhas.length; i++) {
+    const cols = parseLinhaCsv(linhas[i], delim);
+    const id = cols[idxId] || '';
+    const status = (cols[idxStatus] || '').toLowerCase();
+    if (id && (status.includes('aceito') || status.includes('aprov'))) {
+      aceitos.push({ id, titulo: cols[idxTitulo] || `Artigo ${id}` });
+    }
+  }
+  return aceitos;
+}
+
+function buscarExtracaoEmCache(pastaDados: string, id: string): ExtracaoResultado | null {
+  if (!fs.existsSync(pastaDados)) return null;
+  const arquivo = fs.readdirSync(pastaDados).find(f => f.startsWith(`${id}_`) && f.endsWith('.json'));
+  if (!arquivo) return null;
+  try {
+    const dossie = JSON.parse(fs.readFileSync(path.join(pastaDados, arquivo), 'utf8')) as DossieArtigo;
+    if (dossie.extracao && Array.isArray(dossie.extracao.inventario_metricas)) {
+      return dossie.extracao;
+    }
+  } catch {
+    return null;
+  }
+  return null;
+}
+
+// ============================================================================
+// Consolidação Semântica (Anthropic Principal + Complementação Gemini)
+// ============================================================================
+
+async function chamarLlmConsolidacao(prompt: string): Promise<string> {
+  if (process.env.ANTHROPIC_API_KEY) {
+    const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
+    const modelName = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest';
+    const res = await client.messages.create({
+      model: modelName,
+      max_tokens: 8192,
+      temperature: 0.1,
+      messages: [{ role: 'user', content: prompt }],
+    });
+    const bloco = res.content.find(c => c.type === 'text');
+    return bloco && 'text' in bloco ? bloco.text : '{}';
+  }
+
+  if (process.env.GEMINI_API_KEY) {
+    const genAI = new GoogleGenerativeAI(process.env.GEMINI_API_KEY);
+    const modelName = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
+    const model = genAI.getGenerativeModel({
+      model: modelName,
+      generationConfig: { responseMimeType: 'application/json', temperature: 0.1 },
+    });
+    const res = await model.generateContent(prompt);
+    return res.response.text();
+  }
+
+  throw new Error('Nenhuma API key configurada no .env para consolidar as extrações.');
+}
+
+async function consolidarExtracoes(
+  id: string,
+  anthropicData: ExtracaoResultado | null,
+  geminiData: ExtracaoResultado | null
+): Promise<{ consolidada: ExtracaoResultado; complementado: boolean; notas: string }> {
+  if (anthropicData && !geminiData) {
+    return {
+      consolidada: anthropicData,
+      complementado: false,
+      notas: 'Utilizada extração integral da Anthropic (Gemini indisponível).',
+    };
+  }
+  if (!anthropicData && geminiData) {
+    return {
+      consolidada: geminiData,
+      complementado: true,
+      notas: 'Utilizada extração integral do Gemini (Anthropic indisponível).',
+    };
+  }
+  if (!anthropicData && !geminiData) {
+    throw new Error(`Nenhuma extração disponível para o artigo ${id}.`);
+  }
+
+  const prompt = `Você é um pesquisador sênior de Revisão Sistemática da Literatura (RSL).
+Sua tarefa é gerar UMA ÚNICA extração consolidada para o Artigo ID ${id}, usando:
+1. A extração da **ANTHROPIC** como BASE PRINCIPAL (por ter maior rigor e granularidade técnica);
+2. A extração do **GEMINI** como COMPLEMENTAÇÃO para preencher lacunas, adicionar métricas/detalhes válidos ausentes na base principal ou corrigir campos vazios/incompletos.
+
+REGRAS ESTRITAS:
+- Não remova detalhes técnicos, parâmetros matemáticos, tamanhos de amostra ou limitações presentes na extração da Anthropic.
+- Adicione do Gemini apenas informações complementares relevantes que NÃO estejam duplicadas na Anthropic.
+- Se algum campo da Anthropic estiver vazio, genérico ou com falha de extração, preencha com os dados do Gemini.
+- Mantenha exatamente o schema JSON abaixo, em português claro e objetivo.
+
+[EXTRAÇÃO BASE - ANTHROPIC]:
+${JSON.stringify(anthropicData, null, 2)}
+
+[EXTRAÇÃO COMPLEMENTAR - GEMINI]:
+${JSON.stringify(geminiData, null, 2)}
+
+Retorne ESTRITAMENTE um JSON válido com esta estrutura:
+{
+  "complementado_pelo_gemini": true,
+  "notas_consolidacao": "Resumo curto do que foi complementado pelo Gemini (ou 'Nenhuma complementação necessária')",
+  "extracao": {
+    "titulo_artigo": "...",
+    "autores": ["..."],
+    "ano": 2024,
+    "inventario_metricas": [{ "nome": "...", "descricao": "...", "como_foi_utilizada": "..." }],
+    "relacao_metricas_tim": [{ "metrica": "...", "inteligencias_relacionadas": ["..."], "como_se_relaciona": "..." }],
+    "processo_adaptacao": [{ "metricas_usadas": ["..."], "tecnica_computacional": "...", "mecanismo_adaptacao": "..." }],
+    "melhores_adaptacoes": [{ "adaptacao": "...", "evidencia_ou_resultado": "..." }],
+    "beneficios": "...",
+    "desafios_limitacoes": "...",
+    "neurodivergencia_acessibilidade": "..."
+  }
+}`;
+
+  const bruto = await chamarLlmConsolidacao(prompt);
+  const limpo = bruto.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
+  const parsed = JSON.parse(limpo);
+
+  return {
+    consolidada: parsed.extracao as ExtracaoResultado,
+    complementado: Boolean(parsed.complementado_pelo_gemini),
+    notas: String(parsed.notas_consolidacao || 'Consolidado Anthropic + Gemini.'),
+  };
+}
+
+// ============================================================================
+// Formatação de Saída
+// ============================================================================
+
+function gerarMarkdownDossie(d: ExtracaoConsolidadaDossie): string {
+  const e = d.extracaoConsolidada;
+  const linhas: string[] = [
+    `# Extração Consolidada (Pós-Veredito) — Artigo ${d.id}`,
+    '',
+    `* **ID:** ${d.id}`,
+    `* **Arquivo PDF:** \`${d.nomeArquivo}\``,
+    `* **Título:** ${e.titulo_artigo || d.titulo}`,
+    `* **Autores:** ${Array.isArray(e.autores) ? e.autores.join(', ') : '-'}`,
+    `* **Ano:** ${e.ano || '-'}`,
+    `* **Origem Anthropic:** ${d.origemAnthropic} | **Origem Gemini:** ${d.origemGemini}`,
+    `* **Complementado pelo Gemini:** ${d.complementadoPeloGemini ? 'Sim' : 'Não'} — ${d.notasConsolidacao}`,
+    '',
+    '---',
+    '',
+    '## Q1 — Métricas, Logs e Relação com a TIM',
+    '',
+    '### Inventário de Métricas',
+  ];
+
+  for (const m of e.inventario_metricas || []) {
+    linhas.push(`- **${m.nome}:** ${m.descricao} *(Uso: ${m.como_foi_utilizada})*`);
+  }
+
+  linhas.push('', '### Relação com as Inteligências Múltiplas (TIM)');
+  for (const r of e.relacao_metricas_tim || []) {
+    const ints = Array.isArray(r.inteligencias_relacionadas)
+      ? r.inteligencias_relacionadas.join(', ')
+      : String(r.inteligencias_relacionadas || '');
+    linhas.push(`- **${r.metrica}** → *${ints}*: ${r.como_se_relaciona}`);
+  }
+
+  linhas.push('', '## Q2 — Processamento para Personalização e Adaptação', '');
+  for (const p of e.processo_adaptacao || []) {
+    const mets = Array.isArray(p.metricas_usadas) ? p.metricas_usadas.join(', ') : '';
+    linhas.push(`- **[${p.tecnica_computacional}]** *(Métricas: ${mets})*: ${p.mecanismo_adaptacao}`);
+  }
+
+  if (e.melhores_adaptacoes?.length) {
+    linhas.push('', '### Melhores Adaptações e Resultados');
+    for (const m of e.melhores_adaptacoes) {
+      linhas.push(`- **${m.adaptacao}:** ${m.evidencia_ou_resultado}`);
+    }
+  }
+
+  linhas.push(
+    '',
+    '## Q3 — Benefícios, Desafios e Limitações',
+    '',
+    `* **Benefícios:** ${e.beneficios || '-'}`,
+    `* **Desafios e Limitações:** ${e.desafios_limitacoes || '-'}`,
+    '',
+    '## Q4 — Neurodivergência e Acessibilidade',
+    '',
+    e.neurodivergencia_acessibilidade || 'Não abordado',
+    ''
+  );
+
+  return linhas.join('\n');
+}
+
+function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSaida: string): void {
+  const csv: string[] = [
+    'ID;Titulo;Ano;Origem_Anthropic;Origem_Gemini;Complementado_Gemini;Notas_Consolidacao;Qtd_Metricas;Beneficios;Desafios_Limitacoes;Neurodivergencia',
+  ];
+
+  const md: string[] = [
+    '# Tabela Consolidada de Extração (Pós-Veredito: Anthropic + Complementação Gemini)',
+    '',
+    `Total de artigos consolidados: **${dossies.length}**`,
+    '',
+    '| ID | Título | Ano | Métricas | Complementado pelo Gemini | Notas |',
+    '| :---: | :--- | :---: | :---: | :---: | :--- |',
+  ];
+
+  for (const d of dossies) {
+    const e = d.extracaoConsolidada;
+    const qtdMetricas = e.inventario_metricas?.length || 0;
+    const titulo = (e.titulo_artigo || d.titulo).replace(/\|/g, '/');
+    const notas = d.notasConsolidacao.replace(/\|/g, '/');
+
+    md.push(`| ${d.id} | ${titulo} | ${e.ano || '-'} | ${qtdMetricas} | ${d.complementadoPeloGemini ? 'Sim' : 'Não'} | ${notas} |`);
+
+    csv.push([
+      escaparCsv(d.id),
+      escaparCsv(e.titulo_artigo || d.titulo),
+      escaparCsv(String(e.ano || '')),
+      escaparCsv(d.origemAnthropic),
+      escaparCsv(d.origemGemini),
+      escaparCsv(d.complementadoPeloGemini ? 'Sim' : 'Não'),
+      escaparCsv(d.notasConsolidacao),
+      escaparCsv(String(qtdMetricas)),
+      escaparCsv(e.beneficios || ''),
+      escaparCsv(e.desafios_limitacoes || ''),
+      escaparCsv(e.neurodivergencia_acessibilidade || ''),
+    ].join(';'));
+  }
+
+  fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.md'), md.join('\n'), 'utf8');
+  fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.csv'), '\uFEFF' + csv.join('\n'), 'utf8');
+}
+
+// ============================================================================
+// Fluxo Principal
+// ============================================================================
+
+async function main(): Promise<void> {
+  const args = process.argv.slice(2);
+  const dryRun = args.includes('--dry-run');
+  const forcar = args.includes('--forcar') || args.includes('-f');
+  const idAlvo = args.find(a => !a.startsWith('-'));
+
+  const raiz = process.cwd();
+  const caminhoVeredito = path.join(raiz, 'resultados', 'comparacoes', 'todos_artigos_pos_veredito.csv');
+  const pastaArtigos = path.join(raiz, 'artigos');
+  const pastaPromptExtracao = path.join(raiz, 'prompts', 'passada3_extracao.txt');
+  const pastaCacheAnthropic = path.join(raiz, 'resultados', 'anthropic', 'dados');
+  const pastaCacheGemini = path.join(raiz, 'resultados', 'gemini', 'dados');
+
+  const pastaSaida = path.join(raiz, 'resultados', 'extracao_final');
+  const pastaSaidaDados = path.join(pastaSaida, 'dados');
+  const pastaSaidaDossies = path.join(pastaSaida, 'dossies');
+  const pastaExtraAnthropic = path.join(pastaSaida, 'cache_anthropic_pos_veredito');
+  const pastaExtraGemini = path.join(pastaSaida, 'cache_gemini_pos_veredito');
+
+  let aceitos = carregarIdsAceitosVeredito(caminhoVeredito);
+  if (idAlvo) {
+    aceitos = aceitos.filter(a => a.id === idAlvo);
+  }
+
+  const todosPdfs = ArtigoService.listarArtigos(pastaArtigos);
+  const mapaPdfs = new Map<string, ArtigoInfo>();
+  for (const pdf of todosPdfs) {
+    mapaPdfs.set(pdf.id, pdf);
+  }
+
+  console.log('========================================================================');
+  console.log('  EXTRAÇÃO CONSOLIDADA PÓS-VEREDITO (ANTHROPIC + COMPLEMENTAÇÃO GEMINI)');
+  console.log(`  Artigos aceitos no veredito final: ${aceitos.length}`);
+  console.log('========================================================================');
+
+  if (dryRun) {
+    let faltamAnthropic = 0;
+    let faltamGemini = 0;
+    let jaConsolidados = 0;
+
+    for (const item of aceitos) {
+      const temA = Boolean(buscarExtracaoEmCache(pastaCacheAnthropic, item.id) || buscarExtracaoEmCache(pastaExtraAnthropic, item.id));
+      const temG = Boolean(buscarExtracaoEmCache(pastaCacheGemini, item.id) || buscarExtracaoEmCache(pastaExtraGemini, item.id));
+      const arqCons = path.join(pastaSaidaDados, `${item.id}_consolidado.json`);
+      const temCons = fs.existsSync(arqCons);
+      if (!temA) faltamAnthropic++;
+      if (!temG) faltamGemini++;
+      if (temCons) jaConsolidados++;
+      console.log(`- ID ${item.id.padEnd(9)} | Anthropic: ${temA ? '✅' : '⏳ nova chamada'} | Gemini: ${temG ? '✅' : '⏳ nova chamada'} | Consolidado: ${temCons ? '✅' : '⏳'}`);
+    }
+
+    console.log('\nResumo (--dry-run):');
+    console.log(`- Novas extrações Anthropic necessárias: ${faltamAnthropic}`);
+    console.log(`- Novas extrações Gemini necessárias:    ${faltamGemini}`);
+    console.log(`- Já consolidados em cache:              ${jaConsolidados}/${aceitos.length}`);
+    return;
+  }
+
+  [pastaSaida, pastaSaidaDados, pastaSaidaDossies, pastaExtraAnthropic, pastaExtraGemini].forEach(d => {
+    if (!fs.existsSync(d)) fs.mkdirSync(d, { recursive: true });
+  });
+
+  const promptExtracao = ArtigoService.carregarPrompt(pastaPromptExtracao);
+  const delayMs = parseInt(process.env.DELAY_ENTRE_REQUISICOES_MS || '3000', 10);
+
+  let llmAnthropic: ILlmService | null = null;
+  let llmGemini: ILlmService | null = null;
+
+  const obterAnthropic = () => {
+    if (!llmAnthropic) llmAnthropic = LlmFactory.criarServico('anthropic');
+    return llmAnthropic;
+  };
+  const obterGemini = () => {
+    if (!llmGemini) llmGemini = LlmFactory.criarServico('gemini');
+    return llmGemini;
+  };
+
+  const consolidados: ExtracaoConsolidadaDossie[] = [];
+
+  for (const item of aceitos) {
+    const caminhoConsolidado = path.join(pastaSaidaDados, `${item.id}_consolidado.json`);
+    if (fs.existsSync(caminhoConsolidado) && !forcar) {
+      console.log(`⚡ [ID ${item.id}] Consolidação já carregada do cache.`);
+      const existente = JSON.parse(fs.readFileSync(caminhoConsolidado, 'utf8')) as ExtracaoConsolidadaDossie;
+      consolidados.push(existente);
+      continue;
+    }
+
+    const pdf = mapaPdfs.get(item.id);
+    if (!pdf) {
+      console.warn(`⚠️ [ID ${item.id}] PDF não encontrado em artigos/. Pulando.`);
+      continue;
+    }
+
+    console.log(`\n📄 [ID ${item.id}] ${pdf.nomeArquivo}`);
+
+    // 1) Anthropic (Base principal)
+    let extracaoA = buscarExtracaoEmCache(pastaCacheAnthropic, item.id)
+      || buscarExtracaoEmCache(pastaExtraAnthropic, item.id);
+    let origemA: ExtracaoConsolidadaDossie['origemAnthropic'] = extracaoA ? 'CACHE_PASSADA3' : 'FALHA';
+
+    if (!extracaoA) {
+      try {
+        console.log('   🟠 Executando Passada 3 com Anthropic (artigo aceito no veredito final)...');
+        extracaoA = await obterAnthropic().executarPassada3Extracao(pdf, promptExtracao);
+        origemA = 'NOVA_EXTRACAO';
+        fs.writeFileSync(
+          path.join(pastaExtraAnthropic, `${item.id}_extracao.json`),
+          JSON.stringify({ id: item.id, extracao: extracaoA }, null, 2),
+          'utf8'
+        );
+        await delay(delayMs);
+      } catch (err: any) {
+        console.error(`   ❌ Falha na extração Anthropic (ID ${item.id}): ${err.message}`);
+      }
+    } else {
+      console.log('   🟠 Anthropic carregado do cache.');
+    }
+
+    // 2) Gemini (Complementação)
+    let extracaoG = buscarExtracaoEmCache(pastaCacheGemini, item.id)
+      || buscarExtracaoEmCache(pastaExtraGemini, item.id);
+    let origemG: ExtracaoConsolidadaDossie['origemGemini'] = extracaoG ? 'CACHE_PASSADA3' : 'FALHA';
+
+    if (!extracaoG) {
+      try {
+        console.log('   🔷 Executando Passada 3 com Gemini...');
+        extracaoG = await obterGemini().executarPassada3Extracao(pdf, promptExtracao);
+        origemG = 'NOVA_EXTRACAO';
+        fs.writeFileSync(
+          path.join(pastaExtraGemini, `${item.id}_extracao.json`),
+          JSON.stringify({ id: item.id, extracao: extracaoG }, null, 2),
+          'utf8'
+        );
+        await delay(delayMs);
+      } catch (err: any) {
+        console.error(`   ❌ Falha na extração Gemini (ID ${item.id}): ${err.message}`);
+      }
+    } else {
+      console.log('   🔷 Gemini carregado do cache.');
+    }
+
+    if (!extracaoA && !extracaoG) {
+      console.error(`   ❌ Nenhuma extração disponível para o artigo ${item.id}.`);
+      continue;
+    }
+
+    // 3) Consolidação semântica
+    console.log('   ⚖️  Consolidando Anthropic (base) + Gemini (complementação)...');
+    const resultado = await consolidarExtracoes(item.id, extracaoA, extracaoG);
+
+    const dossieFinal: ExtracaoConsolidadaDossie = {
+      id: item.id,
+      titulo: resultado.consolidada.titulo_artigo || item.titulo,
+      nomeArquivo: pdf.nomeArquivo,
+      origemAnthropic: origemA,
+      origemGemini: origemG,
+      complementadoPeloGemini: resultado.complementado,
+      notasConsolidacao: resultado.notas,
+      extracaoAnthropic: extracaoA || undefined,
+      extracaoGemini: extracaoG || undefined,
+      extracaoConsolidada: resultado.consolidada,
+      dataConsolidacao: new Date().toISOString(),
+    };
+
+    fs.writeFileSync(caminhoConsolidado, JSON.stringify(dossieFinal, null, 2), 'utf8');
+    fs.writeFileSync(
+      path.join(pastaSaidaDossies, `${item.id}_${pdf.nomeArquivo.replace(/\.pdf$/i, '')}.md`),
+      gerarMarkdownDossie(dossieFinal),
+      'utf8'
+    );
+
+    consolidados.push(dossieFinal);
+    console.log(`   ✅ Consolidado (${resultado.complementado ? 'com complementação do Gemini' : 'base Anthropic'}).`);
+    await delay(1000);
+  }
+
+  salvarTabelasConsolidadas(consolidados, pastaSaida);
+  console.log(`\n🎉 Concluído! ${consolidados.length} artigo(s) consolidados em resultados/extracao_final/`);
+}
+
+main().catch(err => {
+  console.error('❌ Erro na extração pós-veredito:', err);
+  process.exit(1);
+});
