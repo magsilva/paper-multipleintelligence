@@ -234,7 +234,6 @@ async function chamarLlmJuiz(prompt: string): Promise<string> {
     const res = await client.messages.create({
       model: modelName,
       max_tokens: 4096,
-      temperature: 0.1,
       messages: [{ role: 'user', content: prompt }],
     });
     const bloco = res.content.find(c => c.type === 'text');

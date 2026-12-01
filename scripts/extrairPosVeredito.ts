@@ -111,14 +111,71 @@ function buscarExtracaoEmCache(pastaDados: string, id: string): ExtracaoResultad
 // Consolidação Semântica (Anthropic Principal + Complementação Gemini)
 // ============================================================================
 
-async function chamarLlmConsolidacao(prompt: string): Promise<string> {
-  if (process.env.ANTHROPIC_API_KEY) {
+function extrairJsonSeguro<T>(textoBruto: string): T {
+  const tentarParse = (str: string): T => {
+    const limpo = str.replace(/,\s*([\]}])/g, '$1');
+    return JSON.parse(limpo) as T;
+  };
+
+  try {
+    return tentarParse(textoBruto.trim());
+  } catch {}
+
+  const matchBloco = textoBruto.match(/```(?:json)?\s*([\s\S]*?)\s*```/);
+  if (matchBloco?.[1]) {
+    try {
+      return tentarParse(matchBloco[1].trim());
+    } catch {}
+  }
+
+  const primeiro = textoBruto.indexOf('{');
+  const ultimo = textoBruto.lastIndexOf('}');
+  if (primeiro !== -1 && ultimo > primeiro) {
+    try {
+      return tentarParse(textoBruto.substring(primeiro, ultimo + 1));
+    } catch {}
+  }
+
+  if (primeiro !== -1) {
+    let sub = textoBruto.substring(primeiro).trim();
+    let inString = false;
+    let escaped = false;
+    const stack: string[] = [];
+    for (let i = 0; i < sub.length; i++) {
+      const c = sub[i];
+      if (escaped) {
+        escaped = false;
+        continue;
+      }
+      if (c === '\\' && inString) {
+        escaped = true;
+        continue;
+      }
+      if (c === '"') {
+        inString = !inString;
+      } else if (!inString) {
+        if (c === '{') stack.push('}');
+        else if (c === '[') stack.push(']');
+        else if ((c === '}' || c === ']') && stack[stack.length - 1] === c) stack.pop();
+      }
+    }
+    if (inString) sub += '"';
+    sub = sub.replace(/,\s*([\]}])/g, '$1').replace(/,\s*$/, '');
+    while (stack.length > 0) sub += stack.pop();
+    sub = sub.replace(/,\s*([\]}])/g, '$1');
+    return tentarParse(sub);
+  }
+
+  throw new Error(`Resposta não contém JSON válido: ${textoBruto.substring(0, 200)}`);
+}
+
+async function chamarLlmConsolidacao(prompt: string, forcarGemini = false): Promise<string> {
+  if (!forcarGemini && process.env.ANTHROPIC_API_KEY) {
     const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
     const modelName = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest';
     const res = await client.messages.create({
       model: modelName,
-      max_tokens: 8192,
-      temperature: 0.1,
+      max_tokens: 16384,
       messages: [{ role: 'user', content: prompt }],
     });
     const bloco = res.content.find(c => c.type === 'text');
@@ -197,9 +254,19 @@ Retorne ESTRITAMENTE um JSON válido com esta estrutura:
   }
 }`;
 
-  const bruto = await chamarLlmConsolidacao(prompt);
-  const limpo = bruto.replace(/^```json\s*/i, '').replace(/```\s*$/i, '').trim();
-  const parsed = JSON.parse(limpo);
+  let parsed: any;
+  try {
+    const bruto = await chamarLlmConsolidacao(prompt, false);
+    parsed = extrairJsonSeguro(bruto);
+  } catch (err: any) {
+    if (process.env.GEMINI_API_KEY) {
+      console.warn(`   ⚠️ Falha ao consolidar via Anthropic (${err.message}). Tentando fallback via Gemini...`);
+      const brutoFallback = await chamarLlmConsolidacao(prompt, true);
+      parsed = extrairJsonSeguro(brutoFallback);
+    } else {
+      throw err;
+    }
+  }
 
   return {
     consolidada: parsed.extracao as ExtracaoResultado,
