@@ -12,6 +12,8 @@
     "comparar:gemini": "node scripts/compararGabarito.ts --gemini",
     "comparar:anthropic": "node scripts/compararGabarito.ts --anthropic",
     "comparar:ias": "node scripts/compararIas.ts",
+    "comparar:extracao": "node scripts/compararExtracao.ts",
+    "validar:extracao": "node scripts/compararExtracao.ts --juiz",
     "veredito": "node scripts/juizVeredito.ts",
     "arbitrar": "node scripts/juizVeredito.ts",
     "exportar:sheets": "node scripts/gerarPlanilhaGabaritoIa.ts",
