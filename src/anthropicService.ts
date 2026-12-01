@@ -267,7 +267,7 @@ Nome do Arquivo: ${artigo.nomeArquivo}
 Lembre-se: Extraia o título original completo, o inventário minucioso de métricas, as tabelas cruzadas com TIM e Adaptações, e as melhores adaptações observadas.
 `;
     const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}`;
-    const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 8192);
+    const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 16384);
     return this.extrairJsonSeguro<ExtracaoResultado>(respostaTexto);
   }
 }

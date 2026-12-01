@@ -379,6 +379,68 @@ function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSa
 
   fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.md'), md.join('\n'), 'utf8');
   fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.csv'), '\uFEFF' + csv.join('\n'), 'utf8');
+
+  // Tabela detalhada de todas as métricas (uma linha por métrica)
+  const metCsv: string[] = [
+    'ID_Artigo;Titulo_Artigo;Ano;Metrica;Descricao;Como_Foi_Utilizada;Inteligencias_TIM_Associadas',
+  ];
+  const metMd: string[] = [
+    '# Inventário Consolidado de Métricas (Pós-Veredito)',
+    '',
+    `Total de artigos: **${dossies.length}**`,
+    '',
+    '| ID | Métrica | Descrição | Como foi Utilizada | Inteligências TIM |',
+    '| :---: | :--- | :--- | :--- | :--- |',
+  ];
+
+  let totalMetricas = 0;
+  for (const d of dossies) {
+    const e = d.extracaoConsolidada;
+    const titulo = e.titulo_artigo || d.titulo;
+    const relacoes = e.relacao_metricas_tim || [];
+
+    for (const m of e.inventario_metricas || []) {
+      totalMetricas++;
+      const nomeLower = (m.nome || '').toLowerCase();
+      const intsMatched = new Set<string>();
+
+      for (const r of relacoes) {
+        const rLower = (r.metrica || '').toLowerCase();
+        const prefixo = nomeLower.split(/[\s(:–-]/)[0];
+        if (
+          rLower.includes(nomeLower)
+          || nomeLower.includes(rLower)
+          || (prefixo.length >= 3 && rLower.includes(prefixo))
+        ) {
+          for (const intel of r.inteligencias_relacionadas || []) {
+            if (intel) intsMatched.add(intel.trim());
+          }
+        }
+      }
+
+      const timStr = intsMatched.size > 0 ? Array.from(intsMatched).join(', ') : '-';
+
+      metMd.push(
+        `| ${d.id} | **${(m.nome || '-').replace(/\|/g, '/')}** | ${(m.descricao || '-').replace(/\|/g, '/')} | ${(m.como_foi_utilizada || '-').replace(/\|/g, '/')} | ${timStr.replace(/\|/g, '/')} |`
+      );
+
+      metCsv.push([
+        escaparCsv(d.id),
+        escaparCsv(titulo),
+        escaparCsv(String(e.ano || '')),
+        escaparCsv(m.nome || ''),
+        escaparCsv(m.descricao || ''),
+        escaparCsv(m.como_foi_utilizada || ''),
+        escaparCsv(timStr),
+      ].join(';'));
+    }
+  }
+
+  metMd[2] = `Total de artigos: **${dossies.length}** | Total de métricas extraídas: **${totalMetricas}**`;
+
+  fs.writeFileSync(path.join(pastaSaida, 'tabela_metricas_consolidadas.md'), metMd.join('\n'), 'utf8');
+  fs.writeFileSync(path.join(pastaSaida, 'tabela_metricas_consolidadas.csv'), '\uFEFF' + metCsv.join('\n'), 'utf8');
+  console.log(`✅ Tabela de métricas gerada (${totalMetricas} métricas): ${path.join(pastaSaida, 'tabela_metricas_consolidadas.csv')}`);
 }
 
 // ============================================================================
@@ -562,8 +624,20 @@ async function main(): Promise<void> {
     await delay(1000);
   }
 
-  salvarTabelasConsolidadas(consolidados, pastaSaida);
-  console.log(`\n🎉 Concluído! ${consolidados.length} artigo(s) consolidados em resultados/extracao_final/`);
+  const todosSalvos: ExtracaoConsolidadaDossie[] = fs.readdirSync(pastaSaidaDados)
+    .filter(f => f.endsWith('_consolidado.json'))
+    .map(f => JSON.parse(fs.readFileSync(path.join(pastaSaidaDados, f), 'utf8')) as ExtracaoConsolidadaDossie)
+    .sort((a, b) => {
+      const snowA = /^SNOW-(\d+)$/i.exec(a.id);
+      const snowB = /^SNOW-(\d+)$/i.exec(b.id);
+      if (!snowA && !snowB) return parseInt(a.id, 10) - parseInt(b.id, 10);
+      if (snowA && !snowB) return 1;
+      if (!snowA && snowB) return -1;
+      return parseInt(snowA![1], 10) - parseInt(snowB![1], 10);
+    });
+
+  salvarTabelasConsolidadas(todosSalvos, pastaSaida);
+  console.log(`\n🎉 Concluído! ${todosSalvos.length} artigo(s) consolidados em resultados/extracao_final/`);
 }
 
 main().catch(err => {
