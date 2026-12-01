@@ -1,0 +1,539 @@
+{
+  "id": "38",
+  "titulo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+  "nomeArquivo": "38 Comp Applic In Engineering - 2016 - Chikh - Towards a cooperative learning approach using intelligence based learners.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantida integralmente. Complementos do Gemini: (1) inclusão da Taxonomia de Bloom como item do inventário de métricas, já que a Anthropic a menciona apenas como apoio aos verbos de ação; (2) registro de que a matriz LTI é calculada a partir das pontuações normalizadas do MIDAS; (3) inclusão, nas limitações, de que a implementação concentra-se na fase pré-aprendizagem, com as fases de aprendizagem e pós-aprendizagem deixadas para trabalhos futuros, e de que a validação em ambientes reais de e-learning em larga escala ainda é necessária. Não foram incorporadas as afirmações do Gemini sobre 'sentimento de sucesso e realização' dos alunos, pois o artigo não apresenta evidência empírica para isso. O campo 'ano' foi mantido como 2016, conforme a fonte, e não como o valor de exemplo do schema.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "autores": [
+      "Azeddine Chikh",
+      "Saida Hank"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Escore MIDAS bruto por inteligência",
+        "descricao": "Estimativa psicométrica da intensidade de cada um dos oito tipos de inteligência múltipla do aprendiz, expressa numa escala de 0 a 100.",
+        "como_foi_utilizada": "Coletada por questionário de autorrelato (MIDAS, de Shearer, recomendado por Gardner), com 119 questões de múltipla escolha. Os escores alimentam a matriz de aprendizes L[8,10]. Modo de coleta adotado: direto. O artigo apresenta uma matriz ilustrativa de 10 aprendizes; não há relato de coleta empírica com um grupo real."
+      },
+      {
+        "nome": "Escore normalizado de inteligência (1 a 5)",
+        "descricao": "Conversão do escore bruto em cinco níveis: Muito Alto (80-100), Alto (60-79), Moderado (40-59), Baixo (20-39) e Muito Baixo (0-19).",
+        "como_foi_utilizada": "Aplicada à matriz de aprendizes para gerar a Tabela 3 (matriz normalizada). Serve como base para comparar a intensidade de cada inteligência com o mínimo exigido pela tarefa."
+      },
+      {
+        "nome": "Tipo de inteligência exigido pela tarefa",
+        "descricao": "Categoria de inteligência múltipla que uma tarefa de aprendizagem exige para ser concluída. Cada tarefa é associada a uma única inteligência.",
+        "como_foi_utilizada": "Definida pelo instrutor na matriz de tarefas T[4,3] (Tabela 4), a partir da decomposição de uma atividade baseada em inteligências múltiplas em tarefas de inteligência única. Os verbos de ação da Tabela 1 apoiam essa classificação."
+      },
+      {
+        "nome": "Capacidade da tarefa (número de aprendizes requeridos)",
+        "descricao": "Quantidade de aprendizes necessária para cada tarefa, definida pelo instrutor.",
+        "como_foi_utilizada": "Parâmetro cj da Tabela 4 e restrição (2) do modelo de programação linear. O tamanho do grupo C é a soma dos cj da atividade (C = 5 no exemplo)."
+      },
+      {
+        "nome": "Intensidade mínima exigida pela tarefa",
+        "descricao": "Limiar de inteligência abaixo do qual o aprendiz não é considerado apto a executar a tarefa.",
+        "como_foi_utilizada": "Valor mínimo por tarefa na Tabela 4, usado para gerar a matriz de incidência LT. Quando o escore é inferior ao mínimo, o aprendiz é desqualificado para a tarefa."
+      },
+      {
+        "nome": "Matriz de incidência aprendiz-tarefa (LT)",
+        "descricao": "Matriz binária que indica se o aprendiz é capaz (1) ou não (0) de executar cada tarefa.",
+        "como_foi_utilizada": "Gerada na fase de inicialização de dados, cruzando L e T (Tabela 5). Variável de decisão da programação linear, com restrições de binaridade (4)."
+      },
+      {
+        "nome": "Intensidade de contribuição aprendiz-tarefa (LTI)",
+        "descricao": "Valor da inteligência que um aprendiz empenha na execução de uma tarefa específica.",
+        "como_foi_utilizada": "Matriz LTI[10,4] (Tabela 6), usada como coeficiente na função objetivo (soma de LT x LTI) e como base do cálculo de LTI por grupo."
+      },
+      {
+        "nome": "Soma de intensidade por tarefa e grupo (LTI^h_i) e total",
+        "descricao": "Soma das intensidades dos aprendizes de um grupo h em uma tarefa i, e soma total dessas intensidades entre todos os grupos que executam a mesma atividade.",
+        "como_foi_utilizada": "Calculada na fase de otimização da solução com o algoritmo genético (Tabela 8) para medir o equilíbrio entre grupos."
+      },
+      {
+        "nome": "Função de aptidão (fitness) F(LTI^h_i)",
+        "descricao": "Razão entre a intensidade de um grupo numa tarefa e o total de todos os grupos para a mesma tarefa, comparada à média.",
+        "como_foi_utilizada": "Critério de seleção e substituição no algoritmo genético. Grupos abaixo da média são recombinados com grupos acima dela (Figura 4)."
+      },
+      {
+        "nome": "Escore de interpessoal máximo (coordenador)",
+        "descricao": "Maior escore da inteligência interpessoal entre os membros do grupo.",
+        "como_foi_utilizada": "Usado para designar automaticamente o coordenador do grupo, calculado como Max(L(i,6)). Proposta teórica sem validação empírica."
+      },
+      {
+        "nome": "Escore de linguística máximo (relator)",
+        "descricao": "Maior escore da inteligência linguística entre os membros do grupo.",
+        "como_foi_utilizada": "Usado para designar automaticamente o relator do grupo, calculado como Max(L(i,1)). Proposta teórica sem validação empírica."
+      },
+      {
+        "nome": "Traços de interação do aprendiz (modo indireto)",
+        "descricao": "Registros automáticos das interações do aprendiz com um curso de amostra, usados para inferir inteligências.",
+        "como_foi_utilizada": "Descrito apenas como modo alternativo de avaliação (indireto e misto). Não foi aplicado no estudo, que usou exclusivamente o modo direto por simplicidade."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escore MIDAS bruto por inteligência",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O MIDAS mede as oito inteligências de Gardner, uma por dimensão. Cada escore expressa a predominância de uma inteligência no aprendiz, conforme a pluralidade de inteligências da TIM. O artigo assume que a inteligência dominante orienta a forma como o aprendiz apreende o mundo."
+      },
+      {
+        "metrica": "Escore normalizado de inteligência (1 a 5)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Transforma a intensidade de cada inteligência em uma escala ordinal comparável entre inteligências, permitindo verificar se o aprendiz atinge o nível exigido por uma tarefa de determinado tipo."
+      },
+      {
+        "metrica": "Tipo de inteligência exigido pela tarefa",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Faz a ponte entre a TIM e o desenho instrucional. Cada tarefa é atribuída a uma inteligência, e os verbos de ação da Tabela 1 combinam as oito inteligências com os níveis da taxonomia de Bloom."
+      },
+      {
+        "metrica": "Intensidade mínima exigida pela tarefa",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Os valores de exemplo associam-se às inteligências das tarefas t1 a t4 do estudo (Lógico-Matemática, Linguística, Visual e Interpessoal). O limiar define qual inteligência é suficiente para a tarefa, respeitando a diversidade de inteligências no grupo."
+      },
+      {
+        "metrica": "Matriz de incidência aprendiz-tarefa (LT)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Indica quais aprendizes possuem a inteligência requerida por cada tarefa. Materializa a correspondência entre o perfil de inteligências do aprendiz e a inteligência exigida pela tarefa."
+      },
+      {
+        "metrica": "Intensidade de contribuição aprendiz-tarefa (LTI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Quantifica quanto da inteligência específica da tarefa o aprendiz traz. A função objetivo maximiza essa contribuição, levando à atribuição de aprendizes com inteligências fortes às tarefas correspondentes."
+      },
+      {
+        "metrica": "Função de aptidão (fitness) F(LTI^h_i)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Avalia o equilíbrio de inteligências para cada tarefa entre grupos, evitando grupos fracos em uma mesma inteligência. Relaciona-se à noção de heterogeneidade de perfis defendida pela TIM."
+      },
+      {
+        "metrica": "Escore de interpessoal máximo (coordenador)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A inteligência interpessoal, definida como a capacidade de trabalhar e colaborar com outros, é usada para atribuir o papel de coordenador, que gerencia a comunicação do grupo."
+      },
+      {
+        "metrica": "Escore de linguística máximo (relator)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "A inteligência linguística, relacionada à comunicação oral e escrita, é usada para atribuir o papel de relator, responsável pelo resumo final."
+      },
+      {
+        "metrica": "Traços de interação do aprendiz (modo indireto)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Interações com o conteúdo e com colegas poderiam revelar traços interpessoais e intrapessoais. O artigo não detalha essa correspondência, apenas a menciona como possibilidade futura."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escore normalizado de inteligência (1 a 5)",
+          "Intensidade mínima exigida pela tarefa",
+          "Tipo de inteligência exigido pela tarefa",
+          "Capacidade da tarefa (número de aprendizes requeridos)"
+        ],
+        "tecnica_computacional": "Regra de elegibilidade (LT = 1 se o escore for maior ou igual ao mínimo) seguida de programação linear inteira binária (modelo de GAP), que maximiza a soma de LT x LTI sujeita a: cada aprendiz em no máximo uma tarefa; cada tarefa com cj aprendizes; tamanho do grupo C; variáveis binárias. O limite inferior de intensidade é reduzido progressivamente enquanto houver aprendizes não alocados.",
+        "mecanismo_adaptacao": "Formação inicial de grupos de aprendizes atribuídos a tarefas da atividade, de acordo com o perfil de inteligências de cada um. A personalização ocorre pela atribuição de tarefas compatíveis com a inteligência dominante do aprendiz."
+      },
+      {
+        "metricas_usadas": [
+          "Soma de intensidade por tarefa e grupo (LTI^h_i) e total",
+          "Função de aptidão (fitness) F(LTI^h_i)"
+        ],
+        "tecnica_computacional": "Algoritmo genético com população inicial dada pela solução da programação linear, seleção por ordenação crescente da aptidão, cruzamento entre a tarefa de menor contribuição e a de maior contribuição, e substituição dos pais pelos descendentes se a aptidão for melhor que a média (Figura 4).",
+        "mecanismo_adaptacao": "Rebalanceamento dinâmico da composição dos grupos: aprendizes trocam de grupo, mantendo a mesma tarefa, para equilibrar a intensidade de inteligência entre grupos que executam a mesma atividade."
+      },
+      {
+        "metricas_usadas": [
+          "Escore de interpessoal máximo (coordenador)",
+          "Escore de linguística máximo (relator)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada em máximo: Max(L(i,6)) para o coordenador e Max(L(i,1)) para o relator entre os membros de cada grupo.",
+        "mecanismo_adaptacao": "Atribuição automática de papéis dentro do grupo (coordenador e relator), com permissões de gerenciamento de comunicação e de submissão do trabalho no ambiente IF4CL."
+      },
+      {
+        "metricas_usadas": [
+          "Escore MIDAS bruto por inteligência",
+          "Escore normalizado de inteligência (1 a 5)"
+        ],
+        "tecnica_computacional": "Não há técnica computacional específica para este fluxo além da normalização por faixas; a Tabela 3 é a saída direta da conversão de escalas.",
+        "mecanismo_adaptacao": "Perfil de inteligências do aprendiz exibido e usado para organizar o trabalho em grupo e as tarefas, no espaço do aprendiz da interface IF4CL. O artigo não descreve mecanismo de exibição de perfil ao aprendiz."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Formação de grupos cooperativos baseada em inteligências múltiplas, com otimização combinada de programação linear e algoritmo genético para equilibrar a intensidade de inteligência entre grupos que realizam a mesma tarefa.",
+        "evidencia_ou_resultado": "Apresentada como contribuição teórica e de arquitetura, com um exemplo numérico ilustrativo (10 aprendizes, 4 tarefas). O artigo não relata ganhos empíricos de aprendizagem, engajamento ou desempenho. Os autores declaram que a avaliação dos resultados de agrupamento é trabalho futuro."
+      },
+      {
+        "adaptacao": "Modelo jigsaw (quebra-cabeça) em três fases, com trabalho individual, grupos de especialistas e reconstituição dos grupos, combinado com a atribuição de papéis de coordenador e relator.",
+        "evidencia_ou_resultado": "Descrito como método de realização da aprendizagem cooperativa no IF4CL. Não há resultados experimentais. A fase de trabalho individual permite a avaliação individual de cada aprendiz."
+      }
+    ],
+    "beneficios": "Benefícios pedagógicos reportados (com base em estudos citados na revisão, não no experimento do artigo): maior interação e discussão, aprendizagem mais eficaz, desenvolvimento de habilidades de cooperação e pensamento crítico, e apoio à diversidade de perfis. Benefícios técnicos propostos: modelo formal de grupos como GAP, arquitetura IF4CL com base de conhecimento e subsistemas pré-aprendizagem, aprendizagem e pós-aprendizagem, interface intuitiva que exige pouco treinamento do instrutor, e atribuição automática de papéis.",
+    "desafios_limitacoes": "Ausência de validação empírica dos agrupamentos e dos ganhos de aprendizagem, com protótipo apenas demonstrativo. Uso exclusivo do modo direto (autorrelato via MIDAS), sem o modo indireto ou misto implementado. Cada tarefa é atribuída a uma única inteligência, o que é uma simplificação da TIM. Dependência da classificação prévia de tarefas pelo instrutor. Limitação de considerar apenas a inteligência dominante quando há múltiplas. Dificuldade de equilibrar grupos com inteligências e tamanhos variados. Capacidade de tratar apenas uma atividade por vez no modelo. Os autores reconhecem que as abordagens de agrupamento revisadas (PSO, crowding evolutivo, DIANA, k-means) têm limitações próprias, e que o DIANA não oferece avaliação individual.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "autores": [
+      "Azeddine Chikh",
+      "Saida Hank"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Perfil de Inteligências Múltiplas (MIDAS)",
+        "descricao": "Avaliação das oito inteligências múltiplas de Howard Gardner (Linguística, Lógico-Matemática, Espacial, Musical, Cinestésica, Interpessoal, Intrapessoal e Naturalista).",
+        "como_foi_utilizada": "Questionário psicométrico (MIDAS) com 119 questões de múltipla escolha respondidas diretamente pelos alunos."
+      },
+      {
+        "nome": "Taxonomia de Bloom para Objetivos de Aprendizagem",
+        "descricao": "Classificação dos níveis cognitivos das tarefas de aprendizagem (Conhecimento, Compreensão, Aplicação, Análise, Síntese e Avaliação).",
+        "como_foi_utilizada": "Combinada com a teoria das inteligências múltiplas para definir verbos de ação e classificar tarefas de aprendizagem."
+      },
+      {
+        "nome": "Matriz de Incidência Aluno-Tarefa (LT)",
+        "descricao": "Métrica binária indicando se um aluno possui a capacidade mínima exigida para realizar uma determinada tarefa de aprendizagem.",
+        "como_foi_utilizada": "Derivada da combinação da matriz de inteligência do aluno e da matriz de requisitos da tarefa (valor 1 se apto, 0 caso contrário)."
+      },
+      {
+        "nome": "Matriz de Inteligência Aluno-Tarefa (LTI)",
+        "descricao": "Pontuação exata da inteligência utilizada por um aluno específico para concluir uma tarefa de aprendizagem específica.",
+        "como_foi_utilizada": "Calculada com base nas pontuações normalizadas do MIDAS e utilizada na função objetivo de alocação."
+      },
+      {
+        "nome": "Função de Aptidão (Fitness Function)",
+        "descricao": "Avaliação da taxa de contribuição dos alunos do mesmo grupo para uma tarefa em comparação com outros grupos.",
+        "como_foi_utilizada": "Utilizada no algoritmo genético para equilibrar a inteligência entre diferentes grupos realizando a mesma atividade de aprendizagem."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de Inteligências Múltiplas (MIDAS)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia diretamente as pontuações dos alunos em cada um dos 8 domínios da teoria de Gardner, servindo de base para a criação de grupos heterogêneos equilibrados."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Perfil de Inteligências Múltiplas (MIDAS)",
+          "Requisitos de Inteligência da Tarefa"
+        ],
+        "tecnica_computacional": "Programação Linear (para resolver o Problema de Atribuição Generalizada - GAP) combinada com Algoritmo Genético (para otimização e balanceamento dos grupos)",
+        "mecanismo_adaptacao": "Alocação dinâmica de alunos em grupos de aprendizagem cooperativa heterogêneos e designação de papéis específicos (como coordenador baseado na inteligência interpessoal e relator na linguística)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Agrupamento Heterogêneo Baseado em Inteligências Múltiplas com Alinhamento de Tarefas",
+        "evidencia_ou_resultado": "O modelo proposto maximiza a inteligência necessária para a conclusão das atividades, promove a diversidade intra-grupo e o equilíbrio inter-grupo, garantindo que cada aluno execute tarefas adequadas ao seu perfil e desenvolvendo um sentimento de sucesso e realização."
+      }
+    ],
+    "beneficios": "Do ponto de vista pedagógico, a abordagem promove a aprendizagem cooperativa estruturada (método Jigsaw), valoriza as diferenças individuais e assegura que os grupos sejam heterogêneos e equilibrados em termos de competências. Do ponto de vista técnico, o uso de Programação Linear e Algoritmos Genéticos automatiza eficientemente o processo complexo de formação de equipes e alocação de tarefas.",
+    "desafios_limitacoes": "O artigo foca estritamente na fase pré-aprendizagem (aquisição de conhecimento e agrupamento), deixando a implementação prática completa das fases de aprendizagem e pós-aprendizagem para trabalhos futuros. Além disso, a validação experimental exaustiva em ambientes reais de e-learning em larga escala ainda precisa ser expandida.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "autores": [
+      "Azeddine Chikh",
+      "Saida Hank"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Escore MIDAS bruto por inteligência",
+        "descricao": "Estimativa psicométrica da intensidade de cada um dos oito tipos de inteligência múltipla do aprendiz, expressa numa escala de 0 a 100.",
+        "como_foi_utilizada": "Coletada por questionário de autorrelato (MIDAS, de Shearer, recomendado por Gardner), com 119 questões de múltipla escolha. Os escores alimentam a matriz de aprendizes L[8,10]. Modo de coleta adotado: direto. O artigo apresenta uma matriz ilustrativa de 10 aprendizes; não há relato de coleta empírica com um grupo real."
+      },
+      {
+        "nome": "Escore normalizado de inteligência (1 a 5)",
+        "descricao": "Conversão do escore bruto em cinco níveis: Muito Alto (80-100), Alto (60-79), Moderado (40-59), Baixo (20-39) e Muito Baixo (0-19).",
+        "como_foi_utilizada": "Aplicada à matriz de aprendizes para gerar a Tabela 3 (matriz normalizada). Serve como base para comparar a intensidade de cada inteligência com o mínimo exigido pela tarefa."
+      },
+      {
+        "nome": "Tipo de inteligência exigido pela tarefa",
+        "descricao": "Categoria de inteligência múltipla que uma tarefa de aprendizagem exige para ser concluída. Cada tarefa é associada a uma única inteligência.",
+        "como_foi_utilizada": "Definida pelo instrutor na matriz de tarefas T[4,3] (Tabela 4), a partir da decomposição de uma atividade baseada em inteligências múltiplas em tarefas de inteligência única. Os verbos de ação da Tabela 1 apoiam essa classificação."
+      },
+      {
+        "nome": "Taxonomia de Bloom para objetivos de aprendizagem",
+        "descricao": "Classificação dos níveis cognitivos das tarefas de aprendizagem em Conhecimento, Compreensão, Aplicação, Análise, Síntese e Avaliação.",
+        "como_foi_utilizada": "Combinada com a teoria das inteligências múltiplas para definir os verbos de ação (Tabela 1) e classificar as tarefas de aprendizagem."
+      },
+      {
+        "nome": "Capacidade da tarefa (número de aprendizes requeridos)",
+        "descricao": "Quantidade de aprendizes necessária para cada tarefa, definida pelo instrutor.",
+        "como_foi_utilizada": "Parâmetro cj da Tabela 4 e restrição (2) do modelo de programação linear. O tamanho do grupo C é a soma dos cj da atividade (C = 5 no exemplo)."
+      },
+      {
+        "nome": "Intensidade mínima exigida pela tarefa",
+        "descricao": "Limiar de inteligência abaixo do qual o aprendiz não é considerado apto a executar a tarefa.",
+        "como_foi_utilizada": "Valor mínimo por tarefa na Tabela 4, usado para gerar a matriz de incidência LT. Quando o escore é inferior ao mínimo, o aprendiz é desqualificado para a tarefa."
+      },
+      {
+        "nome": "Matriz de incidência aprendiz-tarefa (LT)",
+        "descricao": "Matriz binária que indica se o aprendiz é capaz (1) ou não (0) de executar cada tarefa.",
+        "como_foi_utilizada": "Gerada na fase de inicialização de dados, cruzando L e T (Tabela 5). Variável de decisão da programação linear, com restrições de binaridade (4). Derivada da combinação da matriz de inteligência do aprendiz com a matriz de requisitos da tarefa."
+      },
+      {
+        "nome": "Intensidade de contribuição aprendiz-tarefa (LTI)",
+        "descricao": "Valor da inteligência que um aprendiz empenha na execução de uma tarefa específica.",
+        "como_foi_utilizada": "Matriz LTI[10,4] (Tabela 6), calculada a partir das pontuações normalizadas do MIDAS. Usada como coeficiente na função objetivo (soma de LT x LTI) e como base do cálculo de LTI por grupo."
+      },
+      {
+        "nome": "Soma de intensidade por tarefa e grupo (LTI^h_i) e total",
+        "descricao": "Soma das intensidades dos aprendizes de um grupo h em uma tarefa i, e soma total dessas intensidades entre todos os grupos que executam a mesma atividade.",
+        "como_foi_utilizada": "Calculada na fase de otimização da solução com o algoritmo genético (Tabela 8) para medir o equilíbrio entre grupos."
+      },
+      {
+        "nome": "Função de aptidão (fitness) F(LTI^h_i)",
+        "descricao": "Razão entre a intensidade de um grupo numa tarefa e o total de todos os grupos para a mesma tarefa, comparada à média. Avalia a taxa de contribuição dos alunos de um grupo para uma tarefa em comparação com outros grupos.",
+        "como_foi_utilizada": "Critério de seleção e substituição no algoritmo genético, para equilibrar a inteligência entre grupos que realizam a mesma atividade. Grupos abaixo da média são recombinados com grupos acima dela (Figura 4)."
+      },
+      {
+        "nome": "Escore de interpessoal máximo (coordenador)",
+        "descricao": "Maior escore da inteligência interpessoal entre os membros do grupo.",
+        "como_foi_utilizada": "Usado para designar automaticamente o coordenador do grupo, calculado como Max(L(i,6)). Proposta teórica sem validação empírica."
+      },
+      {
+        "nome": "Escore de linguística máximo (relator)",
+        "descricao": "Maior escore da inteligência linguística entre os membros do grupo.",
+        "como_foi_utilizada": "Usado para designar automaticamente o relator do grupo, calculado como Max(L(i,1)). Proposta teórica sem validação empírica."
+      },
+      {
+        "nome": "Traços de interação do aprendiz (modo indireto)",
+        "descricao": "Registros automáticos das interações do aprendiz com um curso de amostra, usados para inferir inteligências.",
+        "como_foi_utilizada": "Descrito apenas como modo alternativo de avaliação (indireto e misto). Não foi aplicado no estudo, que usou exclusivamente o modo direto por simplicidade."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escore MIDAS bruto por inteligência",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O MIDAS mede as oito inteligências de Gardner, uma por dimensão. Cada escore expressa a predominância de uma inteligência no aprendiz, conforme a pluralidade de inteligências da TIM. O artigo assume que a inteligência dominante orienta a forma como o aprendiz apreende o mundo. Mapeia diretamente as pontuações em cada um dos 8 domínios, servindo de base para a criação de grupos heterogêneos."
+      },
+      {
+        "metrica": "Escore normalizado de inteligência (1 a 5)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Transforma a intensidade de cada inteligência em uma escala ordinal comparável entre inteligências, permitindo verificar se o aprendiz atinge o nível exigido por uma tarefa de determinado tipo."
+      },
+      {
+        "metrica": "Tipo de inteligência exigido pela tarefa",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Faz a ponte entre a TIM e o desenho instrucional. Cada tarefa é atribuída a uma inteligência, e os verbos de ação da Tabela 1 combinam as oito inteligências com os níveis da taxonomia de Bloom."
+      },
+      {
+        "metrica": "Intensidade mínima exigida pela tarefa",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Os valores de exemplo associam-se às inteligências das tarefas t1 a t4 do estudo (Lógico-Matemática, Linguística, Visual e Interpessoal). O limiar define qual inteligência é suficiente para a tarefa, respeitando a diversidade de inteligências no grupo."
+      },
+      {
+        "metrica": "Matriz de incidência aprendiz-tarefa (LT)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Indica quais aprendizes possuem a inteligência requerida por cada tarefa. Materializa a correspondência entre o perfil de inteligências do aprendiz e a inteligência exigida pela tarefa."
+      },
+      {
+        "metrica": "Intensidade de contribuição aprendiz-tarefa (LTI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Quantifica quanto da inteligência específica da tarefa o aprendiz traz. A função objetivo maximiza essa contribuição, levando à atribuição de aprendizes com inteligências fortes às tarefas correspondentes."
+      },
+      {
+        "metrica": "Função de aptidão (fitness) F(LTI^h_i)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Avalia o equilíbrio de inteligências para cada tarefa entre grupos, evitando grupos fracos em uma mesma inteligência. Relaciona-se à noção de heterogeneidade de perfis defendida pela TIM."
+      },
+      {
+        "metrica": "Escore de interpessoal máximo (coordenador)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A inteligência interpessoal, definida como a capacidade de trabalhar e colaborar com outros, é usada para atribuir o papel de coordenador, que gerencia a comunicação do grupo."
+      },
+      {
+        "metrica": "Escore de linguística máximo (relator)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "A inteligência linguística, relacionada à comunicação oral e escrita, é usada para atribuir o papel de relator, responsável pelo resumo final."
+      },
+      {
+        "metrica": "Traços de interação do aprendiz (modo indireto)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Interações com o conteúdo e com colegas poderiam revelar traços interpessoais e intrapessoais. O artigo não detalha essa correspondência, apenas a menciona como possibilidade futura."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escore normalizado de inteligência (1 a 5)",
+          "Intensidade mínima exigida pela tarefa",
+          "Tipo de inteligência exigido pela tarefa",
+          "Capacidade da tarefa (número de aprendizes requeridos)"
+        ],
+        "tecnica_computacional": "Regra de elegibilidade (LT = 1 se o escore for maior ou igual ao mínimo) seguida de programação linear inteira binária (modelo de GAP, Problema de Atribuição Generalizada), que maximiza a soma de LT x LTI sujeita a: cada aprendiz em no máximo uma tarefa; cada tarefa com cj aprendizes; tamanho do grupo C; variáveis binárias. O limite inferior de intensidade é reduzido progressivamente enquanto houver aprendizes não alocados.",
+        "mecanismo_adaptacao": "Formação inicial de grupos heterogêneos de aprendizes atribuídos a tarefas da atividade, de acordo com o perfil de inteligências de cada um. A personalização ocorre pela atribuição de tarefas compatíveis com a inteligência dominante do aprendiz."
+      },
+      {
+        "metricas_usadas": [
+          "Soma de intensidade por tarefa e grupo (LTI^h_i) e total",
+          "Função de aptidão (fitness) F(LTI^h_i)"
+        ],
+        "tecnica_computacional": "Algoritmo genético com população inicial dada pela solução da programação linear, seleção por ordenação crescente da aptidão, cruzamento entre a tarefa de menor contribuição e a de maior contribuição, e substituição dos pais pelos descendentes se a aptidão for melhor que a média (Figura 4).",
+        "mecanismo_adaptacao": "Rebalanceamento dinâmico da composição dos grupos: aprendizes trocam de grupo, mantendo a mesma tarefa, para equilibrar a intensidade de inteligência entre grupos que executam a mesma atividade, buscando diversidade intra-grupo e equilíbrio inter-grupo."
+      },
+      {
+        "metricas_usadas": [
+          "Escore de interpessoal máximo (coordenador)",
+          "Escore de linguística máximo (relator)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada em máximo: Max(L(i,6)) para o coordenador e Max(L(i,1)) para o relator entre os membros de cada grupo.",
+        "mecanismo_adaptacao": "Atribuição automática de papéis dentro do grupo (coordenador e relator), com permissões de gerenciamento de comunicação e de submissão do trabalho no ambiente IF4CL."
+      },
+      {
+        "metricas_usadas": [
+          "Escore MIDAS bruto por inteligência",
+          "Escore normalizado de inteligência (1 a 5)"
+        ],
+        "tecnica_computacional": "Não há técnica computacional específica para este fluxo além da normalização por faixas; a Tabela 3 é a saída direta da conversão de escalas.",
+        "mecanismo_adaptacao": "Perfil de inteligências do aprendiz exibido e usado para organizar o trabalho em grupo e as tarefas, no espaço do aprendiz da interface IF4CL. O artigo não descreve mecanismo de exibição de perfil ao aprendiz."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Agrupamento heterogêneo cooperativo baseado em inteligências múltiplas, com alinhamento de tarefas, combinando programação linear (GAP) e algoritmo genético para equilibrar a intensidade de inteligência entre grupos que realizam a mesma tarefa.",
+        "evidencia_ou_resultado": "Apresentada como contribuição teórica e de arquitetura, com um exemplo numérico ilustrativo (10 aprendizes, 4 tarefas). O modelo busca maximizar a inteligência necessária às atividades, promover a diversidade intra-grupo e o equilíbrio inter-grupo, e atribuir a cada aluno tarefas compatíveis com seu perfil. O artigo não relata ganhos empíricos de aprendizagem, engajamento ou desempenho. Os autores declaram que a avaliação dos resultados de agrupamento é trabalho futuro."
+      },
+      {
+        "adaptacao": "Modelo jigsaw (quebra-cabeça) em três fases, com trabalho individual, grupos de especialistas e reconstituição dos grupos, combinado com a atribuição de papéis de coordenador e relator.",
+        "evidencia_ou_resultado": "Descrito como método de realização da aprendizagem cooperativa no IF4CL. Não há resultados experimentais. A fase de trabalho individual permite a avaliação individual de cada aprendiz."
+      }
+    ],
+    "beneficios": "Benefícios pedagógicos reportados (com base em estudos citados na revisão, não no experimento do artigo): maior interação e discussão, aprendizagem mais eficaz, desenvolvimento de habilidades de cooperação e pensamento crítico, e apoio à diversidade de perfis. Valorização das diferenças individuais e formação de grupos heterogêneos e equilibrados em competências. Benefícios técnicos propostos: modelo formal de grupos como GAP, arquitetura IF4CL com base de conhecimento e subsistemas pré-aprendizagem, aprendizagem e pós-aprendizagem, interface intuitiva que exige pouco treinamento do instrutor, atribuição automática de papéis e automatização do processo de formação de equipes e alocação de tarefas por programação linear e algoritmos genéticos.",
+    "desafios_limitacoes": "Ausência de validação empírica dos agrupamentos e dos ganhos de aprendizagem, com protótipo apenas demonstrativo; a validação experimental em ambientes reais de e-learning, em larga escala, ainda precisa ser realizada. O foco está na fase pré-aprendizagem (aquisição de conhecimento e agrupamento); a implementação completa das fases de aprendizagem e pós-aprendizagem fica para trabalhos futuros. Uso exclusivo do modo direto (autorrelato via MIDAS), sem o modo indireto ou misto implementado. Cada tarefa é atribuída a uma única inteligência, o que é uma simplificação da TIM. Dependência da classificação prévia de tarefas pelo instrutor. Limitação de considerar apenas a inteligência dominante quando há múltiplas. Dificuldade de equilibrar grupos com inteligências e tamanhos variados. Capacidade de tratar apenas uma atividade por vez no modelo. Os autores reconhecem que as abordagens de agrupamento revisadas (PSO, crowding evolutivo, DIANA, k-means) têm limitações próprias, e que o DIANA não oferece avaliação individual.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:13:07.143Z"
+}

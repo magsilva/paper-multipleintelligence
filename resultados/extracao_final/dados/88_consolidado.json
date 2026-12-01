@@ -1,0 +1,529 @@
+{
+  "id": "88",
+  "titulo": "Use of Multiple Intelligences and Instructional Technologies in Learning Theory of Computation: An Experimental Case Study",
+  "nomeArquivo": "88 Use of multiple intelligences and instructional technologies in learning theory of computation An experimental case study.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantida integralmente (parâmetros, tamanhos de amostra, valores da Tabela VI, contagens de acessos e quadrantes, limitações). Complementações do Gemini: (1) inclusão do JFLAP como ferramenta de simulação na adaptação multimídia; (2) inclusão de duas limitações operacionais não citadas pela Anthropic: necessidade de esforço contínuo docente para estruturar materiais e dependência de infraestrutura tecnológica estável. Não foram incorporados: a afirmação de 'melhoria na retenção de conhecimento', por não ter respaldo nos dados descritos pela base; e a afirmação de 'maior volume de acesso' do perfil musical, por não haver contagens musicais no texto (a associação Musical–áudio/PPT já consta na base como interpretativa e não testada). Os demais itens do Gemini (Quiz Performance, IA, Resource Utilization Count, MI Score, relações com Verbal-Linguística, Interpessoal e Visual-Espacial, mecanismos de relatórios) são duplicados da Anthropic e foram omitidos. O ano foi mantido como 2015, conforme as duas extrações, e não como o valor de exemplo do schema.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Use of Multiple Intelligences and Instructional Technologies in Learning Theory of Computation: An Experimental Case Study",
+    "autores": [
+      "Lakshmi Dhandabani",
+      "Rajeev Sukumaran"
+    ],
+    "ano": 2015,
+    "inventario_metricas": [
+      {
+        "nome": "Perfil de Inteligências Múltiplas (MI)",
+        "descricao": "Classificação do perfil dominante de cada aluno entre as oito inteligências de Gardner (Verbal-Linguística, Lógico-Matemática, Musical, Corporal-Cinestésica, Visual-Espacial, Interpessoal, Intrapessoal, Naturalista).",
+        "como_foi_utilizada": "Questionário psicométrico baseado na teoria de Gardner, composto por 80 questões. Os perfis foram identificados com fórmulas simples no Excel e serviram para agrupar os alunos e cruzar com o uso de recursos. Gerou a Tabela V (análise demográfica), mas os valores de N não aparecem preenchidos no texto."
+      },
+      {
+        "nome": "Contagem de acessos por tipo de recurso de aprendizagem",
+        "descricao": "Número de acessos aos recursos digitais (notas de aula, banco de questões, PPT, fóruns, animações, áudios, vídeos, PDFs, tutoriais, quizzes e JFLAP), indicador de preferência e de engajamento com o material.",
+        "como_foi_utilizada": "Relatórios de atividade e de participação extraídos do MOODLE (logs do sistema), pré-processados e transformados para contar os acessos por aluno. Os totais aparecem na Tabela VI e na Fig. 4, cruzados com as oito inteligências."
+      },
+      {
+        "nome": "Contagem de acessos a fóruns de discussão",
+        "descricao": "Participação em fóruns de discussão, indicador de interação social e de conhecimento compartilhado.",
+        "como_foi_utilizada": "Log de participação do MOODLE. Foi o recurso mais acessado (1063 acessos), com destaque para as inteligências Verbal-Linguística (280) e Lógico-Matemática (192)."
+      },
+      {
+        "nome": "Acessos a animações",
+        "descricao": "Uso de recursos animados como representação visual de conceitos abstratos.",
+        "como_foi_utilizada": "Log do MOODLE; totalizou 645 acessos, com maior concentração na inteligência Visual-Espacial (182)."
+      },
+      {
+        "nome": "Desempenho em quizzes (avaliação formativa)",
+        "descricao": "Pontuação obtida nos questionários realizados ao final de cada sessão, normalizada para comparação com o limiar de 0,5.",
+        "como_foi_utilizada": "Quizzes no MOODLE aplicados como parte da avaliação formativa; a classificação em quadrantes usou o corte de 0,5 e as perguntas foram importadas em formato GIFT."
+      },
+      {
+        "nome": "Desempenho em avaliação somativa (Avaliação Interna - IA)",
+        "descricao": "Nota em avaliações tradicionais (provas internas), usada como referência de desempenho.",
+        "como_foi_utilizada": "Dados de avaliação tradicional cruzados com o desempenho nos quizzes para gerar a Matriz de Quadrantes (Tabela VII)."
+      },
+      {
+        "nome": "Classificação em quadrantes de desempenho",
+        "descricao": "Categorização dos alunos em Quadrante 1 (bom quiz e boa IA), Quadrante 2 (fraco em ambos), Quadrante 3 (fraco quiz e boa IA) e Quadrante 4 (bom quiz e fraca IA).",
+        "como_foi_utilizada": "Cálculo com corte de 0,5 sobre resultados de quiz e IA. Resultados: Q1 = 66 alunos (69%), Q2 = 5 (5,2%), Q3 = 16 (16,8%), Q4 = 8 (8,4%)."
+      },
+      {
+        "nome": "Relatório de Frequência (Attendance Report)",
+        "descricao": "Registro da presença dos alunos nas sessões, indicador de participação presencial.",
+        "como_foi_utilizada": "Relatório gerado no sistema para manutenção de frequência (Tabela IV). O artigo não reporta valores."
+      },
+      {
+        "nome": "Relatório de Progresso Diário (Daily Progress Report)",
+        "descricao": "Acompanhamento do nível de interação, uso e participação do aluno no CMS/LMS.",
+        "como_foi_utilizada": "Relatório do MOODLE para monitorar a participação individual ao longo do curso (Tabela IV)."
+      },
+      {
+        "nome": "Relatório de Alunos Inadimplentes em Quiz (Quiz Defaulters Report)",
+        "descricao": "Identificação de alunos com baixo desempenho ou ausência nos quizzes, tanto formativos quanto somativos.",
+        "como_foi_utilizada": "Relatório do MOODLE usado para orientação técnica e aconselhamento educacional de alunos com desempenho abaixo do esperado."
+      },
+      {
+        "nome": "Índice de Interesse e Foco (Index Bar Graph)",
+        "descricao": "Indicador gráfico do interesse e da atenção dos alunos em relação ao LMS/CMS.",
+        "como_foi_utilizada": "Relatório gráfico de acompanhamento gerado no sistema (Tabela IV). O artigo não apresenta resultados numéricos específicos."
+      },
+      {
+        "nome": "Mapa visual de status do curso",
+        "descricao": "Representação visual dos níveis de preparação do curso no LMS, de conclusão das sessões em sala e de participação em quizzes.",
+        "como_foi_utilizada": "Ferramenta de visualização para navegação, anotação e análise das atividades de ensino-aprendizagem (Fig. 3)."
+      },
+      {
+        "nome": "Satisfação do usuário com o novo sistema",
+        "descricao": "Percepção dos alunos sobre o sistema e a interação ensino-aprendizagem.",
+        "como_foi_utilizada": "Mencionada na conclusão como resultado de análise estatística que indicou aumento significativo. O artigo não descreve o instrumento de coleta nem os valores obtidos."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de Inteligências Múltiplas (MI)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Visual-Espacial",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "É a variável de agrupamento do estudo. O questionário de 80 itens identifica o perfil de cada aluno nas oito inteligências, permitindo comparar padrões de uso de recursos entre perfis. Não há validação psicométrica descrita."
+      },
+      {
+        "metrica": "Contagem de acessos por tipo de recurso de aprendizagem",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Visual-Espacial",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "A Tabela VI cruza acessos por recurso com as oito inteligências. Os autores associam PPT e fóruns à Verbal-Linguística, PPT e animações à Visual-Espacial, PPT e áudio à Musical, fóruns, vídeos e PDFs à Corporal-Cinestésica, fóruns e animações à Interpessoal, e áudio e PDF à Naturalista. A correspondência é interpretativa e não é testada estatisticamente."
+      },
+      {
+        "metrica": "Contagem de acessos a fóruns de discussão",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Interpessoal",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Os autores afirmam que a Verbal-Linguística teve o maior uso (280 acessos), seguida da Lógico-Matemática (192). Como a discussão textual e a troca de ideias são formas de expressão verbal e social, a relação com a Interpessoal também faz sentido, embora o artigo não a destaque como principal."
+      },
+      {
+        "metrica": "Acessos a animações",
+        "inteligencias_relacionadas": [
+          "Visual-Espacial",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Animações representam conceitos de forma espacial e visual. A Visual-Espacial teve 182 acessos e a Interpessoal teve 156, o que indica interesse de alunos com perfil socialmente orientado por recursos visuais dinâmicos."
+      },
+      {
+        "metrica": "Desempenho em quizzes (avaliação formativa)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Os quizzes envolvem raciocínio formal sobre autômatos e linguagens, o que se associa à Lógico-Matemática. Como as questões incluem respostas curtas e discursivas, a Verbal-Linguística também está envolvida. O artigo não faz essa correlação explicitamente."
+      },
+      {
+        "metrica": "Desempenho em avaliação somativa (Avaliação Interna - IA)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Provas tradicionais de TOC exigem demonstração formal e escrita. Não há análise de IA por perfil de inteligência no texto."
+      },
+      {
+        "metrica": "Classificação em quadrantes de desempenho",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há vínculo explícito entre quadrantes e inteligências no artigo. A classificação mede desempenho acadêmico geral, sem cruzamento com o perfil MI."
+      },
+      {
+        "metrica": "Relatório de Progresso Diário (Daily Progress Report)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "O acompanhamento individual de uso e participação pode refletir autorregulação e autogestão do estudo, que a teoria associa à Intrapessoal. O artigo não faz essa relação explicitamente."
+      },
+      {
+        "metrica": "Índice de Interesse e Foco (Index Bar Graph)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Interesse e foco são indicadores de motivação intrínseca e de engajamento individual, associados à Intrapessoal. A Interpessoal se relaciona ao engajamento social, dado que o artigo relaciona o índice ao LMS/CMS como um todo."
+      },
+      {
+        "metrica": "Satisfação do usuário com o novo sistema",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "A satisfação percebida e a disposição para aprender refletem dimensões afetivas e motivacionais, associadas às inteligências pessoais. O artigo não detalha como essa métrica foi operacionalizada."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Desempenho em quizzes (avaliação formativa)",
+          "Desempenho em avaliação somativa (Avaliação Interna - IA)"
+        ],
+        "tecnica_computacional": "Regra de decisão por limiar fixo (corte de 0,5) para classificar os alunos em quatro quadrantes. O artigo não descreve algoritmo de IA nem técnica de aprendizado de máquina.",
+        "mecanismo_adaptacao": "Alunos classificados como de baixo desempenho recebem orientação técnica e aconselhamento educacional, com base em relatórios como Quiz Defaulters e Summative Assessment. A intervenção é humana e não há personalização automática de conteúdo."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil de Inteligências Múltiplas (MI)",
+          "Contagem de acessos por tipo de recurso de aprendizagem"
+        ],
+        "tecnica_computacional": "Análise descritiva e tabulação cruzada no Excel, sem modelo preditivo. Os autores descrevem as etapas de pré-processamento, modelagem e transformação, mas não detalham o procedimento.",
+        "mecanismo_adaptacao": "Disponibilização de conjuntos de recursos (PPT, áudio, animações, vídeos, PDFs, fóruns) associados às inteligências predominantes. Não há evidência de recomendação automática ao aluno; a adaptação é inferida pelos pesquisadores a partir dos padrões de uso."
+      },
+      {
+        "metricas_usadas": [
+          "Relatório de Progresso Diário (Daily Progress Report)",
+          "Índice de Interesse e Foco (Index Bar Graph)",
+          "Relatório de Frequência (Attendance Report)"
+        ],
+        "tecnica_computacional": "Monitoramento por relatórios de LMS com regra de inferência manual, sem algoritmo automatizado descrito.",
+        "mecanismo_adaptacao": "Identificação de alunos com baixa interação para intervenção pedagógica, com acompanhamento individual e ajuste do ritmo de estudo."
+      },
+      {
+        "metricas_usadas": [
+          "Desempenho em quizzes (avaliação formativa)",
+          "Contagem de acessos por tipo de recurso de aprendizagem"
+        ],
+        "tecnica_computacional": "Modelo de sala de aula invertida (Flipped Classroom) com regra de sequenciamento fixo: estudo autônomo com recursos digitais antes das sessões de revisão e tutorial. O artigo não descreve critérios automatizados de sequenciamento.",
+        "mecanismo_adaptacao": "Ritmo de aprendizagem autônomo em regime 24x7, com tutoriais e revisões presenciais, e quizzes ao final de cada sessão como parte da avaliação formativa."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Oferta multimodal de recursos alinhada aos perfis de inteligência (vídeo, áudio, animação, PPT, PDF, fóruns e quizzes), com possibilidade de acesso autônomo a qualquer momento.",
+        "evidencia_ou_resultado": "Os autores reportam aumento significativo na satisfação geral com o novo sistema e interações ensino-aprendizagem mais produtivas, sem valores numéricos apresentados. Os fóruns (1063 acessos) e as animações (645 acessos) foram os recursos mais utilizados, e a Verbal-Linguística (817) e a Visual-Espacial (711) foram as inteligências com maior acesso."
+      },
+      {
+        "adaptacao": "Acompanhamento por quadrantes de desempenho com intervenção individual para alunos de baixo desempenho.",
+        "evidencia_ou_resultado": "69% dos alunos (66 de 95) ficaram no Quadrante 1 (bom desempenho em quiz e IA). Apenas 5 alunos (5,2%) ficaram no Quadrante 2. Os 16 alunos do Quadrante 3 (16,8%) e os 8 do Quadrante 4 (8,4%) foram o público-alvo das intervenções, embora o artigo não mostre resultados pós-intervenção."
+      },
+      {
+        "adaptacao": "Sala de aula invertida (Flipped Classroom) para revisão e tutoriais, combinada a aprendizagem autônoma com recursos digitais.",
+        "evidencia_ou_resultado": "Os autores afirmam que o modelo promoveu maior curiosidade e disposição para aprender, mesmo em um conteúdo abstrato como a TOC. Não há comparação quantitativa com grupo controle."
+      }
+    ],
+    "beneficios": "Os autores relatam: aumento significativo da satisfação geral com o novo sistema; interações ensino-aprendizagem mais produtivas; maior curiosidade e disposição para aprender em um conteúdo abstrato; repositório de dados do LMS útil para acompanhar o progresso dos alunos; maior aderência ao uso de recursos variados, com preferência por fóruns e animações; e infraestrutura técnica integrada (MOODLE com plug-ins customizados, servidores de banco de dados, web, LDAP e e-mail, com mais de 2.000 usuários e mais de 275 bases de dados). No nível pedagógico, o uso de modelos instrucionais consolidados (ADDIE, Taxonomia de Bloom, Cone de Aprendizagem de Dale, Nove Eventos de Gagné, entre outros) foi reportado como base do desenho do curso.",
+    "desafios_limitacoes": "O desenho é um estudo de caso quase-experimental com 95 alunos de um único curso e uma única instituição, sem grupo controle claro, o que limita a generalização. Os dados de satisfação não são detalhados nem quantificados, e a significância estatística é afirmada sem testes descritos. O questionário de MI não tem validação psicométrica relatada. Não há análise de causalidade entre perfil de inteligência e desempenho, e a correspondência entre recursos e inteligências é interpretativa. As tabelas II, V e VII apresentam lacunas de preenchimento (valores de N ausentes na Tabela V e campos incompletos em partes da Tabela II). Não há algoritmo de adaptação automatizado. Os autores também não reportam resultados pós-intervenção para os alunos dos quadrantes de baixo desempenho.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Use of Multiple Intelligences and Instructional Technologies in Learning Theory of Computation: An Experimental Case Study",
+    "autores": [
+      "Lakshmi Dhandabani",
+      "Rajeev Sukumaran"
+    ],
+    "ano": 2015,
+    "inventario_metricas": [
+      {
+        "nome": "Quiz Performance",
+        "descricao": "Avaliação do desempenho dos estudantes por meio de questionários formativos ao final de cada sessão de ensino.",
+        "como_foi_utilizada": "Testes de conhecimento aplicados no ambiente MOODLE para a avaliação formativa (classificação de desempenho com corte em 0.5)."
+      },
+      {
+        "nome": "Internal Assessment (IA) Performance",
+        "descricao": "Avaliação somativa tradicional do desempenho acadêmico dos estudantes.",
+        "como_foi_utilizada": "Testes tradicionais/exames somativos utilizados para mensurar o rendimento acumulado e cruzar com os dados do LMS."
+      },
+      {
+        "nome": "Resource Utilization Count",
+        "descricao": "Contagem de acessos dos alunos a diferentes tipos de recursos de aprendizagem disponibilizados no MOODLE.",
+        "como_foi_utilizada": "Extraído de relatórios de atividade e participação do MOODLE, mensurando o volume de interações com materiais como fóruns, animações, PPTs e vídeos."
+      },
+      {
+        "nome": "Multiple Intelligences Score",
+        "descricao": "Identificação da inteligência inata do aprendiz baseada na Teoria das Inteligências Múltiplas de Howard Gardner.",
+        "como_foi_utilizada": "Questionário psicométrico com 80 perguntas aplicado aos estudantes e processado via Excel."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Resource Utilization Count (Forum Discussions)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguistic",
+          "Interpersonal"
+        ],
+        "como_se_relaciona": "Estudantes com forte inteligência verbal-linguística e interpessoal demonstraram maior propensão a utilizar e participar ativamente de fóruns de discussão e debates textuais."
+      },
+      {
+        "metrica": "Resource Utilization Count (Animations and PPTs)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Alunos com predominância em inteligência visual-espacial acessaram massivamente recursos baseados em imagens, animações e apresentações visuais."
+      },
+      {
+        "metrica": "Resource Utilization Count (Audio and PPTs)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Indivíduos com perfil de inteligência musical manifestaram preferência e maior volume de acesso a recursos em áudio e apresentações."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Multiple Intelligences Score",
+          "Resource Utilization Count"
+        ],
+        "tecnica_computacional": "Análise estatística descritiva e cruzamento de dados em planilhas Excel para mapeamento de perfis de inteligência versus preferências de recursos.",
+        "mecanismo_adaptacao": "Organização e estruturação personalizada de materiais educacionais no MOODLE (como animações, áudios, fóruns e tutoriais em JFLAP) para atender aos diferentes perfis de inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Quiz Performance",
+          "Internal Assessment (IA) Performance"
+        ],
+        "tecnica_computacional": "Matriz de quadrantes baseada em notas de corte (0.5) para classificação de desempenho.",
+        "mecanismo_adaptacao": "Geração de relatórios específicos (Quiz Defaulters Report, Daily Progress Report) para direcionar orientação técnica e aconselhamento educacional a alunos com baixo desempenho."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Disponibilização diversificada de recursos multimídia e ferramentas de simulação (como JFLAP, animações e fóruns estruturados com base na TIM)",
+        "evidencia_ou_resultado": "Aumento significativo na satisfação geral dos usuários, maior engajamento em disciplinas abstratas de computação e estímulo à curiosidade e vontade de aprender dos alunos."
+      }
+    ],
+    "beneficios": "A integração da Teoria das Inteligências Múltiplas com tecnologias instrucionais no MOODLE promoveu maior engajamento, flexibilidade no autoestudo (24x7) e melhoria na retenção de conhecimento em tópicos abstratos de ciência da computação.",
+    "desafios_limitacoes": "Necessidade de esforço contínuo dos docentes para estruturar a apresentação de materiais de forma a engajar múltiplas inteligências, além da dependência de infraestrutura tecnológica estável.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Use of Multiple Intelligences and Instructional Technologies in Learning Theory of Computation: An Experimental Case Study",
+    "autores": [
+      "Lakshmi Dhandabani",
+      "Rajeev Sukumaran"
+    ],
+    "ano": 2015,
+    "inventario_metricas": [
+      {
+        "nome": "Perfil de Inteligências Múltiplas (MI)",
+        "descricao": "Classificação do perfil dominante de cada aluno entre as oito inteligências de Gardner (Verbal-Linguística, Lógico-Matemática, Musical, Corporal-Cinestésica, Visual-Espacial, Interpessoal, Intrapessoal, Naturalista).",
+        "como_foi_utilizada": "Questionário psicométrico baseado na teoria de Gardner, composto por 80 questões. Os perfis foram identificados com fórmulas simples no Excel e serviram para agrupar os alunos e cruzar com o uso de recursos. Gerou a Tabela V (análise demográfica), mas os valores de N não aparecem preenchidos no texto."
+      },
+      {
+        "nome": "Contagem de acessos por tipo de recurso de aprendizagem",
+        "descricao": "Número de acessos aos recursos digitais (notas de aula, banco de questões, PPT, fóruns, animações, áudios, vídeos, PDFs, tutoriais, quizzes e JFLAP), indicador de preferência e de engajamento com o material.",
+        "como_foi_utilizada": "Relatórios de atividade e de participação extraídos do MOODLE (logs do sistema), pré-processados e transformados para contar os acessos por aluno. Os totais aparecem na Tabela VI e na Fig. 4, cruzados com as oito inteligências."
+      },
+      {
+        "nome": "Contagem de acessos a fóruns de discussão",
+        "descricao": "Participação em fóruns de discussão, indicador de interação social e de conhecimento compartilhado.",
+        "como_foi_utilizada": "Log de participação do MOODLE. Foi o recurso mais acessado (1063 acessos), com destaque para as inteligências Verbal-Linguística (280) e Lógico-Matemática (192)."
+      },
+      {
+        "nome": "Acessos a animações",
+        "descricao": "Uso de recursos animados como representação visual de conceitos abstratos.",
+        "como_foi_utilizada": "Log do MOODLE; totalizou 645 acessos, com maior concentração na inteligência Visual-Espacial (182)."
+      },
+      {
+        "nome": "Desempenho em quizzes (avaliação formativa)",
+        "descricao": "Pontuação obtida nos questionários realizados ao final de cada sessão, normalizada para comparação com o limiar de 0,5.",
+        "como_foi_utilizada": "Quizzes no MOODLE aplicados como parte da avaliação formativa; a classificação em quadrantes usou o corte de 0,5 e as perguntas foram importadas em formato GIFT."
+      },
+      {
+        "nome": "Desempenho em avaliação somativa (Avaliação Interna - IA)",
+        "descricao": "Nota em avaliações tradicionais (provas internas), usada como referência de desempenho.",
+        "como_foi_utilizada": "Dados de avaliação tradicional cruzados com o desempenho nos quizzes para gerar a Matriz de Quadrantes (Tabela VII)."
+      },
+      {
+        "nome": "Classificação em quadrantes de desempenho",
+        "descricao": "Categorização dos alunos em Quadrante 1 (bom quiz e boa IA), Quadrante 2 (fraco em ambos), Quadrante 3 (fraco quiz e boa IA) e Quadrante 4 (bom quiz e fraca IA).",
+        "como_foi_utilizada": "Cálculo com corte de 0,5 sobre resultados de quiz e IA. Resultados: Q1 = 66 alunos (69%), Q2 = 5 (5,2%), Q3 = 16 (16,8%), Q4 = 8 (8,4%)."
+      },
+      {
+        "nome": "Relatório de Frequência (Attendance Report)",
+        "descricao": "Registro da presença dos alunos nas sessões, indicador de participação presencial.",
+        "como_foi_utilizada": "Relatório gerado no sistema para manutenção de frequência (Tabela IV). O artigo não reporta valores."
+      },
+      {
+        "nome": "Relatório de Progresso Diário (Daily Progress Report)",
+        "descricao": "Acompanhamento do nível de interação, uso e participação do aluno no CMS/LMS.",
+        "como_foi_utilizada": "Relatório do MOODLE para monitorar a participação individual ao longo do curso (Tabela IV)."
+      },
+      {
+        "nome": "Relatório de Alunos Inadimplentes em Quiz (Quiz Defaulters Report)",
+        "descricao": "Identificação de alunos com baixo desempenho ou ausência nos quizzes, tanto formativos quanto somativos.",
+        "como_foi_utilizada": "Relatório do MOODLE usado para orientação técnica e aconselhamento educacional de alunos com desempenho abaixo do esperado."
+      },
+      {
+        "nome": "Índice de Interesse e Foco (Index Bar Graph)",
+        "descricao": "Indicador gráfico do interesse e da atenção dos alunos em relação ao LMS/CMS.",
+        "como_foi_utilizada": "Relatório gráfico de acompanhamento gerado no sistema (Tabela IV). O artigo não apresenta resultados numéricos específicos."
+      },
+      {
+        "nome": "Mapa visual de status do curso",
+        "descricao": "Representação visual dos níveis de preparação do curso no LMS, de conclusão das sessões em sala e de participação em quizzes.",
+        "como_foi_utilizada": "Ferramenta de visualização para navegação, anotação e análise das atividades de ensino-aprendizagem (Fig. 3)."
+      },
+      {
+        "nome": "Satisfação do usuário com o novo sistema",
+        "descricao": "Percepção dos alunos sobre o sistema e a interação ensino-aprendizagem.",
+        "como_foi_utilizada": "Mencionada na conclusão como resultado de análise estatística que indicou aumento significativo. O artigo não descreve o instrumento de coleta nem os valores obtidos."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de Inteligências Múltiplas (MI)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Visual-Espacial",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "É a variável de agrupamento do estudo. O questionário de 80 itens identifica o perfil de cada aluno nas oito inteligências, permitindo comparar padrões de uso de recursos entre perfis. Não há validação psicométrica descrita."
+      },
+      {
+        "metrica": "Contagem de acessos por tipo de recurso de aprendizagem",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Visual-Espacial",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "A Tabela VI cruza acessos por recurso com as oito inteligências. Os autores associam PPT e fóruns à Verbal-Linguística, PPT e animações à Visual-Espacial, PPT e áudio à Musical, fóruns, vídeos e PDFs à Corporal-Cinestésica, fóruns e animações à Interpessoal, e áudio e PDF à Naturalista. A correspondência é interpretativa e não é testada estatisticamente."
+      },
+      {
+        "metrica": "Contagem de acessos a fóruns de discussão",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Lógico-Matemática",
+          "Interpessoal",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Os autores afirmam que a Verbal-Linguística teve o maior uso (280 acessos), seguida da Lógico-Matemática (192). Como a discussão textual e a troca de ideias são formas de expressão verbal e social, a relação com a Interpessoal também faz sentido, embora o artigo não a destaque como principal."
+      },
+      {
+        "metrica": "Acessos a animações",
+        "inteligencias_relacionadas": [
+          "Visual-Espacial",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Animações representam conceitos de forma espacial e visual. A Visual-Espacial teve 182 acessos e a Interpessoal teve 156, o que indica interesse de alunos com perfil socialmente orientado por recursos visuais dinâmicos."
+      },
+      {
+        "metrica": "Desempenho em quizzes (avaliação formativa)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Os quizzes envolvem raciocínio formal sobre autômatos e linguagens, o que se associa à Lógico-Matemática. Como as questões incluem respostas curtas e discursivas, a Verbal-Linguística também está envolvida. O artigo não faz essa correlação explicitamente."
+      },
+      {
+        "metrica": "Desempenho em avaliação somativa (Avaliação Interna - IA)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Provas tradicionais de TOC exigem demonstração formal e escrita. Não há análise de IA por perfil de inteligência no texto."
+      },
+      {
+        "metrica": "Classificação em quadrantes de desempenho",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há vínculo explícito entre quadrantes e inteligências no artigo. A classificação mede desempenho acadêmico geral, sem cruzamento com o perfil MI."
+      },
+      {
+        "metrica": "Relatório de Progresso Diário (Daily Progress Report)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "O acompanhamento individual de uso e participação pode refletir autorregulação e autogestão do estudo, que a teoria associa à Intrapessoal. O artigo não faz essa relação explicitamente."
+      },
+      {
+        "metrica": "Índice de Interesse e Foco (Index Bar Graph)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Interesse e foco são indicadores de motivação intrínseca e de engajamento individual, associados à Intrapessoal. A Interpessoal se relaciona ao engajamento social, dado que o artigo relaciona o índice ao LMS/CMS como um todo."
+      },
+      {
+        "metrica": "Satisfação do usuário com o novo sistema",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "A satisfação percebida e a disposição para aprender refletem dimensões afetivas e motivacionais, associadas às inteligências pessoais. O artigo não detalha como essa métrica foi operacionalizada."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Desempenho em quizzes (avaliação formativa)",
+          "Desempenho em avaliação somativa (Avaliação Interna - IA)"
+        ],
+        "tecnica_computacional": "Regra de decisão por limiar fixo (corte de 0,5) para classificar os alunos em quatro quadrantes. O artigo não descreve algoritmo de IA nem técnica de aprendizado de máquina.",
+        "mecanismo_adaptacao": "Alunos classificados como de baixo desempenho recebem orientação técnica e aconselhamento educacional, com base em relatórios como Quiz Defaulters e Summative Assessment. A intervenção é humana e não há personalização automática de conteúdo."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil de Inteligências Múltiplas (MI)",
+          "Contagem de acessos por tipo de recurso de aprendizagem"
+        ],
+        "tecnica_computacional": "Análise descritiva e tabulação cruzada no Excel, sem modelo preditivo. Os autores descrevem as etapas de pré-processamento, modelagem e transformação, mas não detalham o procedimento.",
+        "mecanismo_adaptacao": "Disponibilização de conjuntos de recursos (PPT, áudio, animações, vídeos, PDFs, fóruns) associados às inteligências predominantes, incluindo ferramentas de simulação como o JFLAP. Não há evidência de recomendação automática ao aluno; a adaptação é inferida pelos pesquisadores a partir dos padrões de uso."
+      },
+      {
+        "metricas_usadas": [
+          "Relatório de Progresso Diário (Daily Progress Report)",
+          "Índice de Interesse e Foco (Index Bar Graph)",
+          "Relatório de Frequência (Attendance Report)"
+        ],
+        "tecnica_computacional": "Monitoramento por relatórios de LMS com regra de inferência manual, sem algoritmo automatizado descrito.",
+        "mecanismo_adaptacao": "Identificação de alunos com baixa interação para intervenção pedagógica, com acompanhamento individual e ajuste do ritmo de estudo."
+      },
+      {
+        "metricas_usadas": [
+          "Desempenho em quizzes (avaliação formativa)",
+          "Contagem de acessos por tipo de recurso de aprendizagem"
+        ],
+        "tecnica_computacional": "Modelo de sala de aula invertida (Flipped Classroom) com regra de sequenciamento fixo: estudo autônomo com recursos digitais antes das sessões de revisão e tutorial. O artigo não descreve critérios automatizados de sequenciamento.",
+        "mecanismo_adaptacao": "Ritmo de aprendizagem autônomo em regime 24x7, com tutoriais e revisões presenciais, e quizzes ao final de cada sessão como parte da avaliação formativa."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Oferta multimodal de recursos alinhada aos perfis de inteligência (vídeo, áudio, animação, PPT, PDF, fóruns, quizzes e ferramentas de simulação como o JFLAP), com possibilidade de acesso autônomo a qualquer momento.",
+        "evidencia_ou_resultado": "Os autores reportam aumento significativo na satisfação geral com o novo sistema e interações ensino-aprendizagem mais produtivas, sem valores numéricos apresentados. Os fóruns (1063 acessos) e as animações (645 acessos) foram os recursos mais utilizados, e a Verbal-Linguística (817) e a Visual-Espacial (711) foram as inteligências com maior acesso."
+      },
+      {
+        "adaptacao": "Acompanhamento por quadrantes de desempenho com intervenção individual para alunos de baixo desempenho.",
+        "evidencia_ou_resultado": "69% dos alunos (66 de 95) ficaram no Quadrante 1 (bom desempenho em quiz e IA). Apenas 5 alunos (5,2%) ficaram no Quadrante 2. Os 16 alunos do Quadrante 3 (16,8%) e os 8 do Quadrante 4 (8,4%) foram o público-alvo das intervenções, embora o artigo não mostre resultados pós-intervenção."
+      },
+      {
+        "adaptacao": "Sala de aula invertida (Flipped Classroom) para revisão e tutoriais, combinada a aprendizagem autônoma com recursos digitais.",
+        "evidencia_ou_resultado": "Os autores afirmam que o modelo promoveu maior curiosidade e disposição para aprender, mesmo em um conteúdo abstrato como a TOC, com engajamento em disciplinas abstratas de computação. Não há comparação quantitativa com grupo controle."
+      }
+    ],
+    "beneficios": "Os autores relatam: aumento significativo da satisfação geral com o novo sistema; interações ensino-aprendizagem mais produtivas; maior curiosidade e disposição para aprender em um conteúdo abstrato; repositório de dados do LMS útil para acompanhar o progresso dos alunos; maior aderência ao uso de recursos variados, com preferência por fóruns e animações; flexibilidade no autoestudo (24x7); e infraestrutura técnica integrada (MOODLE com plug-ins customizados, servidores de banco de dados, web, LDAP e e-mail, com mais de 2.000 usuários e mais de 275 bases de dados). No nível pedagógico, o uso de modelos instrucionais consolidados (ADDIE, Taxonomia de Bloom, Cone de Aprendizagem de Dale, Nove Eventos de Gagné, entre outros) foi reportado como base do desenho do curso.",
+    "desafios_limitacoes": "O desenho é um estudo de caso quase-experimental com 95 alunos de um único curso e uma única instituição, sem grupo controle claro, o que limita a generalização. Os dados de satisfação não são detalhados nem quantificados, e a significância estatística é afirmada sem testes descritos. O questionário de MI não tem validação psicométrica relatada. Não há análise de causalidade entre perfil de inteligência e desempenho, e a correspondência entre recursos e inteligências é interpretativa. As tabelas II, V e VII apresentam lacunas de preenchimento (valores de N ausentes na Tabela V e campos incompletos em partes da Tabela II). Não há algoritmo de adaptação automatizado. Os autores também não reportam resultados pós-intervenção para os alunos dos quadrantes de baixo desempenho. Complementarmente, a proposta exige esforço contínuo dos docentes para estruturar a apresentação dos materiais de modo a engajar múltiplas inteligências, e depende de infraestrutura tecnológica estável.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:18:53.539Z"
+}

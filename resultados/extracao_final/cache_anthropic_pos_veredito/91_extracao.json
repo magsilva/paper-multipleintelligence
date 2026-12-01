@@ -1,0 +1,124 @@
+{
+  "id": "91",
+  "extracao": {
+    "titulo_artigo": "AN ANDROID BASED APPLICATION TO KNOW YOUR MULTIPLE INTELLIGENCES",
+    "autores": [
+      "Chunnu Khawas",
+      "Softya Sebastian"
+    ],
+    "ano": 2016,
+    "inventario_metricas": [
+      {
+        "nome": "Pontuação por inteligência (Inventário de Inteligências Múltiplas)",
+        "descricao": "Escore calculado para cada uma das nove inteligências, obtido a partir das afirmações marcadas pelo usuário como descritivas de si mesmo. Indica a inteligência mais forte do respondente.",
+        "como_foi_utilizada": "Coletada no próprio aplicativo por meio de questionário de autoavaliação (Inventário de Walter McKenzie, Surfaquarium Consulting), com 10 afirmações por inteligência em nove seções (Seção I Parte A até Seção IX Parte B). O usuário marca caixas de seleção, sem múltipla escolha. O aplicativo calcula o escore automaticamente e armazena o resultado no dispositivo."
+      },
+      {
+        "nome": "Número de afirmações marcadas por seção",
+        "descricao": "Contagem de caixas de seleção marcadas em cada uma das nove seções, que compõe o escore de cada inteligência.",
+        "como_foi_utilizada": "Registrada pela interface de checkboxes das telas de teste (Seções I a IX). O artigo não detalha a regra exata de conversão do número de marcações em escore final."
+      },
+      {
+        "nome": "Resultado armazenado do usuário",
+        "descricao": "Registro persistente dos escores e do perfil de inteligências vinculado a um usuário cadastrado.",
+        "como_foi_utilizada": "Armazenado em banco de dados SQLite no próprio aparelho, permitindo consulta posterior pela opção Ver Resultado (Check Results), sem nova realização do teste."
+      },
+      {
+        "nome": "Interpretação do resultado",
+        "descricao": "Texto explicativo sobre cada tipo de inteligência, suas profissões relacionadas e sugestões de uso do conhecimento no cotidiano.",
+        "como_foi_utilizada": "Exibida em telas de interpretação (Interpretation-1, -2 e -3, Read Interpretation Activity), apresentada como conteúdo estático após o cálculo do escore."
+      },
+      {
+        "nome": "Desempenho funcional do aplicativo (testes de software)",
+        "descricao": "Critérios de verificação da qualidade técnica: atendimento aos requisitos, resposta correta a entradas, tempo de execução aceitável, instalação e execução no ambiente pretendido e obtenção do resultado desejado.",
+        "como_foi_utilizada": "Testes realizados no Android Emulator (API 23) e em dispositivo Android real. São critérios de engenharia de software, não medidas de aprendizagem ou engajamento. O artigo não reporta valores numéricos."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Pontuação por inteligência (Inventário de Inteligências Múltiplas)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista",
+          "Existencial (não listada no modelo de referência desta RSL)"
+        ],
+        "como_se_relaciona": "Cada escore representa a autopercepção do usuário em uma das nove inteligências propostas por Gardner (1983) e ampliadas pelos autores. Segundo o artigo, a inteligência mais forte é identificada pelo maior escore relativo, e não por um valor absoluto. Assim, a métrica mapeia diretamente as nove dimensões da TIM, mas por autorrelato, sem validação comportamental."
+      },
+      {
+        "metrica": "Número de afirmações marcadas por seção",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista",
+          "Existencial (não listada no modelo de referência desta RSL)"
+        ],
+        "como_se_relaciona": "Cada seção corresponde a uma inteligência específica, de modo que a contagem de marcações é a operação que converte a autopercepção em evidência para aquela inteligência. A relação é estrutural: a métrica é o componente bruto do escore por tipo."
+      },
+      {
+        "metrica": "Resultado armazenado do usuário",
+        "inteligencias_relacionadas": [
+          "Intrapersonal"
+        ],
+        "como_se_relaciona": "A possibilidade de consultar o próprio perfil em qualquer momento favorece a reflexão sobre si mesmo, o que se associa à inteligência intrapessoal. A relação é indireta, pois o artigo não avalia esse efeito reflexivo."
+      },
+      {
+        "metrica": "Interpretação do resultado",
+        "inteligencias_relacionadas": [
+          "Intrapersonal",
+          "Interpessoal",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O conteúdo textual orienta a autocompreensão do perfil (intrapessoal), sugere profissões e usos práticos do perfil (interpessoal, por relação com o contexto social) e se apoia em linguagem escrita para comunicar o significado das inteligências (linguística). A relação é conceitual e não foi testada empiricamente."
+      },
+      {
+        "metrica": "Desempenho funcional do aplicativo (testes de software)",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Métrica de qualidade de software, sem relação direta com as inteligências múltiplas. Não se mapeia a nenhuma inteligência da TIM."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Pontuação por inteligência (Inventário de Inteligências Múltiplas)",
+          "Número de afirmações marcadas por seção"
+        ],
+        "tecnica_computacional": "Regra de contagem determinística (soma das afirmações marcadas por seção e comparação dos escores entre as nove inteligências). O artigo não utiliza algoritmo de inteligência artificial, aprendizado de máquina nem modelo adaptativo.",
+        "mecanismo_adaptacao": "Não há adaptação dinâmica do ambiente. O sistema calcula o escore, identifica a inteligência de maior pontuação e exibe o resultado e a interpretação correspondente, idênticos para todos os usuários com o mesmo perfil. A personalização limita-se à apresentação individual do resultado."
+      },
+      {
+        "metricas_usadas": [
+          "Resultado armazenado do usuário"
+        ],
+        "tecnica_computacional": "Armazenamento e recuperação de dados em banco SQLite local, sem processamento analítico.",
+        "mecanismo_adaptacao": "Disponibilização do histórico de resultados do usuário na opção Ver Resultado (Check Results), permitindo consulta futura sem refazer o teste."
+      },
+      {
+        "metricas_usadas": [
+          "Interpretação do resultado"
+        ],
+        "tecnica_computacional": "Associação estática entre a inteligência de maior escore e um texto pré-definido (regra fixa de seleção de conteúdo).",
+        "mecanismo_adaptacao": "Apresentação de interpretações, profissões relacionadas e orientações de uso do perfil nas telas Read Interpretation Activity e Interpretation-1 a Interpretation-3, selecionadas conforme o resultado do usuário."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Não identificada no artigo",
+        "evidencia_ou_resultado": "Os autores não reportam estudo empírico, grupo de controle, medida de aprendizagem, engajamento ou desempenho. A avaliação restringe-se a testes funcionais de software no emulador e em dispositivo real. Não há ganhos comprovados segundo os autores."
+      }
+    ],
+    "beneficios": "Os autores relatam, de forma qualitativa e sem evidência empírica, que o aplicativo: oferece um inventário de inteligências múltiplas gratuito e acessível, sem necessidade de psicólogo ou conselheiro; reduz o cálculo manual do escore, presente no site oficial do Surfaquarium; gera resultados de compreensão simples; orienta o uso do perfil em decisões profissionais e no cotidiano; e armazena o resultado para consulta posterior. Como benefício técnico, indicam a adoção do Android por seu alcance e o uso de Android Studio, Java, XML e SQLite. O objetivo declarado é empoderar indivíduos, sem rotulá-los.",
+    "desafios_limitacoes": "Limitações reconhecidas pelos autores: o aplicativo é dependente do sistema Android e não funciona em iOS, Windows ou computadores pessoais; o inventário cobre apenas nove tipos de inteligência; não há avaliação empírica de efetividade, de aprendizagem ou de satisfação dos usuários; não há adaptação dinâmica baseada em dados de uso; e a regra de cálculo do escore e a validade psicométrica do inventário não são detalhadas no artigo. Na revisão de trabalhos correlatos, os autores apontam problemas de outros aplicativos e sites, como escalas com poucas questões, ausência de armazenamento e interpretação inadequada dos escores.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

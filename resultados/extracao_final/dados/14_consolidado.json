@@ -1,0 +1,599 @@
+{
+  "id": "14",
+  "titulo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+  "nomeArquivo": "14 Can serious games measure your cognitive profile in adults An innovative proposal to evaluate and stimulate cognitive skills.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantida integralmente (parâmetros, tamanhos de amostra, índices estatísticos e limitações). Complementos do Gemini: (1) ano divergente (Gemini: 2024; Anthropic: 2022). Mantido 2022, por ser a data mais específica e fundamentada na extração base; a divergência deve ser verificada na ficha bibliográfica original. (2) Acrescentado mapeamento adicional de ritmo e memória auditivo-musical (Punch Pow) e de categorização/ordenação em Pop the Word e Cuiboom, que não estavam detalhados na Anthropic. (3) Acrescentada a adaptação 'Integração da TIM em jogos sérios com feedback em tempo real e perfis latentes', com a ressalva de que a afirmação de superioridade sobre testes tradicionais é uma interpretação dos autores, não um resultado comparativo medido. (4) Acrescentadas à limitação a necessidade de feedback contínuo da comunidade educacional e a sugestão de estudos futuros com amostras maiores e mais representativas. (5) Acrescentado o enquadramento em neuroplasticidade, citado pelo Gemini, que não aparece de forma explícita na extração base. Os demais campos do Gemini (inventário de métricas, processo de adaptação e benefícios) são redundantes com a Anthropic e foram descartados. Os nomes de campos inconsistentes do Gemini (ex.: 'como_foi_utilizada' em relação à TIM) foram normalizados para o schema.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "autores": [
+      "Pablo Garmen",
+      "Débora Areces",
+      "Trinidad García",
+      "Juan Carlos San-Pedro",
+      "Celestino Rodríguez"
+    ],
+    "ano": 2022,
+    "inventario_metricas": [
+      {
+        "nome": "Número de respostas corretas",
+        "descricao": "Quantidade de acertos do participante em cada jogo da aplicação Cutie Cuis, indicador de desempenho cognitivo na tarefa.",
+        "como_foi_utilizada": "Registrada automaticamente em tempo real pelo software TOI (logs do sistema) durante a execução dos dez jogos no próprio celular do participante."
+      },
+      {
+        "nome": "Número de erros",
+        "descricao": "Quantidade de erros cometidos nas tarefas de cada jogo, indicador de precisão e controle da execução.",
+        "como_foi_utilizada": "Coletada automaticamente pelo TOI (logs do sistema) e usada como indicador de desempenho por inteligência."
+      },
+      {
+        "nome": "Tempo gasto no jogo",
+        "descricao": "Duração da execução de cada tarefa, indicador de velocidade e eficiência do processamento.",
+        "como_foi_utilizada": "Medido pelo TOI (logs do sistema) em tempo real durante as sessões de jogo."
+      },
+      {
+        "nome": "Índice de precisão",
+        "descricao": "Medida composta que relaciona acertos e erros, indicando a qualidade da resposta.",
+        "como_foi_utilizada": "Calculado e registrado pelo software TOI como indicador de desempenho nos jogos."
+      },
+      {
+        "nome": "Velocidade de reação",
+        "descricao": "Tempo decorrido entre o estímulo e a resposta motora ou cognitiva do participante.",
+        "como_foi_utilizada": "Registrada pelo TOI (logs do sistema) em tempo real durante os jogos."
+      },
+      {
+        "nome": "Percentil por inteligência (jogo)",
+        "descricao": "Posição relativa do desempenho do participante em relação aos demais usuários em cada jogo, agregada por inteligência.",
+        "como_foi_utilizada": "Calculada automaticamente pelo TOI comparando a pontuação do usuário com o desempenho registrado de outros usuários; exibida em gráfico de barras no relatório de feedback."
+      },
+      {
+        "nome": "Escores de inteligências no jogo (seis dimensões)",
+        "descricao": "Pontuações nas inteligências visual-espacial, lógico-matemática, musical-rítmica, verbal-linguística, naturalista e corporal-cinestésica, derivadas do desempenho nos jogos.",
+        "como_foi_utilizada": "Variáveis de entrada da análise de perfis latentes (LPA) realizada no Mplus 7.11, processadas a partir dos dados de desempenho do Cutie Cuis."
+      },
+      {
+        "nome": "Habilidades-chave dos jogos",
+        "descricao": "Competências cognitivas específicas associadas a cada jogo, como memória visual, rastreamento visual, raciocínio espacial, memória de trabalho, raciocínio numérico, cálculo mental, velocidade de processamento, planejamento, coordenação mão-olho, atenção seletiva e tomada de decisão.",
+        "como_foi_utilizada": "Definidas no desenho pedagógico dos jogos (Tabela 1) para orientar a avaliação; não é descrito um cálculo independente por habilidade no artigo."
+      },
+      {
+        "nome": "Questionário de autorrelato de inteligências múltiplas (42 itens)",
+        "descricao": "Instrumento de autopercepção com escala Likert de 4 pontos, organizado em dois blocos (\"o que você gosta de fazer?\" e \"em que você é bom?\"), cobrindo seis inteligências com seis itens cada.",
+        "como_foi_utilizada": "Aplicado via Google Forms; confiabilidade α=0,82 (total), α=0,78 (bloco gosto) e α=0,71 (bloco habilidade), ICC=0,794. Escores usados como variáveis de entrada da LPA em paralelo aos dados do jogo."
+      },
+      {
+        "nome": "Percentual de cada inteligência no autorrelato",
+        "descricao": "Conversão do escore bruto (6 a 24 pontos por inteligência) em percentil de 0 a 100.",
+        "como_foi_utilizada": "Calculado pela fórmula (escore total − 6) × 5,55, aplicada para gerar o perfil apresentado ao participante."
+      },
+      {
+        "nome": "Quociente Emocional (EQ) autorreportado",
+        "descricao": "Medida de inteligência emocional segundo o modelo de Goleman, tratada como oitava dimensão do perfil.",
+        "como_foi_utilizada": "Avaliada por meio do próprio questionário de autorrelato e incluída como variável na LPA do autorrelato."
+      },
+      {
+        "nome": "Variáveis sociodemográficas",
+        "descricao": "Idade, sexo e nível de escolaridade dos participantes.",
+        "como_foi_utilizada": "Coletadas no recrutamento por amostragem por conveniência (209 adultos, 19 a 59 anos); usadas para descrição da amostra e teste de diferença de sexo (p=0,161)."
+      },
+      {
+        "nome": "Indicadores de ajuste de modelos latentes",
+        "descricao": "Critérios estatísticos para escolha do número de perfis: AIC, BIC, SSA-BIC, teste LMRT, entropia e proporção mínima de classe (5%).",
+        "como_foi_utilizada": "Calculados no Mplus 7.11 para comparar modelos de 2 a 5 classes (jogo) e 2 a 7 classes (autorrelato), selecionando 4 e 6 classes, respectivamente."
+      },
+      {
+        "nome": "Probabilidades a posteriori e entropia",
+        "descricao": "Probabilidade de cada participante pertencer a cada perfil e medida global de acurácia de classificação (0 a 1).",
+        "como_foi_utilizada": "Entropia de 0,85 (jogo) e 0,84 (autorrelato); diagonais de classificação em torno de 0,9, indicando boa acurácia."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Número de respostas corretas, número de erros e índice de precisão",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Os acertos e erros são interpretados como evidência do domínio de cada inteligência nos jogos que a mobilizam primariamente (ex.: Dumb Bags e Bank a Count para lógico-matemática; Prison Break e Toucan's Jungle para visual-espacial; Pop the Word e Cuiboom para verbal-linguística). Na TIM, a inteligência é um potencial de processar informação para resolver problemas, e a precisão reflete a eficácia desse processamento."
+      },
+      {
+        "metrica": "Tempo gasto e velocidade de reação",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica",
+          "Musical",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "A velocidade de reação é central em jogos como Crococui (coordenação olho-mão, corporal-cinestésica) e Punch Pow (ritmo e tempo, musical-rítmica). O tempo de cálculo em Bank a Count associa-se à inteligência lógico-matemática. Trata-se de indicador de eficiência do processamento dentro da inteligência, não de sua dimensão isolada."
+      },
+      {
+        "metrica": "Escores por inteligência no jogo (seis dimensões)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Naturalista",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Correspondem diretamente às seis inteligências mensuradas pelo Cutie Cuis, cada uma associada a jogos com inteligência primária e secundária definidas. Permitem caracterizar o perfil de forças e fragilidades do indivíduo segundo a visão pluralista de Gardner."
+      },
+      {
+        "metrica": "Percentil por inteligência (jogo)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Naturalista",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Normaliza o desempenho em relação a outros usuários e permite identificar inteligências mais e menos desenvolvidas, aproximando-se da proposta de Gardner de um perfil único de inteligências em cada pessoa."
+      },
+      {
+        "metrica": "Habilidades-chave dos jogos (memória visual, memória de trabalho, rastreamento visual, planejamento, atenção seletiva, coordenação)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Lógico-Matemática",
+          "Corporal-Cinestésica",
+          "Linguística",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Cada habilidade é vinculada a uma inteligência primária ou secundária no desenho dos jogos, operacionalizando a teoria em tarefas. Algumas habilidades (ex.: categorização em Instazoo) relacionam-se à inteligência naturalista."
+      },
+      {
+        "metrica": "Escores de autorrelato nas seis inteligências (blocos 'gosto' e 'habilidade')",
+        "inteligencias_relacionadas": [
+          "Verbal/Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Musical",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Medem a autopercepção de preferências e competências em cada inteligência, seis itens por dimensão, em linha com o instrumento de Armstrong e os questionários de McKenzie. Permitem comparar a percepção subjetiva com o desempenho observado."
+      },
+      {
+        "metrica": "Quociente Emocional (EQ) autorreportado",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A inteligência emocional, segundo Goleman, corresponde às dimensões intrapessoal (autoconsciência e autorregulação) e interpessoal (empatia e habilidades sociais) da TIM. O artigo, porém, não a integra ao jogo, avaliando-a apenas no autorrelato."
+      },
+      {
+        "metrica": "Perfis latentes (classes) e probabilidades a posteriori",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Musical",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Os perfis resultantes de LPA representam combinações de inteligências em alto, moderado ou baixo nível. Os autores interpretam esses perfis como configurações distintas do intelecto, em consonância com a ideia de que as inteligências são independentes, embora os resultados reforcem parcialmente essa independência."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escores de inteligências no jogo (seis dimensões)",
+          "Percentil por inteligência (jogo)"
+        ],
+        "tecnica_computacional": "Regra de cálculo do percentil: comparação com o desempenho de outros usuários nos mesmos jogos. Na análise, padronização em escores Z e análise de perfis latentes (LPA) no Mplus 7.11.",
+        "mecanismo_adaptacao": "Geração de relatório individual de perfil de inteligências com gráfico de barras, mostrando inteligências mais e menos desenvolvidas. Não há ajuste dinâmico da dificuldade ou do conteúdo do jogo durante a sessão descrita no artigo."
+      },
+      {
+        "metricas_usadas": [
+          "Número de respostas corretas",
+          "Número de erros",
+          "Índice de precisão",
+          "Tempo gasto no jogo",
+          "Velocidade de reação"
+        ],
+        "tecnica_computacional": "Registro e agregação de logs do sistema em tempo real, com cálculo de indicadores de desempenho pelo software TOI. A classificação dos participantes é feita posteriormente por LPA.",
+        "mecanismo_adaptacao": "Feedback imediato de desempenho ao usuário durante a atividade. O artigo não descreve reajuste automático de níveis de dificuldade com base nas métricas."
+      },
+      {
+        "metricas_usadas": [
+          "Escores de inteligências no jogo",
+          "Escores de autorrelato",
+          "Perfis latentes (classes) e probabilidades a posteriori"
+        ],
+        "tecnica_computacional": "Análise de perfis latentes (LPA) com critérios AIC, BIC, SSA-BIC, teste LMRT, entropia e limite de 5% por classe. Seleção do modelo por parcimônia (4 classes no jogo e 6 no autorrelato).",
+        "mecanismo_adaptacao": "Atribuição de cada participante a um perfil de inteligências (ex.: Baixo, Moderado, Alto, Muito Baixo no jogo) e devolução de relatório com esse perfil, base para a personalização do ensino proposta na discussão."
+      },
+      {
+        "metricas_usadas": [
+          "Perfis de inteligências (Perfil 1 e Perfil 5 do autorrelato; Perfil 1 e Perfil 4 do jogo)"
+        ],
+        "tecnica_computacional": "Regra de inferência interpretativa dos autores: associação de perfis com baixos ou altos escores em inteligências 'formais' (lógico-matemática e verbal) ou 'informais' (corporal, naturalista, visual) a estilos de aprendizagem VARK.",
+        "mecanismo_adaptacao": "Proposta teórica (não implementada nem testada no estudo) de adaptar métodos e conteúdos: materiais visuais e cinestésicos para perfis com baixa inteligência verbal e lógica, e materiais de leitura, escrita ou áudio para perfis com alta inteligência verbal e lógica."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Feedback individualizado de perfil de inteligências, com comparação percentil e gráfico de barras, gerado a partir do desempenho nos jogos e do autorrelato.",
+        "evidencia_ou_resultado": "Os autores destacam que os participantes receberam relatório detalhado com seus perfis, mas não reportam medição de ganho de aprendizagem ou engajamento decorrente desse feedback. Evidência indireta de acurácia de classificação: entropia de 0,85 (jogo) e 0,84 (autorrelato), com probabilidades a posteriori de cerca de 0,9 nas diagonais."
+      },
+      {
+        "adaptacao": "Identificação de perfis de inteligências via LPA como base para ensino individualizado e inclusivo (adaptação de métodos ao estilo de aprendizagem de cada aluno).",
+        "evidencia_ou_resultado": "Resultado descritivo: no jogo, 58,3% dos participantes ficaram no perfil moderado; 13,9% no perfil baixo; 23,9% no alto e 3,9% no muito baixo. No autorrelato, seis perfis foram identificados. A adaptação pedagógica em si é uma proposta teórica sem validação experimental."
+      },
+      {
+        "adaptacao": "Uso do jogo sério como instrumento de avaliação complementar ao autorrelato, em vez de substituto.",
+        "evidencia_ou_resultado": "Os autores concluem que os dois instrumentos forneceram informações diferentes e importantes sobre o perfil cognitivo, reforçando a necessidade de combinar observação de desempenho e autopercepção."
+      },
+      {
+        "adaptacao": "Programa de intervenção psicológica com jogos do Cutie Cuis, com pré-teste e pós-teste, para estimulação cognitiva.",
+        "evidencia_ou_resultado": "Citam estudo prévio de García-Redondo et al. (2019) com melhora significativa da atenção em estudantes com dificuldades de aprendizagem após intervenção com o Cutie Cuis. Este resultado não foi obtido no presente estudo."
+      }
+    ],
+    "beneficios": "Os autores reportam que jogos sérios permitem avaliar inteligências de forma mais realista e dinâmica do que testes tradicionais de QI, por meio de múltiplas tarefas; registram dados em tempo real e automaticamente, com menor viés; alcançam amostras maiores e mais diversas; motivam o participante e oferecem feedback imediato. Pedagogicamente, favorecem educação mais individualizada e inclusiva, adaptando métodos ao perfil de cada aluno e reforçando pontos fortes enquanto se trabalham fragilidades. Para pesquisadores, a abordagem por perfis (LPA) contorna a falta de consenso sobre a estrutura fatorial das inteligências múltiplas.",
+    "desafios_limitacoes": "Amostra pequena (209 participantes), com predominância feminina (77,5%) e recrutamento por conveniência em uma única região (Astúrias). Dois perfis (Perfil 3 do autorrelato e Perfil 4 do jogo) representam menos de 5% da amostra, o que exige confirmação. Dificuldade de obter classificação inequívoca dos perfis, pois os participantes com alto desempenho em uma tarefa tendem a ter alto desempenho em outras, contrariando a visão de Armstrong sobre desenvolvimento desigual das inteligências. O autorrelato baseia-se em percepção subjetiva, e a adaptação pedagógica proposta não foi testada. Os autores também sugerem coletar feedback de professores e ajustar o software, e considerar variáveis como gênero e características educacionais. Não há avaliação de validade externa dos perfis nem de ganhos de aprendizagem mensurados.",
+    "neurodivergencia_acessibilidade": "Não abordado de forma direta. O estudo não menciona TEA, TDAH ou dislexia. Há referência tangencial a dificuldades de aprendizagem: a conclusão cita implicações para intervenção em dificuldades de aprendizagem e um estudo prévio com estudantes com dificuldades de aprendizagem que melhoraram a atenção com o Cutie Cuis. A amostra era de adultos sem diagnóstico relatado, e o público-alvo foi definido como adultos de 19 a 59 anos com escolaridade secundária ou superior."
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "autores": [
+      "Pablo Garmen",
+      "Débora Areces",
+      "Trinidad García",
+      "Juan Carlos San-Pedro",
+      "Celestino Rodríguez"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Respostas corretas",
+        "descricao": "Número de acertos realizados pelo usuário durante a execução dos desafios nos jogos sérios.",
+        "como_foi_utilizada": "Coletado automaticamente em tempo real pelas interações na aplicação TOI Software (Cutie Cuis)."
+      },
+      {
+        "nome": "Erros",
+        "descricao": "Quantidade de falhas ou respostas incorretas cometidas pelo participante ao resolver os enigmas dos jogos.",
+        "como_foi_utilizada": "Registrado automaticamente pelo sistema durante o gameplay na plataforma TOI Software."
+      },
+      {
+        "nome": "Tempo gasto no jogo",
+        "descricao": "Duração total despendida pelo usuário para concluir as tarefas e fases propostas.",
+        "como_foi_utilizada": "Mensurado por logs do sistema em tempo real na ferramenta digital de serious games."
+      },
+      {
+        "nome": "Índice de precisão",
+        "descricao": "Métrica de exatidão na execução das tarefas lógicas, espaciais, motoras ou linguísticas do jogo.",
+        "como_foi_utilizada": "Calculada automaticamente a partir das interações entre o participante e a ferramenta digital."
+      },
+      {
+        "nome": "Velocidade de reação",
+        "descricao": "Tempo de resposta do usuário frente aos estímulos visuais, auditivos ou motores apresentados no jogo.",
+        "como_foi_utilizada": "Monitorada em tempo real pelos registros de interação no software de avaliação."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Índice de precisão e tempo de reação em tarefas visuais (ex: Prison Break, Toucan's Jungle)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mapeia a capacidade de memória visual, rastreamento e raciocínio espacial exigidos nos desafios gráficos do jogo."
+      },
+      {
+        "metrica": "Desempenho em cálculos e ordenação numérica (ex: Dumb Bags, Bank a count)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_foi_utilizada": "Avalia o raciocínio numérico, cálculo mental e velocidade de processamento lógico."
+      },
+      {
+        "metrica": "Desempenho em ordenação alfabética e códigos de palavras (ex: Pop the Word, Cuiboom)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística",
+          "Espacial/Visual",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mapeia a rota lexical, atenção seletiva e tomada de decisão baseada em linguagem."
+      },
+      {
+        "metrica": "Coordenação motora e destreza em tempo real (ex: Crococui)",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Avalia a coordenação óculo-manual, bilateralidade e atenção dividida."
+      },
+      {
+        "metrica": "Reconhecimento e repetição de ritmos (ex: Punch Pow)",
+        "inteligencias_relacionadas": [
+          "Musical",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Mapeia a percepção de ritmo, coordenação sensorial e memória auditivo-musical."
+      },
+      {
+        "metrica": "Classificação e categorização de animais/natureza (ex: Instazoo)",
+        "inteligencias_relacionadas": [
+          "Naturalista",
+          "Verbal-Linguística",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Avalia a habilidade de categorização taxonômica e velocidade de processamento associada ao meio natural."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Respostas corretas",
+          "Erros",
+          "Tempo gasto",
+          "Índice de precisão",
+          "Velocidade de reação"
+        ],
+        "tecnica_computacional": "Análise de Perfis Latentes (Latent Profile Analysis - LPA) e comparação de percentis com base populacional",
+        "mecanismo_adaptacao": "Geração automática de relatórios em tempo real e gráficos de barras comparativos exibindo as inteligências mais e menos desenvolvidas (perfil cognitivo individualizado) para feedback ao usuário e adaptação de estilos de aprendizagem."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integração da Teoria das Inteligências Múltiplas em ambientes de jogos sérios (Cutie Cuis) com feedback em tempo real e perfis latentes",
+        "evidencia_ou_resultado": "A ferramenta permitiu identificar perfis cognitivos plurais (4 classes distintas no jogo e 6 no questionário), superando as limitações de testes tradicionais de inteligência unitária e fornecendo uma avaliação dinâmica, engajadora e automatizada."
+      }
+    ],
+    "beneficios": "Os principais benefícios reportados incluem a alta motivação intrínseca dos usuários proporcionada pelo formato de jogos sérios, a capacidade de registrar dados quantitativos em tempo real sem viés, a facilidade de acessar amostras amplas e diversificadas, e o suporte a práticas educacionais mais inclusivas e individualizadas que valorizam tanto pontos fortes quanto o desenvolvimento de áreas mais fracas.",
+    "desafios_limitacoes": "Como limitações, os autores destacam o tamanho da amostra (sugerindo estudos futuros com amostras maiores e mais representativas), a presença de classes residuais pequenas (menos de 5% da amostra), a necessidade de coletar feedback contínuo da comunidade educacional, e a dificuldade de alcançar uma classificação unívoca devido à correlação positiva entre diferentes tarefas no jogo.",
+    "neurodivergencia_acessibilidade": "O artigo discute implicações profundas para a intervenção em dificuldades de aprendizagem baseadas em estimulação cognitiva e neuroplasticidade (citando estudos prévios sobre melhorias na atenção em alunos com dificuldades de aprendizagem através de jogos da plataforma Cutie Cuis), embora o foco principal do estudo empírico atual tenha sido a validação de perfis cognitivos em adultos."
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "autores": [
+      "Pablo Garmen",
+      "Débora Areces",
+      "Trinidad García",
+      "Juan Carlos San-Pedro",
+      "Celestino Rodríguez"
+    ],
+    "ano": 2022,
+    "inventario_metricas": [
+      {
+        "nome": "Número de respostas corretas",
+        "descricao": "Quantidade de acertos do participante em cada jogo da aplicação Cutie Cuis, indicador de desempenho cognitivo na tarefa.",
+        "como_foi_utilizada": "Registrada automaticamente em tempo real pelo software TOI (logs do sistema) durante a execução dos dez jogos no próprio celular do participante."
+      },
+      {
+        "nome": "Número de erros",
+        "descricao": "Quantidade de erros cometidos nas tarefas de cada jogo, indicador de precisão e controle da execução.",
+        "como_foi_utilizada": "Coletada automaticamente pelo TOI (logs do sistema) e usada como indicador de desempenho por inteligência."
+      },
+      {
+        "nome": "Tempo gasto no jogo",
+        "descricao": "Duração da execução de cada tarefa, indicador de velocidade e eficiência do processamento.",
+        "como_foi_utilizada": "Medido pelo TOI (logs do sistema) em tempo real durante as sessões de jogo."
+      },
+      {
+        "nome": "Índice de precisão",
+        "descricao": "Medida composta que relaciona acertos e erros, indicando a qualidade da resposta.",
+        "como_foi_utilizada": "Calculado e registrado pelo software TOI como indicador de desempenho nos jogos."
+      },
+      {
+        "nome": "Velocidade de reação",
+        "descricao": "Tempo decorrido entre o estímulo e a resposta motora ou cognitiva do participante.",
+        "como_foi_utilizada": "Registrada pelo TOI (logs do sistema) em tempo real durante os jogos."
+      },
+      {
+        "nome": "Percentil por inteligência (jogo)",
+        "descricao": "Posição relativa do desempenho do participante em relação aos demais usuários em cada jogo, agregada por inteligência.",
+        "como_foi_utilizada": "Calculada automaticamente pelo TOI comparando a pontuação do usuário com o desempenho registrado de outros usuários; exibida em gráfico de barras no relatório de feedback."
+      },
+      {
+        "nome": "Escores de inteligências no jogo (seis dimensões)",
+        "descricao": "Pontuações nas inteligências visual-espacial, lógico-matemática, musical-rítmica, verbal-linguística, naturalista e corporal-cinestésica, derivadas do desempenho nos jogos.",
+        "como_foi_utilizada": "Variáveis de entrada da análise de perfis latentes (LPA) realizada no Mplus 7.11, processadas a partir dos dados de desempenho do Cutie Cuis."
+      },
+      {
+        "nome": "Habilidades-chave dos jogos",
+        "descricao": "Competências cognitivas específicas associadas a cada jogo, como memória visual, rastreamento visual, raciocínio espacial, memória de trabalho, raciocínio numérico, cálculo mental, velocidade de processamento, planejamento, coordenação mão-olho, atenção seletiva e tomada de decisão.",
+        "como_foi_utilizada": "Definidas no desenho pedagógico dos jogos (Tabela 1) para orientar a avaliação; não é descrito um cálculo independente por habilidade no artigo."
+      },
+      {
+        "nome": "Questionário de autorrelato de inteligências múltiplas (42 itens)",
+        "descricao": "Instrumento de autopercepção com escala Likert de 4 pontos, organizado em dois blocos (gosto: o que você gosta de fazer; habilidade: em que você é bom), cobrindo seis inteligências com seis itens cada.",
+        "como_foi_utilizada": "Aplicado via Google Forms; confiabilidade α=0,82 (total), α=0,78 (bloco gosto) e α=0,71 (bloco habilidade), ICC=0,794. Escores usados como variáveis de entrada da LPA em paralelo aos dados do jogo."
+      },
+      {
+        "nome": "Percentual de cada inteligência no autorrelato",
+        "descricao": "Conversão do escore bruto (6 a 24 pontos por inteligência) em percentil de 0 a 100.",
+        "como_foi_utilizada": "Calculado pela fórmula (escore total − 6) × 5,55, aplicada para gerar o perfil apresentado ao participante."
+      },
+      {
+        "nome": "Quociente Emocional (EQ) autorreportado",
+        "descricao": "Medida de inteligência emocional segundo o modelo de Goleman, tratada como oitava dimensão do perfil.",
+        "como_foi_utilizada": "Avaliada por meio do próprio questionário de autorrelato e incluída como variável na LPA do autorrelato."
+      },
+      {
+        "nome": "Variáveis sociodemográficas",
+        "descricao": "Idade, sexo e nível de escolaridade dos participantes.",
+        "como_foi_utilizada": "Coletadas no recrutamento por amostragem por conveniência (209 adultos, 19 a 59 anos); usadas para descrição da amostra e teste de diferença de sexo (p=0,161)."
+      },
+      {
+        "nome": "Indicadores de ajuste de modelos latentes",
+        "descricao": "Critérios estatísticos para escolha do número de perfis: AIC, BIC, SSA-BIC, teste LMRT, entropia e proporção mínima de classe (5%).",
+        "como_foi_utilizada": "Calculados no Mplus 7.11 para comparar modelos de 2 a 5 classes (jogo) e 2 a 7 classes (autorrelato), selecionando 4 e 6 classes, respectivamente."
+      },
+      {
+        "nome": "Probabilidades a posteriori e entropia",
+        "descricao": "Probabilidade de cada participante pertencer a cada perfil e medida global de acurácia de classificação (0 a 1).",
+        "como_foi_utilizada": "Entropia de 0,85 (jogo) e 0,84 (autorrelato); diagonais de classificação em torno de 0,9, indicando boa acurácia."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Número de respostas corretas, número de erros e índice de precisão",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Os acertos e erros são interpretados como evidência do domínio de cada inteligência nos jogos que a mobilizam primariamente (ex.: Dumb Bags e Bank a Count para lógico-matemática; Prison Break e Toucan's Jungle para visual-espacial; Pop the Word e Cuiboom para verbal-linguística). Na TIM, a inteligência é um potencial de processar informação para resolver problemas, e a precisão reflete a eficácia desse processamento."
+      },
+      {
+        "metrica": "Tempo gasto e velocidade de reação",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica",
+          "Musical",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "A velocidade de reação é central em jogos como Crococui (coordenação olho-mão, corporal-cinestésica) e Punch Pow (ritmo e tempo, musical-rítmica). O tempo de cálculo em Bank a Count associa-se à inteligência lógico-matemática. Trata-se de indicador de eficiência do processamento dentro da inteligência, não de sua dimensão isolada."
+      },
+      {
+        "metrica": "Escores por inteligência no jogo (seis dimensões)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Naturalista",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Correspondem diretamente às seis inteligências mensuradas pelo Cutie Cuis, cada uma associada a jogos com inteligência primária e secundária definidas. Permitem caracterizar o perfil de forças e fragilidades do indivíduo segundo a visão pluralista de Gardner."
+      },
+      {
+        "metrica": "Percentil por inteligência (jogo)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Naturalista",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Normaliza o desempenho em relação a outros usuários e permite identificar inteligências mais e menos desenvolvidas, aproximando-se da proposta de Gardner de um perfil único de inteligências em cada pessoa."
+      },
+      {
+        "metrica": "Habilidades-chave dos jogos (memória visual, memória de trabalho, rastreamento visual, planejamento, atenção seletiva, coordenação)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Lógico-Matemática",
+          "Corporal-Cinestésica",
+          "Linguística",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Cada habilidade é vinculada a uma inteligência primária ou secundária no desenho dos jogos, operacionalizando a teoria em tarefas. Algumas habilidades (ex.: categorização em Instazoo) relacionam-se à inteligência naturalista."
+      },
+      {
+        "metrica": "Escores de autorrelato nas seis inteligências (blocos gosto e habilidade)",
+        "inteligencias_relacionadas": [
+          "Verbal/Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Musical",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Medem a autopercepção de preferências e competências em cada inteligência, seis itens por dimensão, em linha com o instrumento de Armstrong e os questionários de McKenzie. Permitem comparar a percepção subjetiva com o desempenho observado."
+      },
+      {
+        "metrica": "Quociente Emocional (EQ) autorreportado",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A inteligência emocional, segundo Goleman, corresponde às dimensões intrapessoal (autoconsciência e autorregulação) e interpessoal (empatia e habilidades sociais) da TIM. O artigo, porém, não a integra ao jogo, avaliando-a apenas no autorrelato."
+      },
+      {
+        "metrica": "Perfis latentes (classes) e probabilidades a posteriori",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal/Linguística",
+          "Espacial/Visual",
+          "Corporal-Cinestésica",
+          "Musical",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Os perfis resultantes de LPA representam combinações de inteligências em alto, moderado ou baixo nível. Os autores interpretam esses perfis como configurações distintas do intelecto, em consonância com a ideia de que as inteligências são independentes, embora os resultados reforcem parcialmente essa independência."
+      },
+      {
+        "metrica": "Reconhecimento e repetição de ritmos (Punch Pow) e memória auditivo-musical",
+        "inteligencias_relacionadas": [
+          "Musical",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Complementa o indicador de velocidade e ritmo ao mapear a percepção de ritmo, a coordenação sensório-motora e a memória auditivo-musical. Esta leitura é a interpretação do Gemini sobre o desenho do jogo, não uma medida específica descrita pelos autores."
+      },
+      {
+        "metrica": "Desempenho em ordenação e códigos de palavras (Pop the Word, Cuiboom)",
+        "inteligencias_relacionadas": [
+          "Verbal/Linguística",
+          "Espacial/Visual",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Associado à rota lexical, à atenção seletiva e à tomada de decisão baseada em linguagem. Esta leitura é complementar à relação primária com a inteligência verbal-linguística e não substitui a classificação dos autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escores de inteligências no jogo (seis dimensões)",
+          "Percentil por inteligência (jogo)"
+        ],
+        "tecnica_computacional": "Regra de cálculo do percentil: comparação com o desempenho de outros usuários nos mesmos jogos. Na análise, padronização em escores Z e análise de perfis latentes (LPA) no Mplus 7.11.",
+        "mecanismo_adaptacao": "Geração de relatório individual de perfil de inteligências com gráfico de barras, mostrando inteligências mais e menos desenvolvidas. Não há ajuste dinâmico da dificuldade ou do conteúdo do jogo durante a sessão descrita no artigo."
+      },
+      {
+        "metricas_usadas": [
+          "Número de respostas corretas",
+          "Número de erros",
+          "Índice de precisão",
+          "Tempo gasto no jogo",
+          "Velocidade de reação"
+        ],
+        "tecnica_computacional": "Registro e agregação de logs do sistema em tempo real, com cálculo de indicadores de desempenho pelo software TOI. A classificação dos participantes é feita posteriormente por LPA.",
+        "mecanismo_adaptacao": "Feedback imediato de desempenho ao usuário durante a atividade. O artigo não descreve reajuste automático de níveis de dificuldade com base nas métricas."
+      },
+      {
+        "metricas_usadas": [
+          "Escores de inteligências no jogo",
+          "Escores de autorrelato",
+          "Perfis latentes (classes) e probabilidades a posteriori"
+        ],
+        "tecnica_computacional": "Análise de perfis latentes (LPA) com critérios AIC, BIC, SSA-BIC, teste LMRT, entropia e limite de 5% por classe. Seleção do modelo por parcimônia (4 classes no jogo e 6 no autorrelato).",
+        "mecanismo_adaptacao": "Atribuição de cada participante a um perfil de inteligências (ex.: Baixo, Moderado, Alto, Muito Baixo no jogo) e devolução de relatório com esse perfil, base para a personalização do ensino proposta na discussão."
+      },
+      {
+        "metricas_usadas": [
+          "Perfis de inteligências (Perfil 1 e Perfil 5 do autorrelato; Perfil 1 e Perfil 4 do jogo)"
+        ],
+        "tecnica_computacional": "Regra de inferência interpretativa dos autores: associação de perfis com baixos ou altos escores em inteligências formais (lógico-matemática e verbal) ou informais (corporal, naturalista, visual) a estilos de aprendizagem VARK.",
+        "mecanismo_adaptacao": "Proposta teórica (não implementada nem testada no estudo) de adaptar métodos e conteúdos: materiais visuais e cinestésicos para perfis com baixa inteligência verbal e lógica, e materiais de leitura, escrita ou áudio para perfis com alta inteligência verbal e lógica."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Feedback individualizado de perfil de inteligências, com comparação percentil e gráfico de barras, gerado a partir do desempenho nos jogos e do autorrelato.",
+        "evidencia_ou_resultado": "Os autores destacam que os participantes receberam relatório detalhado com seus perfis, mas não reportam medição de ganho de aprendizagem ou engajamento decorrente desse feedback. Evidência indireta de acurácia de classificação: entropia de 0,85 (jogo) e 0,84 (autorrelato), com probabilidades a posteriori de cerca de 0,9 nas diagonais."
+      },
+      {
+        "adaptacao": "Identificação de perfis de inteligências via LPA como base para ensino individualizado e inclusivo (adaptação de métodos ao estilo de aprendizagem de cada aluno).",
+        "evidencia_ou_resultado": "Resultado descritivo: no jogo, 58,3% dos participantes ficaram no perfil moderado; 13,9% no perfil baixo; 23,9% no alto e 3,9% no muito baixo. No autorrelato, seis perfis foram identificados. A adaptação pedagógica em si é uma proposta teórica sem validação experimental."
+      },
+      {
+        "adaptacao": "Uso do jogo sério como instrumento de avaliação complementar ao autorrelato, em vez de substituto.",
+        "evidencia_ou_resultado": "Os autores concluem que os dois instrumentos forneceram informações diferentes e importantes sobre o perfil cognitivo, reforçando a necessidade de combinar observação de desempenho e autopercepção."
+      },
+      {
+        "adaptacao": "Programa de intervenção psicológica com jogos do Cutie Cuis, com pré-teste e pós-teste, para estimulação cognitiva.",
+        "evidencia_ou_resultado": "Citam estudo prévio de García-Redondo et al. (2019) com melhora significativa da atenção em estudantes com dificuldades de aprendizagem após intervenção com o Cutie Cuis. Este resultado não foi obtido no presente estudo."
+      },
+      {
+        "adaptacao": "Integração da Teoria das Inteligências Múltiplas em jogos sérios (Cutie Cuis) com feedback em tempo real e perfis latentes.",
+        "evidencia_ou_resultado": "A ferramenta permitiu identificar perfis cognitivos plurais (4 classes no jogo e 6 no questionário). A afirmação de que a abordagem supera as limitações de testes tradicionais de inteligência unitária é uma interpretação dos autores, sem comparação experimental direta no estudo."
+      }
+    ],
+    "beneficios": "Os autores reportam que jogos sérios permitem avaliar inteligências de forma mais realista e dinâmica do que testes tradicionais de QI, por meio de múltiplas tarefas; registram dados em tempo real e automaticamente, com menor viés; alcançam amostras maiores e mais diversas; motivam o participante e oferecem feedback imediato. Pedagogicamente, favorecem educação mais individualizada e inclusiva, adaptando métodos ao perfil de cada aluno e reforçando pontos fortes enquanto se trabalham fragilidades. Para pesquisadores, a abordagem por perfis (LPA) contorna a falta de consenso sobre a estrutura fatorial das inteligências múltiplas. Destaca-se ainda a alta motivação intrínseca proporcionada pelo formato de jogo sério.",
+    "desafios_limitacoes": "Amostra pequena (209 participantes), com predominância feminina (77,5%) e recrutamento por conveniência em uma única região (Astúrias). Dois perfis (Perfil 3 do autorrelato e Perfil 4 do jogo) representam menos de 5% da amostra, o que exige confirmação. Dificuldade de obter classificação inequívoca dos perfis, pois os participantes com alto desempenho em uma tarefa tendem a ter alto desempenho em outras, contrariando a visão de Armstrong sobre desenvolvimento desigual das inteligências. O autorrelato baseia-se em percepção subjetiva, e a adaptação pedagógica proposta não foi testada. Os autores também sugerem coletar feedback de professores e de outros atores da comunidade educacional de forma contínua, ajustar o software, e considerar variáveis como gênero e características educacionais. Os autores sugerem estudos futuros com amostras maiores e mais representativas. Não há avaliação de validade externa dos perfis nem de ganhos de aprendizagem mensurados.",
+    "neurodivergencia_acessibilidade": "Não abordado de forma direta. O estudo não menciona TEA, TDAH ou dislexia. Há referência tangencial a dificuldades de aprendizagem: a conclusão cita implicações para intervenção em dificuldades de aprendizagem e um estudo prévio com estudantes com dificuldades de aprendizagem que melhoraram a atenção com o Cutie Cuis. Essa intervenção é discutida sob a ótica de estimulação cognitiva e neuroplasticidade (enquadramento destacado pelo Gemini). O foco do estudo empírico atual foi a validação de perfis cognitivos em adultos. A amostra era de adultos sem diagnóstico relatado, e o público-alvo foi definido como adultos de 19 a 59 anos com escolaridade secundária ou superior."
+  },
+  "dataConsolidacao": "2026-12-01T13:09:17.222Z"
+}

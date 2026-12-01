@@ -1,0 +1,507 @@
+{
+  "id": "40",
+  "titulo": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+  "nomeArquivo": "40 Developing Adaptive and Intelligent Tutoring Systems (AITS) A General Framework and Its Implementations.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantendo todas as métricas, parâmetros (eqs. 1 a 3, limiar de 50%, σ, M, ζ e π), tamanhos de amostra e resultados estatísticos. Complementos do Gemini: (1) o campo 'neurodivergencia_acessibilidade' foi preenchido, pois a Anthropic não o trazia; (2) o campo 'desafios_limitacoes' da Anthropic estava truncado ('Não há valores emp'), e foi completado com as limitações já descritas na própria extração (ausência de valores empíricos para σ, GC, PC, LSR e α'; MI não testada como variável de adaptação) e com a observação do Gemini sobre excesso de detalhe no conteúdo. Não foram incorporadas afirmações do Gemini sem respaldo no restante da extração, como 'maior engajamento' e 'personalização baseada em múltiplas inteligências', pois o artigo não as demonstra e a Anthropic indica explicitamente que a dimensão MI não foi testada como variável de adaptação. As demais informações do Gemini (α inicial via pré-teste, redução de desorientação, limiar de 50%, média de 85,71 vs. 80,00) já estavam presentes na base e foram mantidas apenas como na Anthropic.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+    "autores": [
+      "Mohamed Hafidi",
+      "Tahar Bensebaa"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Escore no pré-teste (Pre_test_Score)",
+        "descricao": "Pontuação obtida em teste objetivo de múltipla escolha (25 questões) que estima o conhecimento prévio do aprendiz sobre o domínio antes da intervenção.",
+        "como_foi_utilizada": "Coletada por teste de conhecimento aplicado antes do uso dos sistemas. Usada para verificar equivalência inicial entre grupos (O-AITS: média 60,90; P-AITS: média 62,38; p=0,579) e como insumo para definir o nível de habilidade inicial e a trilha de conceitos recomendados."
+      },
+      {
+        "nome": "Escore no pós-teste (Post_test_Score)",
+        "descricao": "Pontuação em teste de múltipla escolha, com questões correspondentes às do pré-teste, usada para medir o desempenho final de aprendizagem.",
+        "como_foi_utilizada": "Coletada após o uso dos sistemas por teste de conhecimento (questões reescritas ou convertidas para verdadeiro/falso e 'não sei', com ordem embaralhada). Comparação entre grupos por teste t independente (O-AITS: 80,00; P-AITS: 85,71; p=0,039)."
+      },
+      {
+        "nome": "Confiabilidade psicométrica (alfa de Cronbach)",
+        "descricao": "Índice de consistência interna dos instrumentos de avaliação (testes e questionário).",
+        "como_foi_utilizada": "Calculada para o pré-teste (0,76), pós-teste (0,89) e questionário de feedback (0,89), para validar os instrumentos de medição."
+      },
+      {
+        "nome": "Nível de habilidade por conceito (α)",
+        "descricao": "Par (Ni, α) em que α, entre 0 (não adquirido) e 1 (totalmente adquirido), representa o domínio do aprendiz sobre o conceito Ni. É uma sobreposição (overlay) do modelo de domínio no modelo do aprendiz.",
+        "como_foi_utilizada": "Inferido a partir do resultado do pré-teste e atualizado no modelo do aprendiz após cada atividade, com base na análise dos traços produzidos."
+      },
+      {
+        "nome": "Ganho de aprendizagem (σ) e nível máximo de habilidade (M)",
+        "descricao": "σ é o ganho de aprendizagem associado a um conceito após uma atividade (0 a 1); M é o nível máximo de habilidade possível (0 a 1).",
+        "como_foi_utilizada": "Parâmetros definidos para cada atividade/conceito no modelo de domínio e usados na Definição 1 e na equação (1) de progressão. Não há valores empíricos de σ reportados no experimento."
+      },
+      {
+        "nome": "Progressão de habilidade (α')",
+        "descricao": "Reavaliação do nível de habilidade após a atividade, calculada como max(α, min(α + σ, M)).",
+        "como_foi_utilizada": "Calculada pelo sistema, conforme a equação (1), para atualizar o modelo do aprendiz. Não há relatório de valores médios no artigo."
+      },
+      {
+        "nome": "Controle de lacuna (GC)",
+        "descricao": "Diferença entre o nível de habilidade após a atividade e o nível inicial do conceito (GC = α' - α).",
+        "como_foi_utilizada": "Calculado pelo sistema segundo a equação (2) para medir o avanço real em cada conceito. Não há dados empíricos apresentados."
+      },
+      {
+        "nome": "Controle potencial (PC)",
+        "descricao": "Nível máximo de habilidade que o aprendiz pode atingir ao executar corretamente uma atividade, dado por max(α, min(α + σ; M)).",
+        "como_foi_utilizada": "Calculado pelo sistema segundo a equação (3) como referência para a taxa de sucesso. Não há dados empíricos apresentados."
+      },
+      {
+        "nome": "Taxa de sucesso de aprendizagem (LSR)",
+        "descricao": "Indicador que quantifica a magnitude do aprendizado em relação ao potencial de aprendizagem do aluno em uma atividade: LSR = 100 * (GC / (PC - α)).",
+        "como_foi_utilizada": "Calculada após cada atividade e comparada ao limiar de 50% para decidir se o aprendiz avança ou recebe nova atividade de remediação. Não há valores empíricos reportados."
+      },
+      {
+        "nome": "Perfil de inteligências múltiplas (MI-Test)",
+        "descricao": "Autoavaliação do perfil de oito inteligências de Gardner, medida em escala Likert de 5 pontos, com itens como vocabulário, números, música, orientação espacial, atletismo e plantas e animais.",
+        "como_foi_utilizada": "Coletado por questionário online (MI-Test) no início da interação, para construir o modelo inicial do aprendiz. Resultados analisados por gênero (Tabela 2) e por domínio de estudo (Tabela 3), com testes t independentes."
+      },
+      {
+        "nome": "Traços de navegação e interação (trace)",
+        "descricao": "Registros do uso do sistema e das respostas do aprendiz, usados para enriquecer o modelo do aprendiz.",
+        "como_foi_utilizada": "Mencionados como fonte de atualização do modelo do aprendiz ao final de cada atividade. O artigo não quantifica nem reporta métricas derivadas desses logs."
+      },
+      {
+        "nome": "Percepção do aluno (feedback/questionário de satisfação)",
+        "descricao": "Avaliação subjetiva do aprendiz sobre conteúdo, estrutura, navegação, funcionalidade e dificuldades, em escala de 1 (baixo) a 5 (alto), com 16 afirmações em quatro categorias.",
+        "como_foi_utilizada": "Aplicado após o uso dos dois sistemas. Testes t independentes indicaram diferenças em rota de navegação (P-AITS melhor), detalhamento do conteúdo, clareza do sumário, botões anterior/próximo e número de problemas. O feedback também alimenta a modificação de dificuldade por votação colaborativa."
+      },
+      {
+        "nome": "Parâmetros estruturais do modelo de domínio (ζ e π)",
+        "descricao": "Limiar mínimo de controle de N2 para iniciar N1 (ζ, precedência) e contribuição percentual de N2 para N1 (π, suficiência), ambos entre 0 e 1.",
+        "como_foi_utilizada": "Definidos no modelo de domínio para organizar conceitos (ex.: algoritmos de inserção, recursão, ponteiros) e orientar a sequência de aprendizagem. O artigo não reporta valores numéricos específicos usados no experimento."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de inteligências múltiplas (MI-Test)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "É a métrica que operacionaliza diretamente a TIM. Cada item do questionário é associado a uma das oito inteligências (ex.: vocabulário à linguística, números e equações à lógico-matemática, orientação espacial à espacial/visual, atletismo à corporal-cinestésica, plantas e animais à naturalista). Os autores analisaram as médias por gênero e por domínio, mas não demonstraram experimentalmente que o perfil MI altera a adaptação; a TIM é usada como base de projeto da aprendizagem e do modelo do aprendiz."
+      },
+      {
+        "metrica": "Escore no pós-teste (Post_test_Score)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O teste mede a compreensão de algoritmos, que os autores associam à inteligência lógico-matemática (abstração, raciocínio e pensamento crítico), com componente linguístico na leitura de enunciados e definições. A relação é interpretativa, pois o teste não discrimina inteligências."
+      },
+      {
+        "metrica": "Escore no pré-teste (Pre_test_Score)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede o conhecimento prévio em algoritmos, habilidade associada à inteligência lógico-matemática no referencial teórico. Serve como indicador inicial da competência no domínio, sem separar as inteligências."
+      },
+      {
+        "metrica": "Nível de habilidade por conceito (α) e progressão (α')",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Os conceitos são apresentados por atividades que, segundo os autores, usam dominantemente uma inteligência (ex.: a atividade de ordenação por inserção com representação visual, associada à espacial/visual). Assim, α e α' refletem o avanço em cada conceito por meio da inteligência dominante da atividade, embora o artigo não reporte medição separada por inteligência."
+      },
+      {
+        "metrica": "Ganho de aprendizagem (σ), controle de lacuna (GC), controle potencial (PC) e taxa de sucesso (LSR)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Essas métricas quantificam o progresso em conceitos de programação e algoritmos, domínio que os autores associam à inteligência lógico-matemática. A relação é conceitual e não há análise de LSR por perfil MI."
+      },
+      {
+        "metrica": "Percepção do aluno (feedback e questionário de satisfação)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A avaliação da própria experiência de navegação, dificuldades e clareza do conteúdo envolve autoconsciência e reflexão sobre o próprio processo de aprendizagem (intrapessoal). A votação colaborativa que altera dificuldade e apresentação envolve a dimensão coletiva e de interação com outros aprendizes (interpessoal)."
+      },
+      {
+        "metrica": "Traços de navegação e interação (trace)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Os traços registram decisões de navegação e respostas, o que pode revelar preferências individuais de estudo (intrapessoal) e padrões de colaboração ou de uso coletivo (interpessoal) que alimentam o modelo do aprendiz. O artigo não analisa esses traços por inteligência."
+      },
+      {
+        "metrica": "Parâmetros estruturais do modelo de domínio (ζ e π)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "As relações de precedência e suficiência modelam a estrutura lógica dos conceitos de algoritmos, com dependência entre conceitos. Trata-se de um aspecto do domínio, não de uma medida de inteligência do aprendiz."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escore no pré-teste (Pre_test_Score)",
+          "Nível de habilidade por conceito (α)",
+          "Parâmetros estruturais do modelo de domínio (ζ e π)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada no modelo de domínio com relações de precedência e suficiência (Heraud et al., 2004), aplicada ao resultado do pré-teste. Conceitos respondidos incorretamente são marcados como recomendados.",
+        "mecanismo_adaptacao": "Geração de uma lista de conceitos recomendados e de trilhas de aprendizagem personalizadas (sequenciamento adaptativo) com atividades de remediação antes de avançar para conceitos seguintes."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil de inteligências múltiplas (MI-Test)"
+        ],
+        "tecnica_computacional": "Classificação do perfil por escore Likert e modelagem do aprendiz inspirada na TIM. O artigo não detalha a regra que associa o perfil à escolha de atividades.",
+        "mecanismo_adaptacao": "Construção do modelo inicial do aprendiz e seleção de atividades cuja inteligência dominante corresponde ao estilo de aprendizagem identificado (descrito como princípio de design; não validado experimentalmente)."
+      },
+      {
+        "metricas_usadas": [
+          "Nível de habilidade por conceito (α)",
+          "Ganho de aprendizagem (σ)",
+          "Progressão de habilidade (α')",
+          "Controle de lacuna (GC)",
+          "Controle potencial (PC)"
+        ],
+        "tecnica_computacional": "Fórmulas de atualização determinísticas: α' = max(α, min(α + σ, M)) (eq. 1), GC = α' - α (eq. 2) e PC = max(α, min(α + σ; M)) (eq. 3).",
+        "mecanismo_adaptacao": "Atualização contínua do modelo de conhecimento do aprendiz (overlay) após cada atividade, possibilitando reavaliar o estado de conhecimento e a próxima recomendação."
+      },
+      {
+        "metricas_usadas": [
+          "Taxa de sucesso de aprendizagem (LSR)",
+          "Escore de avaliação de exercícios"
+        ],
+        "tecnica_computacional": "Regra de limiar: se LSR (ou taxa de acerto) for maior ou igual a 50%, o aprendiz avança; se for menor que 50%, é recomendada nova atividade ou remediação.",
+        "mecanismo_adaptacao": "Decisão de avanço ou de remediação, com repetição do ciclo até o aprendiz concluir todos os conceitos recomendados. Também aciona os módulos de solução de problemas e de análise inteligente de solução."
+      },
+      {
+        "metricas_usadas": [
+          "Percepção do aluno (feedback)",
+          "Taxa de sucesso de aprendizagem (LSR)"
+        ],
+        "tecnica_computacional": "Votação colaborativa sobre o feedback dos aprendizes para decidir mudanças de dificuldade e de apresentação da atividade. O artigo não descreve o algoritmo de agregação dos votos.",
+        "mecanismo_adaptacao": "Modificação dinâmica do nível de dificuldade e da forma de apresentação do material do curso, com base no feedback coletivo."
+      },
+      {
+        "metricas_usadas": [
+          "Escore no pós-teste (Post_test_Score)",
+          "Nível de habilidade final (α')"
+        ],
+        "tecnica_computacional": "Avaliação somativa com teste de múltipla escolha correspondente ao pré-teste, sem regra de decisão adaptativa explícita.",
+        "mecanismo_adaptacao": "Confirmação do novo nível de habilidade e verificação do impacto do sistema. Não gera adaptação direta, mas permite comparar grupos O-AITS e P-AITS."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Sequenciamento adaptativo com trilhas personalizadas de remediação, baseado no pré-teste e no modelo de domínio (precedência e suficiência), com ciclo de avanço condicionado à taxa de acerto de 50%, em comparação ao sistema ordinário de navegação livre (O-AITS).",
+        "evidencia_ou_resultado": "Média do pós-teste de 85,71 (P-AITS) contra 80,00 (O-AITS), com diferença estatisticamente significativa (t = -2,098; p = 0,039) e grupos equivalentes no pré-teste (p = 0,579). Os autores afirmam que o P-AITS é superior em eficácia e eficiência de aprendizagem."
+      },
+      {
+        "adaptacao": "Recomendação de rota de navegação e de conceitos específicos ao aprendiz, reduzindo a desorientação.",
+        "evidencia_ou_resultado": "Questionário com diferença significativa a favor do P-AITS quanto à facilidade em encontrar a rota para um tópico específico. Os usuários do P-AITS também relataram melhor clareza do sumário e uso dos botões de navegação anterior/próximo."
+      },
+      {
+        "adaptacao": "Modificação de dificuldade e apresentação por votação colaborativa do feedback do aprendiz.",
+        "evidencia_ou_resultado": "O artigo apresenta a funcionalidade no fluxo do sistema, mas não reporta resultados empíricos específicos para ela. O único indício é a satisfação geral maior no P-AITS, com alguma percepção de conteúdo excessivamente detalhado."
+      }
+    ],
+    "beneficios": "Os autores reportam: (1) maior desempenho no pós-teste com o P-AITS em relação ao O-AITS, com significância estatística; (2) planejamento de trilha personalizada com base no pré-teste e na dificuldade de cada conceito; (3) atualização dinâmica do modelo do aprendiz com fórmulas explícitas (α, α', GC, PC, LSR); (4) melhor percepção de navegação e de clareza estrutural; (5) cobertura, segundo os autores, de propriedades como hipertexto, sequenciamento adaptativo, suporte à resolução de problemas, análise inteligente de soluções e apresentação adaptativa; (6) arquitetura genérica e não dependente de domínio, com possibilidade de uso em várias disciplinas; e (7) apoio a aprendizes com pouco tempo, por meio de recomendações de conteúdo específico.",
+    "desafios_limitacoes": "Amostra pequena e de um único contexto (80 estudantes, 40 por grupo, disciplina de algoritmos em universidade argelina, com acesso restrito à intranet). A dimensão MI não foi testada como variável de adaptação nem analisada por inteligência nos resultados de aprendizagem. Não há valores emp"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+    "autores": [
+      "Mohamed Hafidi",
+      "Tahar Bensebaa"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Nível de Habilidade do Conceito (Alpha - α)",
+        "descricao": "Representa o domínio de um conceito específico do domínio de conhecimento, variando de 0 (não adquirido) a 1 (totalmente adquirido).",
+        "como_foi_utilizada": "Coletada inicialmente por meio de testes pré-avaliação (pre-test) e atualizada continuamente após cada atividade de aprendizagem."
+      },
+      {
+        "nome": "Ganho de Aprendizagem (Sigma - σ)",
+        "descricao": "Métrica que quantifica a evolução do conhecimento em um conceito após a realização de uma atividade.",
+        "como_foi_utilizada": "Calculada por meio da análise de desempenho nas atividades interativas e testes de avaliação."
+      },
+      {
+        "nome": "Controle de Lacuna (Gap Control - GC)",
+        "descricao": "Diferença entre o nível de habilidade obtido após a realização da atividade e o nível de habilidade inicial.",
+        "como_foi_utilizada": "Utilizada para mensurar o progresso real do aluno e reavaliar seu modelo de conhecimento."
+      },
+      {
+        "nome": "Controle Potencial (PC)",
+        "descricao": "O nível máximo de habilidade que o aluno pode atingir ao realizar uma atividade corretamente.",
+        "como_foi_utilizada": "Utilizado para normalizar e dimensionar o potencial de aprendizagem do aluno."
+      },
+      {
+        "nome": "Taxa de Sucesso de Aprendizagem (Learning Success Rate - LSR)",
+        "descricao": "Quantifica a magnitude do que foi aprendido considerando o potencial de aprendizagem do aluno na atividade.",
+        "como_foi_utilizada": "Computada a partir dos resultados de testes de avaliação para verificar se o aluno atingiu o limiar mínimo de 50% para avançar."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Nível de Habilidade do Conceito e Taxa de Sucesso",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapersonal"
+        ],
+        "como_se_relaciona": "O sistema mapeia o perfil de inteligências múltiplas dos alunos por meio de um questionário (MI-Test) e disponibiliza atividades interativas desenvolvidas para dominar conceitos usando primariamente perfis específicos de inteligência, avaliando o sucesso de aprendizagem em cada modalidade."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Nível de Habilidade Inicial (Pre-test)",
+          "Perfil de Inteligências Múltiplas (MI-Test)",
+          "Taxa de Sucesso de Aprendizagem (LSR)"
+        ],
+        "tecnica_computacional": "Algoritmo de sequenciamento baseado em regras de precedência e suficiência de conceitos, combinado com teste de itens e votação colaborativa.",
+        "mecanismo_adaptacao": "Geração de um caminho de aprendizagem remedial personalizado (P-AITS) e modificação dinâmica do nível de dificuldade e apresentação da atividade."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Sequenciamento personalizado de caminhos de aprendizagem remedial (P-AITS)",
+        "evidencia_ou_resultado": "O grupo experimental (P-AITS) obteve média significativamente maior no pós-teste (85.71) em comparação ao grupo controle O-AITS (80.00), além de relatar maior facilidade para encontrar rotas de estudo e menor sensação de desorientação."
+      }
+    ],
+    "beneficios": "Melhoria estatisticamente comprovada no desempenho pós-teste dos alunos, redução da sensação de desorientação ('getting lost'), maior engajamento e personalização eficaz baseada em múltiplos traços e inteligências.",
+    "desafios_limitacoes": "Alguns alunos do sistema P-AITS apontaram que o conteúdo foi considerado um pouco detalhado em excesso, e o escopo do estudo focou em um domínio específico (algoritmos) em universidades argelinas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+    "autores": [
+      "Mohamed Hafidi",
+      "Tahar Bensebaa"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Escore no pré-teste (Pre_test_Score)",
+        "descricao": "Pontuação obtida em teste objetivo de múltipla escolha (25 questões) que estima o conhecimento prévio do aprendiz sobre o domínio antes da intervenção.",
+        "como_foi_utilizada": "Coletada por teste de conhecimento aplicado antes do uso dos sistemas. Usada para verificar equivalência inicial entre grupos (O-AITS: média 60,90; P-AITS: média 62,38; p=0,579) e como insumo para definir o nível de habilidade inicial e a trilha de conceitos recomendados."
+      },
+      {
+        "nome": "Escore no pós-teste (Post_test_Score)",
+        "descricao": "Pontuação em teste de múltipla escolha, com questões correspondentes às do pré-teste, usada para medir o desempenho final de aprendizagem.",
+        "como_foi_utilizada": "Coletada após o uso dos sistemas por teste de conhecimento (questões reescritas ou convertidas para verdadeiro/falso e 'não sei', com ordem embaralhada). Comparação entre grupos por teste t independente (O-AITS: 80,00; P-AITS: 85,71; p=0,039)."
+      },
+      {
+        "nome": "Confiabilidade psicométrica (alfa de Cronbach)",
+        "descricao": "Índice de consistência interna dos instrumentos de avaliação (testes e questionário).",
+        "como_foi_utilizada": "Calculada para o pré-teste (0,76), pós-teste (0,89) e questionário de feedback (0,89), para validar os instrumentos de medição."
+      },
+      {
+        "nome": "Nível de habilidade por conceito (α)",
+        "descricao": "Par (Ni, α) em que α, entre 0 (não adquirido) e 1 (totalmente adquirido), representa o domínio do aprendiz sobre o conceito Ni. É uma sobreposição (overlay) do modelo de domínio no modelo do aprendiz.",
+        "como_foi_utilizada": "Inferido a partir do resultado do pré-teste e atualizado no modelo do aprendiz após cada atividade, com base na análise dos traços produzidos."
+      },
+      {
+        "nome": "Ganho de aprendizagem (σ) e nível máximo de habilidade (M)",
+        "descricao": "σ é o ganho de aprendizagem associado a um conceito após uma atividade (0 a 1); M é o nível máximo de habilidade possível (0 a 1).",
+        "como_foi_utilizada": "Parâmetros definidos para cada atividade/conceito no modelo de domínio e usados na Definição 1 e na equação (1) de progressão. Não há valores empíricos de σ reportados no experimento."
+      },
+      {
+        "nome": "Progressão de habilidade (α')",
+        "descricao": "Reavaliação do nível de habilidade após a atividade, calculada como max(α, min(α + σ, M)).",
+        "como_foi_utilizada": "Calculada pelo sistema, conforme a equação (1), para atualizar o modelo do aprendiz. Não há relatório de valores médios no artigo."
+      },
+      {
+        "nome": "Controle de lacuna (GC)",
+        "descricao": "Diferença entre o nível de habilidade após a atividade e o nível inicial do conceito (GC = α' - α).",
+        "como_foi_utilizada": "Calculado pelo sistema segundo a equação (2) para medir o avanço real em cada conceito. Não há dados empíricos apresentados."
+      },
+      {
+        "nome": "Controle potencial (PC)",
+        "descricao": "Nível máximo de habilidade que o aprendiz pode atingir ao executar corretamente uma atividade, dado por max(α, min(α + σ; M)).",
+        "como_foi_utilizada": "Calculado pelo sistema segundo a equação (3) como referência para a taxa de sucesso. Não há dados empíricos apresentados."
+      },
+      {
+        "nome": "Taxa de sucesso de aprendizagem (LSR)",
+        "descricao": "Indicador que quantifica a magnitude do aprendizado em relação ao potencial de aprendizagem do aluno em uma atividade: LSR = 100 * (GC / (PC - α)).",
+        "como_foi_utilizada": "Calculada após cada atividade e comparada ao limiar de 50% para decidir se o aprendiz avança ou recebe nova atividade de remediação. Não há valores empíricos reportados."
+      },
+      {
+        "nome": "Perfil de inteligências múltiplas (MI-Test)",
+        "descricao": "Autoavaliação do perfil de oito inteligências de Gardner, medida em escala Likert de 5 pontos, com itens como vocabulário, números, música, orientação espacial, atletismo e plantas e animais.",
+        "como_foi_utilizada": "Coletado por questionário online (MI-Test) no início da interação, para construir o modelo inicial do aprendiz. Resultados analisados por gênero (Tabela 2) e por domínio de estudo (Tabela 3), com testes t independentes."
+      },
+      {
+        "nome": "Traços de navegação e interação (trace)",
+        "descricao": "Registros do uso do sistema e das respostas do aprendiz, usados para enriquecer o modelo do aprendiz.",
+        "como_foi_utilizada": "Mencionados como fonte de atualização do modelo do aprendiz ao final de cada atividade. O artigo não quantifica nem reporta métricas derivadas desses logs."
+      },
+      {
+        "nome": "Percepção do aluno (feedback/questionário de satisfação)",
+        "descricao": "Avaliação subjetiva do aprendiz sobre conteúdo, estrutura, navegação, funcionalidade e dificuldades, em escala de 1 (baixo) a 5 (alto), com 16 afirmações em quatro categorias.",
+        "como_foi_utilizada": "Aplicado após o uso dos dois sistemas. Testes t independentes indicaram diferenças em rota de navegação (P-AITS melhor), detalhamento do conteúdo, clareza do sumário, botões anterior/próximo e número de problemas. O feedback também alimenta a modificação de dificuldade por votação colaborativa."
+      },
+      {
+        "nome": "Parâmetros estruturais do modelo de domínio (ζ e π)",
+        "descricao": "Limiar mínimo de controle de N2 para iniciar N1 (ζ, precedência) e contribuição percentual de N2 para N1 (π, suficiência), ambos entre 0 e 1.",
+        "como_foi_utilizada": "Definidos no modelo de domínio para organizar conceitos (ex.: algoritmos de inserção, recursão, ponteiros) e orientar a sequência de aprendizagem. O artigo não reporta valores numéricos específicos usados no experimento."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Perfil de inteligências múltiplas (MI-Test)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "É a métrica que operacionaliza diretamente a TIM. Cada item do questionário é associado a uma das oito inteligências (ex.: vocabulário à linguística, números e equações à lógico-matemática, orientação espacial à espacial/visual, atletismo à corporal-cinestésica, plantas e animais à naturalista). Os autores analisaram as médias por gênero e por domínio, mas não demonstraram experimentalmente que o perfil MI altera a adaptação; a TIM é usada como base de projeto da aprendizagem e do modelo do aprendiz."
+      },
+      {
+        "metrica": "Escore no pós-teste (Post_test_Score)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O teste mede a compreensão de algoritmos, que os autores associam à inteligência lógico-matemática (abstração, raciocínio e pensamento crítico), com componente linguístico na leitura de enunciados e definições. A relação é interpretativa, pois o teste não discrimina inteligências."
+      },
+      {
+        "metrica": "Escore no pré-teste (Pre_test_Score)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mede o conhecimento prévio em algoritmos, habilidade associada à inteligência lógico-matemática no referencial teórico. Serve como indicador inicial da competência no domínio, sem separar as inteligências."
+      },
+      {
+        "metrica": "Nível de habilidade por conceito (α) e progressão (α')",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Os conceitos são apresentados por atividades que, segundo os autores, usam dominantemente uma inteligência (ex.: a atividade de ordenação por inserção com representação visual, associada à espacial/visual). Assim, α e α' refletem o avanço em cada conceito por meio da inteligência dominante da atividade, embora o artigo não reporte medição separada por inteligência."
+      },
+      {
+        "metrica": "Ganho de aprendizagem (σ), controle de lacuna (GC), controle potencial (PC) e taxa de sucesso (LSR)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Essas métricas quantificam o progresso em conceitos de programação e algoritmos, domínio que os autores associam à inteligência lógico-matemática. A relação é conceitual e não há análise de LSR por perfil MI."
+      },
+      {
+        "metrica": "Percepção do aluno (feedback e questionário de satisfação)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A avaliação da própria experiência de navegação, dificuldades e clareza do conteúdo envolve autoconsciência e reflexão sobre o próprio processo de aprendizagem (intrapessoal). A votação colaborativa que altera dificuldade e apresentação envolve a dimensão coletiva e de interação com outros aprendizes (interpessoal)."
+      },
+      {
+        "metrica": "Traços de navegação e interação (trace)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Os traços registram decisões de navegação e respostas, o que pode revelar preferências individuais de estudo (intrapessoal) e padrões de colaboração ou de uso coletivo (interpessoal) que alimentam o modelo do aprendiz. O artigo não analisa esses traços por inteligência."
+      },
+      {
+        "metrica": "Parâmetros estruturais do modelo de domínio (ζ e π)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "As relações de precedência e suficiência modelam a estrutura lógica dos conceitos de algoritmos, com dependência entre conceitos. Trata-se de um aspecto do domínio, não de uma medida de inteligência do aprendiz."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Escore no pré-teste (Pre_test_Score)",
+          "Nível de habilidade por conceito (α)",
+          "Parâmetros estruturais do modelo de domínio (ζ e π)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada no modelo de domínio com relações de precedência e suficiência (Heraud et al., 2004), aplicada ao resultado do pré-teste. Conceitos respondidos incorretamente são marcados como recomendados.",
+        "mecanismo_adaptacao": "Geração de uma lista de conceitos recomendados e de trilhas de aprendizagem personalizadas (sequenciamento adaptativo) com atividades de remediação antes de avançar para conceitos seguintes."
+      },
+      {
+        "metricas_usadas": [
+          "Perfil de inteligências múltiplas (MI-Test)"
+        ],
+        "tecnica_computacional": "Classificação do perfil por escore Likert e modelagem do aprendiz inspirada na TIM. O artigo não detalha a regra que associa o perfil à escolha de atividades.",
+        "mecanismo_adaptacao": "Construção do modelo inicial do aprendiz e seleção de atividades cuja inteligência dominante corresponde ao estilo de aprendizagem identificado (descrito como princípio de design; não validado experimentalmente)."
+      },
+      {
+        "metricas_usadas": [
+          "Nível de habilidade por conceito (α)",
+          "Ganho de aprendizagem (σ)",
+          "Progressão de habilidade (α')",
+          "Controle de lacuna (GC)",
+          "Controle potencial (PC)"
+        ],
+        "tecnica_computacional": "Fórmulas de atualização determinísticas: α' = max(α, min(α + σ, M)) (eq. 1), GC = α' - α (eq. 2) e PC = max(α, min(α + σ; M)) (eq. 3).",
+        "mecanismo_adaptacao": "Atualização contínua do modelo de conhecimento do aprendiz (overlay) após cada atividade, possibilitando reavaliar o estado de conhecimento e a próxima recomendação."
+      },
+      {
+        "metricas_usadas": [
+          "Taxa de sucesso de aprendizagem (LSR)",
+          "Escore de avaliação de exercícios"
+        ],
+        "tecnica_computacional": "Regra de limiar: se LSR (ou taxa de acerto) for maior ou igual a 50%, o aprendiz avança; se for menor que 50%, é recomendada nova atividade ou remediação.",
+        "mecanismo_adaptacao": "Decisão de avanço ou de remediação, com repetição do ciclo até o aprendiz concluir todos os conceitos recomendados. Também aciona os módulos de solução de problemas e de análise inteligente de solução."
+      },
+      {
+        "metricas_usadas": [
+          "Percepção do aluno (feedback)",
+          "Taxa de sucesso de aprendizagem (LSR)"
+        ],
+        "tecnica_computacional": "Votação colaborativa sobre o feedback dos aprendizes para decidir mudanças de dificuldade e de apresentação da atividade. O artigo não descreve o algoritmo de agregação dos votos.",
+        "mecanismo_adaptacao": "Modificação dinâmica do nível de dificuldade e da forma de apresentação do material do curso, com base no feedback coletivo."
+      },
+      {
+        "metricas_usadas": [
+          "Escore no pós-teste (Post_test_Score)",
+          "Nível de habilidade final (α')"
+        ],
+        "tecnica_computacional": "Avaliação somativa com teste de múltipla escolha correspondente ao pré-teste, sem regra de decisão adaptativa explícita.",
+        "mecanismo_adaptacao": "Confirmação do novo nível de habilidade e verificação do impacto do sistema. Não gera adaptação direta, mas permite comparar grupos O-AITS e P-AITS."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Sequenciamento adaptativo com trilhas personalizadas de remediação, baseado no pré-teste e no modelo de domínio (precedência e suficiência), com ciclo de avanço condicionado à taxa de acerto de 50%, em comparação ao sistema ordinário de navegação livre (O-AITS).",
+        "evidencia_ou_resultado": "Média do pós-teste de 85,71 (P-AITS) contra 80,00 (O-AITS), com diferença estatisticamente significativa (t = -2,098; p = 0,039) e grupos equivalentes no pré-teste (p = 0,579). Os autores afirmam que o P-AITS é superior em eficácia e eficiência de aprendizagem."
+      },
+      {
+        "adaptacao": "Recomendação de rota de navegação e de conceitos específicos ao aprendiz, reduzindo a desorientação.",
+        "evidencia_ou_resultado": "Questionário com diferença significativa a favor do P-AITS quanto à facilidade em encontrar a rota para um tópico específico. Os usuários do P-AITS também relataram melhor clareza do sumário e uso dos botões de navegação anterior/próximo, além de menor sensação de desorientação (getting lost)."
+      },
+      {
+        "adaptacao": "Modificação de dificuldade e apresentação por votação colaborativa do feedback do aprendiz.",
+        "evidencia_ou_resultado": "O artigo apresenta a funcionalidade no fluxo do sistema, mas não reporta resultados empíricos específicos para ela. O único indício é a satisfação geral maior no P-AITS, com alguma percepção de conteúdo excessivamente detalhado."
+      }
+    ],
+    "beneficios": "Os autores reportam: (1) maior desempenho no pós-teste com o P-AITS em relação ao O-AITS, com significância estatística; (2) planejamento de trilha personalizada com base no pré-teste e na dificuldade de cada conceito; (3) atualização dinâmica do modelo do aprendiz com fórmulas explícitas (α, α', GC, PC, LSR); (4) melhor percepção de navegação e de clareza estrutural, com redução da sensação de desorientação; (5) cobertura, segundo os autores, de propriedades como hipertexto, sequenciamento adaptativo, suporte à resolução de problemas, análise inteligente de soluções e apresentação adaptativa; (6) arquitetura genérica e não dependente de domínio, com possibilidade de uso em várias disciplinas; e (7) apoio a aprendizes com pouco tempo, por meio de recomendações de conteúdo específico.",
+    "desafios_limitacoes": "Amostra pequena e de um único contexto (80 estudantes, 40 por grupo, disciplina de algoritmos em universidade argelina, com acesso restrito à intranet). A dimensão MI não foi testada como variável de adaptação nem analisada por inteligência nos resultados de aprendizagem. Não há valores empíricos reportados para σ, GC, PC, LSR e α' (apenas definições e equações), nem valores numéricos específicos para ζ e π no experimento. O algoritmo de agregação da votação colaborativa não é descrito. Alguns alunos do P-AITS consideraram o conteúdo um pouco detalhado em excesso. O escopo se limita ao domínio de algoritmos, o que restringe a generalização dos resultados.",
+    "neurodivergencia_acessibilidade": "Não abordado no artigo."
+  },
+  "dataConsolidacao": "2026-12-01T13:14:03.309Z"
+}

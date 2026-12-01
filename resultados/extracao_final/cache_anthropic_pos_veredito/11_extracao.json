@@ -1,0 +1,221 @@
+{
+  "id": "11",
+  "extracao": {
+    "titulo_artigo": "Identification of the Learning Behavior of the Students for Education Personalization",
+    "autores": [
+      "Gunathilaka T. M. A. U.",
+      "Fernando M. S. D.",
+      "Pasqual H."
+    ],
+    "ano": 2017,
+    "inventario_metricas": [
+      {
+        "nome": "Frequência de participação em atividades do LMS",
+        "descricao": "Número de vezes que o estudante participa de cada tipo de atividade (fóruns, tarefas, práticas, quizzes, notas de aula, recursos web).",
+        "como_foi_utilizada": "Coletada a partir dos registros de logs do LMS (Moodle) de 120 estudantes; usada como parâmetro para as regras de preferência por atividade (Tabela I e Fig. 1)."
+      },
+      {
+        "nome": "Precedência de acesso às atividades",
+        "descricao": "Ordem em que o estudante acessa os diferentes componentes do curso (por exemplo, se acessa primeiro as aulas ou os exercícios).",
+        "como_foi_utilizada": "Extraída dos logs do LMS; regras da Fig. 1 classificam o estudante como 'global' (precedência 1 = papers, 2 = lessons) ou 'sequencial' (precedência 1 = lessons, 2 = paper). Dados exemplificados na Tabela IV."
+      },
+      {
+        "nome": "Tempo gasto em cada atividade",
+        "descricao": "Duração de permanência do estudante em cada atividade do ambiente virtual.",
+        "como_foi_utilizada": "Registrado nos logs do LMS (Tabela I); listado como parâmetro de comportamento, mas não aparece explicitamente nas regras da Fig. 1."
+      },
+      {
+        "nome": "Número de atividades puladas (skips)",
+        "descricao": "Quantidade de atividades que o estudante não acessa, indicando possível desinteresse.",
+        "como_foi_utilizada": "Logs do LMS; na Fig. 1 a regra 'lesson skipped' indica desgosto pela atividade."
+      },
+      {
+        "nome": "Número de postagens em fóruns e marcas (notas) de fórum",
+        "descricao": "Quantidade de contribuições e avaliações obtidas nos fóruns de discussão.",
+        "como_foi_utilizada": "Logs do LMS (Tabela IV, campo 'forum(3)' com notas); usado na regra 'like group works' (contribuição maior que a média do grupo) e 'like forum activities'."
+      },
+      {
+        "nome": "Número de tarefas submetidas e notas obtidas",
+        "descricao": "Quantidade de tentativas e notas em atividades avaliativas.",
+        "como_foi_utilizada": "Logs do LMS (campo 'assignments'); regra 'like assignments' ativa quando tentativas > 0,8 e notas > 50."
+      },
+      {
+        "nome": "Participação em práticas e número de práticas realizadas",
+        "descricao": "Engajamento do estudante com exercícios práticos e atividades aplicadas.",
+        "como_foi_utilizada": "Logs do LMS (Tabela I); regra 'like practice knowledge' ativa quando os papers foram consultados."
+      },
+      {
+        "nome": "Número de tentativas em quizzes",
+        "descricao": "Quantidade de vezes que o estudante responde a cada questionário de avaliação formativa.",
+        "como_foi_utilizada": "Logs do LMS (Tabela I); listado como indicador de comportamento, sem regra específica explicitada."
+      },
+      {
+        "nome": "Proporção de aulas (lessons) acessadas e frequência de visualização das notas de aula",
+        "descricao": "Percentual de notas de aula acessadas e número de visualizações.",
+        "como_foi_utilizada": "Logs do LMS (campos 'lessons(10)' e 'resources'); regra 'like teacher given notes' ativa quando o acesso é maior que 0,7 do total de notas."
+      },
+      {
+        "nome": "Uso de recursos externos (web resources)",
+        "descricao": "Proporção de recursos complementares utilizados pelo estudante em relação ao total disponível.",
+        "como_foi_utilizada": "Logs do LMS (campo 'resources(1)'); regra 'like extra knowledge' ativa quando o uso é maior que 0,5."
+      },
+      {
+        "nome": "Acesso a provas anteriores (past papers)",
+        "descricao": "Número de provas anteriores consultadas pelo estudante.",
+        "como_foi_utilizada": "Logs do LMS (campo 'papers'); usado como indicador de preferência por prática (regra 6)."
+      },
+      {
+        "nome": "Tempo médio entre atividades e taxa de acesso",
+        "descricao": "Intervalo médio entre acessos consecutivos e regularidade de acesso ao ambiente.",
+        "como_foi_utilizada": "Logs do LMS (campos 'avg time between activities' e 'accessing rate'); coletados na Tabela IV, sem regra explícita de decisão."
+      },
+      {
+        "nome": "Respostas ao questionário de preferências de aprendizagem (10 questões de múltipla escolha)",
+        "descricao": "Autorrelato sobre preferências de representação do conteúdo (visual, áudio, leitura, cinestésico), processamento (ativo/reflexivo), compreensão (sequencial/global), aquisição (Kolb) e interesses pessoais.",
+        "como_foi_utilizada": "Questionário aplicado aos mesmos 120 estudantes; cada opção recebe pesos (1; 0,5; 0,2; 0) por estilo (Tabela III), e a pontuação final é calculada pelas equações (3) e (4)."
+      },
+      {
+        "nome": "Interesse em áreas de estudo e habilidades extras",
+        "descricao": "Campos de interesse pessoal e competências adicionais do estudante.",
+        "como_foi_utilizada": "Coletado por uma questão específica do questionário (Questão 10); destinado a orientar a criação de atividades com conteúdos da área de interesse."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Frequência de participação em atividades do LMS",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "O artigo não mapeia explicitamente métricas às inteligências de Gardner. Por inferência, a frequência de participação reflete autorregulação e motivação (Intrapessoal) e, em menor grau, a disposição para engajar-se socialmente nos fóruns e grupos (Interpessoal). Essa relação é interpretativa, pois a TIM aparece no artigo apenas como base do questionário e como justificativa para adequar o modo de aprendizagem ao perfil do estudante."
+      },
+      {
+        "metrica": "Postagens em fóruns e contribuição em trabalhos em grupo",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Participação discursiva e colaborativa em fóruns e grupos corresponde a habilidades de comunicação verbal (Linguística) e de interação com pares (Interpessoal). O artigo associa essa preferência ao estilo Divergente e Acomodador de Kolb, não diretamente à TIM."
+      },
+      {
+        "metrica": "Tarefas submetidas e notas obtidas",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Desempenho em tarefas avaliativas e preferência por atividades técnicas e de resolução de problemas podem indicar aptidão lógico-analítica. O artigo relaciona essa métrica ao estilo Convergente (técnico e prático) e não à TIM de forma explícita."
+      },
+      {
+        "metrica": "Participação em práticas e tentativas em quizzes",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "A preferência por exercícios práticos e por experimentação associa-se à inteligência lógico-matemática (resolução de problemas) e, por analogia, à aprendizagem pela ação (Corporal-Cinestésica). O artigo cita a Teoria das Inteligências Múltiplas com o exemplo de estímulo a aptidões a partir das forças do aluno, o que sustenta essa leitura."
+      },
+      {
+        "metrica": "Acesso às notas de aula e tempo entre atividades",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "A leitura de textos e notas (Linguística) e o ritmo individual de estudo, com tempo de reflexão entre atividades (Intrapessoal), são compatíveis com o perfil Assimilador de Kolb. A relação com a TIM é interpretativa."
+      },
+      {
+        "metrica": "Uso de recursos externos e acesso a provas anteriores",
+        "inteligencias_relacionadas": [
+          "Naturalista",
+          "Linguística"
+        ],
+        "como_se_relaciona": "A busca autônoma de recursos complementares e de materiais de referência pode indicar curiosidade investigativa e afinidade com a exploração de informação. A associação com a Naturalista é especulativa e não foi discutida pelos autores; a Linguística decorre do uso de textos."
+      },
+      {
+        "metrica": "Respostas ao questionário sobre representação do conteúdo (visual, áudio, leitura, cinestésico)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Musical",
+          "Linguística",
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "O artigo utiliza o modelo VAK e relaciona as preferências visual, auditiva e cinestésica ao questionário, o que corresponde de forma direta às inteligências Espacial/Visual, Musical (auditiva), Linguística (leitura) e Corporal-Cinestésica. Os autores afirmam que as preferências são únicas e não combinadas, mas não discutem a TIM nessa dimensão."
+      },
+      {
+        "metrica": "Interesse em áreas de estudo e habilidades extras",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O artigo afirma que o questionário levanta habilidades extras e áreas de interesse para incorporar conteúdos relevantes à motivação. Isso dialoga com a TIM ao considerar o perfil de inteligências do estudante (por exemplo, o exemplo de 'forças' citado pelos autores), embora a TIM não seja operacionalizada de forma sistemática no artigo."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Frequência de participação em fóruns",
+          "Postagens e notas em fóruns",
+          "Contribuição em trabalhos em grupo"
+        ],
+        "tecnica_computacional": "Regra de decisão por limiar (Fig. 1): 'like forum activities' se a participação em fóruns > 0,5 do total; 'like group works' se a contribuição individual for superior à média do grupo e o número de postagens for maior que o de posts do grupo.",
+        "mecanismo_adaptacao": "Classificação do estudante como preferente de atividades de fórum e trabalho em grupo, com indicação de atividades colaborativas para o perfil Divergente/Acomodador (Tabela II)."
+      },
+      {
+        "metricas_usadas": [
+          "Tentativas e notas em tarefas",
+          "Acesso a provas anteriores (papers)"
+        ],
+        "tecnica_computacional": "Regras de limiar: 'like assignments' se tentativas > 0,8 e notas > 50; 'like practice knowledge' se os papers foram consultados. Aplicação da equação (1), lss = Σ r_i·l_i, e da equação (2), slb = Max(lss), para determinar o estilo com maior pontuação.",
+        "mecanismo_adaptacao": "Priorização de tarefas práticas e exercícios com resolução de problemas para estudantes com perfil Convergente, com oferta de atividades técnicas e de aplicação prática."
+      },
+      {
+        "metricas_usadas": [
+          "Proporção de notas de aula acessadas",
+          "Frequência de visualização de notas",
+          "Precedência de acesso (lessons antes de papers)"
+        ],
+        "tecnica_computacional": "Regras de limiar: 'like teacher given notes' se o acesso às aulas > 0,7; 'sequential' se a precedência é aulas antes de provas; 'global' se a precedência é provas antes de aulas. Interpretação de Felder-Silverman.",
+        "mecanismo_adaptacao": "Definição do formato de apresentação do conteúdo (sequencial ou global) e da ordem de oferta de notas de aula versus exercícios; o artigo prevê que o sistema sugerirá tipos de atividades conforme o perfil."
+      },
+      {
+        "metricas_usadas": [
+          "Uso de recursos externos",
+          "Preferência de estilo por interesse (Questão 10)"
+        ],
+        "tecnica_computacional": "Regra de limiar 'like extra knowledge' se uso de recursos > 0,5; combinação com os interesses pessoais declarados no questionário para associar atividades ao campo de interesse.",
+        "mecanismo_adaptacao": "Incorporação de exemplos e exercícios do campo de interesse do estudante (por exemplo, exercícios com equações) no objeto de aprendizagem (LO)."
+      },
+      {
+        "metricas_usadas": [
+          "Respostas ao questionário (modos de representação, processamento, compreensão e aquisição)",
+          "Pontuações de estilo do questionário"
+        ],
+        "tecnica_computacional": "Matriz de pesos (Tabela III: alta contribuição = 1; média = 0,5; baixa = 0,2; nenhuma = 0), com soma ponderada lssq = Σ r_i·a_i (equação 3) e seleção do máximo slb = Max(lssq) (equação 4).",
+        "mecanismo_adaptacao": "Definição do estilo de aprendizagem e do modo preferido de apresentação (visual, áudio ou cinestésico) para cada estudante; em caso de impossibilidade de atender ao estilo principal, o sistema usa a segunda preferência na ordem de prioridade."
+      },
+      {
+        "metricas_usadas": [
+          "Resultados do LMS (dinâmico)",
+          "Resultados do questionário (estático)"
+        ],
+        "tecnica_computacional": "Fusão de dois conjuntos de dados: comparação dos escores finais de cada categoria (aquisição, processamento, compreensão e estilo) e escolha do valor mais alto em caso de sobreposição.",
+        "mecanismo_adaptacao": "Entrega do material conforme o estilo mais pontuado em ambas as fontes; quando divergem, o artigo assume que o comportamento observado no LMS pode refletir melhor o momento atual do estudante."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Entrega de conteúdo alinhada ao estilo de aprendizagem identificado pela combinação de logs do LMS e questionário (estilo Acomodador com processamento Reflexivo e compreensão Global, que os autores apontam como predominantes)",
+        "evidencia_ou_resultado": "Os autores relatam a classificação de 120 estudantes, com maioria Acomodadora, processamento reflexivo e compreensão global; metade com aquisição intuitiva e metade com perfil sensorial. Não há medição de ganhos de aprendizagem, engajamento ou desempenho após a adaptação."
+      },
+      {
+        "adaptacao": "Apresentação do conteúdo em um único modo preferido (visual, áudio ou cinestésico) por estudante, em vez de combinações de modos",
+        "evidencia_ou_resultado": "Os autores observam que a maioria dos estudantes prefere um único modo de entrega. Esse achado descritivo sustenta a personalização, mas não foi testado experimentalmente."
+      },
+      {
+        "adaptacao": "Uso de estratégia de estilo secundário quando o estilo principal não pode ser atendido",
+        "evidencia_ou_resultado": "Proposta metodológica descrita pelos autores (ordem de prioridade de estilos). O artigo não reporta resultados empíricos dessa estratégia."
+      }
+    ],
+    "beneficios": "Os autores apontam como benefícios a possibilidade de personalizar o ambiente de e-learning conforme estilos e preferências individuais; a combinação de dados de comportamento (logs do LMS) e de autorrelato (questionário), o que permite capturar comportamentos dinâmicos e estáticos; a possibilidade de incorporar interesses pessoais nas atividades; e a proposta de um modelo de regras e pontuações replicável. Tecnicamente, o modelo é baseado em regras de limiar e somatórios ponderados, de fácil implementação em um LMS como o Moodle. O artigo afirma a intenção de desenvolver um framework que sugira tipos de atividades e objetos de aprendizagem personalizados, mas essa funcionalidade ainda não foi implementada.",
+    "desafios_limitacoes": "Os autores não reportam validação empírica de ganhos de aprendizagem, engajamento ou desempenho. A amostra é de 120 estudantes de um único programa de graduação a distância, com disciplinas específicas (MIS, Estruturas de Dados e Algoritmos, Engenharia de Sistemas de Controle), o que limita a generalização. Os limiares das regras (por exemplo, 0,5; 0,7; 0,8) e os pesos (1; 0,5; 0,2) são definidos sem justificativa empírica detalhada. O questionário tem apenas 10 questões de múltipla escolha, com baixa granularidade e possível viés de autorrelato. Os autores reconhecem que respostas do questionário podem não refletir o estilo mais adequado, e que o comportamento no LMS pode ser mais representativo em certo momento, sem resolver a divergência. A Teoria das Inteligências Múltiplas aparece apenas de forma secundária (no questionário e como referência conceitual), e não há mapeamento sistemático de métricas a inteligências. Há também inconsistências de referenciamento (por exemplo, a mesma obra citada duas vezes e a TIM atribuída a diferentes fontes), além de a Tabela II e as equações (1) a (4) serem apresentadas sem definição clara do cálculo para todas as categorias. A implementação do VLE adaptativo permanece como trabalho futuro.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

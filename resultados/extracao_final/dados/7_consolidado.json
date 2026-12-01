@@ -1,0 +1,464 @@
+{
+  "id": "7",
+  "titulo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+  "nomeArquivo": "7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: Anthropic. Complementos do Gemini incorporados: (1) a informação de que o sistema disponibiliza mais de 100 tipos de conteúdos diferenciados, acrescentada ao mecanismo de personalização; (2) a descrição do limiar como média dos três testes progressivos de cada prioridade (30 questões), registrada como divergência em relação à base, que o descreve por seção; (3) a nomenclatura alternativa 'Combinação' para o nível de síntese de Bloom, mantida a terminologia da base. Não incorporados: a afirmação de aumento de atitudes positivas em relação à aprendizagem, por não ter respaldo no corpo do texto segundo a própria extração base (que aponta essa inconsistência entre resumo e corpo); e a afirmação de que o teste de seção mapeia as oito inteligências, por conflitar com a relação TIM descrita na base. Demais itens do Gemini (fadiga, falta de familiaridade com computadores, retestagem, melhoria significativa no pós-teste) já estavam presentes na base e não foram duplicados.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "autores": [
+      "Sara Mazaheri",
+      "Omid Fatemi"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Questionário de Múltiplas Inteligências (MIT)",
+        "descricao": "Instrumento psicométrico de autorrelato com 80 itens (10 por inteligência), em escala Likert de cinco níveis (muito baixo a muito alto), usado para estimar o perfil de inteligências do aluno.",
+        "como_foi_utilizada": "Aplicado na primeira entrada do aluno no sistema. As opções recebem pesos atribuídos segundo um teste de QI, e as três maiores pontuações definem as três prioridades de inteligência, que são gravadas no modelo do usuário."
+      },
+      {
+        "nome": "Pontuação por seção de conteúdo (teste de 10 questões)",
+        "descricao": "Medida de conhecimento obtida ao final de cada uma das três seções de um curso, com questões de dificuldade progressiva (fácil, média e difícil).",
+        "como_foi_utilizada": "Usada como critério de sucesso ou insucesso em cada prioridade de inteligência, comparando-a com um limiar. Também alimenta a média de 30 questões usada como pré-teste."
+      },
+      {
+        "nome": "Média das três seções (pré-teste de 30 questões)",
+        "descricao": "Indicador agregado do desempenho do aluno antes do pós-teste, calculado como média das três pontuações de seção.",
+        "como_foi_utilizada": "Usada pelos autores para registrar o desempenho inicial e para decidir se o aluno deve avançar para a segunda ou terceira prioridade, além de servir de base para a média final gravada no perfil."
+      },
+      {
+        "nome": "Taxa de sucesso por prioridade de inteligência",
+        "descricao": "Proporção de alunos que atingiram o limiar na primeira, segunda ou terceira prioridade, indicando a precisão da identificação inicial da inteligência.",
+        "como_foi_utilizada": "Reportada na Tabela 1: 46% na primeira prioridade, 24% na segunda, 21% na terceira, 0,04% em retreinamento pela maior pontuação e 0,02% com registro 'report to parents'."
+      },
+      {
+        "nome": "Número de tentativas de retreinamento e encaminhamento aos pais",
+        "descricao": "Indicadores de falha persistente do aluno em todas as prioridades, que acionam reforço por maior pontuação ou registro para os responsáveis.",
+        "como_foi_utilizada": "Registrados no perfil do aluno quando nenhuma prioridade atinge o limiar. Os percentuais são reportados como resultado do sistema."
+      },
+      {
+        "nome": "Pós-teste de conhecimento em Ciências (30 questões, taxonomia de Bloom)",
+        "descricao": "Teste de desempenho cognitivo distribuído nos seis níveis da taxonomia de Bloom: conhecimento, compreensão, uso, análise, síntese e avaliação.",
+        "como_foi_utilizada": "Aplicado após todas as fases de treinamento a 81 alunos (grupo experimental e grupo controle). As médias e desvios-padrão por nível e total estão na Tabela 2 e são comparados por ANCOVA e MANCOVA."
+      },
+      {
+        "nome": "Escore de pré-teste (ajuste de covariável)",
+        "descricao": "Medida de desempenho inicial dos grupos usada como covariável para controlar diferenças de partida.",
+        "como_foi_utilizada": "Usado no ajuste ANCOVA/MANCOVA. Médias de 8,6 (experimental) e 8,78 (controle) indicam equivalência inicial segundo os autores."
+      },
+      {
+        "nome": "Atitude em relação à aprendizagem de Ciências",
+        "descricao": "Construto afetivo sobre a disposição do aluno em relação à disciplina, medido por instrumento de atitude.",
+        "como_foi_utilizada": "Citado no resumo como medido por questionário de 'achievement', mas não há resultados ou procedimento detalhado no corpo do texto. Trata-se de inconsistência ou métrica sem dados apresentados."
+      },
+      {
+        "nome": "Feedback positivo após cada teste",
+        "descricao": "Mensagens de retorno ao aluno após cada avaliação, redigidas em tom positivo para motivar a participação.",
+        "como_foi_utilizada": "Exibido ao aluno após cada tentativa como mecanismo de motivação e de atualização do modelo. Não há medição quantitativa de seu efeito."
+      },
+      {
+        "nome": "Interações em chat e fórum (Moodle)",
+        "descricao": "Recursos de comunicação síncrona e assíncrona usados para compartilhar ideias entre alunos com inteligência interpessoal.",
+        "como_foi_utilizada": "Disponibilizados como conteúdo para a inteligência interpessoal. Não há métricas de uso (logs de participação) reportadas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Questionário de Múltiplas Inteligências (MIT)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Instrumento que operacionaliza diretamente a TIM de Gardner, com oito componentes de dez itens cada. Cada componente corresponde a uma das oito inteligências, o que torna a métrica o eixo de diagnóstico do modelo do aluno."
+      },
+      {
+        "metrica": "Pontuação por seção de conteúdo (teste de 10 questões)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Os autores não relacionam explicitamente o teste às inteligências. Pela natureza das questões de ciências, a leitura e a compreensão verbal se aproximam da Linguística, e o raciocínio dedutivo e a progressão de dificuldade se aproximam da Lógico-Matemática. Trata-se de interpretação deste revisor."
+      },
+      {
+        "metrica": "Taxa de sucesso por prioridade de inteligência",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mede a validade da identificação de cada inteligência. Quando o conteúdo ajustado à inteligência prioritária produz sucesso (46% dos casos), há evidência indireta de que o perfil diagnosticado corresponde ao perfil real de aprendizagem do aluno."
+      },
+      {
+        "metrica": "Pós-teste de conhecimento em Ciências (taxonomia de Bloom)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Os níveis de conhecimento e compreensão são associados à Linguística, e os níveis de análise, síntese e avaliação à Lógico-Matemática, pelo raciocínio abstrato exigido. A relação é de correspondência cognitiva inferida pelos autores ao discutir a aprendizagem significativa."
+      },
+      {
+        "metrica": "Feedback positivo após cada teste",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Ao fornecer retorno sobre o próprio desempenho e reforço motivacional, o feedback favorece a autocompreensão, que é o núcleo da inteligência intrapessoal segundo Gardner. Os autores associam o feedback à motivação e à compreensão do próprio tipo de inteligência."
+      },
+      {
+        "metrica": "Interações em chat e fórum (Moodle)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Recurso de conteúdo destinado a alunos com inteligência interpessoal, que aprendem por meio da interação com pares e do compartilhamento de ideias em comunidade."
+      },
+      {
+        "metrica": "Registro 'report to parents' e retreinamento",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Os casos de falha em todas as prioridades ativam a intervenção de familiares e reforço do conteúdo mais pontuado. A relação com a TIM é indireta e envolve a dimensão social do apoio ao aluno, sem mapeamento explícito pelos autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Questionário de Múltiplas Inteligências (MIT)",
+          "Pesos atribuídos às opções via teste de QI"
+        ],
+        "tecnica_computacional": "Pontuação ponderada das respostas Likert com regra de ordenação. As três inteligências com maior pontuação formam a lista de prioridades. Trata-se de regra determinística, sem aprendizado de máquina. O modelo segue abordagem de modelagem explícita.",
+        "mecanismo_adaptacao": "Definição das três prioridades de inteligência do aluno e gravação no perfil do usuário, que determina a sequência inicial dos conteúdos."
+      },
+      {
+        "metricas_usadas": [
+          "Pontuação por seção de conteúdo (teste de 10 questões)",
+          "Limiar de aprovação"
+        ],
+        "tecnica_computacional": "Regra de decisão de limiar: se a pontuação da seção atinge o limiar, o sistema confirma a inteligência prioritária; caso contrário, avança para a próxima prioridade. A dificuldade dos testes cresce progressivamente.",
+        "mecanismo_adaptacao": "Troca do conjunto de conteúdos conforme o desempenho, passando da primeira para a segunda e terceira prioridade de inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Taxa de insucesso nas três prioridades",
+          "Pontuação máxima entre as três prioridades"
+        ],
+        "tecnica_computacional": "Regra de fallback: se todas as prioridades falham, seleciona-se a prioridade de maior pontuação e reexibe-se outro conteúdo do mesmo tipo de inteligência, com novo ciclo de avaliação.",
+        "mecanismo_adaptacao": "Retreinamento direcionado com conteúdo alternativo da inteligência de maior pontuação."
+      },
+      {
+        "metricas_usadas": [
+          "Falha persistente após retreinamento",
+          "Registro no perfil do aluno"
+        ],
+        "tecnica_computacional": "Regra de escalonamento: após falha no retreinamento, o caso é registrado no perfil como 'report to parents' em vez de atualizar a inteligência identificada.",
+        "mecanismo_adaptacao": "Notificação de responsáveis e manutenção do perfil sem diagnóstico confirmado de inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Inteligência prioritária confirmada no perfil",
+          "Feedback positivo após cada teste"
+        ],
+        "tecnica_computacional": "Atualização do modelo do aluno com base no resultado de cada teste, com exibição de mensagens de feedback positivo e motivacional.",
+        "mecanismo_adaptacao": "Personalização da interface e do conteúdo: animações e desenhos para visual, músicas para musical, ambientes naturais para naturalista, arrastar e soltar para corporal-cinestésica, competição para lógico-matemática, jogos e palavras cruzadas para linguística, chat e fórum para interpessoal e sugestões orientadas para intrapessoal."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Ensino adaptativo iniciado pela primeira prioridade de inteligência, com avanço condicionado ao limiar de desempenho nos testes de seção",
+        "evidencia_ou_resultado": "46% dos alunos tiveram sucesso na primeira prioridade, o que segundo os autores confirmou corretamente a inteligência. Com as prioridades seguintes, a identificação foi corrigida para 24% e 21%, respectivamente, reforçando o valor de considerar três prioridades."
+      },
+      {
+        "adaptacao": "Grupo experimental com e-learning adaptativo baseado na TIM frente ao grupo controle em Moodle sem diagnóstico de inteligência",
+        "evidencia_ou_resultado": "No pós-teste, a média geral foi de 24,45 (DP 3,56) no grupo experimental contra 19 (DP 4,41) no controle, com pré-teste equivalente (8,6 e 8,78). Os autores relatam diferença estatisticamente significativa após ajuste por ANCOVA/MANCOVA, mas o texto não apresenta valores de F, p ou tamanho de efeito."
+      },
+      {
+        "adaptacao": "Desempenho nos níveis superiores de Bloom com conteúdo adaptado",
+        "evidencia_ou_resultado": "O maior ganho absoluto ocorreu em análise (4,98 contra 2,36) e em compreensão (6,46 contra 4,6). Uso (2,64 contra 1,65) e síntese (1,84 contra 0,96) também melhoraram, e avaliação teve diferença menor (1,57 contra 1,06). Os autores interpretam esse resultado como evidência de aprendizagem significativa."
+      }
+    ],
+    "beneficios": "Os autores relatam que o modelo oferece personalização do currículo e um caminho de aprendizagem mais significativo para alunos do ensino fundamental, com ganhos de desempenho em Ciências frente ao Moodle sem adaptação. Também afirmam que o feedback positivo motiva a participação, que a abordagem valoriza múltiplas inteligências além da linguística e da lógico-matemática e que o sistema ajuda o aluno a descobrir sua inteligência real. Tecnicamente, destacam a integração do questionário de inteligências, a regra de prioridades com retreinamento e o registro para responsáveis na plataforma Moodle.",
+    "desafios_limitacoes": "Amostra restrita a 82 alunos do quinto ano de uma única escola em Tehran, em uma única disciplina (Ciências), com 81 participantes no pós-teste. Não há relatos de validade e confiabilidade do questionário MIT nem do teste de Bloom. Os resultados estatísticos (ANCOVA/MANCOVA) são apresentados apenas de forma qualitativa, sem valores de F, p ou effect size. A abordagem é baseada em regras explícitas, sem personalização por aprendizado de máquina. A identificação por autorrelato pode ser afetada por fadiga, concentração e familiaridade com computadores, como reconhecido pelos próprios autores. A TIM é de natureza controversa no meio científico, e o estudo não discute essa questão. Há inconsistência entre o resumo, que menciona medição de atitudes, e o corpo do texto, que não apresenta esses resultados. Além disso, faltam dados de logs de interação, tempo de uso e engajamento, e o texto contém erros de redação e de formatação nas tabelas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "autores": [
+      "Sara Mazaheri",
+      "Omid Fatemi"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Multiple Intelligence Questionnaire",
+        "descricao": "Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI.",
+        "como_foi_utilizada": "Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário."
+      },
+      {
+        "nome": "Achievement Test in Science (Testes Formativos)",
+        "descricao": "Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência.",
+        "como_foi_utilizada": "Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno."
+      },
+      {
+        "nome": "Achievement Post-test in Science",
+        "descricao": "Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação).",
+        "como_foi_utilizada": "Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Multiple Intelligence Questionnaire",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem."
+      },
+      {
+        "metrica": "Achievement Test in Science",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Avalia o desempenho do aluno após a exposição a cenários de aprendizagem personalizados especificamente para cada uma das 8 inteligências."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Multiple Intelligence Questionnaire"
+        ],
+        "tecnica_computacional": "Atribuição de pesos ponderados às respostas do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do aluno e construir o modelo de usuário.",
+        "mecanismo_adaptacao": "Apresentação inicial de conteúdos e cenários educacionais (mais de 100 tipos de conteúdos diferenciados) alinhados à primeira prioridade de inteligência do aluno."
+      },
+      {
+        "metricas_usadas": [
+          "Achievement Test in Science (Testes Formativos)"
+        ],
+        "tecnica_computacional": "Regra de decisão baseada em limiar de pontuação média obtida em três testes progressivos (30 questões no total por prioridade).",
+        "mecanismo_adaptacao": "Se o limiar for atingido, o sistema confirma o diagnóstico da inteligência; caso contrário, atualiza o modelo do aluno migrando para a próxima prioridade ou selecionando novamente conteúdo da pontuação máxima anterior."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Cenários de aprendizagem diversificados (mais de 100 tipos de conteúdo) adaptados às 8 inteligências (ex: músicas para inteligência musical, animações para visual, arrastar e soltar para cinestésica, fóruns e chats para interpessoal).",
+        "evidencia_ou_resultado": "Os estudantes treinados com a estratégia baseada na TIM obtiveram notas significativamente superiores no pós-teste em comparação ao grupo controle (média de 24.45 contra 19 no grupo controle)."
+      }
+    ],
+    "beneficios": "Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.",
+    "desafios_limitacoes": "Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "autores": [
+      "Sara Mazaheri",
+      "Omid Fatemi"
+    ],
+    "ano": 2014,
+    "inventario_metricas": [
+      {
+        "nome": "Questionário de Múltiplas Inteligências (MIT)",
+        "descricao": "Instrumento psicométrico de autorrelato com 80 itens (10 por inteligência), em escala Likert de cinco níveis (muito baixo a muito alto), usado para estimar o perfil de inteligências do aluno.",
+        "como_foi_utilizada": "Aplicado na primeira entrada do aluno no sistema. As opções recebem pesos atribuídos segundo um teste de QI, e as três maiores pontuações definem as três prioridades de inteligência, que são gravadas no modelo do usuário."
+      },
+      {
+        "nome": "Pontuação por seção de conteúdo (teste de 10 questões)",
+        "descricao": "Medida de conhecimento obtida ao final de cada uma das três seções de um curso, com questões de dificuldade progressiva (fácil, média e difícil). Corresponde ao Achievement Test in Science (testes formativos).",
+        "como_foi_utilizada": "Usada como critério de sucesso ou insucesso em cada prioridade de inteligência, comparando-a com um limiar. Também alimenta a média de 30 questões usada como pré-teste. Testes aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência."
+      },
+      {
+        "nome": "Média das três seções (pré-teste de 30 questões)",
+        "descricao": "Indicador agregado do desempenho do aluno antes do pós-teste, calculado como média das três pontuações de seção.",
+        "como_foi_utilizada": "Usada pelos autores para registrar o desempenho inicial e para decidir se o aluno deve avançar para a segunda ou terceira prioridade, além de servir de base para a média final gravada no perfil."
+      },
+      {
+        "nome": "Taxa de sucesso por prioridade de inteligência",
+        "descricao": "Proporção de alunos que atingiram o limiar na primeira, segunda ou terceira prioridade, indicando a precisão da identificação inicial da inteligência.",
+        "como_foi_utilizada": "Reportada na Tabela 1: 46% na primeira prioridade, 24% na segunda, 21% na terceira, 0,04% em retreinamento pela maior pontuação e 0,02% com registro 'report to parents'."
+      },
+      {
+        "nome": "Número de tentativas de retreinamento e encaminhamento aos pais",
+        "descricao": "Indicadores de falha persistente do aluno em todas as prioridades, que acionam reforço por maior pontuação ou registro para os responsáveis.",
+        "como_foi_utilizada": "Registrados no perfil do aluno quando nenhuma prioridade atinge o limiar. Os percentuais são reportados como resultado do sistema."
+      },
+      {
+        "nome": "Pós-teste de conhecimento em Ciências (30 questões, taxonomia de Bloom)",
+        "descricao": "Teste de desempenho cognitivo com 30 questões distribuídas nos seis níveis da taxonomia de Bloom: conhecimento, compreensão, uso, análise, síntese (denominado 'combinação' em parte da literatura consultada) e avaliação.",
+        "como_foi_utilizada": "Aplicado após todas as fases de treinamento a 81 alunos (grupo experimental e grupo controle). As médias e desvios-padrão por nível e total estão na Tabela 2 e são comparados por ANCOVA e MANCOVA."
+      },
+      {
+        "nome": "Escore de pré-teste (ajuste de covariável)",
+        "descricao": "Medida de desempenho inicial dos grupos usada como covariável para controlar diferenças de partida.",
+        "como_foi_utilizada": "Usado no ajuste ANCOVA/MANCOVA. Médias de 8,6 (experimental) e 8,78 (controle) indicam equivalência inicial segundo os autores."
+      },
+      {
+        "nome": "Atitude em relação à aprendizagem de Ciências",
+        "descricao": "Construto afetivo sobre a disposição do aluno em relação à disciplina, medido por instrumento de atitude.",
+        "como_foi_utilizada": "Citado no resumo como medido por questionário de 'achievement', mas não há resultados ou procedimento detalhado no corpo do texto. Trata-se de inconsistência ou métrica sem dados apresentados."
+      },
+      {
+        "nome": "Feedback positivo após cada teste",
+        "descricao": "Mensagens de retorno ao aluno após cada avaliação, redigidas em tom positivo para motivar a participação.",
+        "como_foi_utilizada": "Exibido ao aluno após cada tentativa como mecanismo de motivação e de atualização do modelo. Não há medição quantitativa de seu efeito."
+      },
+      {
+        "nome": "Interações em chat e fórum (Moodle)",
+        "descricao": "Recursos de comunicação síncrona e assíncrona usados para compartilhar ideias entre alunos com inteligência interpessoal.",
+        "como_foi_utilizada": "Disponibilizados como conteúdo para a inteligência interpessoal. Não há métricas de uso (logs de participação) reportadas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Questionário de Múltiplas Inteligências (MIT)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Instrumento que operacionaliza diretamente a TIM de Gardner, com oito componentes de dez itens cada. Cada componente corresponde a uma das oito inteligências, o que torna a métrica o eixo de diagnóstico do modelo do aluno."
+      },
+      {
+        "metrica": "Pontuação por seção de conteúdo (teste de 10 questões)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Os autores não relacionam explicitamente o teste às inteligências. Pela natureza das questões de ciências, a leitura e a compreensão verbal se aproximam da Linguística, e o raciocínio dedutivo e a progressão de dificuldade se aproximam da Lógico-Matemática. Trata-se de interpretação deste revisor."
+      },
+      {
+        "metrica": "Taxa de sucesso por prioridade de inteligência",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mede a validade da identificação de cada inteligência. Quando o conteúdo ajustado à inteligência prioritária produz sucesso (46% dos casos), há evidência indireta de que o perfil diagnosticado corresponde ao perfil real de aprendizagem do aluno."
+      },
+      {
+        "metrica": "Pós-teste de conhecimento em Ciências (taxonomia de Bloom)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Os níveis de conhecimento e compreensão são associados à Linguística, e os níveis de análise, síntese e avaliação à Lógico-Matemática, pelo raciocínio abstrato exigido. A relação é de correspondência cognitiva inferida pelos autores ao discutir a aprendizagem significativa."
+      },
+      {
+        "metrica": "Feedback positivo após cada teste",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Ao fornecer retorno sobre o próprio desempenho e reforço motivacional, o feedback favorece a autocompreensão, que é o núcleo da inteligência intrapessoal segundo Gardner. Os autores associam o feedback à motivação e à compreensão do próprio tipo de inteligência."
+      },
+      {
+        "metrica": "Interações em chat e fórum (Moodle)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Recurso de conteúdo destinado a alunos com inteligência interpessoal, que aprendem por meio da interação com pares e do compartilhamento de ideias em comunidade."
+      },
+      {
+        "metrica": "Registro 'report to parents' e retreinamento",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Os casos de falha em todas as prioridades ativam a intervenção de familiares e reforço do conteúdo mais pontuado. A relação com a TIM é indireta e envolve a dimensão social do apoio ao aluno, sem mapeamento explícito pelos autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Questionário de Múltiplas Inteligências (MIT)",
+          "Pesos atribuídos às opções via teste de QI"
+        ],
+        "tecnica_computacional": "Pontuação ponderada das respostas Likert com regra de ordenação. As três inteligências com maior pontuação formam a lista de prioridades. Trata-se de regra determinística, sem aprendizado de máquina. O modelo segue abordagem de modelagem explícita.",
+        "mecanismo_adaptacao": "Definição das três prioridades de inteligência do aluno e gravação no perfil do usuário, que determina a sequência inicial dos conteúdos."
+      },
+      {
+        "metricas_usadas": [
+          "Pontuação por seção de conteúdo (teste de 10 questões)",
+          "Limiar de aprovação"
+        ],
+        "tecnica_computacional": "Regra de decisão de limiar: se a pontuação da seção atinge o limiar, o sistema confirma a inteligência prioritária; caso contrário, avança para a próxima prioridade. A dificuldade dos testes cresce progressivamente. Divergência a verificar: a extração complementar descreve o limiar como incidindo sobre a média dos três testes progressivos da prioridade (30 questões no total), enquanto a base o descreve por seção.",
+        "mecanismo_adaptacao": "Troca do conjunto de conteúdos conforme o desempenho, passando da primeira para a segunda e terceira prioridade de inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Taxa de insucesso nas três prioridades",
+          "Pontuação máxima entre as três prioridades"
+        ],
+        "tecnica_computacional": "Regra de fallback: se todas as prioridades falham, seleciona-se a prioridade de maior pontuação e reexibe-se outro conteúdo do mesmo tipo de inteligência, com novo ciclo de avaliação.",
+        "mecanismo_adaptacao": "Retreinamento direcionado com conteúdo alternativo da inteligência de maior pontuação."
+      },
+      {
+        "metricas_usadas": [
+          "Falha persistente após retreinamento",
+          "Registro no perfil do aluno"
+        ],
+        "tecnica_computacional": "Regra de escalonamento: após falha no retreinamento, o caso é registrado no perfil como 'report to parents' em vez de atualizar a inteligência identificada.",
+        "mecanismo_adaptacao": "Notificação de responsáveis e manutenção do perfil sem diagnóstico confirmado de inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Inteligência prioritária confirmada no perfil",
+          "Feedback positivo após cada teste"
+        ],
+        "tecnica_computacional": "Atualização do modelo do aluno com base no resultado de cada teste, com exibição de mensagens de feedback positivo e motivacional.",
+        "mecanismo_adaptacao": "Personalização da interface e do conteúdo, com mais de 100 tipos de conteúdos diferenciados: animações e desenhos para visual, músicas para musical, ambientes naturais para naturalista, arrastar e soltar para corporal-cinestésica, competição para lógico-matemática, jogos e palavras cruzadas para linguística, chat e fórum para interpessoal e sugestões orientadas para intrapessoal."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Ensino adaptativo iniciado pela primeira prioridade de inteligência, com avanço condicionado ao limiar de desempenho nos testes de seção",
+        "evidencia_ou_resultado": "46% dos alunos tiveram sucesso na primeira prioridade, o que segundo os autores confirmou corretamente a inteligência. Com as prioridades seguintes, a identificação foi corrigida para 24% e 21%, respectivamente, reforçando o valor de considerar três prioridades."
+      },
+      {
+        "adaptacao": "Grupo experimental com e-learning adaptativo baseado na TIM frente ao grupo controle em Moodle sem diagnóstico de inteligência",
+        "evidencia_ou_resultado": "No pós-teste, a média geral foi de 24,45 (DP 3,56) no grupo experimental contra 19 (DP 4,41) no controle, com pré-teste equivalente (8,6 e 8,78). Os autores relatam diferença estatisticamente significativa após ajuste por ANCOVA/MANCOVA, mas o texto não apresenta valores de F, p ou tamanho de efeito."
+      },
+      {
+        "adaptacao": "Desempenho nos níveis superiores de Bloom com conteúdo adaptado",
+        "evidencia_ou_resultado": "O maior ganho absoluto ocorreu em análise (4,98 contra 2,36) e em compreensão (6,46 contra 4,6). Uso (2,64 contra 1,65) e síntese (1,84 contra 0,96) também melhoraram, e avaliação teve diferença menor (1,57 contra 1,06). Os autores interpretam esse resultado como evidência de aprendizagem significativa."
+      }
+    ],
+    "beneficios": "Os autores relatam que o modelo oferece personalização do currículo e um caminho de aprendizagem mais significativo para alunos do ensino fundamental, com ganhos de desempenho em Ciências frente ao Moodle sem adaptação. Também afirmam que o feedback positivo motiva a participação, que a abordagem valoriza múltiplas inteligências além da linguística e da lógico-matemática e que o sistema ajuda o aluno a descobrir sua inteligência real. Tecnicamente, destacam a integração do questionário de inteligências, a regra de prioridades com retreinamento e o registro para responsáveis na plataforma Moodle. Segundo a extração complementar, a estratégia permite processar informações por meio das capacidades dominantes de cada aluno.",
+    "desafios_limitacoes": "Amostra restrita a 82 alunos do quinto ano de uma única escola em Tehran, em uma única disciplina (Ciências), com 81 participantes no pós-teste. Não há relatos de validade e confiabilidade do questionário MIT nem do teste de Bloom. Os resultados estatísticos (ANCOVA/MANCOVA) são apresentados apenas de forma qualitativa, sem valores de F, p ou effect size. A abordagem é baseada em regras explícitas, sem personalização por aprendizado de máquina. A identificação por autorrelato pode ser afetada por fadiga, concentração e familiaridade com computadores, como reconhecido pelos próprios autores, o que pode exigir rotinas de retestagem. A TIM é de natureza controversa no meio científico, e o estudo não discute essa questão. Há inconsistência entre o resumo, que menciona medição de atitudes, e o corpo do texto, que não apresenta esses resultados. Além disso, faltam dados de logs de interação, tempo de uso e engajamento, e o texto contém erros de redação e de formatação nas tabelas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:07:12.066Z"
+}

@@ -1,0 +1,110 @@
+{
+  "id": "107",
+  "extracao": {
+    "titulo_artigo": "Inteligencias múltiples y el aprendizaje de tecnologías en universitarios peruanos",
+    "autores": [
+      "Edith Mariela Quispe Sanabria",
+      "Lisette Paola Campos Carpena",
+      "Lizet Doriela Mantari Mincami"
+    ],
+    "ano": 2021,
+    "inventario_metricas": [
+      {
+        "nome": "Inteligências Múltiplas (variável IM, escore global e por dimensão)",
+        "descricao": "Nível de desenvolvimento autorreportado nas oito inteligências de Gardner (matemática, lingüística, físico-cinestésica, musical, espacial, interpessoal, intrapessoal e naturalista), classificado em alto, médio, baixo e muito baixo.",
+        "como_foi_utilizada": "Coletada por questionário psicométrico (Test de Inteligencias Múltiples de Gardner, 74 afirmações em escala Likert de 1 a 5: nunca, casi nunca, a veces, casi siempre, siempre), aplicado como técnica de encuesta a 63 estudantes da UPLA (sede La Merced, semestre 2019-II). Os resultados foram apresentados em frequências absolutas e percentuais (Tabelas 1 a 3 e Figura 1)."
+      },
+      {
+        "nome": "Aprendizagem de TIC (variável global e dimensões)",
+        "descricao": "Nível de domínio prático em tecnologias de informação e comunicação, avaliado por desempenho em tarefas digitais e classificado em alto, médio, baixo e muito baixo.",
+        "como_foi_utilizada": "Avaliada por rubrica de desempenho (escala de 0 a 5) aplicada durante seis sessões de aula da primeira unidade da disciplina TIC II, com critérios: manejo do Blogger, estrutura do blog, elementos de um blog profissional e apresentação no Glogster. Também foi usada a técnica de fichaje (fichas bibliográficas, de resumo, de parágrafo) e observação não estruturada (Arias, 2012)."
+      },
+      {
+        "nome": "Criação de páginas web",
+        "descricao": "Dimensão da aprendizagem de TIC referente à capacidade de construir páginas web.",
+        "como_foi_utilizada": "Subcritério avaliado pela rubrica de desempenho da unidade de TIC; resultados em Tabela 4 (predomínio de nível baixo, 33,3%)."
+      },
+      {
+        "nome": "Configuração de design no Blogger",
+        "descricao": "Capacidade de configurar layout, aparência e elementos visuais de um blog.",
+        "como_foi_utilizada": "Subcritério da rubrica (manejo e estrutura do Blogger), com resultados em Tabela 4 (predomínio de nível baixo, 31,7%)."
+      },
+      {
+        "nome": "Criação de entradas em Sway",
+        "descricao": "Capacidade de produzir apresentações e narrativas digitais com a ferramenta Sway.",
+        "como_foi_utilizada": "Dimensão avaliada pela rubrica de desempenho; resultados em Tabela 4 (predomínio de nível alto, 34,9%)."
+      },
+      {
+        "nome": "Processamento de exames autocorrigíveis com Google Forms",
+        "descricao": "Capacidade de elaborar e processar avaliações digitais com correção automática.",
+        "como_foi_utilizada": "Dimensão avaliada pela rubrica de desempenho; resultados em Tabela 4 (predomínio de nível baixo, 33,3%)."
+      },
+      {
+        "nome": "Coeficiente de correlação de Spearman (Rho)",
+        "descricao": "Medida estatística não paramétrica de associação monotônica entre duas variáveis ordinais.",
+        "como_foi_utilizada": "Calculada no SPSS entre cada dimensão de IM e a aprendizagem de TIC, e entre a IM global e a aprendizagem de TIC, com nível de significância de 0,05 (Tabela 5). Valores: lingüística 0,823; espacial 0,831; interpessoal 0,815; naturalista 0,763; intrapessoal 0,758; matemática 0,768; físico-cinestésica 0,642; musical 0,614; IM global 0,841."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Inteligências Múltiplas (escore global e dimensões)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "A métrica operacionaliza diretamente as oito inteligências propostas por Gardner, com itens de autorrelato para cada uma. Trata-se de mensuração direta da TIM, embora por autorrelato e não por desempenho objetivo. O estudo não aprofunda a discussão teórica sobre cada inteligência nem a relação com as TIC."
+      },
+      {
+        "metrica": "Aprendizagem de TIC (rubrica e dimensões)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Linguística"
+        ],
+        "como_se_relaciona": "O artigo não mapeia explicitamente as dimensões de TIC às inteligências. Trata-se de inferência analítica: a criação de páginas e de design em Blogger e Sway demandaria raciocínio espacial e visual; a estruturação de conteúdo e de exames, raciocínio lógico-sequencial; e a elaboração de textos e fichas, competência lingüística. A métrica é uma variável de desempenho de domínio tecnológico, não uma medida de inteligência."
+      },
+      {
+        "metrica": "Coeficiente de Spearman entre IM e aprendizagem de TIC",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Linguística",
+          "Interpessoal",
+          "Naturalista",
+          "Intrapessoal",
+          "Lógico-Matemática",
+          "Corporal-Cinestésica",
+          "Musical"
+        ],
+        "como_se_relaciona": "Indica associação estatística entre cada inteligência e o desempenho em TIC. As maiores correlações (espacial 0,831; lingüística 0,823; interpessoal 0,815) sugerem que essas inteligências se associam mais ao desempenho nas tarefas avaliadas. Musical (0,614) e físico-cinestésica (0,642) apresentam associação moderada. Trata-se de correlação, sem inferência causal, e com amostra reduzida."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Não aplicável"
+        ],
+        "tecnica_computacional": "Não aplicável. O estudo não descreve nenhum algoritmo de IA, regra de decisão ou sistema computacional de adaptação.",
+        "mecanismo_adaptacao": "Não aplicável. O artigo é um estudo correlacional transversal; não há sistema adaptativo, personalização automática ou fluxo de métricas para adaptação. Os autores apenas sugerem, em termos gerais, aplicar o teste de IM na orientação vocacional e implementar estratégias com TIC no processo de ensino-aprendizagem."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Recomendação de uso do teste de IM na orientação vocacional, para alinhar carreiras ao perfil da inteligência mais desenvolvida do estudante (não testada empiricamente no estudo)",
+        "evidencia_ou_resultado": "Sugestão dos autores sem avaliação de resultados; baseada na correlação positiva entre IM e aprendizagem de TIC (Rho global = 0,841)."
+      },
+      {
+        "adaptacao": "Migração de estratégias centradas no docente (quadro e giz) para o uso de TIC no ensino, com estratégias, recursos e meios digitais para potencializar o processo de ensino-aprendizagem",
+        "evidencia_ou_resultado": "Sustentada pela discussão com estudos anteriores (Matute, 2013; Argüello e Collazos, 2008; Aguirre, 2018) e pelo resultado de que 54% dos estudantes alcançaram nível médio em aprendizagem de TIC. Não houve intervenção controlada que comprovasse ganhos."
+      }
+    ],
+    "beneficios": "Relata associação direta e forte entre IM e aprendizagem de TIC (Rho = 0,841), com correlações fortes para as inteligências espacial, lingüística e interpessoal. Destaca o potencial das TIC para melhorar a aprendizagem, a motivação e o trabalho colaborativo, citando Cabero et al. (2016). Sugere o uso do teste de IM na orientação vocacional e a integração de TIC para diversificar estratégias de ensino. Não há ganho empírico de aprendizagem medido por intervenção.",
+    "desafios_limitacoes": "Amostra não probabilística intencional de 63 estudantes de um único curso em uma única universidade, de um total de 471, o que limita a generalização. Estudo correlacional transversal, sem controle de variáveis nem inferência causal. O teste de IM é de autorrelato. A rubrica de TIC cobre apenas a primeira unidade da disciplina. Há inconsistências no texto: período citado como 2017-II em um trecho e 2019-II em outro; nível de significância descrito como 0,05% ao invés de 0,05; e a Tabela 5 marca significância com asteriscos sem explicação clara. Também há imprecisões na descrição dos resultados e no uso do termo 'mayoría' para percentuais inferiores a 50%. A validação do instrumento foi dispensada por ser padronizado internacionalmente, sem verificação de adaptação ao contexto peruano.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  }
+}

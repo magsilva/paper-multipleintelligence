@@ -1,0 +1,366 @@
+{
+  "id": "85",
+  "titulo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad. Augmented reality, driving for creativity and multi-intelligences at the university",
+  "nomeArquivo": "85 Augmented reality, driving for creativity and multi-intelligences at the university.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: Anthropic. Complementos do Gemini: (1) em 'processo_adaptacao', 'tecnica_computacional' recebeu a caracterização da análise como descritiva-exploratória, pois a Anthropic a registrou como não reportada; (2) em 'processo_adaptacao', 'mecanismo_adaptacao' recebeu a proposta de integração dos aplicativos nos planos formativos segundo a tipologia de inteligência, apresentada como finalidade do estudo e não como mecanismo implementado; (3) em 'beneficios', foram incluídos o fomento ao pensamento divergente e crítico e o aproveitamento da ubiquidade dos smartphones. Não foram incorporados: a descrição dos respondentes como 'evaluadores heurísticos', por divergir da caracterização da Anthropic (autorrelato de estudantes), e a afirmação de 'mejora de la dicción' no Google Translate, por não constar do texto base. A escala Likert foi mantida conforme a Anthropic, que registra a inconsistência entre 0 e 1 a 5; o Gemini descreve uma escala de 5 pontos sem mencionar essa inconsistência.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad. Augmented reality, driving for creativity and multi-intelligences at the university",
+    "autores": [
+      "Pablo Martín Ramallal",
+      "Andrea Bertola Garbellini",
+      "David Polo Serrano"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Escala Likert de adequação/satisfação por aplicativo (1 a 5)",
+        "descricao": "Instrumento psicométrico de autorrelato que avalia a percepção dos estudantes sobre a capacidade de cada aplicativo de realidade aumentada fomentar uma inteligência específica de Gardner. O texto cita a escala de 0 ('totalmente em desacordo') a 'totalmente satisfatório', mas a Tabela 2 reporta valores de 1 a 5, o que constitui inconsistência metodológica.",
+        "como_foi_utilizada": "Questionário Likert aplicado a 23 estudantes do último ano do Grau em Comunicação Digital (Centro Universitário San Isidoro, adscrito à Universidade Pablo de Olavide), após a exposição prévia dos casos. Os resultados são apresentados como percentuais por nível de cada caso (Tabela 2)."
+      },
+      {
+        "nome": "Percentual de concordância por caso (níveis 4 e 5 da escala)",
+        "descricao": "Indicador derivado da escala Likert que agrega a proporção de respostas de concordância positiva para cada aplicativo.",
+        "como_foi_utilizada": "Calculado a partir da Tabela 2 para comparar os nove casos propostos (ex.: 4D Anatomy com 69,6% no nível 5; Google Translate com 65,2% no nível 5). O artigo não reporta explicitamente esse cálculo agregado."
+      },
+      {
+        "nome": "Percepção geral sobre o potencial da RA para fomentar inteligências",
+        "descricao": "Medida global de crença dos estudantes sobre a capacidade da realidade aumentada de estimular as inteligências múltiplas na universidade.",
+        "como_foi_utilizada": "Resposta agregada do questionário: 69,6% acreditam plenamente, 26,1% percebem futuro muito promissor e 4,3% atribuem capacidade média. Não há categoria de percepção negativa relatada."
+      },
+      {
+        "nome": "Dados sociodemográficos (idade)",
+        "descricao": "Variáveis descritivas da amostra, como faixa etária, média e moda, usadas para caracterizar os participantes.",
+        "como_foi_utilizada": "Autorrelato no questionário: idades entre 20 e 44 anos, média de 23,1 anos e moda entre 21 e 22 anos, associados à geração Z."
+      },
+      {
+        "nome": "Discussão em grupo (dados qualitativos)",
+        "descricao": "Técnica qualitativa de validação em que os resultados e os casos são debatidos coletivamente para dar rigor à análise.",
+        "como_foi_utilizada": "Grupo de discussão realizado após a exposição prévia dos casos aos participantes (referenciado como Silverman, 2015). Não são apresentados trechos, categorias ou procedimentos de análise."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escala Likert - Arloon Geometry",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O aplicativo permite realizar operações complexas de geometria com resultado visual imediato, o que mobiliza abstração, causa-efeito e visualização espacial. Concordância de 78,2% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Proyecto Novus",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Visualização 3D de superfícies do cálculo multivariado, que une raciocínio matemático e representação espacial. Concordância de 73,9% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Google Translate",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Tradução, pronúncia e leitura de textos por câmera relacionam-se com sintaxe, semântica e uso de palavras. Concordância de 86,9% nos níveis 4 e 5, o maior índice de inteligência linguística."
+      },
+      {
+        "metrica": "Escala Likert - Star Chart",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Orientação e localização de constelações no firmamento exigem reordenação espacial mental. Relaciona-se também com a compreensão do ambiente natural. Concordância de 82,6% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - 4D Anatomy",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Visualização interativa e tridimensional de órgãos do corpo humano favorece a reconstrução mental de estruturas tridimensionais. Concordância de 95,7% nos níveis 4 e 5, o maior índice do estudo."
+      },
+      {
+        "metrica": "Escala Likert - AR Pianist",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Reprodução de música com partitura sobreposta e pianista virtual favorece a decodificação musical e a compreensão da estrutura musical. Concordância de 87,0% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Hado",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Atividade física mediada por sensor de movimento e RA exige controle corporal e interação com interfaces. Concordância de 73,9% nos níveis 4 e 5, com 8,7% de discordância."
+      },
+      {
+        "metrica": "Escala Likert - Linkreader-Aurasma",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Associação de desenhos próprios a emoções busca autoconhecimento e reflexão, com possível compartilhamento em aula que estimula a inteligência interpessoal. Concordância de 78,2% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Wallame",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Criação colaborativa de grafites virtuais compartilhados entre usuários fortalece vínculos sociais e a colaboração. Concordância de 60,8% nos níveis 4 e 5, com 17,4% de discordância no nível 2, o menor índice do estudo."
+      },
+      {
+        "metrica": "Escala Likert - TaleBlazer",
+        "inteligencias_relacionadas": [
+          "Naturalista",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Experiências gamificadas em jardins botânicos, zoológicos e aquários, com multijogador, relacionam-se com a compreensão do ambiente natural e com a interação social. Concordância de 73,9% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Percepção geral sobre o potencial da RA",
+        "inteligencias_relacionadas": [
+          "Não se aplica a inteligência específica"
+        ],
+        "como_se_relaciona": "Medida transversal que avalia a crença geral na capacidade da RA de fomentar as inteligências na universidade. Não está associada diretamente a uma inteligência específica."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Não se aplica: nenhuma métrica de entrada é utilizada por um sistema adaptativo"
+        ],
+        "tecnica_computacional": "Não reportada. O artigo não descreve algoritmo de inteligência artificial, regra de decisão ou modelo de adaptação automática.",
+        "mecanismo_adaptacao": "Não reportado. O texto apenas recomenda, de forma geral, que os sistemas educativos ofereçam soluções personalizadas com base nas inteligências dominantes e latentes, sem implementar mecanismo concreto de personalização no ambiente digital."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "4D Anatomy: visualização interativa e imersiva de órgãos humanos para estudantes de Medicina e Fisioterapia (inteligência espacial)",
+        "evidencia_ou_resultado": "Maior percentual de concordância do estudo: 69,6% no nível 5 e 95,7% nos níveis 4 e 5. Os autores sustentam a utilidade para a percepção espacial, sem dados de desempenho de aprendizagem."
+      },
+      {
+        "adaptacao": "Google Translate: tradução, pronúncia e leitura de textos por câmera (inteligência linguística)",
+        "evidencia_ou_resultado": "65,2% no nível 5 e 86,9% nos níveis 4 e 5, o maior índice de concordância entre as inteligências linguísticas. Os autores também alertam que a ferramenta é falível e exige monitoramento docente."
+      },
+      {
+        "adaptacao": "AR Pianist: aprendizagem musical com pianista virtual e partitura sobreposta (inteligência musical)",
+        "evidencia_ou_resultado": "60,9% no nível 5 e 87,0% nos níveis 4 e 5. O artigo destaca o uso de técnicas de machine learning e temas tocados por pianistas premiados, sem medição de ganhos de aprendizagem."
+      },
+      {
+        "adaptacao": "Proyecto Novus: visualização 3D de cálculo multivariado (inteligência lógico-matemática e espacial)",
+        "evidencia_ou_resultado": "43,5% no nível 5 e 73,9% nos níveis 4 e 5. O estudo original citado conclui melhora no ensino de conceitos de cálculo de várias variáveis, mas essa conclusão não foi validada pelos autores deste artigo."
+      }
+    ],
+    "beneficios": "Os autores reportam que a RA pode: melhorar a participação, a motivação e a retenção; favorecer a criação de ambientes de gamificação; ampliar a visualização espacial e a rotação mental; facilitar a resolução de problemas por simulação; aumentar a compreensão de textos enriquecidos com multimídia; possibilitar aprendizagem experiencial e multimodal; apoiar a reabilitação e o treinamento físico; estimular a colaboração e a reflexão pessoal; e contribuir para a alfabetização digital e para o i-learning. Também relatam que a RA é gratuita ou de baixo custo na maioria dos casos, e que plataformas como TaleBlazer são open source. Os ganhos são descritos como percepções dos estudantes e como resultados de estudos citados, não como medição experimental própria.",
+    "desafios_limitacoes": "Amostra pequena e não probabilística (23 estudantes de uma única disciplina e instituição), com pouca generalização; ausência de grupo controle, pré-teste ou pós-teste e de medição de desempenho; avaliação baseada apenas em percepção; inconsistência entre a escala descrita no texto (0 a 'totalmente satisfatório') e a escala reportada na tabela (1 a 5); predominância de aplicativos comerciais, com possíveis limites de vigência e de personalização; dependência de smartphones e conectividade; falibilidade de algumas ferramentas, como o Google Translate; necessidade de monitoramento docente; e desafios tecnológicos ainda não resolvidos. O próprio artigo reconhece que a investigação tem caráter descritivo-exploratório.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad",
+    "autores": [
+      "Pablo Martín Ramallal",
+      "Andrea Bertola Garbellini",
+      "David Polo Serrano"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Cuestionario Likert de Percepción",
+        "descricao": "Instrumento psychométrico para evaluar la aceptación y la creencia de los estudiantes sobre la capacidad de la realidad aumentada para fomentar las inteligencias múltiples.",
+        "como_foi_utilizada": "Aplicado a una muestra de 23 estudiantes universitarios evaluadores heurísticos mediante una escala Likert de 5 puntos (desde totalmente en desacuerdo hasta totalmente de acuerdo)."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Cuestionario Likert de Percepción",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Lingüística",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Intrapersonal",
+          "Interpersonal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "El cuestionario evaluó aplicaciones específicas de realidad aumentada mapeadas directamente a cada una de las ocho inteligencias de Gardner, cuantificando el grado de acuerdo de los estudiantes sobre su efectividad pedagógica."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Cuestionario Likert de Percepción"
+        ],
+        "tecnica_computacional": "Análisis descriptivo-exploratorio de respuestas y evaluación heurística por parte de estudiantes expertos",
+        "mecanismo_adaptacao": "Validación de diversas aplicaciones móviles de Realidad Aumentada (como Arloon Geometry, Google Translate, Star Chart, AR Pianist, Hado, LinkReader, Wallame y TaleBlazer) para su integración personalizada en los planes formativos universitarios según la tipología de inteligencia."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Aplicación de RA para Inteligencia Espacial (4d Anatomy)",
+        "evidencia_ou_resultado": "Obtuvo la mayor valoración positiva de acuerdo (69,6% en el nivel máximo 5) entre los estudiantes evaluadores."
+      },
+      {
+        "adaptacao": "Aplicación de RA para Inteligencia Lingüística (Google Translate)",
+        "evidencia_ou_resultado": "65,2% de la máxima puntuación positiva, destacando por su simplicidad y eficacia en la traducción y mejora de la dicción."
+      }
+    ],
+    "beneficios": "La realidad aumentada mejora la participación en el aula, aumenta la motivación de los estudiantes, facilita procesos de aprendizaje personalizados mediante la teoría de las inteligencias múltiples, fomenta el pensamiento divergente y crítico, y aprovecha la ubiquidad de los teléfonos inteligentes sin requerir grandes inversiones económicas al utilizar herramientas gratuitas o de código abierto.",
+    "desafios_limitacoes": "La mayoría de los desarrollos son de índole comercial, las aplicaciones pueden ser falibles requiriendo monitorización, y existen retos tecnológicos asociados a la implementación de tecnologías inmersivas en la educación superior.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad. Augmented reality, driving for creativity and multi-intelligences at the university",
+    "autores": [
+      "Pablo Martín Ramallal",
+      "Andrea Bertola Garbellini",
+      "David Polo Serrano"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Escala Likert de adequação/satisfação por aplicativo (1 a 5)",
+        "descricao": "Instrumento psicométrico de autorrelato que avalia a percepção dos estudantes sobre a capacidade de cada aplicativo de realidade aumentada fomentar uma inteligência específica de Gardner. O texto cita a escala de 0 ('totalmente em desacordo') a 'totalmente satisfatório', mas a Tabela 2 reporta valores de 1 a 5, o que constitui inconsistência metodológica. O Gemini descreve o instrumento como questionário Likert de percepção sobre a aceitação e a crença na capacidade da RA para fomentar as inteligências múltiplas.",
+        "como_foi_utilizada": "Questionário Likert aplicado a 23 estudantes do último ano do Grau em Comunicação Digital (Centro Universitário San Isidoro, adscrito à Universidade Pablo de Olavide), após a exposição prévia dos casos. Os resultados são apresentados como percentuais por nível de cada caso (Tabela 2)."
+      },
+      {
+        "nome": "Percentual de concordância por caso (níveis 4 e 5 da escala)",
+        "descricao": "Indicador derivado da escala Likert que agrega a proporção de respostas de concordância positiva para cada aplicativo.",
+        "como_foi_utilizada": "Calculado a partir da Tabela 2 para comparar os nove casos propostos (ex.: 4D Anatomy com 69,6% no nível 5; Google Translate com 65,2% no nível 5). O artigo não reporta explicitamente esse cálculo agregado."
+      },
+      {
+        "nome": "Percepção geral sobre o potencial da RA para fomentar inteligências",
+        "descricao": "Medida global de crença dos estudantes sobre a capacidade da realidade aumentada de estimular as inteligências múltiplas na universidade.",
+        "como_foi_utilizada": "Resposta agregada do questionário: 69,6% acreditam plenamente, 26,1% percebem futuro muito promissor e 4,3% atribuem capacidade média. Não há categoria de percepção negativa relatada."
+      },
+      {
+        "nome": "Dados sociodemográficos (idade)",
+        "descricao": "Variáveis descritivas da amostra, como faixa etária, média e moda, usadas para caracterizar os participantes.",
+        "como_foi_utilizada": "Autorrelato no questionário: idades entre 20 e 44 anos, média de 23,1 anos e moda entre 21 e 22 anos, associados à geração Z."
+      },
+      {
+        "nome": "Discussão em grupo (dados qualitativos)",
+        "descricao": "Técnica qualitativa de validação em que os resultados e os casos são debatidos coletivamente para dar rigor à análise.",
+        "como_foi_utilizada": "Grupo de discussão realizado após a exposição prévia dos casos aos participantes (referenciado como Silverman, 2015). Não são apresentados trechos, categorias ou procedimentos de análise."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Escala Likert - Arloon Geometry",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O aplicativo permite realizar operações complexas de geometria com resultado visual imediato, o que mobiliza abstração, causa-efeito e visualização espacial. Concordância de 78,2% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Proyecto Novus",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Visualização 3D de superfícies do cálculo multivariado, que une raciocínio matemático e representação espacial. Concordância de 73,9% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Google Translate",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Tradução, pronúncia e leitura de textos por câmera relacionam-se com sintaxe, semântica e uso de palavras. Concordância de 86,9% nos níveis 4 e 5, o maior índice de inteligência linguística."
+      },
+      {
+        "metrica": "Escala Likert - Star Chart",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Orientação e localização de constelações no firmamento exigem reordenação espacial mental. Relaciona-se também com a compreensão do ambiente natural. Concordância de 82,6% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - 4D Anatomy",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Visualização interativa e tridimensional de órgãos do corpo humano favorece a reconstrução mental de estruturas tridimensionais. Concordância de 95,7% nos níveis 4 e 5, o maior índice do estudo."
+      },
+      {
+        "metrica": "Escala Likert - AR Pianist",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Reprodução de música com partitura sobreposta e pianista virtual favorece a decodificação musical e a compreensão da estrutura musical. Concordância de 87,0% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Hado",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Atividade física mediada por sensor de movimento e RA exige controle corporal e interação com interfaces. Concordância de 73,9% nos níveis 4 e 5, com 8,7% de discordância."
+      },
+      {
+        "metrica": "Escala Likert - Linkreader-Aurasma",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Associação de desenhos próprios a emoções busca autoconhecimento e reflexão, com possível compartilhamento em aula que estimula a inteligência interpessoal. Concordância de 78,2% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Escala Likert - Wallame",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Criação colaborativa de grafites virtuais compartilhados entre usuários fortalece vínculos sociais e a colaboração. Concordância de 60,8% nos níveis 4 e 5, com 17,4% de discordância no nível 2, o menor índice do estudo."
+      },
+      {
+        "metrica": "Escala Likert - TaleBlazer",
+        "inteligencias_relacionadas": [
+          "Naturalista",
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Experiências gamificadas em jardins botânicos, zoológicos e aquários, com multijogador, relacionam-se com a compreensão do ambiente natural e com a interação social. Concordância de 73,9% nos níveis 4 e 5."
+      },
+      {
+        "metrica": "Percepção geral sobre o potencial da RA",
+        "inteligencias_relacionadas": [
+          "Não se aplica a inteligência específica"
+        ],
+        "como_se_relaciona": "Medida transversal que avalia a crença geral na capacidade da RA de fomentar as inteligências na universidade. Não está associada diretamente a uma inteligência específica."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Não se aplica: nenhuma métrica de entrada é utilizada por um sistema adaptativo"
+        ],
+        "tecnica_computacional": "Não há algoritmo de inteligência artificial, regra de decisão ou modelo de adaptação automática descrito. A análise dos dados é descritiva-exploratória, com avaliação das respostas do questionário Likert (complementado pelo Gemini).",
+        "mecanismo_adaptacao": "Não reportado como implementação. O texto apenas recomenda, de forma geral, que os sistemas educativos ofereçam soluções personalizadas com base nas inteligências dominantes e latentes, sem implementar mecanismo concreto de personalização no ambiente digital. A finalidade declarada é validar aplicativos de RA para integração nos planos formativos universitários segundo a tipologia de inteligência (complementado pelo Gemini)."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "4D Anatomy: visualização interativa e imersiva de órgãos humanos para estudantes de Medicina e Fisioterapia (inteligência espacial)",
+        "evidencia_ou_resultado": "Maior percentual de concordância do estudo: 69,6% no nível 5 e 95,7% nos níveis 4 e 5. Os autores sustentam a utilidade para a percepção espacial, sem dados de desempenho de aprendizagem."
+      },
+      {
+        "adaptacao": "Google Translate: tradução, pronúncia e leitura de textos por câmera (inteligência linguística)",
+        "evidencia_ou_resultado": "65,2% no nível 5 e 86,9% nos níveis 4 e 5, o maior índice de concordância entre as inteligências linguísticas. Os autores também alertam que a ferramenta é falível e exige monitoramento docente."
+      },
+      {
+        "adaptacao": "AR Pianist: aprendizagem musical com pianista virtual e partitura sobreposta (inteligência musical)",
+        "evidencia_ou_resultado": "60,9% no nível 5 e 87,0% nos níveis 4 e 5. O artigo destaca o uso de técnicas de machine learning e temas tocados por pianistas premiados, sem medição de ganhos de aprendizagem."
+      },
+      {
+        "adaptacao": "Proyecto Novus: visualização 3D de cálculo multivariado (inteligência lógico-matemática e espacial)",
+        "evidencia_ou_resultado": "43,5% no nível 5 e 73,9% nos níveis 4 e 5. O estudo original citado conclui melhora no ensino de conceitos de cálculo de várias variáveis, mas essa conclusão não foi validada pelos autores deste artigo."
+      }
+    ],
+    "beneficios": "Os autores reportam que a RA pode: melhorar a participação, a motivação e a retenção; favorecer a criação de ambientes de gamificação; ampliar a visualização espacial e a rotação mental; facilitar a resolução de problemas por simulação; aumentar a compreensão de textos enriquecidos com multimídia; possibilitar aprendizagem experiencial e multimodal; apoiar a reabilitação e o treinamento físico; estimular a colaboração e a reflexão pessoal; e contribuir para a alfabetização digital e para o i-learning. Também relatam que a RA é gratuita ou de baixo custo na maioria dos casos, e que plataformas como TaleBlazer são open source. Complementarmente, o texto sugere que a RA fomenta o pensamento divergente e crítico, favorece a aprendizagem personalizada com base na teoria das inteligências múltiplas e aproveita a ubiquidade dos smartphones (complementado pelo Gemini). Os ganhos são descritos como percepções dos estudantes e como resultados de estudos citados, não como medição experimental própria.",
+    "desafios_limitacoes": "Amostra pequena e não probabilística (23 estudantes de uma única disciplina e instituição), com pouca generalização; ausência de grupo controle, pré-teste ou pós-teste e de medição de desempenho; avaliação baseada apenas em percepção; inconsistência entre a escala descrita no texto (0 a 'totalmente satisfatório') e a escala reportada na tabela (1 a 5); predominância de aplicativos comerciais, com possíveis limites de vigência e de personalização; dependência de smartphones e conectividade; falibilidade de algumas ferramentas, como o Google Translate; necessidade de monitoramento docente; e desafios tecnológicos ainda não resolvidos. O próprio artigo reconhece que a investigação tem caráter descritivo-exploratório.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:18:24.170Z"
+}

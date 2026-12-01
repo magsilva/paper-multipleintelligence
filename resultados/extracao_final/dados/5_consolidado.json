@@ -1,0 +1,512 @@
+{
+  "id": "5",
+  "titulo": "An Artificial Neural Networks based Software System for Improved Learning Experience",
+  "nomeArquivo": "5 An_Artificial_Neural_Networks_Based_Software_System_for_Improved_Learning_Experience.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantida integralmente. Complementos do Gemini: (1) no processo de adaptação de perfil e conteúdo, foi indicado que as notas de exames e os pontos do professor também participam da definição do status de aprendizagem que filtra os conteúdos, informação ausente na Anthropic; (2) foi acrescentada a contextualização de que o filtro de conteúdos é especialmente voltado a cursos de programação visual. Não foram incorporados: a designação 'The Rogers Indicator of Multiple Intelligences' para o RIMI, por não constar na extração base e não ser corroborada por ela; a afirmação de 'melhoria significativa' no desempenho, por contrariar a ausência de testes estatísticos reportada pela Anthropic; e os demais itens, por já estarem presentes na base. Campo 'ano' mantido como 2013, conforme o artigo, e não como 2024 do modelo.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "An Artificial Neural Networks based Software System for Improved Learning Experience",
+    "autores": [
+      "Utku Kose"
+    ],
+    "ano": 2013,
+    "inventario_metricas": [
+      {
+        "nome": "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+        "descricao": "Conjunto de 56 afirmativas (7 por inteligência, 8 inteligências), respondidas em escala de 1 (Rarely) a 5 (Almost Always). Constitui o dado psicométrico de entrada da rede neural.",
+        "como_foi_utilizada": "Questionário aplicado periodicamente na Learner's Platform. Os valores de 1 a 5 de cada afirmativa são inseridos na RNA padrão, que estima automaticamente o percentual de cada inteligência do estudante."
+      },
+      {
+        "nome": "Percentuais de inteligência do estudante",
+        "descricao": "Valores percentuais estimados para cada uma das oito inteligências, obtidos como saída da rede neural a partir das respostas ao RIMI.",
+        "como_foi_utilizada": "Calculados automaticamente pela RNA treinada (Multilayer Perceptron). Acompanhados pelo professor no Expert's Platform, inclusive em gráficos, para embasar ajustes no mecanismo de avaliação."
+      },
+      {
+        "nome": "Percentuais de inteligência atribuídos ao conteúdo",
+        "descricao": "Pontuação percentual, para cada tipo de inteligência, que indica a adequação de um conteúdo de curso a cada perfil.",
+        "como_foi_utilizada": "Inserida manualmente pelo professor no momento do upload ou edição do conteúdo, por meio de interface própria (exemplo: vídeo com Linguística 30%, Musical 5%). Usada pelo sistema antes de exibir o conteúdo ao estudante."
+      },
+      {
+        "nome": "Número de visualizações por conteúdo (view count)",
+        "descricao": "Quantidade de vezes que um conteúdo foi acessado por um estudante.",
+        "como_foi_utilizada": "Registro de log no banco de dados SQL, acessível ao professor no Expert's Platform para acompanhamento do desempenho do estudante."
+      },
+      {
+        "nome": "Tempo de permanência por conteúdo e por sessão (spend time)",
+        "descricao": "Duração em que o estudante permanece em um conteúdo e na sessão completa de aprendizagem.",
+        "como_foi_utilizada": "Registrado no banco de dados via rastreamento das atividades. Exibido ao estudante (ex.: 'Spend time: 07:52') e consultado pelo professor."
+      },
+      {
+        "nome": "Progresso por conteúdo concluído",
+        "descricao": "Proporção de conteúdos finalizados pelo estudante dentro do curso.",
+        "como_foi_utilizada": "Informado ao estudante na Learner's Platform, sem exposição de seu perfil de inteligências ou notas. Monitorado pelo sistema."
+      },
+      {
+        "nome": "Notas de provas (visas e finais)",
+        "descricao": "Testes de conhecimento sobre o conteúdo da disciplina, em escala de 100 pontos, com peso de 40% para as provas visa e 60% para a prova final.",
+        "como_foi_utilizada": "Usadas como indicador de desempenho no experimento (nota final ponderada). Também podem ser inseridas no mecanismo de avaliação como valores adicionais, com faixas de nota e valores de sucesso correspondentes."
+      },
+      {
+        "nome": "Pontos atribuídos pelo professor (valor de avaliação adicional)",
+        "descricao": "Pontuação de avaliação definida pelo docente para cada estudante ou conteúdo, além das inteligências, na forma de novo critério de avaliação.",
+        "como_foi_utilizada": "Entrada manual no sistema, incorporada como novo neurônio de entrada/saída e usada no treinamento da RNA ampliada."
+      },
+      {
+        "nome": "Taxa de aprovação (%)",
+        "descricao": "Percentual de estudantes de cada grupo que foram aprovados na disciplina.",
+        "como_foi_utilizada": "Indicador comparativo entre grupo experimental (80%) e grupo controle (48%), calculado ao final do semestre."
+      },
+      {
+        "nome": "Média, mediana e desvio padrão das notas",
+        "descricao": "Medidas de tendência central e dispersão das notas finais dos grupos.",
+        "como_foi_utilizada": "Estatística descritiva apresentada na Tabela I para comparar os grupos experimental e controle."
+      },
+      {
+        "nome": "Percepção dos estudantes (questionário Likert)",
+        "descricao": "Escala de 1 (Strongly disagree) a 5 (Strongly agree) com 10 afirmações sobre efetividade, satisfação, facilidade de uso e adequação do conteúdo.",
+        "como_foi_utilizada": "Aplicado ao final do curso ao grupo experimental (respondentes: 50). Os resultados são apresentados na Tabela II."
+      },
+      {
+        "nome": "Histórico de desempenho anterior",
+        "descricao": "Notas obtidas pelo estudante em disciplinas cursadas anteriormente.",
+        "como_foi_utilizada": "Usado para balancear os grupos experimental e controle antes do início do experimento."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Instrumento que cobre diretamente as oito inteligências propostas por Gardner, com sete afirmativas para cada uma. É a base de diagnóstico do perfil do estudante no sistema."
+      },
+      {
+        "metrica": "Percentuais de inteligência do estudante",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Representação quantitativa do peso de cada inteligência no estudante. Segundo a TIM, o aprendizado é potencializado quando as inteligências dominantes são ativadas, e o sistema usa esse perfil para selecionar conteúdos."
+      },
+      {
+        "metrica": "Percentuais de inteligência atribuídos ao conteúdo",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia cada material didático às inteligências que ele mobiliza. Por exemplo, um vídeo com 30% de Linguística e 5% de Musical indica o tipo de estímulo cognitivo que oferece. O artigo não detalha critérios para essa atribuição."
+      },
+      {
+        "metrica": "Número de visualizações por conteúdo (view count)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação indireta e inferida: a recorrência de acesso pode indicar autorregulação e preferência individual. O artigo não associa explicitamente essa métrica a uma inteligência específica."
+      },
+      {
+        "metrica": "Tempo de permanência por conteúdo e por sessão (spend time)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Relação inferida: o tempo gasto em um conteúdo pode refletir engajamento e a aderência ao perfil de inteligência ativado pelo material. O artigo não explicita essa correspondência."
+      },
+      {
+        "metrica": "Progresso por conteúdo concluído",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação inferida com a capacidade de autogestão e a autodisciplina do estudante. Não é tratada diretamente pelos autores como indicador de inteligência."
+      },
+      {
+        "metrica": "Notas de provas (visas e finais)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Indicador de desempenho cognitivo geral no curso de programação visual. A correspondência com a TIM não é explicitada; sugere-se relação com as inteligências lógico-matemática (raciocínio algorítmico) e linguística (compreensão de conteúdo escrito), mas trata-se de inferência."
+      },
+      {
+        "metrica": "Pontos atribuídos pelo professor (valor de avaliação adicional)",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Critério externo à TIM, incorporado como uma dimensão adicional da avaliação. O artigo não o associa a inteligências específicas."
+      },
+      {
+        "metrica": "Percepção dos estudantes (questionário Likert)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação inferida: as afirmativas sobre prazer no processo, interesse e satisfação dizem respeito à autopercepção do estudante (Intrapessoal) e à sua relação com o contexto educacional (Interpessoal). Não há mapeamento explícito pelos autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+          "Percentuais de inteligência do estudante",
+          "Percentuais de inteligência atribuídos ao conteúdo"
+        ],
+        "tecnica_computacional": "Rede neural artificial do tipo Multilayer Perceptron com aprendizado supervisionado (backpropagation). A arquitetura padrão tem cinco camadas, com oito neurônios de entrada (respostas) e oito de saída (inteligências). Estrutura configurável pelo professor (pesos, função de transferência, camadas). A regra de correspondência entre perfil e conteúdo não é detalhada no artigo.",
+        "mecanismo_adaptacao": "O sistema estima o perfil de inteligências do estudante e exibe apenas os conteúdos cujos percentuais são adequados a esse perfil. Ao estudante não é mostrado seu perfil, apenas seu progresso."
+      },
+      {
+        "metricas_usadas": [
+          "Notas de provas (visas e finais)",
+          "Faixas de nota (escala de 100 pontos) e valores de sucesso definidos pelo professor"
+        ],
+        "tecnica_computacional": "Criação automática de conjuntos de treinamento a partir das faixas de nota definidas e retreinamento da RNA. Também é possível usar arquivo de dados externo. O teste da rede ocorre com entradas instantâneas.",
+        "mecanismo_adaptacao": "Inclusão de novo critério de avaliação, com exame ou teste próprio. Exige atualização dos valores de avaliação dos conteúdos já enviados, que pode ser feita para todos ou apenas para alguns."
+      },
+      {
+        "metricas_usadas": [
+          "Número de visualizações por conteúdo (view count)",
+          "Tempo de permanência por conteúdo e por sessão (spend time)",
+          "Progresso por conteúdo concluído"
+        ],
+        "tecnica_computacional": "Coleta e agregação de logs no banco de dados SQL, com geração de gráficos. Não há algoritmo de decisão automática descrito para essas métricas; a análise é feita pelo professor.",
+        "mecanismo_adaptacao": "Apoio à decisão do professor para ajustar o mecanismo de avaliação e avaliar a eficácia de adaptações anteriores. A adaptação dessas métricas é indireta, mediada pelo docente."
+      },
+      {
+        "metricas_usadas": [
+          "Percentuais de inteligência atribuídos ao conteúdo",
+          "Pontos atribuídos pelo professor (valor de avaliação adicional)"
+        ],
+        "tecnica_computacional": "Regra de atualização manual: o professor define percentuais por tipo de inteligência e valores adicionais no momento do upload ou edição do conteúdo.",
+        "mecanismo_adaptacao": "Modelagem de conteúdos segundo perfis de inteligência, de modo que o sistema possa rotear o material de acordo com o perfil estimado do estudante."
+      },
+      {
+        "metricas_usadas": [
+          "Respostas ao teste de Múltiplas Inteligências (RIMI)"
+        ],
+        "tecnica_computacional": "Teste periódico com nova aplicação do questionário, alimentando a RNA para reavaliar o perfil do estudante.",
+        "mecanismo_adaptacao": "Atualização periódica do perfil do estudante e, consequentemente, da seleção de conteúdos exibidos."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso integrado do sistema (perfil de inteligências via RNA e seleção de conteúdos) como complemento ao ensino presencial na disciplina Visual Programming.",
+        "evidencia_ou_resultado": "Grupo experimental (n=50): 80% de aprovação, média 78,13, mediana 83,50, desvio padrão 17,32. Grupo controle (n=50): 48% de aprovação, média 53,20, mediana 55,90, desvio padrão 16,07. Os autores atribuem a diferença ao sistema, sem teste estatístico reportado."
+      },
+      {
+        "adaptacao": "Seleção de conteúdos adequados ao perfil de inteligências do estudante.",
+        "evidencia_ou_resultado": "Na pesquisa de percepção, 41 de 50 respondentes concordaram totalmente (5) que os conteúdos eram adequados a seus interesses (item 10), e 40 de 50 concordaram totalmente com a interface e os conteúdos (item 7). Os autores interpretam isso como indício de sucesso da abordagem inteligente."
+      },
+      {
+        "adaptacao": "Engajamento e satisfação com o processo educacional apoiado pelo sistema.",
+        "evidencia_ou_resultado": "36 de 50 respondentes deram nota 5 à afirmativa de que aprecia o processo educacional (item 2). Também foram altos os índices de efetividade percebida (item 1: 30 com nota 5) e de melhora de desempenho percebida (item 3: 30 com nota 5). Não foram reportados testes de significância estatística para esses itens."
+      }
+    ],
+    "beneficios": "Pedagógicos: melhoria percebida no desempenho (taxa de aprovação e média superiores no grupo experimental), maior satisfação e engajamento, facilidade de uso, possibilidade de conteúdos adaptados ao perfil de inteligências e apoio contínuo fora da sala de aula. Técnicos: arquitetura em duas aplicações (Learner's Platform em ASP.NET MVC 4 e Expert's Platform em Windows Forms, ambas em C#) com banco de dados SQL; RNA configurável pelo professor; criação automática de conjuntos de treinamento; rastreamento de atividades no banco de dados; possibilidade de adicionar novos critérios de avaliação e neurônios.",
+    "desafios_limitacoes": "Estudo realizado em uma única disciplina e em um único período letivo, com 100 estudantes de cursos da área de computação da Usak University. Grupos formados por critério de desempenho prévio, sem randomização descrita. Não há análise estatística (testes de significância) nem validação formal do RIMI ou da acurácia da RNA. O questionário de percepção teve 50 respondentes, todos do grupo experimental, e não há grupo controle para essa comparação. Critérios para atribuição de percentuais de inteligência aos conteúdos não são detalhados. Alterar a RNA exige conhecimento avançado em redes neurais. Trabalhos futuros: templates e ferramentas para os professores produzirem conteúdos e inclusão de outros modelos de RNA.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "An Artificial Neural Networks based Software System for Improved Learning Experience",
+    "autores": [
+      "Utku Kose"
+    ],
+    "ano": 2013,
+    "inventario_metricas": [
+      {
+        "nome": "Níveis de Inteligências Múltiplas (RIMI)",
+        "descricao": "Avaliação dos perfis dos alunos com base na Teoria das Inteligências Múltiplas de Howard Gardner, medindo 8 tipos de inteligência através de 56 declarações.",
+        "como_foi_utilizada": "Questionário psicométrico (The Rogers Indicator of Multiple Intelligences – RIMI) respondido pelos alunos em escala Likert de 5 pontos."
+      },
+      {
+        "nome": "Notas de exames (Visa e Final)",
+        "descricao": "Desempenho acadêmico quantitativo do estudante nas avaliações formais da disciplina.",
+        "como_foi_utilizada": "Testes de conhecimento e exames tradicionais (compostos por 40% de exames de visto e 60% de exames finais)."
+      },
+      {
+        "nome": "Pontos atribuídos pelo professor",
+        "descricao": "Avaliação qualitativa/quantitativa adicional fornecida pelo instrutor para cada estudante.",
+        "como_foi_utilizada": "Atribuição direta pelo professor no sistema com base no acompanhamento pedagógico."
+      },
+      {
+        "nome": "Contagem de visualizações (View count)",
+        "descricao": "Métrica de engajamento que registra o número de acessos aos conteúdos de curso.",
+        "como_foi_utilizada": "Logs de sistema coletados automaticamente pelo ambiente web."
+      },
+      {
+        "nome": "Tempo gasto no conteúdo (Spend time values)",
+        "descricao": "Métrica de engajamento que mede a duração da interação do aluno com cada material de estudo.",
+        "como_foi_utilizada": "Logs de sistema coletados automaticamente pelo ambiente web."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Níveis de Inteligências Múltiplas (RIMI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "O questionário RIMI mapeia diretamente as oito inteligências de Gardner. Os valores obtidos alimentam a rede neural para determinar o status de aprendizagem e filtrar os conteúdos de acordo com as afinidades e pontos fortes cognitivos dos alunos, especialmente adaptados para cursos voltados ao visual programming."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Níveis de Inteligências Múltiplas (RIMI)",
+          "Notas de exames",
+          "Pontos do professor"
+        ],
+        "tecnica_computacional": "Redes Neuronais Artificiais (RNA) usando o modelo Multilayer Perceptron com aprendizagem supervisionada",
+        "mecanismo_adaptacao": "Ajuste automático do fluxo de conteúdos de aprendizagem exibidos na interface do aluno, entregando materiais compatíveis com o status de inteligência e desempenho determinados pela rede neural."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Filtragem e recomendação de conteúdos baseados nos perfis de Inteligências Múltiplas combinados com o desempenho acadêmico via Redes Neurais Artificiais.",
+        "evidencia_ou_resultado": "O grupo experimental que utilizou o sistema obteve uma taxa de aprovação de 80% em comparação com 48% do grupo controle, além de uma média de notas superior (78,13 contra 53,20)."
+      }
+    ],
+    "beneficios": "Melhoria significativa no desempenho acadêmico dos alunos, aumento na taxa de aprovação na disciplina de Programação Visual, maior engajamento e percepção positiva dos estudantes em relação à adequação dos conteúdos aos seus interesses.",
+    "desafios_limitacoes": "A necessidade de conhecimento técnico avançado em Redes Neurais Artificiais por parte dos professores caso desejem reconfigurar ou criar novas estruturas de avaliação do zero.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "An Artificial Neural Networks based Software System for Improved Learning Experience",
+    "autores": [
+      "Utku Kose"
+    ],
+    "ano": 2013,
+    "inventario_metricas": [
+      {
+        "nome": "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+        "descricao": "Conjunto de 56 afirmativas (7 por inteligência, 8 inteligências), respondidas em escala de 1 (Rarely) a 5 (Almost Always). Constitui o dado psicométrico de entrada da rede neural.",
+        "como_foi_utilizada": "Questionário aplicado periodicamente na Learner's Platform. Os valores de 1 a 5 de cada afirmativa são inseridos na RNA padrão, que estima automaticamente o percentual de cada inteligência do estudante."
+      },
+      {
+        "nome": "Percentuais de inteligência do estudante",
+        "descricao": "Valores percentuais estimados para cada uma das oito inteligências, obtidos como saída da rede neural a partir das respostas ao RIMI.",
+        "como_foi_utilizada": "Calculados automaticamente pela RNA treinada (Multilayer Perceptron). Acompanhados pelo professor no Expert's Platform, inclusive em gráficos, para embasar ajustes no mecanismo de avaliação."
+      },
+      {
+        "nome": "Percentuais de inteligência atribuídos ao conteúdo",
+        "descricao": "Pontuação percentual, para cada tipo de inteligência, que indica a adequação de um conteúdo de curso a cada perfil.",
+        "como_foi_utilizada": "Inserida manualmente pelo professor no momento do upload ou edição do conteúdo, por meio de interface própria (exemplo: vídeo com Linguística 30%, Musical 5%). Usada pelo sistema antes de exibir o conteúdo ao estudante."
+      },
+      {
+        "nome": "Número de visualizações por conteúdo (view count)",
+        "descricao": "Quantidade de vezes que um conteúdo foi acessado por um estudante.",
+        "como_foi_utilizada": "Registro de log no banco de dados SQL, acessível ao professor no Expert's Platform para acompanhamento do desempenho do estudante."
+      },
+      {
+        "nome": "Tempo de permanência por conteúdo e por sessão (spend time)",
+        "descricao": "Duração em que o estudante permanece em um conteúdo e na sessão completa de aprendizagem.",
+        "como_foi_utilizada": "Registrado no banco de dados via rastreamento das atividades. Exibido ao estudante (ex.: 'Spend time: 07:52') e consultado pelo professor."
+      },
+      {
+        "nome": "Progresso por conteúdo concluído",
+        "descricao": "Proporção de conteúdos finalizados pelo estudante dentro do curso.",
+        "como_foi_utilizada": "Informado ao estudante na Learner's Platform, sem exposição de seu perfil de inteligências ou notas. Monitorado pelo sistema."
+      },
+      {
+        "nome": "Notas de provas (visas e finais)",
+        "descricao": "Testes de conhecimento sobre o conteúdo da disciplina, em escala de 100 pontos, com peso de 40% para as provas visa e 60% para a prova final.",
+        "como_foi_utilizada": "Usadas como indicador de desempenho no experimento (nota final ponderada). Também podem ser inseridas no mecanismo de avaliação como valores adicionais, com faixas de nota e valores de sucesso correspondentes. Segundo a extração complementar, participam, junto com o perfil de inteligências e os pontos do professor, da definição do status de aprendizagem que filtra os conteúdos exibidos (interpretação não detalhada no artigo)."
+      },
+      {
+        "nome": "Pontos atribuídos pelo professor (valor de avaliação adicional)",
+        "descricao": "Pontuação de avaliação definida pelo docente para cada estudante ou conteúdo, além das inteligências, na forma de novo critério de avaliação.",
+        "como_foi_utilizada": "Entrada manual no sistema, incorporada como novo neurônio de entrada/saída e usada no treinamento da RNA ampliada. Segundo a extração complementar, também compõe o status de aprendizagem usado para filtrar os conteúdos (interpretação não detalhada no artigo)."
+      },
+      {
+        "nome": "Taxa de aprovação (%)",
+        "descricao": "Percentual de estudantes de cada grupo que foram aprovados na disciplina.",
+        "como_foi_utilizada": "Indicador comparativo entre grupo experimental (80%) e grupo controle (48%), calculado ao final do semestre."
+      },
+      {
+        "nome": "Média, mediana e desvio padrão das notas",
+        "descricao": "Medidas de tendência central e dispersão das notas finais dos grupos.",
+        "como_foi_utilizada": "Estatística descritiva apresentada na Tabela I para comparar os grupos experimental e controle."
+      },
+      {
+        "nome": "Percepção dos estudantes (questionário Likert)",
+        "descricao": "Escala de 1 (Strongly disagree) a 5 (Strongly agree) com 10 afirmações sobre efetividade, satisfação, facilidade de uso e adequação do conteúdo.",
+        "como_foi_utilizada": "Aplicado ao final do curso ao grupo experimental (respondentes: 50). Os resultados são apresentados na Tabela II."
+      },
+      {
+        "nome": "Histórico de desempenho anterior",
+        "descricao": "Notas obtidas pelo estudante em disciplinas cursadas anteriormente.",
+        "como_foi_utilizada": "Usado para balancear os grupos experimental e controle antes do início do experimento."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Instrumento que cobre diretamente as oito inteligências propostas por Gardner, com sete afirmativas para cada uma. É a base de diagnóstico do perfil do estudante no sistema. Os valores obtidos alimentam a rede neural para filtrar os conteúdos de acordo com as afinidades e pontos fortes cognitivos dos alunos, com foco especial em cursos de programação visual."
+      },
+      {
+        "metrica": "Percentuais de inteligência do estudante",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Representação quantitativa do peso de cada inteligência no estudante. Segundo a TIM, o aprendizado é potencializado quando as inteligências dominantes são ativadas, e o sistema usa esse perfil para selecionar conteúdos."
+      },
+      {
+        "metrica": "Percentuais de inteligência atribuídos ao conteúdo",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Lógico-Matemática",
+          "Espacial/Visual",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Mapeia cada material didático às inteligências que ele mobiliza. Por exemplo, um vídeo com 30% de Linguística e 5% de Musical indica o tipo de estímulo cognitivo que oferece. O artigo não detalha critérios para essa atribuição."
+      },
+      {
+        "metrica": "Número de visualizações por conteúdo (view count)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação indireta e inferida: a recorrência de acesso pode indicar autorregulação e preferência individual. O artigo não associa explicitamente essa métrica a uma inteligência específica."
+      },
+      {
+        "metrica": "Tempo de permanência por conteúdo e por sessão (spend time)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal",
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Relação inferida: o tempo gasto em um conteúdo pode refletir engajamento e a aderência ao perfil de inteligência ativado pelo material. O artigo não explicita essa correspondência."
+      },
+      {
+        "metrica": "Progresso por conteúdo concluído",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação inferida com a capacidade de autogestão e a autodisciplina do estudante. Não é tratada diretamente pelos autores como indicador de inteligência."
+      },
+      {
+        "metrica": "Notas de provas (visas e finais)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Linguística"
+        ],
+        "como_se_relaciona": "Indicador de desempenho cognitivo geral no curso de programação visual. A correspondência com a TIM não é explicitada; sugere-se relação com as inteligências lógico-matemática (raciocínio algorítmico) e linguística (compreensão de conteúdo escrito), mas trata-se de inferência."
+      },
+      {
+        "metrica": "Pontos atribuídos pelo professor (valor de avaliação adicional)",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Critério externo à TIM, incorporado como uma dimensão adicional da avaliação. O artigo não o associa a inteligências específicas."
+      },
+      {
+        "metrica": "Percepção dos estudantes (questionário Likert)",
+        "inteligencias_relacionadas": [
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Relação inferida: as afirmativas sobre prazer no processo, interesse e satisfação dizem respeito à autopercepção do estudante (Intrapessoal) e à sua relação com o contexto educacional (Interpessoal). Não há mapeamento explícito pelos autores."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Respostas ao teste de Múltiplas Inteligências (RIMI)",
+          "Percentuais de inteligência do estudante",
+          "Percentuais de inteligência atribuídos ao conteúdo"
+        ],
+        "tecnica_computacional": "Rede neural artificial do tipo Multilayer Perceptron com aprendizado supervisionado (backpropagation). A arquitetura padrão tem cinco camadas, com oito neurônios de entrada (respostas) e oito de saída (inteligências). Estrutura configurável pelo professor (pesos, função de transferência, camadas). A regra de correspondência entre perfil e conteúdo não é detalhada no artigo.",
+        "mecanismo_adaptacao": "O sistema estima o perfil de inteligências do estudante e exibe apenas os conteúdos cujos percentuais são adequados a esse perfil. Ao estudante não é mostrado seu perfil, apenas seu progresso. Segundo a extração complementar, o status de aprendizagem que orienta a filtragem combina o perfil de inteligências com as notas de exames e os pontos do professor (interpretação não detalhada no artigo)."
+      },
+      {
+        "metricas_usadas": [
+          "Notas de provas (visas e finais)",
+          "Faixas de nota (escala de 100 pontos) e valores de sucesso definidos pelo professor"
+        ],
+        "tecnica_computacional": "Criação automática de conjuntos de treinamento a partir das faixas de nota definidas e retreinamento da RNA. Também é possível usar arquivo de dados externo. O teste da rede ocorre com entradas instantâneas.",
+        "mecanismo_adaptacao": "Inclusão de novo critério de avaliação, com exame ou teste próprio. Exige atualização dos valores de avaliação dos conteúdos já enviados, que pode ser feita para todos ou apenas para alguns."
+      },
+      {
+        "metricas_usadas": [
+          "Número de visualizações por conteúdo (view count)",
+          "Tempo de permanência por conteúdo e por sessão (spend time)",
+          "Progresso por conteúdo concluído"
+        ],
+        "tecnica_computacional": "Coleta e agregação de logs no banco de dados SQL, com geração de gráficos. Não há algoritmo de decisão automática descrito para essas métricas; a análise é feita pelo professor.",
+        "mecanismo_adaptacao": "Apoio à decisão do professor para ajustar o mecanismo de avaliação e avaliar a eficácia de adaptações anteriores. A adaptação dessas métricas é indireta, mediada pelo docente."
+      },
+      {
+        "metricas_usadas": [
+          "Percentuais de inteligência atribuídos ao conteúdo",
+          "Pontos atribuídos pelo professor (valor de avaliação adicional)"
+        ],
+        "tecnica_computacional": "Regra de atualização manual: o professor define percentuais por tipo de inteligência e valores adicionais no momento do upload ou edição do conteúdo.",
+        "mecanismo_adaptacao": "Modelagem de conteúdos segundo perfis de inteligência, de modo que o sistema possa rotear o material de acordo com o perfil estimado do estudante."
+      },
+      {
+        "metricas_usadas": [
+          "Respostas ao teste de Múltiplas Inteligências (RIMI)"
+        ],
+        "tecnica_computacional": "Teste periódico com nova aplicação do questionário, alimentando a RNA para reavaliar o perfil do estudante.",
+        "mecanismo_adaptacao": "Atualização periódica do perfil do estudante e, consequentemente, da seleção de conteúdos exibidos."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso integrado do sistema (perfil de inteligências via RNA e seleção de conteúdos) como complemento ao ensino presencial na disciplina Visual Programming.",
+        "evidencia_ou_resultado": "Grupo experimental (n=50): 80% de aprovação, média 78,13, mediana 83,50, desvio padrão 17,32. Grupo controle (n=50): 48% de aprovação, média 53,20, mediana 55,90, desvio padrão 16,07. Os autores atribuem a diferença ao sistema, sem teste estatístico reportado."
+      },
+      {
+        "adaptacao": "Seleção de conteúdos adequados ao perfil de inteligências do estudante.",
+        "evidencia_ou_resultado": "Na pesquisa de percepção, 41 de 50 respondentes concordaram totalmente (5) que os conteúdos eram adequados a seus interesses (item 10), e 40 de 50 concordaram totalmente com a interface e os conteúdos (item 7). Os autores interpretam isso como indício de sucesso da abordagem inteligente."
+      },
+      {
+        "adaptacao": "Engajamento e satisfação com o processo educacional apoiado pelo sistema.",
+        "evidencia_ou_resultado": "36 de 50 respondentes deram nota 5 à afirmativa de que aprecia o processo educacional (item 2). Também foram altos os índices de efetividade percebida (item 1: 30 com nota 5) e de melhora de desempenho percebida (item 3: 30 com nota 5). Não foram reportados testes de significância estatística para esses itens."
+      }
+    ],
+    "beneficios": "Pedagógicos: melhoria percebida no desempenho (taxa de aprovação e média superiores no grupo experimental), maior satisfação e engajamento, facilidade de uso, possibilidade de conteúdos adaptados ao perfil de inteligências e apoio contínuo fora da sala de aula. Técnicos: arquitetura em duas aplicações (Learner's Platform em ASP.NET MVC 4 e Expert's Platform em Windows Forms, ambas em C#) com banco de dados SQL; RNA configurável pelo professor; criação automática de conjuntos de treinamento; rastreamento de atividades no banco de dados; possibilidade de adicionar novos critérios de avaliação e neurônios.",
+    "desafios_limitacoes": "Estudo realizado em uma única disciplina e em um único período letivo, com 100 estudantes de cursos da área de computação da Usak University. Grupos formados por critério de desempenho prévio, sem randomização descrita. Não há análise estatística (testes de significância) nem validação formal do RIMI ou da acurácia da RNA. O questionário de percepção teve 50 respondentes, todos do grupo experimental, e não há grupo controle para essa comparação. Critérios para atribuição de percentuais de inteligência aos conteúdos não são detalhados. Alterar a RNA exige conhecimento avançado em redes neurais. Trabalhos futuros: templates e ferramentas para os professores produzirem conteúdos e inclusão de outros modelos de RNA.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:06:43.412Z"
+}

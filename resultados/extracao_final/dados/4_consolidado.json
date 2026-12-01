@@ -1,0 +1,556 @@
+{
+  "id": "4",
+  "titulo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+  "nomeArquivo": "4 Boosting_Performance_Classification_of_Multiple_Intelligence_Learning_Styles_in_Learning_Management_System_Using_Feature_Extraction_Technique.pdf",
+  "origemAnthropic": "CACHE_PASSADA3",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic, mantidos todos os detalhes técnicos, parâmetros, tamanhos de amostra e limitações. Complementos do Gemini: (1) finalidade declarada do pipeline, que é detectar automaticamente o estilo de aprendizagem a partir de logs do LMS para subsidiar sistemas adaptativos orientados a dados; (2) contexto de baixa performance inicial de detecção de inteligências múltiplas em e-learning, atribuída à alta dimensionalidade e complexidade dos dados educacionais; (3) confirmação, pelos códigos individuais Att01 a Att11 com descrições T (tempo) e N (número de acessos), da granularidade já presente na base. Discrepâncias identificadas e sinalizadas, sem alteração da base: (a) a Anthropic atribui Att06_T a duas entradas (Fóruns e Blog/Questionário), e o Gemini o vincula a Fórum, Blog e Questionário; (b) o Gemini rotula o Att11 como 'UO Blog', provável erro de digitação para 'OU Blog'; (c) o Gemini associa Att01 também a Fórum, o que não foi incorporado por não coincidir com a base; (d) o Gemini cita melhoria de até 10,30%, valor que a Anthropic já aponta como inconsistente com as diferenças aritméticas das tabelas.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "autores": [
+      "Gerzon Jokomen Maulany",
+      "Paulus Insap Santosa",
+      "Indriana Hidayah"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Tempo em atividades de Tarefa (Assignment) - Att01_T e Att10_T",
+        "descricao": "Duração, em tempo, da interação do aprendiz com atividades de tarefa, associada à formulação de conceitos, estratégias de resolução de problemas, conclusão de tarefas, planejamento de ações e reflexão.",
+        "como_foi_utilizada": "Coletada a partir de logs de interação do LMS baseado em Moodle (registros de tempo, contexto do evento, componente, nome do evento e descrição). Usada como atributo de entrada dos classificadores para a classe Lógico-Matemática (Att01_T) e Intrapessoal (Att10_T)."
+      },
+      {
+        "nome": "Número de acessos a Tarefas (Assignment) - Att01_N e Att10_N",
+        "descricao": "Quantidade de acessos do aprendiz às atividades de tarefa para resolver problemas, concluir atividades e refletir.",
+        "como_foi_utilizada": "Extraída de logs do Moodle (contagem de eventos de acesso). Usada como atributo de entrada para as classes Lógico-Matemática e Intrapessoal."
+      },
+      {
+        "nome": "Tempo em Fóruns - Att02_T, Att06_T e Att08_T",
+        "descricao": "Duração de participação em fóruns para construção colaborativa de modelos de solução, simulação de aprendizagem e discussão das causas de problemas.",
+        "como_foi_utilizada": "Logs de interação do Moodle no componente Fórum, com o tempo calculado por atividade. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Número de acessos a Fóruns - Att02_N, Att06_N e Att08_N",
+        "descricao": "Quantidade de acessos a fóruns para desenvolvimento de modelos de solução, interação em simulações e colaboração/discussão.",
+        "como_foi_utilizada": "Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Tempo em Material/Livro - Att03_T",
+        "descricao": "Duração do estudo de materiais de aprofundamento do conteúdo.",
+        "como_foi_utilizada": "Logs do componente Book/Material do Moodle. Usada como atributo de entrada para a classe Verbal-Linguística."
+      },
+      {
+        "nome": "Número de acessos a Material/Livro - Att03_N",
+        "descricao": "Quantidade de acessos a materiais de aprofundamento.",
+        "como_foi_utilizada": "Contagem de eventos nos logs do Moodle. Usada para a classe Verbal-Linguística."
+      },
+      {
+        "nome": "Tempo em URL (guias de estudo, áudio e leituras) - Att04_T, Att07_T e Att09_T",
+        "descricao": "Duração de estudo de guias de estudo, leitura de instruções, acesso a arquivos de áudio, gravações de aulas e resultados de discussões.",
+        "como_foi_utilizada": "Logs do componente URL do Moodle. Att04_T usada para Verbal-Linguística, Att07_T para Espacial/Visual (gravações) e Att09_T para Interpessoal."
+      },
+      {
+        "nome": "Número de acessos a URL (guias, áudio, gravações e discussões) - Att04_N, Att07_N e Att09_N",
+        "descricao": "Quantidade de acessos a recursos do tipo URL, incluindo áudio, instruções, gravações e resultados de discussões.",
+        "como_foi_utilizada": "Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Verbal-Linguística, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Tempo em Pasta/Material (PPT e PDF) - Att05_T",
+        "descricao": "Duração do estudo de materiais em formatos PPT e PDF.",
+        "como_foi_utilizada": "Logs do componente Folder/Material do Moodle. Usada como atributo de entrada para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Número de acessos a Pasta/Material (PPT e PDF) - Att05_N",
+        "descricao": "Quantidade de acessos a materiais em PPT e PDF.",
+        "como_foi_utilizada": "Contagem de eventos nos logs do Moodle. Usada para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Tempo em Blog OU e Questionário - Att06_T (componente) e Att11_T",
+        "descricao": "Duração de participação em atividades de simulação, questionários e introspecção/autoavaliação em blog.",
+        "como_foi_utilizada": "Logs dos componentes OU Blog e Questionário do Moodle. Att11_T usada para a classe Intrapessoal e Att06_T para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Número de acessos a Blog OU e Questionário - Att11_N",
+        "descricao": "Frequência de atividades de autoavaliação e introspecção.",
+        "como_foi_utilizada": "Contagem de eventos de acesso ao OU Blog nos logs do Moodle. Usada para a classe Intrapessoal."
+      },
+      {
+        "nome": "Questionário de Inventário de Inteligências Múltiplas (MII)",
+        "descricao": "Instrumento psicométrico autorreportado, desenvolvido por Walter McKenzie com base na teoria de Gardner, para identificar a inteligência dominante do aprendiz.",
+        "como_foi_utilizada": "Aplicado aos aprendizes para obter o rótulo de classe (inteligência dominante) usado como variável-alvo na rotulagem do conjunto de dados. Não foi usado como atributo preditor."
+      },
+      {
+        "nome": "Métricas de desempenho do classificador (acurácia, precisão, revocação e F1-score)",
+        "descricao": "Indicadores estatísticos de desempenho de classificação multiclasse derivados da matriz de confusão.",
+        "como_foi_utilizada": "Calculadas em Python 3.10.12 e RapidMiner 10.1, com validação por 10-fold cross-validation estratificada. Usadas para comparar K-NN, RF e SVM nos conjuntos original, com ICA e com SVD. Teste de Wilcoxon signed-rank com correção de Bonferroni para comparações pareadas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Tempo e acessos em Tarefas (Att01_T, Att01_N, Att10_T, Att10_N)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Atividades de resolução de problemas e formulação de estratégias associam-se à inteligência lógico-matemática (Att01). Planejamento de ações e reflexão sobre a própria execução associam-se à inteligência intrapessoal (Att10). O mapeamento é uma inferência dos autores a partir do design das atividades, e não uma validação psicológica direta."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de problemas (Att02_T, Att02_N)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "A construção colaborativa de modelos e soluções para problemas é tratada pelos autores como indicador de raciocínio lógico-matemático, embora o fórum seja um espaço social."
+      },
+      {
+        "metrica": "Tempo e acessos em Material/Livro e URL de leitura e áudio (Att03_T, Att03_N, Att04_T, Att04_N)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "O estudo de textos, guias de leitura, instruções e arquivos de áudio representa a preferência por informação verbal escrita e falada, conforme a definição da inteligência linguística adotada no artigo."
+      },
+      {
+        "metrica": "Tempo e acessos em Pasta/Material PPT e PDF (Att05_T, Att05_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O consumo de apresentações e documentos visuais associa-se à preferência por representações visuais, como diagramas e slides."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de simulação, OU Blog e Questionário (Att06_T, Att06_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "A interação com simulações de aprendizagem é tratada como engajamento com experiências simuladas e representações espaciais, o que se aproxima da inteligência visual-espacial."
+      },
+      {
+        "metrica": "Tempo e acessos em URL de gravações de aulas (Att07_T, Att07_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O acesso a gravações audiovisuais é associado pelos autores à aprendizagem visual, pela combinação de imagem e movimento."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de colaboração e URL de discussões (Att08_T, Att08_N, Att09_T, Att09_N)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A participação em discussões coletivas e a revisão de resultados de discussões refletem a preferência por aprender em grupo e pela interação social, característica da inteligência interpessoal."
+      },
+      {
+        "metrica": "Tempo e acessos em OU Blog de introspecção e autoavaliação (Att11_T, Att11_N)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "A introspecção e a autoavaliação registradas no blog representam a autorreflexão e o trabalho individual, características da inteligência intrapessoal."
+      },
+      {
+        "metrica": "Inventário de Inteligências Múltiplas (MII)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Instrumento que define a inteligência dominante usada como rótulo de classe. Os autores utilizam cinco classes e não as nove inteligências de Gardner. As classes Musical, Corporal-Cinestésica e Naturalista não foram operacionalizadas, e a Existencial também não aparece. Os autores afirmam diferenciar Intrapessoal e Interpessoal, mas não justificam a ausência de classes cinestésica e musical além de mencioná-la de forma pouco clara."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Tempo e acessos em Tarefas, Fóruns, Material/Livro, URL, Pasta/Material, OU Blog e Questionário (Att01 a Att11)"
+        ],
+        "tecnica_computacional": "Pré-processamento (limpeza, redução, transformação e integração), separação 80/20 em treino e teste, reamostragem híbrida SMOTE-Tomek, extração de atributos por ICA e SVD, e classificação por K-NN, Random Forest e SVM com validação cruzada 10-fold.",
+        "mecanismo_adaptacao": "Não há mecanismo de adaptação implementado no ambiente. O pipeline classifica a inteligência dominante do aprendiz para uso futuro em personalização, mas o artigo não descreve nenhuma alteração de conteúdo, interface ou trilha de aprendizagem. A personalização é apresentada apenas como motivação e trabalho futuro."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Classificação SVM com redução de dimensionalidade por SVD (DS_SMOTE_Tomek+SVD), que representa a melhor configuração do estudo",
+        "evidencia_ou_resultado": "Acurácia de 83,33%, precisão de 83%, revocação de 83% e F1-score de 83%. Os autores afirmam superar os resultados anteriores de SVM (75,55%) em 10,30%, valor que não coincide com a diferença aritmética de 7,78 pontos percentuais. Não há adaptação pedagógica validada empiricamente."
+      },
+      {
+        "adaptacao": "Classificação SVM com ICA (DS_SMOTE_Tomek+ICA)",
+        "evidencia_ou_resultado": "Acurácia de 80,56%, precisão de 81%, revocação de 81% e F1-score de 80%. Os autores relatam aumento de 6,63% sobre o SVM anterior, valor que também diverge da diferença aritmética de 5,01 pontos percentuais."
+      },
+      {
+        "adaptacao": "Classificação Random Forest com SVD (DS_SMOTE_Tomek+SVD)",
+        "evidencia_ou_resultado": "Acurácia de 80,11%, precisão de 84%, revocação de 80% e F1-score de 81%. Os autores relatam aumento de 9,25% sobre o RF anterior, valor que diverge da diferença aritmética de 6,78 pontos percentuais. Não foram confirmados ganhos de aprendizagem ou engajamento."
+      },
+      {
+        "adaptacao": "Aplicação de SMOTE-Tomek para tratar o desbalanceamento de classes",
+        "evidencia_ou_resultado": "O conjunto de treino passou de 54 para 83 instâncias, o que equilibrou as classes. Não houve ganho de classificação sem extração de atributos: o RF e o SVM sem extração ficaram abaixo dos resultados anteriores, e o K-NN registrou 62,22%."
+      }
+    ],
+    "beneficios": "Os autores reportam que as técnicas de extração de atributos (ICA e SVD) melhoraram o desempenho de classificação de estilos de aprendizagem por inteligências múltiplas em comparação com o trabalho anterior de Rasheed e Wahid, especialmente para SVM e RF. Também relatam que a reamostragem SMOTE-Tomek mitigou o desbalanceamento e que a abordagem é orientada a dados, o que pode apoiar a personalização da aprendizagem a partir de logs do LMS, sem questionários. Benefícios pedagógicos como engajamento ou desempenho acadêmico não foram medidos.",
+    "desafios_limitacoes": "Amostra pequena (66 estudantes do Programa de Formação Pedagógica de Professores, Universidade Musamus, Merauke, com 54 instâncias de treino e 12 de teste). Desbalanceamento de classes, com a classe Intrapessoal originalmente com 21 instâncias. Dimensionalidade de 22 atributos, que os autores consideram ainda alta. Rotulagem baseada em questionário autorreportado (MII). Ajuste manual de hiperparâmetros, sem busca em grade. Ausência de mecanismo de adaptação implementado e de validação pedagógica. Inconsistências nos percentuais de melhoria relatados em relação às diferenças aritméticas das tabelas. Os autores também reconhecem que muitos atributos de suporte ainda precisam ser adicionados.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "autores": [
+      "Gerzon Jokomen Maulany",
+      "Paulus Insap Santosa",
+      "Indriana Hidayah"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Att01_T",
+        "descricao": "The time that is allocated for formulating concepts and problem-solving strategies.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Tarefas (Assignment) do Moodle."
+      },
+      {
+        "nome": "Att01_N",
+        "descricao": "Quantity of access resolves Concepts and solutions for solving problems.",
+        "como_foi_utilizada": "Coletado a partir da quantidade de acessos nos registros de interação (logs) no componente de Tarefas (Assignment) do Moodle."
+      },
+      {
+        "nome": "Att02_T",
+        "descricao": "Duration of time collaborating to create models and answers for problem-solving.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Fórum (Forum) do Moodle."
+      },
+      {
+        "nome": "Att02_N",
+        "descricao": "Number of access Interact to develop problem-solving models and solutions.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Fórum (Forum) do Moodle."
+      },
+      {
+        "nome": "Att03_T",
+        "descricao": "Duration of time spent Studying material deepening.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Livro/Material (Book/Material) do Moodle."
+      },
+      {
+        "nome": "Att03_N",
+        "descricao": "Number of accesses to learning material deepening.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Livro/Material (Book/Material) do Moodle."
+      },
+      {
+        "nome": "Att04_T",
+        "descricao": "Time spent studying/reading the study guide and accessing audio files.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att04_N",
+        "descricao": "Quantity of access to the audio files and study/read the learning instructions.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att05_T",
+        "descricao": "Time spent learning materials in PPT and PDF file formats.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Pasta/Material (Folder/Material) do Moodle."
+      },
+      {
+        "nome": "Att05_N",
+        "descricao": "Number of accesses to learning materials in PPT and PDF file formats.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Pasta/Material (Folder/Material) do Moodle."
+      },
+      {
+        "nome": "Att06_T",
+        "descricao": "Length of time spent interacting and engaging in simulated learning activities.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) nos componentes de Fórum, OU Blog e Questionário do Moodle."
+      },
+      {
+        "nome": "Att06_N",
+        "descricao": "Number of access to interacting and engaging in learning simulation activities.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) nos componentes de Fórum, OU Blog e Questionário do Moodle."
+      },
+      {
+        "nome": "Att07_T",
+        "descricao": "Time spent studying and accessing learning recordings.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att07_N",
+        "descricao": "Quantity of accesses to study and access learning recordings.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att08_T",
+        "descricao": "Time spent engaging in collaboration and discussion exploring the causes of the problem.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Fórum (Forum) do Moodle."
+      },
+      {
+        "nome": "Att08_N",
+        "descricao": "Amount of access to collaboration and discussion to explore the causes of the problem.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Fórum (Forum) do Moodle."
+      },
+      {
+        "nome": "Att09_T",
+        "descricao": "Time spent studying discussion results and reinforcement of learning.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att09_N",
+        "descricao": "The amount of access to learning from discussions and reinforcement of learning.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de URL do Moodle."
+      },
+      {
+        "nome": "Att10_T",
+        "descricao": "Time devoted to finishing tasks, making plans for action, and reflecting.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Tarefa (Assignment) do Moodle."
+      },
+      {
+        "nome": "Att10_N",
+        "descricao": "Quantity of access activities for finishing homework, making plans of action, and reflecting.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de Tarefa (Assignment) do Moodle."
+      },
+      {
+        "nome": "Att11_T",
+        "descricao": "Time spent to introspection and self-assessment.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de UO Blog do Moodle."
+      },
+      {
+        "nome": "Att11_N",
+        "descricao": "How often you engage in self-assessment activities.",
+        "como_foi_utilizada": "Coletado a partir dos registros de interação (logs) no componente de UO Blog do Moodle."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Att01_T e Att01_N (Assignment/Forum)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Mapeada para a inteligência Lógico-Matemática pois envolve a alocação de tempo e acesso a estratégias de resolução de problemas, conceitos baseados em lógica, raciocínio e quantidade."
+      },
+      {
+        "metrica": "Att03_T, Att03_N, Att04_T e Att04_N (Book/Material/URL)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "Mapeada para a inteligência Verbal-Linguística por focar no aprofundamento de materiais textuais, leitura de guias de estudo e acesso a arquivos de áudio e instruções escritas."
+      },
+      {
+        "metrica": "Att05_T, Att05_N, Att06_T, Att06_N, Att07_T e Att07_N (Folder/Material/Forum/Blog/Questionnaire/URL)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Mapeada para a inteligência Visual-Espacial através do tempo de estudo em materiais em formatos visuais como PPT e PDF, além de simulações e gravações de aprendizado."
+      },
+      {
+        "metrica": "Att08_T, Att08_N, Att09_T e Att09_N (Forum/URL)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Mapeada para a inteligência Interpessoal mensurando a colaboração, discussões em fóruns para explorar problemas e o estudo de resultados de discussões grupais."
+      },
+      {
+        "metrica": "Att10_T, Att10_N, Att11_T e Att11_N (Assignment/UO Blog)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Mapeada para a inteligência Intrapessoal avaliando o tempo dedicado à reflexão individual, planejamento de ações, finalização de tarefas próprias e atividades de autoavaliação (introspection)."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Att01_T a Att11_N (Atributos de interação no Moodle)"
+        ],
+        "tecnica_computacional": "Técnica de reamostragem SMOTE-Tomek combinada com Extração de Características por Independent Component Analysis (ICA) e Singular Value Decomposition (SVD), utilizando classificadores de aprendizado de máquina (K-NN, Random Forest e SVM).",
+        "mecanismo_adaptacao": "Detecção automática do estilo de aprendizagem baseado em Inteligências Múltiplas do aluno (Lógica, Verbal, Visual, Interpessoal e Intrapessoal) a partir dos logs de comportamento no LMS para subsidiar sistemas adaptativos orientados a dados."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Utilização do modelo Support Vector Machine (SVM) combinado com a técnica de extração de características Singular Value Decomposition (SVD) sobre o dataset tratado por SMOTE-Tomek.",
+        "evidencia_ou_resultado": "Atingiu a maior acurácia de classificação de estilos de aprendizagem por inteligências múltiplas, alcançando 83,33% de acurácia, precisão de 83%, revocação de 83% e f1-score de 83%, superando abordagens anteriores."
+      },
+      {
+        "adaptacao": "Utilização do modelo Support Vector Machine (SVM) combinado com Independent Component Analysis (ICA).",
+        "evidencia_ou_resultado": "Alcançou uma acurácia de 80,56%, precisão de 81%, revocação de 81% e f1-score de 80%."
+      },
+      {
+        "adaptacao": "Utilização do modelo Random Forest (RF) combinado com Singular Value Decomposition (SVD).",
+        "evidencia_ou_resultado": "Alcançou uma acurácia de 80,11%, precisão de 84%, revocação de 80% e f1-score de 81%."
+      }
+    ],
+    "beneficios": "Os principais benefícios técnicos incluem a superação de problemas de desbalanceamento de dados em ambientes educacionais através do método híbrido SMOTE-Tomek e a melhoria significativa na performance de classificação de estilos de aprendizagem baseados em Inteligências Múltiplas por meio de técnicas de redução de dimensionalidade (ICA e SVD), com aumentos de desempenho de até 10,30% em relação a pesquisas anteriores. Pedagogicamente, o modelo automatiza a identificação do perfil cognitivo dos alunos no LMS para viabilizar o aprendizado personalizado.",
+    "desafios_limitacoes": "O estudo aponta como limitações a baixa performance inicial de detecção de inteligências múltiplas no e-learning devido à alta dimensionalidade e complexidade dos dados educacionais, além do fato de que o dataset inicial apresentava forte desbalanceamento entre as classes. Os autores também destacam que ainda são necessárias muitas características de suporte adicionais para otimizar a detecção de múltiplos perfis de inteligência.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "autores": [
+      "Gerzon Jokomen Maulany",
+      "Paulus Insap Santosa",
+      "Indriana Hidayah"
+    ],
+    "ano": 2024,
+    "inventario_metricas": [
+      {
+        "nome": "Tempo em atividades de Tarefa (Assignment) - Att01_T e Att10_T",
+        "descricao": "Duração, em tempo, da interação do aprendiz com atividades de tarefa, associada à formulação de conceitos, estratégias de resolução de problemas, conclusão de tarefas, planejamento de ações e reflexão.",
+        "como_foi_utilizada": "Coletada a partir de logs de interação do LMS baseado em Moodle (registros de tempo, contexto do evento, componente, nome do evento e descrição). Usada como atributo de entrada dos classificadores para a classe Lógico-Matemática (Att01_T) e Intrapessoal (Att10_T)."
+      },
+      {
+        "nome": "Número de acessos a Tarefas (Assignment) - Att01_N e Att10_N",
+        "descricao": "Quantidade de acessos do aprendiz às atividades de tarefa para resolver problemas, concluir atividades e refletir.",
+        "como_foi_utilizada": "Extraída de logs do Moodle (contagem de eventos de acesso). Usada como atributo de entrada para as classes Lógico-Matemática e Intrapessoal."
+      },
+      {
+        "nome": "Tempo em Fóruns - Att02_T, Att06_T e Att08_T",
+        "descricao": "Duração de participação em fóruns para construção colaborativa de modelos de solução, simulação de aprendizagem e discussão das causas de problemas.",
+        "como_foi_utilizada": "Logs de interação do Moodle no componente Fórum, com o tempo calculado por atividade. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Número de acessos a Fóruns - Att02_N, Att06_N e Att08_N",
+        "descricao": "Quantidade de acessos a fóruns para desenvolvimento de modelos de solução, interação em simulações e colaboração/discussão.",
+        "como_foi_utilizada": "Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Lógico-Matemática, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Tempo em Material/Livro - Att03_T",
+        "descricao": "Duração do estudo de materiais de aprofundamento do conteúdo.",
+        "como_foi_utilizada": "Logs do componente Book/Material do Moodle. Usada como atributo de entrada para a classe Verbal-Linguística."
+      },
+      {
+        "nome": "Número de acessos a Material/Livro - Att03_N",
+        "descricao": "Quantidade de acessos a materiais de aprofundamento.",
+        "como_foi_utilizada": "Contagem de eventos nos logs do Moodle. Usada para a classe Verbal-Linguística."
+      },
+      {
+        "nome": "Tempo em URL (guias de estudo, áudio e leituras) - Att04_T, Att07_T e Att09_T",
+        "descricao": "Duração de estudo de guias de estudo, leitura de instruções, acesso a arquivos de áudio, gravações de aulas e resultados de discussões.",
+        "como_foi_utilizada": "Logs do componente URL do Moodle. Att04_T usada para Verbal-Linguística, Att07_T para Espacial/Visual (gravações) e Att09_T para Interpessoal."
+      },
+      {
+        "nome": "Número de acessos a URL (guias, áudio, gravações e discussões) - Att04_N, Att07_N e Att09_N",
+        "descricao": "Quantidade de acessos a recursos do tipo URL, incluindo áudio, instruções, gravações e resultados de discussões.",
+        "como_foi_utilizada": "Contagem de eventos de acesso nos logs do Moodle. Usada como atributo de entrada para as classes Verbal-Linguística, Espacial/Visual e Interpessoal."
+      },
+      {
+        "nome": "Tempo em Pasta/Material (PPT e PDF) - Att05_T",
+        "descricao": "Duração do estudo de materiais em formatos PPT e PDF.",
+        "como_foi_utilizada": "Logs do componente Folder/Material do Moodle. Usada como atributo de entrada para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Número de acessos a Pasta/Material (PPT e PDF) - Att05_N",
+        "descricao": "Quantidade de acessos a materiais em PPT e PDF.",
+        "como_foi_utilizada": "Contagem de eventos nos logs do Moodle. Usada para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Tempo em Blog OU e Questionário - Att06_T (componente) e Att11_T",
+        "descricao": "Duração de participação em atividades de simulação, questionários e introspecção/autoavaliação em blog.",
+        "como_foi_utilizada": "Logs dos componentes OU Blog e Questionário do Moodle. Att11_T usada para a classe Intrapessoal e Att06_T para a classe Espacial/Visual."
+      },
+      {
+        "nome": "Número de acessos a Blog OU e Questionário - Att11_N",
+        "descricao": "Frequência de atividades de autoavaliação e introspecção.",
+        "como_foi_utilizada": "Contagem de eventos de acesso ao OU Blog nos logs do Moodle. Usada para a classe Intrapessoal."
+      },
+      {
+        "nome": "Questionário de Inventário de Inteligências Múltiplas (MII)",
+        "descricao": "Instrumento psicométrico autorreportado, desenvolvido por Walter McKenzie com base na teoria de Gardner, para identificar a inteligência dominante do aprendiz.",
+        "como_foi_utilizada": "Aplicado aos aprendizes para obter o rótulo de classe (inteligência dominante) usado como variável-alvo na rotulagem do conjunto de dados. Não foi usado como atributo preditor."
+      },
+      {
+        "nome": "Métricas de desempenho do classificador (acurácia, precisão, revocação e F1-score)",
+        "descricao": "Indicadores estatísticos de desempenho de classificação multiclasse derivados da matriz de confusão.",
+        "como_foi_utilizada": "Calculadas em Python 3.10.12 e RapidMiner 10.1, com validação por 10-fold cross-validation estratificada. Usadas para comparar K-NN, RF e SVM nos conjuntos original, com ICA e com SVD. Teste de Wilcoxon signed-rank com correção de Bonferroni para comparações pareadas."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Tempo e acessos em Tarefas (Att01_T, Att01_N, Att10_T, Att10_N)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Atividades de resolução de problemas e formulação de estratégias associam-se à inteligência lógico-matemática (Att01). Planejamento de ações e reflexão sobre a própria execução associam-se à inteligência intrapessoal (Att10). O mapeamento é uma inferência dos autores a partir do design das atividades, e não uma validação psicológica direta."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de problemas (Att02_T, Att02_N)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "A construção colaborativa de modelos e soluções para problemas é tratada pelos autores como indicador de raciocínio lógico-matemático, embora o fórum seja um espaço social."
+      },
+      {
+        "metrica": "Tempo e acessos em Material/Livro e URL de leitura e áudio (Att03_T, Att03_N, Att04_T, Att04_N)",
+        "inteligencias_relacionadas": [
+          "Verbal-Linguística"
+        ],
+        "como_se_relaciona": "O estudo de textos, guias de leitura, instruções e arquivos de áudio representa a preferência por informação verbal escrita e falada, conforme a definição da inteligência linguística adotada no artigo."
+      },
+      {
+        "metrica": "Tempo e acessos em Pasta/Material PPT e PDF (Att05_T, Att05_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O consumo de apresentações e documentos visuais associa-se à preferência por representações visuais, como diagramas e slides."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de simulação, OU Blog e Questionário (Att06_T, Att06_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "A interação com simulações de aprendizagem é tratada como engajamento com experiências simuladas e representações espaciais, o que se aproxima da inteligência visual-espacial."
+      },
+      {
+        "metrica": "Tempo e acessos em URL de gravações de aulas (Att07_T, Att07_N)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "O acesso a gravações audiovisuais é associado pelos autores à aprendizagem visual, pela combinação de imagem e movimento."
+      },
+      {
+        "metrica": "Tempo e acessos em Fóruns de colaboração e URL de discussões (Att08_T, Att08_N, Att09_T, Att09_N)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "A participação em discussões coletivas e a revisão de resultados de discussões refletem a preferência por aprender em grupo e pela interação social, característica da inteligência interpessoal."
+      },
+      {
+        "metrica": "Tempo e acessos em OU Blog de introspecção e autoavaliação (Att11_T, Att11_N)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "A introspecção e a autoavaliação registradas no blog representam a autorreflexão e o trabalho individual, características da inteligência intrapessoal."
+      },
+      {
+        "metrica": "Inventário de Inteligências Múltiplas (MII)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática",
+          "Verbal-Linguística",
+          "Espacial/Visual",
+          "Interpessoal",
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Instrumento que define a inteligência dominante usada como rótulo de classe. Os autores utilizam cinco classes e não as nove inteligências de Gardner. As classes Musical, Corporal-Cinestésica e Naturalista não foram operacionalizadas, e a Existencial também não aparece. Os autores afirmam diferenciar Intrapessoal e Interpessoal, mas não justificam a ausência de classes cinestésica e musical além de mencioná-la de forma pouco clara."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Tempo e acessos em Tarefas, Fóruns, Material/Livro, URL, Pasta/Material, OU Blog e Questionário (Att01 a Att11)"
+        ],
+        "tecnica_computacional": "Pré-processamento (limpeza, redução, transformação e integração), separação 80/20 em treino e teste, reamostragem híbrida SMOTE-Tomek, extração de atributos por ICA e SVD, e classificação por K-NN, Random Forest e SVM com validação cruzada 10-fold.",
+        "mecanismo_adaptacao": "Não há mecanismo de adaptação implementado no ambiente. O pipeline classifica a inteligência dominante do aprendiz para uso futuro em personalização, mas o artigo não descreve nenhuma alteração de conteúdo, interface ou trilha de aprendizagem. A personalização é apresentada apenas como motivação e trabalho futuro. A finalidade declarada é detectar automaticamente o estilo de aprendizagem a partir dos logs do LMS para subsidiar sistemas adaptativos orientados a dados."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Classificação SVM com redução de dimensionalidade por SVD (DS_SMOTE_Tomek+SVD), que representa a melhor configuração do estudo",
+        "evidencia_ou_resultado": "Acurácia de 83,33%, precisão de 83%, revocação de 83% e F1-score de 83%. Os autores afirmam superar os resultados anteriores de SVM (75,55%) em 10,30%, valor que não coincide com a diferença aritmética de 7,78 pontos percentuais. Não há adaptação pedagógica validada empiricamente."
+      },
+      {
+        "adaptacao": "Classificação SVM com ICA (DS_SMOTE_Tomek+ICA)",
+        "evidencia_ou_resultado": "Acurácia de 80,56%, precisão de 81%, revocação de 81% e F1-score de 80%. Os autores relatam aumento de 6,63% sobre o SVM anterior, valor que também diverge da diferença aritmética de 5,01 pontos percentuais."
+      },
+      {
+        "adaptacao": "Classificação Random Forest com SVD (DS_SMOTE_Tomek+SVD)",
+        "evidencia_ou_resultado": "Acurácia de 80,11%, precisão de 84%, revocação de 80% e F1-score de 81%. Os autores relatam aumento de 9,25% sobre o RF anterior, valor que diverge da diferença aritmética de 6,78 pontos percentuais. Não foram confirmados ganhos de aprendizagem ou engajamento."
+      },
+      {
+        "adaptacao": "Aplicação de SMOTE-Tomek para tratar o desbalanceamento de classes",
+        "evidencia_ou_resultado": "O conjunto de treino passou de 54 para 83 instâncias, o que equilibrou as classes. Não houve ganho de classificação sem extração de atributos: o RF e o SVM sem extração ficaram abaixo dos resultados anteriores, e o K-NN registrou 62,22%."
+      }
+    ],
+    "beneficios": "Os autores reportam que as técnicas de extração de atributos (ICA e SVD) melhoraram o desempenho de classificação de estilos de aprendizagem por inteligências múltiplas em comparação com o trabalho anterior de Rasheed e Wahid, especialmente para SVM e RF. Também relatam que a reamostragem SMOTE-Tomek mitigou o desbalanceamento e que a abordagem é orientada a dados, o que pode apoiar a personalização da aprendizagem a partir de logs do LMS, sem questionários. Pedagogicamente, o modelo busca automatizar a identificação do perfil cognitivo dos alunos no LMS para viabilizar o aprendizado personalizado; essa utilidade é uma proposta e não foi validada. Benefícios pedagógicos como engajamento ou desempenho acadêmico não foram medidos. O ganho de até 10,30% reportado deve ser lido com cautela, dada a inconsistência com as diferenças aritméticas das tabelas.",
+    "desafios_limitacoes": "Amostra pequena (66 estudantes do Programa de Formação Pedagógica de Professores, Universidade Musamus, Merauke, com 54 instâncias de treino e 12 de teste). Desbalanceamento de classes, com a classe Intrapessoal originalmente com 21 instâncias. Dimensionalidade de 22 atributos, que os autores consideram ainda alta, o que, segundo o artigo, contribui para a baixa performance inicial de detecção de inteligências múltiplas em e-learning, dada a complexidade dos dados educacionais. Rotulagem baseada em questionário autorreportado (MII). Ajuste manual de hiperparâmetros, sem busca em grade. Ausência de mecanismo de adaptação implementado e de validação pedagógica. Inconsistências nos percentuais de melhoria relatados em relação às diferenças aritméticas das tabelas. Os autores também reconhecem que muitos atributos de suporte ainda precisam ser adicionados para otimizar a detecção de múltiplos perfis de inteligência.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:06:16.668Z"
+}

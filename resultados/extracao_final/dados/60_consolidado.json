@@ -1,0 +1,294 @@
+{
+  "id": "60",
+  "titulo": "Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education",
+  "nomeArquivo": "60 Exploring the adoption of multiple intelligences in micro credentials by educators in malaysian higher education.pdf",
+  "origemAnthropic": "NOVA_EXTRACAO",
+  "origemGemini": "CACHE_PASSADA3",
+  "complementadoPeloGemini": true,
+  "notasConsolidacao": "Base principal: extração da Anthropic. Complementos do Gemini: (1) referência metodológica de análise temática (Braun e Clarke) em 'inventario_metricas'; (2) identificação da plataforma OpenLearning (learning4life), do Framework OpenCreds e das diretrizes da MQA como base técnica da entrega das MCs, em 'processo_adaptacao'; (3) relatos adicionais de redução da fadiga, estímulo à aprendizagem autorregulada e pensamento de ordem superior, em 'melhores_adaptacoes' e 'beneficios'. Não foi incorporada a métrica 'Preferências de Inteligências Múltiplas dos Alunos' citada pelo Gemini, por não ser corroborada pela Anthropic, que indica que o estudo coleta apenas relatos de educadores e não descreve sistema adaptativo nem medição de preferências discentes. O ano foi mantido como 2023, conforme a extração base; o valor 2024 do modelo de schema é apenas exemplo.",
+  "extracaoAnthropic": {
+    "titulo_artigo": "Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education",
+    "autores": [
+      "Mohd Elmagzoub Eltahir",
+      "Nagaletchimee Annamalai",
+      "Samer H Zyoud",
+      "Najah Rajeh Al Salhi",
+      "Bilal Zakarneh"
+    ],
+    "ano": 2023,
+    "inventario_metricas": [
+      {
+        "nome": "Frequência de indicadores de Inteligências Múltiplas nas microcredenciais (MCs)",
+        "descricao": "Contagem de quantos dos 20 educadores (PC1 a PC20) mencionaram cada um dos oito indicadores de IM ao descrever o desenho de suas MCs, expressa em frequência absoluta e percentual.",
+        "como_foi_utilizada": "Codificação temática das transcrições de entrevistas semiestruturadas, feita no NVivo e revisada manualmente. Os resultados aparecem na Tabela 1: Linguística 100% (20), Visual/Espacial 95% (20), Interpessoal 100% (20), Lógico-Matemática 100% (20), Musical 100% (20), Corporal-Cinestésica 70% (14), Naturalista 75% (15), Intrapessoal 100% (20). Não é métrica de ambiente digital, e sim de autorrelato dos educadores."
+      },
+      {
+        "nome": "Percentual de concordância entre codificadores (confiabilidade inter-avaliadores)",
+        "descricao": "Medida de consistência da codificação temática entre os pesquisadores, usando o método de Miles e Huberman.",
+        "como_foi_utilizada": "Concordância de 85% nos temas. Os 15% a 20% de discordâncias restantes foram resolvidos escolhendo os temas que melhor correspondiam aos itens. O artigo apresenta o valor como 85% e 20% de forma inconsistente."
+      },
+      {
+        "nome": "Número de entrevistas até a saturação dos dados",
+        "descricao": "Indicador de suficiência amostral em pesquisa qualitativa, indicando o ponto em que novas entrevistas não acrescentam novos temas.",
+        "como_foi_utilizada": "Os pesquisadores consideraram a saturação atingida com 20 entrevistas, de 28 educadores voluntários. Amostragem por conveniência, com 12 mulheres e 8 homens."
+      },
+      {
+        "nome": "Variáveis sociodemográficas dos participantes",
+        "descricao": "Dados de caracterização da amostra: gênero, idade, disciplina lecionada e número de experiências prévias.",
+        "como_foi_utilizada": "Coletadas como parte do perfil dos participantes (faixa etária de 25 a 50 anos; disciplinas como matemática, inglês, geografia, química, antropologia, biologia e literatura malaia). Não foram analisadas estatisticamente."
+      },
+      {
+        "nome": "Logs de sistema, sensores, testes de conhecimento e questionários psicométricos",
+        "descricao": "Métricas típicas de ambientes digitais de aprendizagem, como interações registradas na plataforma, desempenho em testes e escalas psicométricas de inteligência ou preferência.",
+        "como_foi_utilizada": "Não foram utilizadas no estudo. O artigo não coleta dados de logs, sensores, desempenho dos alunos nem escalas psicométricas; o foco é o desenho das MCs segundo relatos dos educadores."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Frequência de indicadores de IM nas MCs (Tabela 1)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Espacial/Visual",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Cada indicador da métrica corresponde a uma das oito inteligências de Gardner. A Linguística aparece com slides, vídeos autogravados, áudios e textos escritos; a Lógico-Matemática com tabelas, gráficos, vídeos e palavras-cruzadas; a Espacial/Visual com diagramas, quadrinhos e linhas do tempo; a Musical com música de fundo e músicas entre tópicos; a Corporal-Cinestésica com a linguagem corporal dos docentes em vídeo e trilhas virtuais; a Interpessoal com fóruns, trabalho em grupo e aprendizagem baseada em tarefas; a Intrapessoal com quizzes, Kahoot, checklists de autoavaliação e avaliação por pares; a Naturalista com gravações em ambientes reais, como um shopping. Os autores tratam essas ocorrências como evidência de que as oito inteligências podem ser incorporadas ao desenho de MCs. Esse vínculo é interpretativo, pois a métrica mede a presença declarada de estratégias, não a aprendizagem."
+      },
+      {
+        "metrica": "Percentual de concordância entre codificadores",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com as inteligências múltiplas. É um indicador de rigor metodológico da análise dos dados sobre a TIM."
+      },
+      {
+        "metrica": "Número de entrevistas até a saturação",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com as inteligências múltiplas. Refere-se à suficiência da amostra para representar a variedade de práticas docentes."
+      },
+      {
+        "metrica": "Variáveis sociodemográficas dos participantes",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não são mapeadas às inteligências. O artigo não relaciona gênero, idade ou disciplina às preferências de IM. Apenas menciona a diversidade de disciplinas, o que pode influenciar a presença de indicadores como o Naturalista, que alguns docentes de química consideraram desnecessário."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Não aplicável: o artigo não descreve um sistema adaptativo"
+        ],
+        "tecnica_computacional": "Não identificada. O estudo não utiliza algoritmo de IA, sistema de recomendação nem regra de decisão automatizada.",
+        "mecanismo_adaptacao": "Não há personalização automatizada. A adaptação é feita manualmente pelos educadores, que escolhem e combinam recursos (vídeos, quizzes, fóruns, músicas) ao desenhar cada MC. Os autores propõem um modelo conceitual que combina IM e aprendizagem do século XXI, mas não o testam. Também sugerem a Tabela 2 como guia de ferramentas por inteligência."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso combinado de recursos multimodais (linguística, lógico-matemática, visual/espacial e musical) para engajamento e compreensão",
+        "evidencia_ou_resultado": "Os autores relatam que esses recursos tornam o conteúdo mais interessante, economizam tempo, ajudam na retenção e evitam o tédio (por exemplo, o relato de PC2 sobre gráficos que 'economizam tempo e os alunos lembram melhor'). Esses dados são autorrelatados e não foram medidos por testes de desempenho ou engajamento."
+      },
+      {
+        "adaptacao": "Atividades interpessoais e intrapessoais (fóruns, trabalhos em grupo, quizzes, Kahoot e autoavaliação por checklist)",
+        "evidencia_ou_resultado": "Associadas por autores a aprendizagem ativa, pensamento crítico, colaboração e liderança (por exemplo, a atividade de PC18 com papéis de liderança rotativos). Não há medição de ganhos de aprendizagem."
+      },
+      {
+        "adaptacao": "Uso de linguagem corporal e vídeos com a presença do professor (corporal-cinestésica)",
+        "evidencia_ou_resultado": "Relatado por PC2 e PC5 como forma de melhorar a qualidade das aulas online. A adesão foi limitada (70%), e os próprios autores reconhecem divergências entre os educadores."
+      }
+    ],
+    "beneficios": "Segundo os educadores e os autores: maior compreensão dos conteúdos, atenção e motivação dos alunos, redução da monotonia no ensino virtual, retenção de informações, estímulo ao pensamento crítico, à colaboração e à criatividade, e aproximação do conteúdo ao contexto real. Os autores sugerem que as oito inteligências podem ser incluídas no desenho de MCs, enquanto os estudos sobre livros didáticos não as encontravam todas. Como benefício técnico, destacam o papel das tecnologias (vídeos, Kahoot, Padlet, OpenLearning) na integração dos indicadores de IM.",
+    "desafios_limitacoes": "Limitações declaradas pelos autores: o estudo reflete um contexto específico (uma universidade pública no norte da Malásia), por isso não é generalizável; a amostra é por conveniência; os dados são autorrelatados, sem medição de aprendizagem nem de desempenho. Também foram identificados desafios de implementação: necessidade de preparação extra dos docentes, limitações de tempo, espaço e habilidades, e falta de compreensão de alguns indicadores de IM, levando alguns educadores a não usar a inteligência naturalista, a corporal-cinestésica e a visual/espacial. O modelo pedagógico proposto ainda não foi validado. Há uma inconsistência interna nos números de concordância (85% e 20%), e a revisão da literatura critica a falta de evidência empírica da própria teoria de Gardner.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoGemini": {
+    "titulo_artigo": "Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education",
+    "autores": [
+      "Mohd Elmagzoub Eltahir",
+      "Nagaletchimee Annamalai",
+      "Samer H Zyoud",
+      "Najah Rajeh Al Salhi",
+      "Bilal Zakarneh"
+    ],
+    "ano": 2023,
+    "inventario_metricas": [
+      {
+        "nome": "Frequência e Percentual de Indicadores de MI",
+        "descricao": "Métrica qualitativa baseada na contagem e frequência de uso dos oito indicadores de inteligências múltiplas nas micro-credenciais desenvolvidas pelos educadores.",
+        "como_foi_utilizada": "Entrevistas qualitativas semiestruturadas com 20 educadores, cujos dados foram analisados via software NVivo e codificação temática baseada em Braun e Clarke."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Frequência de Indicadores de MI (Verbal/Linguística)",
+        "inteligencias_relacionadas": [
+          "Linguística"
+        ],
+        "como_se_relaciona": "Uso de slides, vídeos gravados, áudios e textos escritos para entrega efetiva de conteúdo e comunicação natural."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Lógico-Matemática)",
+        "inteligencias_relacionadas": [
+          "Lógico-Matemática"
+        ],
+        "como_se_relaciona": "Uso de tabelas, gráficos, diagramas e palavras-cruzadas para atrair a atenção, economizar tempo e reter informações."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Espacial/Visual)",
+        "inteligencias_relacionadas": [
+          "Espacial/Visual"
+        ],
+        "como_se_relaciona": "Uso de quadrinhos, vídeos, diagramas, figuras e ilustrações para ilustrar conceitos e tornar o conteúdo mais interessante."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Musical)",
+        "inteligencias_relacionadas": [
+          "Musical"
+        ],
+        "como_se_relaciona": "Uso de músicas pop, música gravada e trilhas sonoras de fundo para estabelecer o clima, evitar o tédio e engajar os alunos."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Corporal-Cinestésica)",
+        "inteligencias_relacionadas": [
+          "Corporal-Cinestésica"
+        ],
+        "como_se_relaciona": "Uso de linguagem corporal em vídeos de preleção e passeios/trilhas virtuais para apoiar ideias e a compreensão prática."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Interpessoal)",
+        "inteligencias_relacionadas": [
+          "Interpessoal"
+        ],
+        "como_se_relaciona": "Uso de fóruns, trabalhos em grupo e aprendizagem baseada em tarefas para promover colaboração, liderança e pensamento crítico."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Intrapessoal)",
+        "inteligencias_relacionadas": [
+          "Intrapessoal"
+        ],
+        "como_se_relaciona": "Uso de questionários, Kahoot, relatórios curtos, autoavaliações e avaliações por pares para reflexão individual."
+      },
+      {
+        "metrica": "Frequência de Indicadores de MI (Naturalista)",
+        "inteligencias_relacionadas": [
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Uso de ambientes reais e visuais específicos de locais (como shoppings ou trilhas) para dar autenticidade e proximidade ao contexto."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Preferências de Inteligências Múltiplas dos Alunos"
+        ],
+        "tecnica_computacional": "Regras pedagógicas baseadas no Framework OpenCreds e diretrizes da MQA aplicadas na plataforma OpenLearning (learning4life)",
+        "mecanismo_adaptacao": "Personalização do conteúdo das micro-credenciais integrando múltiplos recursos de mídia e ferramentas digitais alinhados aos oito perfis de inteligência."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Integração multimodal baseada nas Inteligências Múltiplas em Micro-credenciais",
+        "evidencia_ou_resultado": "Os autores relataram que a incorporação de recursos variados (como vídeos explicativos, música, elementos visuais e atividades colaborativas) quebrou a monotonia do ensino virtual, reduziu a fadiga, aumentou o engajamento e promoveu a retenção de informações e o pensamento de ordem superior."
+      }
+    ],
+    "beneficios": "Os principais benefícios pedagógicos incluem a quebra da monotonia no ambiente virtual de aprendizagem, a redução da exaustão dos alunos, o estímulo à aprendizagem ativa e autorregulada, e o suporte a habilidades do século 21 como colaboração, pensamento crítico e criatividade. Tecnicamente, viabilizou o uso eficaz da plataforma OpenLearning (learning4life) para entrega flexível de micro-credenciais.",
+    "desafios_limitacoes": "A principal limitação apontada é que o estudo foi conduzido em um contexto específico na Malásia, limitando a generalização dos resultados. Além disso, alguns educadores demonstraram falta de compreensão ou criatividade para integrar certos indicadores (como naturalista e cinestésico) em disciplinas consideradas abstratas.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "extracaoConsolidada": {
+    "titulo_artigo": "Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education",
+    "autores": [
+      "Mohd Elmagzoub Eltahir",
+      "Nagaletchimee Annamalai",
+      "Samer H Zyoud",
+      "Najah Rajeh Al Salhi",
+      "Bilal Zakarneh"
+    ],
+    "ano": 2023,
+    "inventario_metricas": [
+      {
+        "nome": "Frequência de indicadores de Inteligências Múltiplas nas microcredenciais (MCs)",
+        "descricao": "Contagem de quantos dos 20 educadores (PC1 a PC20) mencionaram cada um dos oito indicadores de IM ao descrever o desenho de suas MCs, expressa em frequência absoluta e percentual.",
+        "como_foi_utilizada": "Codificação temática das transcrições de entrevistas semiestruturadas, feita no NVivo e revisada manualmente, com referência à análise temática de Braun e Clarke (complemento do Gemini). Os resultados aparecem na Tabela 1: Linguística 100% (20), Visual/Espacial 95% (20), Interpessoal 100% (20), Lógico-Matemática 100% (20), Musical 100% (20), Corporal-Cinestésica 70% (14), Naturalista 75% (15), Intrapessoal 100% (20). Não é métrica de ambiente digital, e sim de autorrelato dos educadores."
+      },
+      {
+        "nome": "Percentual de concordância entre codificadores (confiabilidade inter-avaliadores)",
+        "descricao": "Medida de consistência da codificação temática entre os pesquisadores, usando o método de Miles e Huberman.",
+        "como_foi_utilizada": "Concordância de 85% nos temas. Os 15% a 20% de discordâncias restantes foram resolvidos escolhendo os temas que melhor correspondiam aos itens. O artigo apresenta o valor como 85% e 20% de forma inconsistente."
+      },
+      {
+        "nome": "Número de entrevistas até a saturação dos dados",
+        "descricao": "Indicador de suficiência amostral em pesquisa qualitativa, indicando o ponto em que novas entrevistas não acrescentam novos temas.",
+        "como_foi_utilizada": "Os pesquisadores consideraram a saturação atingida com 20 entrevistas, de 28 educadores voluntários. Amostragem por conveniência, com 12 mulheres e 8 homens."
+      },
+      {
+        "nome": "Variáveis sociodemográficas dos participantes",
+        "descricao": "Dados de caracterização da amostra: gênero, idade, disciplina lecionada e número de experiências prévias.",
+        "como_foi_utilizada": "Coletadas como parte do perfil dos participantes (faixa etária de 25 a 50 anos; disciplinas como matemática, inglês, geografia, química, antropologia, biologia e literatura malaia). Não foram analisadas estatisticamente."
+      },
+      {
+        "nome": "Logs de sistema, sensores, testes de conhecimento e questionários psicométricos",
+        "descricao": "Métricas típicas de ambientes digitais de aprendizagem, como interações registradas na plataforma, desempenho em testes e escalas psicométricas de inteligência ou preferência.",
+        "como_foi_utilizada": "Não foram utilizadas no estudo. O artigo não coleta dados de logs, sensores, desempenho dos alunos nem escalas psicométricas; o foco é o desenho das MCs segundo relatos dos educadores."
+      }
+    ],
+    "relacao_metricas_tim": [
+      {
+        "metrica": "Frequência de indicadores de IM nas MCs (Tabela 1)",
+        "inteligencias_relacionadas": [
+          "Linguística",
+          "Espacial/Visual",
+          "Lógico-Matemática",
+          "Musical",
+          "Corporal-Cinestésica",
+          "Interpessoal",
+          "Intrapessoal",
+          "Naturalista"
+        ],
+        "como_se_relaciona": "Cada indicador da métrica corresponde a uma das oito inteligências de Gardner. A Linguística aparece com slides, vídeos autogravados, áudios e textos escritos; a Lógico-Matemática com tabelas, gráficos, vídeos e palavras-cruzadas; a Espacial/Visual com diagramas, quadrinhos e linhas do tempo; a Musical com música de fundo e músicas entre tópicos (incluindo músicas pop e trilhas sonoras, segundo o Gemini, para criar clima e evitar o tédio); a Corporal-Cinestésica com a linguagem corporal dos docentes em vídeo e trilhas virtuais; a Interpessoal com fóruns, trabalho em grupo e aprendizagem baseada em tarefas; a Intrapessoal com quizzes, Kahoot, checklists de autoavaliação, avaliação por pares e relatórios curtos; a Naturalista com gravações em ambientes reais, como um shopping. Os autores tratam essas ocorrências como evidência de que as oito inteligências podem ser incorporadas ao desenho de MCs. Esse vínculo é interpretativo, pois a métrica mede a presença declarada de estratégias, não a aprendizagem."
+      },
+      {
+        "metrica": "Percentual de concordância entre codificadores",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com as inteligências múltiplas. É um indicador de rigor metodológico da análise dos dados sobre a TIM."
+      },
+      {
+        "metrica": "Número de entrevistas até a saturação",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não há relação direta com as inteligências múltiplas. Refere-se à suficiência da amostra para representar a variedade de práticas docentes."
+      },
+      {
+        "metrica": "Variáveis sociodemográficas dos participantes",
+        "inteligencias_relacionadas": [],
+        "como_se_relaciona": "Não são mapeadas às inteligências. O artigo não relaciona gênero, idade ou disciplina às preferências de IM. Apenas menciona a diversidade de disciplinas, o que pode influenciar a presença de indicadores como o Naturalista, que alguns docentes de química consideraram desnecessário."
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "Não aplicável: o artigo não descreve um sistema adaptativo"
+        ],
+        "tecnica_computacional": "Não identificada como algoritmo de IA, sistema de recomendação ou regra de decisão automatizada. Como base técnica de entrega, o estudo cita a plataforma OpenLearning (learning4life), com diretrizes pedagógicas do Framework OpenCreds e da MQA (complemento do Gemini).",
+        "mecanismo_adaptacao": "Não há personalização automatizada. A adaptação é feita manualmente pelos educadores, que escolhem e combinam recursos (vídeos, quizzes, fóruns, músicas) ao desenhar cada MC, alinhados aos oito indicadores de IM. Os autores propõem um modelo conceitual que combina IM e aprendizagem do século XXI, mas não o testam. Também sugerem a Tabela 2 como guia de ferramentas por inteligência."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Uso combinado de recursos multimodais (linguística, lógico-matemática, visual/espacial e musical) para engajamento e compreensão",
+        "evidencia_ou_resultado": "Os autores relatam que esses recursos tornam o conteúdo mais interessante, economizam tempo, ajudam na retenção e evitam o tédio (por exemplo, o relato de PC2 sobre gráficos que 'economizam tempo e os alunos lembram melhor'). Segundo o Gemini, a integração também reduziu a fadiga dos alunos e favoreceu o pensamento de ordem superior. Esses dados são autorrelatados e não foram medidos por testes de desempenho ou engajamento."
+      },
+      {
+        "adaptacao": "Atividades interpessoais e intrapessoais (fóruns, trabalhos em grupo, quizzes, Kahoot e autoavaliação por checklist)",
+        "evidencia_ou_resultado": "Associadas por autores a aprendizagem ativa, aprendizagem autorregulada, pensamento crítico, colaboração e liderança (por exemplo, a atividade de PC18 com papéis de liderança rotativos). Não há medição de ganhos de aprendizagem."
+      },
+      {
+        "adaptacao": "Uso de linguagem corporal e vídeos com a presença do professor (corporal-cinestésica)",
+        "evidencia_ou_resultado": "Relatado por PC2 e PC5 como forma de melhorar a qualidade das aulas online e apoiar a compreensão prática por meio de passeios e trilhas virtuais. A adesão foi limitada (70%), e os próprios autores reconhecem divergências entre os educadores."
+      }
+    ],
+    "beneficios": "Segundo os educadores e os autores: maior compreensão dos conteúdos, atenção e motivação dos alunos, redução da monotonia no ensino virtual, retenção de informações, estímulo ao pensamento crítico, à colaboração e à criatividade, e aproximação do conteúdo ao contexto real. Complementarmente, segundo o Gemini, há redução da exaustão dos alunos, estímulo à aprendizagem ativa e autorregulada e suporte às habilidades do século XXI. Os autores sugerem que as oito inteligências podem ser incluídas no desenho de MCs, enquanto os estudos sobre livros didáticos não as encontravam todas. Como benefício técnico, destacam o papel das tecnologias (vídeos, Kahoot, Padlet, OpenLearning) na integração dos indicadores de IM, que viabiliza a entrega flexível de micro-credenciais.",
+    "desafios_limitacoes": "Limitações declaradas pelos autores: o estudo reflete um contexto específico (uma universidade pública no norte da Malásia), por isso não é generalizável; a amostra é por conveniência; os dados são autorrelatados, sem medição de aprendizagem nem de desempenho. Também foram identificados desafios de implementação: necessidade de preparação extra dos docentes, limitações de tempo, espaço e habilidades, e falta de compreensão de alguns indicadores de IM, levando alguns educadores a não usar a inteligência naturalista, a corporal-cinestésica e a visual/espacial, sobretudo em disciplinas consideradas abstratas. O modelo pedagógico proposto ainda não foi validado. Há uma inconsistência interna nos números de concordância (85% e 20%), e a revisão da literatura critica a falta de evidência empírica da própria teoria de Gardner.",
+    "neurodivergencia_acessibilidade": "Não abordado"
+  },
+  "dataConsolidacao": "2026-12-01T13:15:35.028Z"
+}
