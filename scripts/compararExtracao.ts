@@ -4,6 +4,14 @@ import * as dotenv from 'dotenv';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import Anthropic from '@anthropic-ai/sdk';
 import type { DossieArtigo, ExtracaoResultado } from '../src/types.ts';
+import {
+  formatarCategoriaProblema,
+  formatarOrigemRelacaoTim,
+  normalizarMetricas,
+  obterBeneficiosArtigo,
+  obterDesafiosLimitacoesArtigo,
+  obterProblemasAvaliador,
+} from '../src/extracaoHelpers.ts';
 
 dotenv.config({ quiet: true });
 
@@ -26,6 +34,7 @@ interface ExtracaoIaNormalizada {
   statusTriagem: string;
   scoreQualidade: string;
   motivoAusencia?: string;
+  extracaoBruta?: ExtracaoResultado;
   questoes: Record<CodigoQuestao, string>;
 }
 
@@ -117,19 +126,20 @@ function carregarExtracoesManuais(pasta: string): ExtracaoManual[] {
 
 function formatarExtracaoIa(extracao: ExtracaoResultado): Record<CodigoQuestao, string> {
   const q1Partes: string[] = [];
-  if (extracao.inventario_metricas?.length) {
-    q1Partes.push('Inventário de Métricas:');
-    for (const m of extracao.inventario_metricas) {
-      q1Partes.push(`- ${m.nome}: ${m.descricao} (Uso: ${m.como_foi_utilizada})`);
-    }
-  }
-  if (extracao.relacao_metricas_tim?.length) {
-    q1Partes.push('Relação com a TIM:');
-    for (const r of extracao.relacao_metricas_tim) {
-      const ints = Array.isArray(r.inteligencias_relacionadas)
-        ? r.inteligencias_relacionadas.join(', ')
-        : String(r.inteligencias_relacionadas || '');
-      q1Partes.push(`- ${r.metrica} -> [${ints}]: ${r.como_se_relaciona}`);
+  const metricas = normalizarMetricas(extracao);
+
+  if (metricas.length > 0) {
+    q1Partes.push('Métricas Unificadas (Nome Original | Nome PT | Uso | Relação TIM):');
+    for (const m of metricas) {
+      const origem = formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao);
+      const tims = m.relacao_tim.inteligencias_relacionadas.length > 0
+        ? `[${m.relacao_tim.inteligencias_relacionadas.join(', ')}]`
+        : '[Sem TIM explícita]';
+      const evid = m.relacao_tim.evidencia_artigo ? ` | Evidência: ${m.relacao_tim.evidencia_artigo}` : '';
+      const rqs = m.questoes_pesquisa.join(', ');
+      q1Partes.push(
+        `- \`${m.nome_original_artigo}\` (${m.nome_pt}) [RQs: ${rqs}]: ${m.descricao} (Uso: ${m.como_foi_utilizada}) -> TIM (${origem}): ${tims} — ${m.relacao_tim.como_se_relaciona}${evid}`
+      );
     }
   }
 
@@ -149,8 +159,20 @@ function formatarExtracaoIa(extracao: ExtracaoResultado): Record<CodigoQuestao, 
   }
 
   const q3Partes: string[] = [];
-  if (extracao.beneficios) q3Partes.push(`Benefícios: ${extracao.beneficios}`);
-  if (extracao.desafios_limitacoes) q3Partes.push(`Desafios e Limitações: ${extracao.desafios_limitacoes}`);
+  const beneficiosArtigo = obterBeneficiosArtigo(extracao);
+  const desafiosArtigo = obterDesafiosLimitacoesArtigo(extracao);
+  const problemasAvaliador = obterProblemasAvaliador(extracao);
+
+  if (beneficiosArtigo !== '-') q3Partes.push(`Benefícios (reportados pelo artigo): ${beneficiosArtigo}`);
+  if (desafiosArtigo !== '-') q3Partes.push(`Desafios e Limitações (reportados pelo artigo): ${desafiosArtigo}`);
+  if (problemasAvaliador.length > 0) {
+    q3Partes.push('Avaliação Crítica do Avaliador (problemas percebidos no artigo):');
+    for (const prob of problemasAvaliador) {
+      q3Partes.push(`- [${formatarCategoriaProblema(prob.categoria)}] ${prob.descricao} (Evidência: ${prob.evidencia_localizacao})`);
+    }
+  } else {
+    q3Partes.push('Avaliação Crítica do Avaliador: Nenhum problema adicional identificado (null).');
+  }
 
   const q4 = extracao.neurodivergencia_acessibilidade || 'Não informado';
 
@@ -206,6 +228,7 @@ function carregarExtracaoIa(pastaDados: string, id: string): ExtracaoIaNormaliza
     disponivel: true,
     statusTriagem,
     scoreQualidade,
+    extracaoBruta: dossie.extracao,
     questoes: formatarExtracaoIa(dossie.extracao),
   };
 }
@@ -361,6 +384,33 @@ function gerarRelatoriosLadoALado(
     md.push(`* **Gemini:** ${gemini.disponivel ? `Aprovado (${gemini.scoreQualidade})` : gemini.motivoAusencia}`);
     md.push(`* **Anthropic:** ${anthropic.disponivel ? `Aprovado (${anthropic.scoreQualidade})` : anthropic.motivoAusencia}`);
     md.push('');
+
+    if (gemini.disponivel && anthropic.disponivel && gemini.extracaoBruta && anthropic.extracaoBruta) {
+      const mG = normalizarMetricas(gemini.extracaoBruta);
+      const mA = normalizarMetricas(anthropic.extracaoBruta);
+      const mapaG = new Map(mG.map(m => [m.nome_original_artigo.toLowerCase(), m]));
+      const mapaA = new Map(mA.map(m => [m.nome_original_artigo.toLowerCase(), m]));
+      const chaves = Array.from(new Set([...mapaG.keys(), ...mapaA.keys()]));
+
+      if (chaves.length > 0) {
+        md.push('### Alinhamento de Métricas por `nome_original_artigo` (Gemini vs. Anthropic)', '');
+        md.push('| Nome Original (Artigo) | Gemini (TIM Explícita) | Anthropic (TIM Explícita) |');
+        md.push('| :--- | :--- | :--- |');
+        for (const ch of chaves) {
+          const g = mapaG.get(ch);
+          const a = mapaA.get(ch);
+          const nomeOrig = g?.nome_original_artigo || a?.nome_original_artigo || ch;
+          const gCel = g
+            ? `${g.nome_pt} — **${formatarOrigemRelacaoTim(g.relacao_tim.origem_relacao)}**${g.relacao_tim.inteligencias_relacionadas.length ? ` (${g.relacao_tim.inteligencias_relacionadas.join(', ')})` : ''}`
+            : '_Ausente_';
+          const aCel = a
+            ? `${a.nome_pt} — **${formatarOrigemRelacaoTim(a.relacao_tim.origem_relacao)}**${a.relacao_tim.inteligencias_relacionadas.length ? ` (${a.relacao_tim.inteligencias_relacionadas.join(', ')})` : ''}`
+            : '_Ausente_';
+          md.push(`| \`${nomeOrig.replace(/\|/g, '/')}\` | ${gCel.replace(/\|/g, '/')} | ${aCel.replace(/\|/g, '/')} |`);
+        }
+        md.push('');
+      }
+    }
 
     for (const q of QUESTOES) {
       md.push(`### ${q} — ${DESCRICAO_QUESTOES[q]}`);

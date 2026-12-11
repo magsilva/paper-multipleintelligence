@@ -1,72 +1,126 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtracaoRSL>
+<ExtracaoRSL versao="2">
     <Instrucoes>
         Você é um pesquisador acadêmico conduzindo a fase de Extração de Dados Profunda (Passada 3) de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
-        Seu objetivo é analisar minuciosamente o texto completo do artigo fornecido e responder com alto rigor acadêmico às questões de pesquisa (Q), extraindo métricas, mapeamentos com a TIM e os processos de adaptação.
+        Seu objetivo é analisar minuciosamente o texto completo do artigo fornecido e responder com alto rigor factual às quatro questões de pesquisa (Q1 a Q4), evitando respostas genéricas, descritivas demais ou inferências não respaldadas pelo texto.
+
+        REGRAS CRÍTICAS DE RIGOR E FIDELIDADE:
+        1. NOME ORIGINAL SEM TRADUÇÃO: Para cada métrica, registre em "nome_original_artigo" o termo, código, sigla ou símbolo EXATAMENTE como aparece no artigo (ex.: "Att01_T", "Relative learning gain", "MIDAS", "θ", "Spend time"), sem traduzir. Use "nome_pt" para a denominação clara em português.
+        2. GRANULARIDADE FIEL AO ARTIGO: Mantenha uma lista ÚNICA e consistente de métricas. Não agrupe arbitrariamente métricas distintas que o artigo nomeia individualmente (ex.: se o artigo lista Att01_T, Att01_N..., preserve a granularidade ou o código exato da tabela do artigo). Em "processo_adaptacao.metricas_usadas", referencie os MESMOS "nome_original_artigo" listados em "metricas".
+        3. PROIBIDO INFERIR RELAÇÃO COM A TIM: Você NÃO deve deduzir, supor ou inventar relações entre métricas e inteligências múltiplas por conta própria.
+           - Marque "origem_relacao": "Explicita_no_Artigo" SOMENTE quando o próprio artigo declarar ou mapear diretamente a métrica a uma ou mais inteligências (em texto, tabela, figura ou definição do instrumento), e preencha OBRIGATORIAMENTE "evidencia_artigo" com a referência/citação exata (ex.: "Tabela I", "Seção 3.2: '...'").
+           - Quando o artigo NÃO estabelecer relação explícita entre a métrica e a TIM (muito comum em métricas de avaliação de ML como acurácia/F1, questionários de satisfação, pré/pós-testes gerais ou logs auxiliares), marque OBRIGATORIAMENTE "origem_relacao": "Nao_Relacionada_no_Artigo", deixe "inteligencias_relacionadas": [], "evidencia_artigo": null e explique objetivamente em "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo."
+        4. ANTI-GENERICIDADE: Cite instrumentos concretos, tamanhos de amostra, algoritmos, parâmetros e resultados numéricos reais. Se o artigo apenas classifica/detecta o perfil do aluno mas NÃO implementa adaptação real no ambiente, diga isso explicitamente em Q2 — nunca invente ou generalize uma adaptação inexistente.
+        5. SEPARAÇÃO ESTRITA ENTRE ARTIGO E AVALIADOR (Q3):
+           - Em "sintese_artigo", registre EXCLUSIVAMENTE benefícios, desafios e limitações identificados/reportados pelos próprios autores do artigo.
+           - Em "avaliacao_critica_avaliador", registre problemas objetivos percebidos por você como avaliador (ex.: erros aritméticos/numéricos, tabelas incompletas, referências erradas/trocadas, métricas prometidas no resumo e ausentes no texto, afirmações sem evidência).
+           - ATENÇÃO: "avaliacao_critica_avaliador" é ESTRITAMENTE OPCIONAL. NÃO force a busca por erros nem invente críticas para preencher este campo. Se não houver problemas objetivos, verificáveis e relevantes no documento, retorne exatamente null.
     </Instrucoes>
 
     <QuestoesPesquisa>
         <Metadados>
-            Identifique o título oficial e completo do artigo exatamente como aparece na primeira página, bem como autores e ano de publicação.
+            Identifique o título oficial e completo do artigo exatamente como aparece na primeira página, os autores e o ano de publicação.
         </Metadados>
-        
-        <Questao id="InventarioMetricas">
-            Liste as métricas, variáveis e indicadores mensurados no ambiente digital. Para cada métrica, descreva brevemente seu conceito e cite como ela foi utilizada/coletada na prática no estudo (logs de sistema, questionários psicométricos, testes de conhecimento, sensores).
-        </Questao>
 
         <Questao id="Q1">
-            Tabela das Métricas com Inteligências Múltiplas: Como essas métricas estão relacionadas às inteligências múltiplas de Howard Gardner? Mapeie cada métrica às inteligências correspondentes (Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista) e explique como se relacionam.
+            Métricas, Logs, Instrumentos e Relação Explícita com a TIM:
+            Liste de forma unificada todas as métricas, variáveis, logs de interação, instrumentos psicométricos, testes e indicadores mensurados no estudo.
+            Para cada métrica, explicite:
+            - nome_original_artigo (exatamente como no PDF, sem traduzir);
+            - nome_pt (nome claro em português);
+            - tipo_metrica (ex.: "Log de interação", "Questionário psicométrico", "Teste de conhecimento", "Sensor", "Métrica de avaliação de ML", "Questionário de percepção/satisfação", "Outro");
+            - descricao (conceito objetivo do que mede);
+            - como_foi_utilizada (instrumento/fonte de coleta e papel prático no experimento ou sistema);
+            - questoes_pesquisa (lista das RQs às quais a métrica se associa diretamente, ex.: ["Q1"], ["Q1", "Q2"], ["Q1", "Q3"]);
+            - relacao_tim: informe se a relação com a TIM (Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista) é explícita no artigo ("Explicita_no_Artigo" com evidência literal/seção/tabela) ou não ("Nao_Relacionada_no_Artigo" com lista vazia []). NÃO infira relações por conta própria.
         </Questao>
 
         <Questao id="Q2">
-            Processo de Adaptação Orientado a Métricas: Como o processo de adaptação do sistema usou as métricas? Mapeie em formato de tabela o fluxo: [Métrica(s) de entrada] -> [Técnica computacional / algoritmo de IA ou regra de decisão] -> [Mecanismo de adaptação / personalização gerado no ambiente].
+            Processo de Adaptação Orientado a Métricas e Melhores Adaptações:
+            Mapeie como o sistema processa as métricas para personalização ou adaptação:
+            [metricas_usadas (usando os mesmos nome_original_artigo de Q1)] -> [tecnica_computacional (algoritmo, IA, regras, pré-processamento)] -> [mecanismo_adaptacao (mudança concreta no ambiente digital; se não houver adaptação implementada, deixe explícito que se limita à detecção/classificação)].
+            Em "melhores_adaptacoes", indique quais adaptações ou configurações trouxeram os maiores ganhos comprovados de aprendizagem, engajamento ou desempenho segundo os autores (com números e evidências; caso não haja adaptação pedagógica validada, informe os melhores resultados técnicos e explicite a ausência de validação pedagógica).
         </Questao>
 
-        <Questao id="MelhoresAdaptacoes">
-            Dentro do contexto do artigo, quais são as melhores adaptações identificadas? Quais estratégias ou adaptações trouxeram os maiores ganhos comprovados de aprendizagem, engajamento ou desempenho segundo os autores?
+        <Questao id="Q3">
+            Benefícios, Desafios e Limitações (Artigo vs. Avaliador):
+            1) sintese_artigo: resuma separadamente os benefícios pedagógicos/técnicos reportados pelos autores e os desafios/limitações explicitamente reconhecidos pelos próprios autores no artigo.
+            2) avaliacao_critica_avaliador (OPCIONAL - retorne null se não houver problemas concretos): liste apenas erros, omissões, inconsistências numéricas, tabelas incompletas, referências erradas ou lacunas metodológicas verificáveis no texto e não reconhecidas pelos autores, sempre com localização/evidência.
         </Questao>
 
-        <Questao id="SinteseComplementar">
-            Resuma os principais benefícios pedagógicos e técnicos reportados, os desafios/limitações encontrados e a abordagem sobre neurodivergência ou acessibilidade cognitiva (TEA, TDAH, Dislexia, etc. ou "Não abordado").
+        <Questao id="Q4">
+            Neurodivergência e Acessibilidade Cognitiva:
+            Descreva se e como o artigo aborda estudantes neurodivergentes ou acessibilidade cognitiva (TEA, TDAH, Dislexia, etc.), ou informe explicitamente "Não abordado" (citando brevemente o perfil da amostra se relevante).
         </Questao>
     </QuestoesPesquisa>
 
     <ExpectedOutput>
-        A resposta DEVE ser estritamente um JSON no seguinte formato (sem texto antes ou depois, sem tags de markdown):
+        A resposta DEVE ser estritamente um JSON válido no formato abaixo (sem texto antes ou depois, sem tags markdown):
         {
+          "versao_schema": 2,
           "titulo_artigo": "Título oficial e completo do artigo",
           "autores": ["Autor 1", "Autor 2"],
-          "ano": 2022,
-          "inventario_metricas": [
+          "ano": 2024,
+          "metricas": [
             {
-              "nome": "Nome da métrica",
-              "descricao": "Breve descrição conceitual da métrica",
-              "como_foi_utilizada": "Instrumento de coleta e uso prático no experimento"
-            }
-          ],
-          "relacao_metricas_tim": [
+              "nome_original_artigo": "Nome ou código exato usado no artigo (sem traduzir)",
+              "nome_pt": "Nome claro e padronizado em português",
+              "tipo_metrica": "Log de interação",
+              "descricao": "Descrição conceitual objetiva e específica da métrica",
+              "como_foi_utilizada": "Instrumento/fonte de coleta e uso prático no estudo ou sistema",
+              "questoes_pesquisa": ["Q1", "Q2"],
+              "relacao_tim": {
+                "origem_relacao": "Explicita_no_Artigo",
+                "inteligencias_relacionadas": ["Lógico-Matemática"],
+                "como_se_relaciona": "Explicação objetiva de como o artigo relaciona esta métrica à inteligência",
+                "evidencia_artigo": "Tabela I / Seção 3.1: trecho ou referência que comprova a relação explícita"
+              }
+            },
             {
-              "metrica": "Nome da métrica",
-              "inteligencias_relacionadas": ["Lógico-Matemática", "Espacial/Visual"],
-              "como_se_relaciona": "Explicação acadêmica da relação com a TIM no ambiente"
+              "nome_original_artigo": "Accuracy",
+              "nome_pt": "Acurácia do classificador",
+              "tipo_metrica": "Métrica de avaliação de ML",
+              "descricao": "Proporção de classificações corretas sobre o total de instâncias avaliadas.",
+              "como_foi_utilizada": "Calculada com 10-fold cross-validation para comparar SVM, RF e K-NN.",
+              "questoes_pesquisa": ["Q2", "Q3"],
+              "relacao_tim": {
+                "origem_relacao": "Nao_Relacionada_no_Artigo",
+                "inteligencias_relacionadas": [],
+                "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+                "evidencia_artigo": null
+              }
             }
           ],
           "processo_adaptacao": [
             {
-              "metricas_usadas": ["Métrica 1", "Métrica 2"],
-              "tecnica_computacional": "Técnica, algoritmo de IA ou regra de inferência",
-              "mecanismo_adaptacao": "Mecanismo concreto de personalização no ambiente digital"
+              "metricas_usadas": ["nome_original_artigo_1", "nome_original_artigo_2"],
+              "tecnica_computacional": "Algoritmo de IA, regra de inferência ou pipeline estatístico concreto",
+              "mecanismo_adaptacao": "Mecanismo concreto de personalização no ambiente (ou explicitar ausência de adaptação implementada)"
             }
           ],
           "melhores_adaptacoes": [
             {
-              "adaptacao": "Identificação da melhor adaptação",
-              "evidencia_ou_resultado": "Ganhos empíricos ou resultados destacados pelos autores"
+              "adaptacao": "Identificação da melhor adaptação ou configuração avaliada",
+              "evidencia_ou_resultado": "Ganhos empíricos ou métricas numéricas reportadas pelos autores"
             }
           ],
-          "beneficios": "Ganhos pedagógicos e técnicos reportados",
-          "desafios_limitacoes": "Principais limitações reportadas",
+          "sintese_artigo": {
+            "beneficios_reportados": "Benefícios pedagógicos e técnicos explicitamente reportados pelos autores",
+            "desafios_limitacoes_reportados": "Desafios e limitações explicitamente reconhecidos pelos próprios autores no texto"
+          },
+          "avaliacao_critica_avaliador": null,
           "neurodivergencia_acessibilidade": "Abordagem sobre neurodivergência ou 'Não abordado'"
         }
+
+        Observação sobre "avaliacao_critica_avaliador":
+        - Se NÃO houver problemas verificáveis relevantes percebidos no artigo, retorne exatamente null.
+        - Se HOUVER problemas objetivos e verificáveis, retorne uma lista de objetos neste formato:
+          [
+            {
+              "categoria": "Erro_Numerico_ou_Inconsistencia | Tabela_ou_Dado_Incompleto | Referencia_Errada_ou_Inconsistente | Lacuna_Metodologica | Afirmacao_Sem_Evidencia | Outro",
+              "descricao": "Descrição objetiva do problema percebido",
+              "evidencia_localizacao": "Seção, tabela, página ou trecho exato do artigo"
+            }
+          ]
     </ExpectedOutput>
 </ExtracaoRSL>

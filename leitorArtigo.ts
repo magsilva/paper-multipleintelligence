@@ -5,7 +5,11 @@ import {
   ArtigoService, 
   LlmFactory, 
   RegrasService, 
-  TabelaService 
+  TabelaService,
+  isExtracaoV2,
+  normalizarMetricas,
+  obterProblemasAvaliador,
+  temExtracaoValida
 } from './src/index.ts';
 import type { 
   ArtigoInfo, 
@@ -21,6 +25,8 @@ async function main() {
   const args = process.argv.slice(2);
   const isSincronizacao = args.includes('--sincronizar') || args.includes('-s');
   const isForcar = args.includes('--forcar') || args.includes('-f') || args.includes('--no-cache');
+  const isForcarExtracao = args.includes('--forcar-extracao') || args.includes('--reextrair');
+  const isAtualizarV2 = args.includes('--atualizar-v2');
 
   // Identificação do provedor de IA via argumento CLI ou .env
   const argProvedor = args.find(a => a.startsWith('--provedor='))?.split('=')[1]
@@ -100,27 +106,31 @@ async function main() {
     process.exit(1);
   }
 
-  // Identifica quais artigos processar
+  // Identifica quais artigos processar (suporta um ou vários IDs, inclusive separados por vírgula)
   let artigosParaProcessar: ArtigoInfo[] = [];
-  const argumentoAlvo = args.find(a => !a.startsWith('-'));
+  const argCorteIdx = args.indexOf('--nota-corte');
+  const argumentosAlvo = args
+    .filter((a, idx) => !a.startsWith('-') && !(argCorteIdx !== -1 && idx === argCorteIdx + 1))
+    .flatMap(a => a.split(',').map(s => s.trim()).filter(Boolean));
 
-  if (argumentoAlvo) {
-    let caminhoCompleto = path.isAbsolute(argumentoAlvo)
-      ? argumentoAlvo
-      : path.join(pastaArtigos, argumentoAlvo);
+  if (argumentosAlvo.length > 0) {
+    const todos = ArtigoService.listarArtigos(pastaArtigos);
+    for (const alvo of argumentosAlvo) {
+      let caminhoCompleto = path.isAbsolute(alvo)
+        ? alvo
+        : path.join(pastaArtigos, alvo);
 
-    // Se o arquivo não existir diretamente (ex: passou apenas o número '1' ou '8'), busca na pasta de artigos
-    if (!fs.existsSync(caminhoCompleto)) {
-      const todos = ArtigoService.listarArtigos(pastaArtigos);
-      const encontrado = todos.find(a => a.id === argumentoAlvo || a.nomeArquivo.toLowerCase().includes(argumentoAlvo.toLowerCase()));
-      if (encontrado) {
-        caminhoCompleto = encontrado.caminhoCompleto;
+      if (!fs.existsSync(caminhoCompleto)) {
+        const encontrado = todos.find(a => a.id === alvo || a.nomeArquivo.toLowerCase().includes(alvo.toLowerCase()));
+        if (encontrado) {
+          caminhoCompleto = encontrado.caminhoCompleto;
+        }
       }
-    }
 
-    const { id, nomeArquivo } = ArtigoService.extrairIdENome(caminhoCompleto);
-    artigosParaProcessar = [{ id, nomeArquivo, caminhoCompleto }];
-    console.log(`[Modo] Artigo único selecionado: ID ${id} (${nomeArquivo})`);
+      const { id, nomeArquivo } = ArtigoService.extrairIdENome(caminhoCompleto);
+      artigosParaProcessar.push({ id, nomeArquivo, caminhoCompleto });
+    }
+    console.log(`[Modo] Artigo(s) selecionado(s): ${artigosParaProcessar.map(a => `ID ${a.id}`).join(', ')}`);
   } else {
     artigosParaProcessar = ArtigoService.listarArtigos(pastaArtigos);
     console.log(`[Modo] Processamento em lote: ${artigosParaProcessar.length} artigo(s) PDF encontrado(s).`);
@@ -228,22 +238,32 @@ async function main() {
       // -------------------------------------------------------------
       // PASSADA 3: Extração Profunda de Dados, Métricas, TIM e Adaptações
       // -------------------------------------------------------------
-      if (!dossie.extracao?.inventario_metricas) {
-        console.log(`-> [Passada 3] Extraindo Inventário de Métricas, TIM e Adaptações com ${llm.nomeProvedor}...`);
+      const precisaExtrair =
+        isForcarExtracao ||
+        !temExtracaoValida(dossie.extracao) ||
+        (isAtualizarV2 && !isExtracaoV2(dossie.extracao));
+
+      if (precisaExtrair) {
+        console.log(`-> [Passada 3] Extraindo Métricas Unificadas (v2), TIM Explícita e Adaptações com ${llm.nomeProvedor}...`);
         chamouApiNesteArtigo = true;
         const extracaoRaw = await llm.executarPassada3Extracao(artigo, promptExtracao);
         dossie.extracao = extracaoRaw;
+        dossie.processadoEm = new Date().toISOString();
         if (extracaoRaw.titulo_artigo) {
           dossie.titulo = extracaoRaw.titulo_artigo;
         }
       } else {
-        console.log(`-> [Passada 3] Dados aprofundados carregados do cache local.`);
+        console.log(`-> [Passada 3] Dados aprofundados carregados do cache local (${isExtracaoV2(dossie.extracao) ? 'schema v2' : 'schema v1 legado'}).`);
       }
 
+      const metricasNorm = normalizarMetricas(dossie.extracao);
+      const metricasTimDireta = metricasNorm.filter(m => m.relacao_tim.origem_relacao === 'Explicita_no_Artigo').length;
+      const problemasAv = obterProblemasAvaliador(dossie.extracao);
+
       console.log(`   Título Oficial: ${dossie.titulo}`);
-      console.log(`   Métricas Identificadas: ${dossie.extracao?.inventario_metricas?.length || 0}`);
-      console.log(`   Mapeamentos Métricas x TIM: ${dossie.extracao?.relacao_metricas_tim?.length || 0}`);
+      console.log(`   Métricas Identificadas: ${metricasNorm.length} (com relação TIM explícita no artigo: ${metricasTimDireta})`);
       console.log(`   Fluxos de Adaptação Mapeados: ${dossie.extracao?.processo_adaptacao?.length || 0}`);
+      console.log(`   Problemas Percebidos pelo Avaliador: ${problemasAv.length > 0 ? problemasAv.length : 'Nenhum (null)'}`);
 
       // Salva o dossiê individual do artigo
       TabelaService.salvarDossieIndividual(pastaResultados, dossie);

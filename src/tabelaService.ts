@@ -1,6 +1,14 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import type { DossieArtigo } from './types.ts';
+import {
+  formatarCategoriaProblema,
+  formatarOrigemRelacaoTim,
+  normalizarMetricas,
+  obterBeneficiosArtigo,
+  obterDesafiosLimitacoesArtigo,
+  obterProblemasAvaliador,
+} from './extracaoHelpers.ts';
 
 /**
  * Serviço responsável por gerar as tabelas consolidadas (Markdown e CSV)
@@ -103,8 +111,12 @@ export class TabelaService {
 
       // Métricas sintetizadas
       let metricasStr = '-';
-      if (d.extracao?.inventario_metricas && d.extracao.inventario_metricas.length > 0) {
-        metricasStr = d.extracao.inventario_metricas.map(m => m.nome).slice(0, 5).join('; ');
+      const metricasNorm = normalizarMetricas(d.extracao);
+      if (metricasNorm.length > 0) {
+        metricasStr = metricasNorm
+          .map(m => (m.nome_original_artigo !== m.nome_pt ? `${m.nome_original_artigo} (${m.nome_pt})` : m.nome_original_artigo))
+          .slice(0, 5)
+          .join('; ');
       }
 
       // Processo de Adaptação sintetizado
@@ -160,42 +172,36 @@ export class TabelaService {
   }
 
   /**
-   * Gera a tabela detalhada de Mapeamento de Métricas x Inteligências Múltiplas (Q1).
+   * Gera a tabela unificada e detalhada de Métricas x Inteligências Múltiplas (Q1).
    */
   public static atualizarTabelaMetricasTim(caminhoMd: string, caminhoCsv: string, dossies: DossieArtigo[]): void {
-    const cabecalho = 
-      '| ID Artigo | Título Artigo | Métrica | Descrição | Uso Prático / Instrumento | Inteligências Múltiplas (TIM) | Como se Relaciona com a TIM |';
-    const separador = 
-      '|---|---|---|---|---|---|---|';
+    const cabecalho =
+      '| ID Artigo | Título Artigo | Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Uso Prático / Instrumento | RQs | Relação TIM Explícita? | Inteligências Múltiplas (TIM) | Como se Relaciona com a TIM | Evidência no Artigo |';
+    const separador =
+      '|---|---|---|---|---|---|---|---|---|---|---|---|';
 
     const linhasDados: string[] = [];
 
     for (const d of dossies) {
-      if (!d.extracao?.relacao_metricas_tim || d.extracao.relacao_metricas_tim.length === 0) continue;
+      const metricas = normalizarMetricas(d.extracao);
+      if (metricas.length === 0) continue;
 
       const id = d.id;
       const titulo = this.limparTexto(d.titulo || d.nomeArquivo);
 
-      // Mapa auxiliar de inventário para puxar descrição e instrumento
-      const mapaInventario = new Map<string, { desc: string; uso: string }>();
-      if (d.extracao.inventario_metricas) {
-        for (const item of d.extracao.inventario_metricas) {
-          mapaInventario.set(item.nome.trim().toLowerCase(), {
-            desc: item.descricao,
-            uso: item.como_foi_utilizada
-          });
-        }
-      }
+      for (const m of metricas) {
+        const nomeOriginal = this.limparTexto(m.nome_original_artigo);
+        const nomePt = this.limparTexto(m.nome_pt);
+        const tipo = this.limparTexto(m.tipo_metrica || '-');
+        const desc = this.limparTexto(m.descricao);
+        const uso = this.limparTexto(m.como_foi_utilizada);
+        const rqs = this.limparTexto(this.formatarLista(m.questoes_pesquisa));
+        const origem = this.limparTexto(formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao));
+        const tims = this.limparTexto(this.formatarLista(m.relacao_tim.inteligencias_relacionadas));
+        const como = this.limparTexto(m.relacao_tim.como_se_relaciona);
+        const evidencia = this.limparTexto(m.relacao_tim.evidencia_artigo || '-');
 
-      for (const rel of d.extracao.relacao_metricas_tim) {
-        const inv = mapaInventario.get(rel.metrica.trim().toLowerCase());
-        const desc = this.limparTexto(inv?.desc || '-');
-        const uso = this.limparTexto(inv?.uso || '-');
-        const listaTims = (rel as any).inteligencias_relacionadas || (rel as any).inteligences_relacionadas;
-        const tims = this.limparTexto(this.formatarLista(listaTims));
-        const como = this.limparTexto(rel.como_se_relaciona);
-
-        const linha = `| ${id} | ${titulo} | ${this.limparTexto(rel.metrica)} | ${desc} | ${uso} | ${tims} | ${como} |`;
+        const linha = `| ${id} | ${titulo} | ${nomeOriginal} | ${nomePt} | ${tipo} | ${desc} | ${uso} | ${rqs} | ${origem} | ${tims} | ${como} | ${evidencia} |`;
         linhasDados.push(linha);
       }
     }
@@ -289,49 +295,63 @@ export class TabelaService {
     // Seção 3: Extração de Dados (se realizada)
     if (dossie.extracao) {
       const ext = dossie.extracao;
+      const metricas = normalizarMetricas(ext);
+      const beneficiosArtigo = obterBeneficiosArtigo(ext);
+      const desafiosArtigo = obterDesafiosLimitacoesArtigo(ext);
+      const problemasAvaliador = obterProblemasAvaliador(ext);
+
       md += `## 3. Passada 3: Extração de Dados Aprofundada\n\n`;
 
-      // 3.1 Inventário
-      md += `### 3.1 Inventário Detalhado de Métricas e Instrumentos\n\n`;
-      md += `| Métrica / Variável | Descrição | Como foi Utilizada na Prática |\n`;
-      md += `| :--- | :--- | :--- |\n`;
-      for (const m of ext.inventario_metricas) {
-        md += `| **${this.limparTexto(m.nome)}** | ${this.limparTexto(m.descricao)} | ${this.limparTexto(m.como_foi_utilizada)} |\n`;
+      // 3.1 Tabela Unificada Q1: Métricas, Uso Prático e Relação Explícita com a TIM
+      md += `### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM\n\n`;
+      md += `| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |\n`;
+      md += `| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |\n`;
+      for (const m of metricas) {
+        const origem = formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao);
+        const tims = this.formatarLista(m.relacao_tim.inteligencias_relacionadas);
+        const relacaoTexto = m.relacao_tim.evidencia_artigo
+          ? `${this.limparTexto(m.relacao_tim.como_se_relaciona)} *(Evidência: ${this.limparTexto(m.relacao_tim.evidencia_artigo)})*`
+          : this.limparTexto(m.relacao_tim.como_se_relaciona);
+        md += `| \`${this.limparTexto(m.nome_original_artigo)}\` | **${this.limparTexto(m.nome_pt)}** | ${this.limparTexto(m.tipo_metrica || '-')} | ${this.limparTexto(m.descricao)} | ${this.limparTexto(m.como_foi_utilizada)} | ${this.limparTexto(this.formatarLista(m.questoes_pesquisa))} | ${this.limparTexto(origem)} | ${this.limparTexto(tims)} | ${relacaoTexto} |\n`;
       }
       md += `\n`;
 
-      // 3.2 Tabela Q1: Métricas x TIM
-      md += `### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)\n\n`;
-      md += `| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |\n`;
+      // 3.2 Tabela Q2: Processo de Adaptação
+      md += `### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas\n\n`;
+      md += `| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |\n`;
       md += `| :--- | :--- | :--- |\n`;
-      for (const r of ext.relacao_metricas_tim) {
-        const listaTims = (r as any).inteligencias_relacionadas || (r as any).inteligences_relacionadas;
-        md += `| **${this.limparTexto(r.metrica)}** | ${this.limparTexto(this.formatarLista(listaTims))} | ${this.limparTexto(r.como_se_relaciona)} |\n`;
-      }
-      md += `\n`;
-
-      // 3.3 Tabela Q2: Processo de Adaptação
-      md += `### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas\n\n`;
-      md += `| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |\n`;
-      md += `| :--- | :--- | :--- |\n`;
-      for (const a of ext.processo_adaptacao) {
+      for (const a of ext.processo_adaptacao || []) {
         const listaMetricas = (a as any).metricas_usadas || (a as any).metrics_used;
         md += `| **${this.limparTexto(this.formatarLista(listaMetricas))}** | ${this.limparTexto(a.tecnica_computacional)} | ${this.limparTexto(a.mecanismo_adaptacao)} |\n`;
       }
       md += `\n`;
 
-      // 3.4 Melhores Adaptações
-      md += `### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo\n\n`;
-      for (const ma of ext.melhores_adaptacoes) {
+      // 3.3 Melhores Adaptações
+      md += `### 3.3 Melhores Adaptações / Resultados Identificados no Artigo\n\n`;
+      for (const ma of ext.melhores_adaptacoes || []) {
         md += `- **${ma.adaptacao}**: ${ma.evidencia_ou_resultado}\n`;
       }
       md += `\n`;
 
-      // 3.5 Aspectos Pedagógicos e Técnicos
-      md += `### 3.5 Síntese Pedagógica e Técnica\n\n`;
-      md += `* **Benefícios Reportados:** ${ext.beneficios}\n`;
-      md += `* **Desafios e Limitações:** ${ext.desafios_limitacoes}\n`;
-      md += `* **Neurodivergência e Acessibilidade:** ${ext.neurodivergencia_acessibilidade}\n`;
+      // 3.4 Q3: Síntese Reportada pelo Artigo
+      md += `### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)\n\n`;
+      md += `* **Benefícios Reportados pelos Autores:** ${beneficiosArtigo}\n`;
+      md += `* **Desafios e Limitações Reconhecidos pelos Autores:** ${desafiosArtigo}\n\n`;
+
+      // 3.5 Avaliação Crítica do Avaliador (separada do artigo)
+      md += `### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)\n\n`;
+      if (problemasAvaliador.length === 0) {
+        md += `_Nenhum problema verificável adicional identificado pelo avaliador._\n\n`;
+      } else {
+        for (const p of problemasAvaliador) {
+          md += `- **[${formatarCategoriaProblema(p.categoria)}]** ${p.descricao} *(Evidência/Localização: ${p.evidencia_localizacao})*\n`;
+        }
+        md += `\n`;
+      }
+
+      // 3.6 Q4: Neurodivergência e Acessibilidade
+      md += `### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva\n\n`;
+      md += `${ext.neurodivergencia_acessibilidade || 'Não abordado'}\n`;
     }
 
     fs.writeFileSync(caminhoMd, md, 'utf8');

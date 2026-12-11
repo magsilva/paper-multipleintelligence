@@ -264,7 +264,10 @@ Lembre-se: Atribua apenas o grau (0.0, 0.5 ou 1.0) e a justificativa para cada C
 ID: ${artigo.id}
 Nome do Arquivo: ${artigo.nomeArquivo}
 
-Lembre-se: Extraia o título original completo, o inventário minucioso de métricas, as tabelas cruzadas com TIM e Adaptações, e as melhores adaptações observadas.
+Lembre-se:
+- Retorne versao_schema: 2 com a lista unificada "metricas" contendo "nome_original_artigo" (sem traduzir) e "nome_pt".
+- NÃO infira relação com a TIM por conta própria: use "Explicita_no_Artigo" apenas com evidência direta do texto/tabela; nos demais casos use "Nao_Relacionada_no_Artigo" com lista vazia [].
+- Separe rigorosamente "sintese_artigo" (reportado pelos autores) de "avaliacao_critica_avaliador" (retorne null se não houver problemas concretos e verificáveis; não force críticas).
 `;
     const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}`;
     const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 16384);

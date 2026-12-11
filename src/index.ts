@@ -6,3 +6,4 @@ export * from './anthropicService.ts';
 export * from './llmFactory.ts';
 export * from './regrasService.ts';
 export * from './tabelaService.ts';
+export * from './extracaoHelpers.ts';

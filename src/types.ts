@@ -59,6 +59,48 @@ export interface QualidadeResultado {
   atingiu_corte?: boolean;
 }
 
+export type OrigemRelacaoTim =
+  | 'Explicita_no_Artigo'
+  | 'Nao_Relacionada_no_Artigo'
+  | 'Nao_Informado_Legado';
+
+export type CategoriaProblemaAvaliador =
+  | 'Erro_Numerico_ou_Inconsistencia'
+  | 'Tabela_ou_Dado_Incompleto'
+  | 'Referencia_Errada_ou_Inconsistente'
+  | 'Lacuna_Metodologica'
+  | 'Afirmacao_Sem_Evidencia'
+  | 'Outro';
+
+export interface RelacaoTimMetrica {
+  origem_relacao: OrigemRelacaoTim;
+  inteligencias_relacionadas: string[];
+  como_se_relaciona: string;
+  evidencia_artigo: string | null;
+}
+
+export interface MetricaExtracao {
+  nome_original_artigo: string;
+  nome_pt: string;
+  tipo_metrica?: string;
+  descricao: string;
+  como_foi_utilizada: string;
+  questoes_pesquisa: string[];
+  relacao_tim: RelacaoTimMetrica;
+}
+
+export interface SinteseArtigo {
+  beneficios_reportados: string;
+  desafios_limitacoes_reportados: string;
+}
+
+export interface ProblemaAvaliador {
+  categoria: CategoriaProblemaAvaliador | string;
+  descricao: string;
+  evidencia_localizacao: string;
+}
+
+// Interfaces legadas (schema v1) mantidas para compatibilidade com caches antigos
 export interface MetricaInventario {
   nome: string;
   descricao: string;
@@ -83,16 +125,23 @@ export interface MelhorAdaptacao {
 }
 
 export interface ExtracaoResultado {
+  versao_schema?: number;
   titulo_artigo: string;
   autores: string[];
   ano: number | string;
-  inventario_metricas: MetricaInventario[];
-  relacao_metricas_tim: MetricaTimRelacao[];
+  // Schema v2 (métricas unificadas + distinção artigo vs. avaliador)
+  metricas?: MetricaExtracao[];
+  sintese_artigo?: SinteseArtigo;
+  avaliacao_critica_avaliador?: ProblemaAvaliador[] | null;
+  // Campos comuns (Q2 e Q4)
   processo_adaptacao: AdaptacaoProcesso[];
   melhores_adaptacoes: MelhorAdaptacao[];
-  beneficios: string;
-  desafios_limitacoes: string;
   neurodivergencia_acessibilidade: string;
+  // Campos legados (schema v1) mantidos como opcionais para leitura de cache antigo
+  inventario_metricas?: MetricaInventario[];
+  relacao_metricas_tim?: MetricaTimRelacao[];
+  beneficios?: string;
+  desafios_limitacoes?: string;
 }
 
 export interface DossieArtigo {

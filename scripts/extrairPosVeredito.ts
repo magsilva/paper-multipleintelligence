@@ -3,7 +3,18 @@ import * as path from 'path';
 import * as dotenv from 'dotenv';
 import { GoogleGenerativeAI } from '@google/generative-ai';
 import Anthropic from '@anthropic-ai/sdk';
-import { ArtigoService, LlmFactory } from '../src/index.ts';
+import {
+  ArtigoService,
+  LlmFactory,
+  formatarCategoriaProblema,
+  formatarOrigemRelacaoTim,
+  isExtracaoV2,
+  normalizarMetricas,
+  obterBeneficiosArtigo,
+  obterDesafiosLimitacoesArtigo,
+  obterProblemasAvaliador,
+  temExtracaoValida,
+} from '../src/index.ts';
 import type { ArtigoInfo, DossieArtigo, ExtracaoResultado, ILlmService } from '../src/index.ts';
 
 dotenv.config({ quiet: true });
@@ -92,14 +103,15 @@ function carregarIdsAceitosVeredito(caminhoCsv: string): Array<{ id: string; tit
   return aceitos;
 }
 
-function buscarExtracaoEmCache(pastaDados: string, id: string): ExtracaoResultado | null {
+function buscarExtracaoEmCache(pastaDados: string, id: string, exigirV2 = false): ExtracaoResultado | null {
   if (!fs.existsSync(pastaDados)) return null;
   const arquivo = fs.readdirSync(pastaDados).find(f => f.startsWith(`${id}_`) && f.endsWith('.json'));
   if (!arquivo) return null;
   try {
     const dossie = JSON.parse(fs.readFileSync(path.join(pastaDados, arquivo), 'utf8')) as DossieArtigo;
-    if (dossie.extracao && Array.isArray(dossie.extracao.inventario_metricas)) {
-      return dossie.extracao;
+    if (temExtracaoValida(dossie.extracao)) {
+      if (exigirV2 && !isExtracaoV2(dossie.extracao)) return null;
+      return dossie.extracao!;
     }
   } catch {
     return null;
@@ -220,15 +232,17 @@ async function consolidarExtracoes(
   }
 
   const prompt = `Você é um pesquisador sênior de Revisão Sistemática da Literatura (RSL).
-Sua tarefa é gerar UMA ÚNICA extração consolidada para o Artigo ID ${id}, usando:
+Sua tarefa é gerar UMA ÚNICA extração consolidada (schema v2) para o Artigo ID ${id}, usando:
 1. A extração da **ANTHROPIC** como BASE PRINCIPAL (por ter maior rigor e granularidade técnica);
 2. A extração do **GEMINI** como COMPLEMENTAÇÃO para preencher lacunas, adicionar métricas/detalhes válidos ausentes na base principal ou corrigir campos vazios/incompletos.
 
 REGRAS ESTRITAS:
-- Não remova detalhes técnicos, parâmetros matemáticos, tamanhos de amostra ou limitações presentes na extração da Anthropic.
-- Adicione do Gemini apenas informações complementares relevantes que NÃO estejam duplicadas na Anthropic.
-- Se algum campo da Anthropic estiver vazio, genérico ou com falha de extração, preencha com os dados do Gemini.
-- Mantenha exatamente o schema JSON abaixo, em português claro e objetivo.
+- Alinhe e deduplica métricas usando "nome_original_artigo" (sem traduzir o nome original do artigo). Não perca granularidade nem detalhes técnicos/numéricos da base principal.
+- PROIBIDO INFERIR RELAÇÃO COM A TIM: marque "origem_relacao": "Explicita_no_Artigo" SOMENTE quando houver evidência explícita no artigo ("evidencia_artigo"). Caso contrário, marque "Nao_Relacionada_no_Artigo", deixe "inteligencias_relacionadas": [] e "evidencia_artigo": null.
+- Em "processo_adaptacao.metricas_usadas", referencie os mesmos "nome_original_artigo" da lista "metricas".
+- Separe rigorosamente "sintese_artigo" (apenas benefícios, desafios e limitações reportados pelos próprios autores) de "avaliacao_critica_avaliador" (problemas objetivos e verificáveis percebidos pelo avaliador).
+- "avaliacao_critica_avaliador" é OPCIONAL: se nenhuma das extrações apontou problemas concretos e verificáveis, retorne exatamente null. Não invente críticas.
+- Retorne estritamente o JSON no schema v2 abaixo, em português claro e objetivo (exceto "nome_original_artigo", que permanece no idioma/código original).
 
 [EXTRAÇÃO BASE - ANTHROPIC]:
 ${JSON.stringify(anthropicData, null, 2)}
@@ -241,15 +255,33 @@ Retorne ESTRITAMENTE um JSON válido com esta estrutura:
   "complementado_pelo_gemini": true,
   "notas_consolidacao": "Resumo curto do que foi complementado pelo Gemini (ou 'Nenhuma complementação necessária')",
   "extracao": {
+    "versao_schema": 2,
     "titulo_artigo": "...",
     "autores": ["..."],
     "ano": 2024,
-    "inventario_metricas": [{ "nome": "...", "descricao": "...", "como_foi_utilizada": "..." }],
-    "relacao_metricas_tim": [{ "metrica": "...", "inteligencias_relacionadas": ["..."], "como_se_relaciona": "..." }],
+    "metricas": [
+      {
+        "nome_original_artigo": "Código ou termo exato no artigo (sem traduzir)",
+        "nome_pt": "Nome claro em português",
+        "tipo_metrica": "Log de interação | Questionário psicométrico | Teste de conhecimento | Sensor | Métrica de avaliação de ML | Questionário de percepção/satisfação | Outro",
+        "descricao": "...",
+        "como_foi_utilizada": "...",
+        "questoes_pesquisa": ["Q1"],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo | Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": ["..."],
+          "como_se_relaciona": "...",
+          "evidencia_artigo": "Trecho/tabela/seção ou null"
+        }
+      }
+    ],
     "processo_adaptacao": [{ "metricas_usadas": ["..."], "tecnica_computacional": "...", "mecanismo_adaptacao": "..." }],
     "melhores_adaptacoes": [{ "adaptacao": "...", "evidencia_ou_resultado": "..." }],
-    "beneficios": "...",
-    "desafios_limitacoes": "...",
+    "sintese_artigo": {
+      "beneficios_reportados": "...",
+      "desafios_limitacoes_reportados": "..."
+    },
+    "avaliacao_critica_avaliador": null,
     "neurodivergencia_acessibilidade": "..."
   }
 }`;
@@ -279,8 +311,18 @@ Retorne ESTRITAMENTE um JSON válido com esta estrutura:
 // Formatação de Saída
 // ============================================================================
 
+function limparPipe(texto?: string | null): string {
+  if (!texto) return '-';
+  return String(texto).replace(/[\r\n]+/g, ' ').replace(/\|/g, '/').replace(/\s+/g, ' ').trim();
+}
+
 function gerarMarkdownDossie(d: ExtracaoConsolidadaDossie): string {
   const e = d.extracaoConsolidada;
+  const metricas = normalizarMetricas(e);
+  const beneficiosArtigo = obterBeneficiosArtigo(e);
+  const desafiosArtigo = obterDesafiosLimitacoesArtigo(e);
+  const problemasAvaliador = obterProblemasAvaliador(e);
+
   const linhas: string[] = [
     `# Extração Consolidada (Pós-Veredito) — Artigo ${d.id}`,
     '',
@@ -294,21 +336,24 @@ function gerarMarkdownDossie(d: ExtracaoConsolidadaDossie): string {
     '',
     '---',
     '',
-    '## Q1 — Métricas, Logs e Relação com a TIM',
+    '## Q1 — Métricas, Uso Prático e Relação Explícita com a TIM',
     '',
-    '### Inventário de Métricas',
+    '| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |',
+    '| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |',
   ];
 
-  for (const m of e.inventario_metricas || []) {
-    linhas.push(`- **${m.nome}:** ${m.descricao} *(Uso: ${m.como_foi_utilizada})*`);
-  }
+  for (const m of metricas) {
+    const origem = formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao);
+    const tims = m.relacao_tim.inteligencias_relacionadas.length > 0
+      ? m.relacao_tim.inteligencias_relacionadas.join(', ')
+      : '-';
+    const relTexto = m.relacao_tim.evidencia_artigo
+      ? `${limparPipe(m.relacao_tim.como_se_relaciona)} *(Evidência: ${limparPipe(m.relacao_tim.evidencia_artigo)})*`
+      : limparPipe(m.relacao_tim.como_se_relaciona);
 
-  linhas.push('', '### Relação com as Inteligências Múltiplas (TIM)');
-  for (const r of e.relacao_metricas_tim || []) {
-    const ints = Array.isArray(r.inteligencias_relacionadas)
-      ? r.inteligencias_relacionadas.join(', ')
-      : String(r.inteligencias_relacionadas || '');
-    linhas.push(`- **${r.metrica}** → *${ints}*: ${r.como_se_relaciona}`);
+    linhas.push(
+      `| \`${limparPipe(m.nome_original_artigo)}\` | **${limparPipe(m.nome_pt)}** | ${limparPipe(m.tipo_metrica || '-')} | ${limparPipe(m.descricao)} | ${limparPipe(m.como_foi_utilizada)} | ${limparPipe(m.questoes_pesquisa.join(', '))} | ${limparPipe(origem)} | ${limparPipe(tims)} | ${relTexto} |`
+    );
   }
 
   linhas.push('', '## Q2 — Processamento para Personalização e Adaptação', '');
@@ -326,10 +371,24 @@ function gerarMarkdownDossie(d: ExtracaoConsolidadaDossie): string {
 
   linhas.push(
     '',
-    '## Q3 — Benefícios, Desafios e Limitações',
+    '## Q3 — Benefícios, Desafios e Limitações (Reportados pelo Artigo)',
     '',
-    `* **Benefícios:** ${e.beneficios || '-'}`,
-    `* **Desafios e Limitações:** ${e.desafios_limitacoes || '-'}`,
+    `* **Benefícios Reportados pelos Autores:** ${beneficiosArtigo}`,
+    `* **Desafios e Limitações Reconhecidos pelos Autores:** ${desafiosArtigo}`,
+    '',
+    '### Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)',
+    ''
+  );
+
+  if (problemasAvaliador.length === 0) {
+    linhas.push('_Nenhum problema verificável adicional identificado pelo avaliador._');
+  } else {
+    for (const prob of problemasAvaliador) {
+      linhas.push(`- **[${formatarCategoriaProblema(prob.categoria)}]** ${prob.descricao} *(Evidência/Localização: ${prob.evidencia_localizacao})*`);
+    }
+  }
+
+  linhas.push(
     '',
     '## Q4 — Neurodivergência e Acessibilidade',
     '',
@@ -342,7 +401,7 @@ function gerarMarkdownDossie(d: ExtracaoConsolidadaDossie): string {
 
 function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSaida: string): void {
   const csv: string[] = [
-    'ID;Titulo;Ano;Origem_Anthropic;Origem_Gemini;Complementado_Gemini;Notas_Consolidacao;Qtd_Metricas;Beneficios;Desafios_Limitacoes;Neurodivergencia',
+    'ID;Titulo;Ano;Origem_Anthropic;Origem_Gemini;Complementado_Gemini;Notas_Consolidacao;Qtd_Metricas;Qtd_Metricas_TIM_Explicita;Beneficios_Artigo;Desafios_Limitacoes_Artigo;Qtd_Problemas_Avaliador;Problemas_Avaliador;Neurodivergencia',
   ];
 
   const md: string[] = [
@@ -350,17 +409,26 @@ function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSa
     '',
     `Total de artigos consolidados: **${dossies.length}**`,
     '',
-    '| ID | Título | Ano | Métricas | Complementado pelo Gemini | Notas |',
-    '| :---: | :--- | :---: | :---: | :---: | :--- |',
+    '| ID | Título | Ano | Métricas (TIM Explícita) | Problemas Avaliador | Complementado pelo Gemini | Notas |',
+    '| :---: | :--- | :---: | :---: | :---: | :---: | :--- |',
   ];
 
   for (const d of dossies) {
     const e = d.extracaoConsolidada;
-    const qtdMetricas = e.inventario_metricas?.length || 0;
-    const titulo = (e.titulo_artigo || d.titulo).replace(/\|/g, '/');
-    const notas = d.notasConsolidacao.replace(/\|/g, '/');
+    const metricas = normalizarMetricas(e);
+    const qtdMetricas = metricas.length;
+    const qtdTimDireta = metricas.filter(m => m.relacao_tim.origem_relacao === 'Explicita_no_Artigo').length;
+    const beneficiosArtigo = obterBeneficiosArtigo(e);
+    const desafiosArtigo = obterDesafiosLimitacoesArtigo(e);
+    const problemas = obterProblemasAvaliador(e);
+    const problemasStr = problemas.length > 0
+      ? problemas.map(p => `[${formatarCategoriaProblema(p.categoria)}] ${p.descricao} (${p.evidencia_localizacao})`).join(' // ')
+      : 'Nenhum';
 
-    md.push(`| ${d.id} | ${titulo} | ${e.ano || '-'} | ${qtdMetricas} | ${d.complementadoPeloGemini ? 'Sim' : 'Não'} | ${notas} |`);
+    const titulo = limparPipe(e.titulo_artigo || d.titulo);
+    const notas = limparPipe(d.notasConsolidacao);
+
+    md.push(`| ${d.id} | ${titulo} | ${e.ano || '-'} | ${qtdMetricas} (${qtdTimDireta}) | ${problemas.length} | ${d.complementadoPeloGemini ? 'Sim' : 'Não'} | ${notas} |`);
 
     csv.push([
       escaparCsv(d.id),
@@ -371,8 +439,11 @@ function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSa
       escaparCsv(d.complementadoPeloGemini ? 'Sim' : 'Não'),
       escaparCsv(d.notasConsolidacao),
       escaparCsv(String(qtdMetricas)),
-      escaparCsv(e.beneficios || ''),
-      escaparCsv(e.desafios_limitacoes || ''),
+      escaparCsv(String(qtdTimDireta)),
+      escaparCsv(beneficiosArtigo),
+      escaparCsv(desafiosArtigo),
+      escaparCsv(String(problemas.length)),
+      escaparCsv(problemasStr),
       escaparCsv(e.neurodivergencia_acessibilidade || ''),
     ].join(';'));
   }
@@ -380,67 +451,69 @@ function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSa
   fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.md'), md.join('\n'), 'utf8');
   fs.writeFileSync(path.join(pastaSaida, 'tabela_extracao_consolidada.csv'), '\uFEFF' + csv.join('\n'), 'utf8');
 
-  // Tabela detalhada de todas as métricas (uma linha por métrica)
+  // Tabela unificada de todas as métricas (uma linha por métrica, sem join frágil)
   const metCsv: string[] = [
-    'ID_Artigo;Titulo_Artigo;Ano;Metrica;Descricao;Como_Foi_Utilizada;Inteligencias_TIM_Associadas',
+    'ID_Artigo;Titulo_Artigo;Ano;Nome_Original_Artigo;Nome_PT;Tipo_Metrica;Descricao;Como_Foi_Utilizada;Questoes_Pesquisa;Relacao_TIM_Explicita;Inteligencias_TIM;Como_Se_Relaciona_TIM;Evidencia_Artigo',
   ];
   const metMd: string[] = [
-    '# Inventário Consolidado de Métricas (Pós-Veredito)',
+    '# Inventário Unificado de Métricas e Relação TIM (Pós-Veredito)',
     '',
     `Total de artigos: **${dossies.length}**`,
     '',
-    '| ID | Métrica | Descrição | Como foi Utilizada | Inteligências TIM |',
-    '| :---: | :--- | :--- | :--- | :--- |',
+    '| ID | Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |',
+    '| :---: | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |',
   ];
 
   let totalMetricas = 0;
+  let totalComTimExplicita = 0;
+
   for (const d of dossies) {
     const e = d.extracaoConsolidada;
     const titulo = e.titulo_artigo || d.titulo;
-    const relacoes = e.relacao_metricas_tim || [];
+    const metricas = normalizarMetricas(e);
 
-    for (const m of e.inventario_metricas || []) {
+    for (const m of metricas) {
       totalMetricas++;
-      const nomeLower = (m.nome || '').toLowerCase();
-      const intsMatched = new Set<string>();
-
-      for (const r of relacoes) {
-        const rLower = (r.metrica || '').toLowerCase();
-        const prefixo = nomeLower.split(/[\s(:–-]/)[0];
-        if (
-          rLower.includes(nomeLower)
-          || nomeLower.includes(rLower)
-          || (prefixo.length >= 3 && rLower.includes(prefixo))
-        ) {
-          for (const intel of r.inteligencias_relacionadas || []) {
-            if (intel) intsMatched.add(intel.trim());
-          }
-        }
+      if (m.relacao_tim.origem_relacao === 'Explicita_no_Artigo') {
+        totalComTimExplicita++;
       }
 
-      const timStr = intsMatched.size > 0 ? Array.from(intsMatched).join(', ') : '-';
+      const origemTxt = formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao);
+      const timStr = m.relacao_tim.inteligencias_relacionadas.length > 0
+        ? m.relacao_tim.inteligencias_relacionadas.join(', ')
+        : '-';
+      const rqsStr = m.questoes_pesquisa.join(', ') || 'Q1';
+      const relMd = m.relacao_tim.evidencia_artigo
+        ? `${limparPipe(m.relacao_tim.como_se_relaciona)} *(Evidência: ${limparPipe(m.relacao_tim.evidencia_artigo)})*`
+        : limparPipe(m.relacao_tim.como_se_relaciona);
 
       metMd.push(
-        `| ${d.id} | **${(m.nome || '-').replace(/\|/g, '/')}** | ${(m.descricao || '-').replace(/\|/g, '/')} | ${(m.como_foi_utilizada || '-').replace(/\|/g, '/')} | ${timStr.replace(/\|/g, '/')} |`
+        `| ${d.id} | \`${limparPipe(m.nome_original_artigo)}\` | **${limparPipe(m.nome_pt)}** | ${limparPipe(m.tipo_metrica || '-')} | ${limparPipe(m.descricao)} | ${limparPipe(m.como_foi_utilizada)} | ${limparPipe(rqsStr)} | ${limparPipe(origemTxt)} | ${limparPipe(timStr)} | ${relMd} |`
       );
 
       metCsv.push([
         escaparCsv(d.id),
         escaparCsv(titulo),
         escaparCsv(String(e.ano || '')),
-        escaparCsv(m.nome || ''),
-        escaparCsv(m.descricao || ''),
-        escaparCsv(m.como_foi_utilizada || ''),
+        escaparCsv(m.nome_original_artigo),
+        escaparCsv(m.nome_pt),
+        escaparCsv(m.tipo_metrica || ''),
+        escaparCsv(m.descricao),
+        escaparCsv(m.como_foi_utilizada),
+        escaparCsv(rqsStr),
+        escaparCsv(origemTxt),
         escaparCsv(timStr),
+        escaparCsv(m.relacao_tim.como_se_relaciona),
+        escaparCsv(m.relacao_tim.evidencia_artigo || ''),
       ].join(';'));
     }
   }
 
-  metMd[2] = `Total de artigos: **${dossies.length}** | Total de métricas extraídas: **${totalMetricas}**`;
+  metMd[2] = `Total de artigos: **${dossies.length}** | Total de métricas extraídas: **${totalMetricas}** | Com relação TIM explícita no artigo: **${totalComTimExplicita}**`;
 
   fs.writeFileSync(path.join(pastaSaida, 'tabela_metricas_consolidadas.md'), metMd.join('\n'), 'utf8');
   fs.writeFileSync(path.join(pastaSaida, 'tabela_metricas_consolidadas.csv'), '\uFEFF' + metCsv.join('\n'), 'utf8');
-  console.log(`✅ Tabela de métricas gerada (${totalMetricas} métricas): ${path.join(pastaSaida, 'tabela_metricas_consolidadas.csv')}`);
+  console.log(`✅ Tabela unificada de métricas gerada (${totalMetricas} métricas, ${totalComTimExplicita} com TIM explícita): ${path.join(pastaSaida, 'tabela_metricas_consolidadas.csv')}`);
 }
 
 // ============================================================================
@@ -451,7 +524,11 @@ async function main(): Promise<void> {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
   const forcar = args.includes('--forcar') || args.includes('-f');
-  const idAlvo = args.find(a => !a.startsWith('-'));
+  const forcarExtracao = args.includes('--forcar-extracao') || args.includes('--reextrair');
+  const exigirV2 = args.includes('--v2') || forcarExtracao;
+  const idsAlvo = args
+    .filter(a => !a.startsWith('-'))
+    .flatMap(a => a.split(',').map(s => s.trim()).filter(Boolean));
 
   const raiz = process.cwd();
   const caminhoVeredito = path.join(raiz, 'resultados', 'comparacoes', 'todos_artigos_pos_veredito.csv');
@@ -467,8 +544,9 @@ async function main(): Promise<void> {
   const pastaExtraGemini = path.join(pastaSaida, 'cache_gemini_pos_veredito');
 
   let aceitos = carregarIdsAceitosVeredito(caminhoVeredito);
-  if (idAlvo) {
-    aceitos = aceitos.filter(a => a.id === idAlvo);
+  if (idsAlvo.length > 0) {
+    const setIds = new Set(idsAlvo);
+    aceitos = aceitos.filter(a => setIds.has(a.id));
   }
 
   const todosPdfs = ArtigoService.listarArtigos(pastaArtigos);
@@ -528,11 +606,13 @@ async function main(): Promise<void> {
 
   for (const item of aceitos) {
     const caminhoConsolidado = path.join(pastaSaidaDados, `${item.id}_consolidado.json`);
-    if (fs.existsSync(caminhoConsolidado) && !forcar) {
-      console.log(`⚡ [ID ${item.id}] Consolidação já carregada do cache.`);
+    if (fs.existsSync(caminhoConsolidado) && !forcar && !forcarExtracao) {
       const existente = JSON.parse(fs.readFileSync(caminhoConsolidado, 'utf8')) as ExtracaoConsolidadaDossie;
-      consolidados.push(existente);
-      continue;
+      if (!exigirV2 || isExtracaoV2(existente.extracaoConsolidada)) {
+        console.log(`⚡ [ID ${item.id}] Consolidação já carregada do cache.`);
+        consolidados.push(existente);
+        continue;
+      }
     }
 
     const pdf = mapaPdfs.get(item.id);
@@ -543,14 +623,20 @@ async function main(): Promise<void> {
 
     console.log(`\n📄 [ID ${item.id}] ${pdf.nomeArquivo}`);
 
-    // 1) Anthropic (Base principal)
-    let extracaoA = buscarExtracaoEmCache(pastaCacheAnthropic, item.id)
-      || buscarExtracaoEmCache(pastaExtraAnthropic, item.id);
+    // 1) Anthropic (Base principal) — prioriza v2 já extraído
+    let extracaoA = forcarExtracao
+      ? null
+      : (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, true)
+        || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, true)
+        || (!exigirV2
+          ? (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, false)
+            || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, false))
+          : null));
     let origemA: ExtracaoConsolidadaDossie['origemAnthropic'] = extracaoA ? 'CACHE_PASSADA3' : 'FALHA';
 
     if (!extracaoA) {
       try {
-        console.log('   🟠 Executando Passada 3 com Anthropic (artigo aceito no veredito final)...');
+        console.log('   🟠 Executando Passada 3 (v2) com Anthropic...');
         extracaoA = await obterAnthropic().executarPassada3Extracao(pdf, promptExtracao);
         origemA = 'NOVA_EXTRACAO';
         fs.writeFileSync(
@@ -563,17 +649,23 @@ async function main(): Promise<void> {
         console.error(`   ❌ Falha na extração Anthropic (ID ${item.id}): ${err.message}`);
       }
     } else {
-      console.log('   🟠 Anthropic carregado do cache.');
+      console.log(`   🟠 Anthropic carregado do cache (${isExtracaoV2(extracaoA) ? 'v2' : 'v1 legado'}).`);
     }
 
-    // 2) Gemini (Complementação)
-    let extracaoG = buscarExtracaoEmCache(pastaCacheGemini, item.id)
-      || buscarExtracaoEmCache(pastaExtraGemini, item.id);
+    // 2) Gemini (Complementação) — prioriza v2 já extraído
+    let extracaoG = forcarExtracao
+      ? null
+      : (buscarExtracaoEmCache(pastaCacheGemini, item.id, true)
+        || buscarExtracaoEmCache(pastaExtraGemini, item.id, true)
+        || (!exigirV2
+          ? (buscarExtracaoEmCache(pastaCacheGemini, item.id, false)
+            || buscarExtracaoEmCache(pastaExtraGemini, item.id, false))
+          : null));
     let origemG: ExtracaoConsolidadaDossie['origemGemini'] = extracaoG ? 'CACHE_PASSADA3' : 'FALHA';
 
     if (!extracaoG) {
       try {
-        console.log('   🔷 Executando Passada 3 com Gemini...');
+        console.log('   🔷 Executando Passada 3 (v2) com Gemini...');
         extracaoG = await obterGemini().executarPassada3Extracao(pdf, promptExtracao);
         origemG = 'NOVA_EXTRACAO';
         fs.writeFileSync(
@@ -586,7 +678,7 @@ async function main(): Promise<void> {
         console.error(`   ❌ Falha na extração Gemini (ID ${item.id}): ${err.message}`);
       }
     } else {
-      console.log('   🔷 Gemini carregado do cache.');
+      console.log(`   🔷 Gemini carregado do cache (${isExtracaoV2(extracaoG) ? 'v2' : 'v1 legado'}).`);
     }
 
     if (!extracaoA && !extracaoG) {
