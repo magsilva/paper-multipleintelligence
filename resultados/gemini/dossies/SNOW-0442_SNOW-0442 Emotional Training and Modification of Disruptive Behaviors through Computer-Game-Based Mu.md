@@ -42,37 +42,37 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **The Seven Intelligences Test** | Questionário de 35 itens para avaliar em termos gerais a pontuação de cada uma das inteligências múltiplas de Gardner. | Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção. |
-| **Global Emotional Intelligence Test** | Questionário de 8 itens com múltipla escolha para avaliar inteligência emocional global, convergindo inteligência intra e interpessoal. | Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção. |
-| **Self-motivation test** | Avalia a autoconfiança e a capacidade de se motivar para buscar objetivos. | Questionário de 23 itens dicotômicos (sim/não) aplicado via testes psicométricos. |
-| **Self-awareness test** | Mede o conhecimento ou reconhecimento das próprias emoções. | Questionário de 16 itens dicotômicos (sim/não) avaliado antes e depois. |
-| **Self-control test** | Mede a capacidade de controlar emoções e adaptá-las ao momento e circunstâncias. | Questionário de 19 itens dicotômicos (sim/não) aplicado pelo orientador. |
-| **Social skills test** | Avalia o comportamento do participante em cinco dimensões: habilidade, inadequação, inibição, agressividade e ansiedade. | Questionário de 20 itens avaliado pelo orientador escolar antes e depois. |
-| **Métricas de Jogo (Aciertos, Errores, Contestaciones)** | Contagem de respostas corretas, erros e total de respostas geradas durante a interação com o jogo educativo. | Registros de logs do sistema/interface do jogo 'Musichao' visualizados pelo professor em cada sessão. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `The Seven Intelligences Test` | **The Seven Intelligences Test** | - | Questionário de 35 itens para avaliar em termos gerais a pontuação de cada uma das inteligências múltiplas de Gardner. | Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal | O teste mapeia diretamente todas as inteligências múltiplas de Gardner, tendo demonstrado melhorias estatisticamente significativas nas inteligências linguística, lógico-matemática, musical, interpessoal e intrapessoal através da terapia musical baseada em jogos. |
+| `Global Emotional Intelligence Test` | **Global Emotional Intelligence Test** | - | Questionário de 8 itens com múltipla escolha para avaliar inteligência emocional global, convergindo inteligência intra e interpessoal. | Testes psicométricos aplicados pelo orientador escolar antes e depois da intervenção. | Q1 | Legado (não classificado) | - | - |
+| `Self-motivation test` | **Self-motivation test** | - | Avalia a autoconfiança e a capacidade de se motivar para buscar objetivos. | Questionário de 23 itens dicotômicos (sim/não) aplicado via testes psicométricos. | Q1 | Legado (não classificado) | - | - |
+| `Self-awareness test` | **Self-awareness test** | - | Mede o conhecimento ou reconhecimento das próprias emoções. | Questionário de 16 itens dicotômicos (sim/não) avaliado antes e depois. | Q1 | Legado (não classificado) | - | - |
+| `Self-control test` | **Self-control test** | - | Mede a capacidade de controlar emoções e adaptá-las ao momento e circunstâncias. | Questionário de 19 itens dicotômicos (sim/não) aplicado pelo orientador. | Q1 | Legado (não classificado) | - | - |
+| `Social skills test` | **Social skills test** | - | Avalia o comportamento do participante em cinco dimensões: habilidade, inadequação, inibição, agressividade e ansiedade. | Questionário de 20 itens avaliado pelo orientador escolar antes e depois. | Q1 | Legado (não classificado) | - | - |
+| `Métricas de Jogo (Aciertos, Errores, Contestaciones)` | **Métricas de Jogo (Aciertos, Errores, Contestaciones)** | - | Contagem de respostas corretas, erros e total de respostas geradas durante a interação com o jogo educativo. | Registros de logs do sistema/interface do jogo 'Musichao' visualizados pelo professor em cada sessão. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **The Seven Intelligences Test** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal | O teste mapeia diretamente todas as inteligências múltiplas de Gardner, tendo demonstrado melhorias estatisticamente significativas nas inteligências linguística, lógico-matemática, musical, interpessoal e intrapessoal através da terapia musical baseada em jogos. |
-| **Métricas de Jogo (Respostas, Aciertos e Errores)** | Musical, Lógico-Matemática, Interpessoal | A interação com o jogo de música estimula o processamento de linguagem musical (inteligência musical), resolução de problemas acadêmicos curriculares (lógico-matemática) e colaboração grupal (interpessoal). |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Erros e acertos no jogo, Desempenho em testes de inteligência emocional e comportamental** | Regras de decisão pedagógica em ambiente lúdico e adaptação curricular de conteúdos para o 4º ano do ensino secundário (4th ESO). | O jogo digital 'Musichao' aplica penalidades mecânicas (voltar duas casas em caso de erro), feedback instantâneo de pontuação (+10 para acertos, -10 para erros), e disponibiliza botões de suporte interativo como 'Conocer más' e 'Escuchar' fragmentos musicais para apoiar a aprendizagem e reduzir comportamentos disruptivos. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração do videogame musical 'Musichao' combinada com técnicas de musicoterapia e trabalho em grupo estruturado.**: Aumento significativo no desenvolvimento das inteligências múltiplas e subcomponentes da inteligência emocional (média de melhoria de 16,84 pontos na inteligência emocional global), diminuição de comportamentos agressivos/inadequados e melhora nas habilidades sociais e de autocontrole.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Melhoria significativa nas inteligências múltiplas (linguística, lógico-matemática, musical, interpessoal e intrapessoal), aumento da inteligência emocional global, redução de comportamentos agressivos e inadequados, aumento de habilidades sociais e engajamento motivacional por meio de TICs.
-* **Desafios e Limitações:** Desenho pré-experimental sem grupo controle devido ao tamanho reduzido da amostra de alunos em risco de evasão escolar, ausência de significância estatística em comportamentos de inibição e ansiedade, e presença de variáveis intervenientes não medidas.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Melhoria significativa nas inteligências múltiplas (linguística, lógico-matemática, musical, interpessoal e intrapessoal), aumento da inteligência emocional global, redução de comportamentos agressivos e inadequados, aumento de habilidades sociais e engajamento motivacional por meio de TICs.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Desenho pré-experimental sem grupo controle devido ao tamanho reduzido da amostra de alunos em risco de evasão escolar, ausência de significância estatística em comportamentos de inibição e ansiedade, e presença de variáveis intervenientes não medidas.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

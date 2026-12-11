@@ -42,42 +42,37 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Frecuencia de uso de herramientas tecnológicas** | Métrica cuantitativa para medir la disponibilidad y el uso regular (computador, tablet, celular, video beam, televisor, parlantes, internet, software) por parte de docentes y practicantes. | Listas de chequeo en encuestas estructuradas analizadas mediante estadística descriptiva (SPSS) y porcentajes. |
-| **Frecuencia de uso de recursos tecnológicos** | Indicador del tipo de recursos digitales empleados (redes sociales, videos, PowerPoint, páginas web, apps, interactivos, simuladores, LMS). | Listas de chequeo aplicadas a docentes y estudiantes practicantes en encuestas escritas. |
-| **Competencias digitales en los estudiantes** | Nivel de dominio y conocimiento en habilidades digitales como navegar, buscar y seleccionar información, compartir contenido y analizar críticamente contenido digital. | Evaluación porcentual mediante listas de chequeo y análisis cuantitativo. |
-| **Propósitos del uso de las TIC en el aula** | Categorización de los objetivos pedagógicos perseguidos al integrar tecnología (motivación, lúdica, atención, ampliación de conocimiento, personalización). | Preguntas cerradas y abiertas evaluadas mediante estadística descriptiva y análisis de contenido. |
-| **Aportes de las TIC a las Inteligencias Múltiples (IM)** | Percepción cualitativa sobre el impacto de las TIC en el desarrollo de habilidades específicas asociadas a las inteligencias múltiples. | Preguntas abiertas analizadas a través de análisis de contenido discursivo y codificación temática. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Frecuencia de uso de herramientas tecnológicas` | **Frecuencia de uso de herramientas tecnológicas** | - | Métrica cuantitativa para medir la disponibilidad y el uso regular (computador, tablet, celular, video beam, televisor, parlantes, internet, software) por parte de docentes y practicantes. | Listas de chequeo en encuestas estructuradas analizadas mediante estadística descriptiva (SPSS) y porcentajes. | Q1 | Legado (não classificado) | - | - |
+| `Frecuencia de uso de recursos tecnológicos` | **Frecuencia de uso de recursos tecnológicos** | - | Indicador del tipo de recursos digitales empleados (redes sociales, videos, PowerPoint, páginas web, apps, interactivos, simuladores, LMS). | Listas de chequeo aplicadas a docentes y estudiantes practicantes en encuestas escritas. | Q1 | Legado (não classificado) | - | - |
+| `Competencias digitales en los estudiantes` | **Competencias digitales en los estudiantes** | - | Nivel de dominio y conocimiento en habilidades digitales como navegar, buscar y seleccionar información, compartir contenido y analizar críticamente contenido digital. | Evaluación porcentual mediante listas de chequeo y análisis cuantitativo. | Q1 | Legado (não classificado) | - | - |
+| `Propósitos del uso de las TIC en el aula` | **Propósitos del uso de las TIC en el aula** | - | Categorización de los objetivos pedagógicos perseguidos al integrar tecnología (motivación, lúdica, atención, ampliación de conocimiento, personalización). | Preguntas cerradas y abiertas evaluadas mediante estadística descriptiva y análisis de contenido. | Q1 | Legado (não classificado) | - | - |
+| `Aportes de las TIC a las Inteligencias Múltiples (IM)` | **Aportes de las TIC a las Inteligencias Múltiples (IM)** | - | Percepción cualitativa sobre el impacto de las TIC en el desarrollo de habilidades específicas asociadas a las inteligencias múltiples. | Preguntas abiertas analizadas a través de análisis de contenido discursivo y codificación temática. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Aportes de las TIC a las Inteligencias Múltiples (Habilidades lingüísticas y comunicativas)** | Linguística | Uso de videos, cuentos animados y aplicaciones interactivas para incrementar el vocabulario, mejorar la pronunciación, la escritura, la lectura y la comprensión lectora. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Pensamiento lógico-matemático)** | Lógico-Matemática | Empleo de software y recursos interactivos para facilitar el aprendizaje matemático, incrementar la motivación, el razonamiento y el reconocimiento de cantidades y patrones. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Razonamiento espacial y psicomotor)** | Espacial/Visual, Corporal-Cinestésica | Estímulo de la memoria visual, la atención, la coordinación y el desarrollo psicomotor mediante simulaciones y tutoriales para manualidades. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Inteligencia musical)** | Musical | Uso de plataformas como YouTube (canciones, rondas) para fomentar la creatividad, exploración, sensibilidad, escucha activa y coreografías. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Desarrollo de identidad y autonomía personal)** | Intrapersonal | Estimulación de la seguridad, autoexpresión, personalización, responsabilidad, toma de decisiones, reflexión y autoevaluación a través de juegos y videos. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Capacidad de convivencia y relaciones sociales)** | Interpessoal | Fortalecimiento del aprendizaje colaborativo, la interacción social, la comunicación asertiva, la cooperación, la empatía y el liderazgo mediante juegos de mesa digitales y trabajos en grupo. |
-| **Aportes de las TIC a las Inteligencias Múltiples (Reconocimiento de su entorno)** | Naturalista | Fomento de la curiosidad y experiencias enriquecedoras mediante la simulación de contextos reales y educación ambiental. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Frecuencia de uso de herramientas tecnológicas, Frecuencia de uso de recursos tecnológicos** | Reglas de decisión docente basadas en la disponibilidad de infraestructura (estrategias off-line y descargas previas ante la carencia de internet). | Combinación creativa de TIC con recursos tradicionales y adaptación de contenidos para su uso sin conexión a internet (descarga previa de videos de YouTube y juegos). |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso de videos de YouTube (canciones, rondas y cuentos tradicionales)**: Destacados por su alta accesibilidad y por facilitar el aprendizaje, la memorización, la comprensión lectora y el estímulo multisensorial cuando se usan bajo la orientación docente.
 - **Gamificación digital y juegos virtuales**: Estrategia pedagógica efectiva que se adapta al desarrollo cognitivo infantil, transversalizando áreas, estimulando la atención, la motivación y múltiples inteligencias.
 - **Combinación de TIC con recursos tradicionales y actividades off-line**: Mitigación exitosa de la falta de conectividad e infraestructura mediante la creatividad de los docentes en formación, promoviendo habilidades manuales y creativas.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Enriquecimiento del proceso educativo, fomento de la motivación, la lúdica, la atención, el aprendizaje activo y colaborativo, y el desarrollo integral de las inteligencias múltiples y competencias digitales en la educación infantil.
-* **Desafios e Limitações:** Escasez de herramientas y recursos tecnológicos en las aulas, falta de acceso continuo a internet (brecha digital de acceso y uso), bajo nivel de habilidades digitales en algunos docentes, y resistencia institucional o limitaciones de políticas educativas.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Enriquecimiento del proceso educativo, fomento de la motivación, la lúdica, la atención, el aprendizaje activo y colaborativo, y el desarrollo integral de las inteligencias múltiples y competencias digitales en la educación infantil.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Escasez de herramientas y recursos tecnológicos en las aulas, falta de acceso continuo a internet (brecha digital de acceso y uso), bajo nivel de habilidades digitales en algunos docentes, y resistencia institucional o limitaciones de políticas educativas.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

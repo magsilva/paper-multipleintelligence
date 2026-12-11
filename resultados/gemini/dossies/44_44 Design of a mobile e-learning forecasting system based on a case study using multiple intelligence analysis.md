@@ -42,33 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Multiple Intelligence (MI) Exam Score** | Avaliação para determinar o perfil de inteligências múltiplas do aluno (variável dependente). | Questionário aplicado aos estudantes para classificar suas aptidões cognitivas em nove tipos. |
-| **Learner Profile Variables (Sexo, Idade, Ano de Estudo, GPA)** | Atributos demográficos e acadêmicos do perfil do estudante (variáveis independentes). | Registrados no login do sistema e utilizados para mapeamento e modelagem preditiva no Pattern-base. |
-| **Science Technology Test Score (Desempenho Acadêmico)** | Notas obtidas pelos alunos em testes de ciências antes e depois do uso do sistema. | Testes de 25 questões aplicados em grupos experimentais para avaliar o ganho de conhecimento via testes estatísticos t-test pareados. |
-| **Prediction Precision Percentage** | Taxa de acerto dos algoritmos de mineração de dados na previsão da habilidade/perfil do aluno. | Métrica avaliada comparando os algoritmos J48, ID3 e Naïve Bayes. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Multiple Intelligence (MI) Exam Score` | **Multiple Intelligence (MI) Exam Score** | - | Avaliação para determinar o perfil de inteligências múltiplas do aluno (variável dependente). | Questionário aplicado aos estudantes para classificar suas aptidões cognitivas em nove tipos. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista, Existencial | O escore categoriza os alunos em três grandes grupos baseados na Teoria das Inteligências Múltiplas: Grupo Analítico (Lógico-matemática, Musical, Naturalista), Grupo Introspectivo (Intrapessoal, Espacial, Existencial) e Grupo Interativo (Linguística, Interpessoal, Cinestésica), direcionando o conteúdo de estudo de caso adequado. |
+| `Learner Profile Variables (Sexo, Idade, Ano de Estudo, GPA)` | **Learner Profile Variables (Sexo, Idade, Ano de Estudo, GPA)** | - | Atributos demográficos e acadêmicos do perfil do estudante (variáveis independentes). | Registrados no login do sistema e utilizados para mapeamento e modelagem preditiva no Pattern-base. | Q1 | Legado (não classificado) | - | - |
+| `Science Technology Test Score (Desempenho Acadêmico)` | **Science Technology Test Score (Desempenho Acadêmico)** | - | Notas obtidas pelos alunos em testes de ciências antes e depois do uso do sistema. | Testes de 25 questões aplicados em grupos experimentais para avaliar o ganho de conhecimento via testes estatísticos t-test pareados. | Q1 | Legado (não classificado) | - | - |
+| `Prediction Precision Percentage` | **Prediction Precision Percentage** | - | Taxa de acerto dos algoritmos de mineração de dados na previsão da habilidade/perfil do aluno. | Métrica avaliada comparando os algoritmos J48, ID3 e Naïve Bayes. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligence (MI) Exam Score** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista, Existencial | O escore categoriza os alunos em três grandes grupos baseados na Teoria das Inteligências Múltiplas: Grupo Analítico (Lógico-matemática, Musical, Naturalista), Grupo Introspectivo (Intrapessoal, Espacial, Existencial) e Grupo Interativo (Linguística, Interpessoal, Cinestésica), direcionando o conteúdo de estudo de caso adequado. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Learner Profile (GPA, ano de estudo, etc.), Multiple Intelligence Exam Score** | Mineração de dados utilizando os algoritmos de classificação J48, ID3 e Naïve Bayes (com destaque para o J48). | Recomendação e entrega automatizada de conteúdos de aprendizado baseados em estudos de caso adaptados ao perfil de inteligência múltipla do aluno (Analítico, Introspectivo ou Interativo), além do ajuste na extensão da trilha de aprendizagem com base nas notas (trilhas mais curtas para notas mais altas e conteúdo adicional para notas mais baixas). |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Sistema de recomendação de estudos de caso baseados em Inteligências Múltiplas combinado com ajuste dinâmico da trilha de aprendizagem.**: Os estudantes que utilizaram o sistema móvel de e-learning com previsão baseada em MI obtiveram desempenho superior com significância estatística (p < 0.05) em comparação ao sistema tradicional de e-learning em todos os três grupos analisados (ex: Grupo 3 com t = 15.190, p < 0.000). O algoritmo J48 alcançou a maior precisão preditiva, atingindo 88,286%.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Os principais benefícios pedagógicos incluem o direcionamento personalizado de conteúdos de estudos de caso alinhados às aptidões cognitivas dos alunos, resultando em pontuações de testes significativamente maiores. Tecnicamente, o uso de algoritmos de mineração de dados (como J48) permitiu automatizar a classificação e previsão precisa do perfil do estudante em um ambiente móvel.
-* **Desafios e Limitações:** Dificuldade inicial em mapear e identificar cursos e lições de e-learning tradicionais de acordo com a análise de Inteligências Múltiplas devido à grande variedade de conteúdos curriculares.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Os principais benefícios pedagógicos incluem o direcionamento personalizado de conteúdos de estudos de caso alinhados às aptidões cognitivas dos alunos, resultando em pontuações de testes significativamente maiores. Tecnicamente, o uso de algoritmos de mineração de dados (como J48) permitiu automatizar a classificação e previsão precisa do perfil do estudante em um ambiente móvel.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Dificuldade inicial em mapear e identificar cursos e lições de e-learning tradicionais de acordo com a análise de Inteligências Múltiplas devido à grande variedade de conteúdos curriculares.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

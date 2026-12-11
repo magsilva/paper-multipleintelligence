@@ -42,33 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Science Course Attitude Scale (SCAS)** | Escala de 18 itens com 4 subdimensões (atitude em relação aos professores de ciências, à disciplina de ciências, aos benefícios da ciência e aos cientistas) para medir a atitude dos alunos. | Questionário psicométrico aplicado como pré-teste e pós-teste em grupos experimentais e de controle. |
-| **Video Sequences / Comprehension Scores (1 to 8)** | Sequência de pontuações de 1 a 8 atribuídas pelos estudantes aos vídeos de diferentes áreas de aprendizagem, ordenando do vídeo melhor compreendido ao menos compreendido. | Dados de entrada coletados na plataforma web (eduwithai.com) para mapeamento dos perfis de inteligência. |
-| **Multiple Intelligence Scale for Children** | Escala utilizada para determinar o tipo de inteligência dominante dos alunos. | Questionário psicométrico cujos resultados serviram como dados de saída (output) para treinar e validar os modelos de aprendizado de máquina. |
-| **Semi-Structured Interviews** | Entrevistas qualitativas para capturar a percepção, opiniões, vantagens e desvantagens relatadas pelos alunos sobre o ambiente de aprendizagem. | Entrevistas individuais gravadas com 13 alunos do grupo experimental, submetidas à análise de conteúdo. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Science Course Attitude Scale (SCAS)` | **Science Course Attitude Scale (SCAS)** | - | Escala de 18 itens com 4 subdimensões (atitude em relação aos professores de ciências, à disciplina de ciências, aos benefícios da ciência e aos cientistas) para medir a atitude dos alunos. | Questionário psicométrico aplicado como pré-teste e pós-teste em grupos experimentais e de controle. | Q1 | Legado (não classificado) | - | - |
+| `Video Sequences / Comprehension Scores (1 to 8)` | **Video Sequences / Comprehension Scores (1 to 8)** | - | Sequência de pontuações de 1 a 8 atribuídas pelos estudantes aos vídeos de diferentes áreas de aprendizagem, ordenando do vídeo melhor compreendido ao menos compreendido. | Dados de entrada coletados na plataforma web (eduwithai.com) para mapeamento dos perfis de inteligência. | Q1 | Legado (não classificado) | - | - |
+| `Multiple Intelligence Scale for Children` | **Multiple Intelligence Scale for Children** | - | Escala utilizada para determinar o tipo de inteligência dominante dos alunos. | Questionário psicométrico cujos resultados serviram como dados de saída (output) para treinar e validar os modelos de aprendizado de máquina. | Q1 | Legado (não classificado) | - | - |
+| `Semi-Structured Interviews` | **Semi-Structured Interviews** | - | Entrevistas qualitativas para capturar a percepção, opiniões, vantagens e desvantagens relatadas pelos alunos sobre o ambiente de aprendizagem. | Entrevistas individuais gravadas com 13 alunos do grupo experimental, submetidas à análise de conteúdo. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Scale for Children / Video Sequences** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O sistema utiliza as pontuações e escalas para classificar o aluno em uma das 8 inteligências múltiplas de Gardner, direcionando-o para conteúdos e atividades customizadas (vídeos narrativos, quebra-cabeças, jogos, músicas) correspondentes ao seu perfil dominante. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Video Sequences, Multiple Intelligence Scale for Children, Demographic Information** | Sete algoritmos diferentes de aprendizado de máquina (Machine Learning) comparados para prever a inteligência dominante do aluno. | Direcionamento automático do aluno recém-chegado à plataforma (eduwithai.com) para um ambiente de e-learning e conteúdos instrucionais em vídeo e atividades específicos para o seu tipo de inteligência dominante. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Ambiente de e-learning personalizado com vídeos e atividades alinhados às inteligências múltiplas (ex: músicas para inteligência musical, quebra-cabeças e jogos para inteligências visuais/lógicas).**: Aumento relatado pelos alunos em termos de interesse, desejo, curiosidade, motivação e diversão, além da flexibilidade de acessar o conteúdo e repetir as lições a qualquer momento e em qualquer lugar.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Os principais benefícios reportados incluem maior personalização da aprendizagem, facilidade para aprender sem tédio, aprendizado divertido com elementos gamificados (jogos, palavras-cruzadas, testes interativos), flexibilidade temporal e espacial (estudar em qualquer lugar e repetir as aulas quantas vezes desejar), além de aumento na motivação, curiosidade e engajamento dos alunos.
-* **Desafios e Limitações:** Baixa velocidade de internet na escola, limitação do conteúdo a apenas uma unidade/matéria (ciências) e a um único tipo de inteligência por vez (sem acesso livre aos conteúdos das outras inteligências), fadiga ocular devido ao tempo de tela, ausência de um sistema de perguntas e respostas automatizado (como um chatbot) e curta duração da intervenção experimental.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Os principais benefícios reportados incluem maior personalização da aprendizagem, facilidade para aprender sem tédio, aprendizado divertido com elementos gamificados (jogos, palavras-cruzadas, testes interativos), flexibilidade temporal e espacial (estudar em qualquer lugar e repetir as aulas quantas vezes desejar), além de aumento na motivação, curiosidade e engajamento dos alunos.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Baixa velocidade de internet na escola, limitação do conteúdo a apenas uma unidade/matéria (ciências) e a um único tipo de inteligência por vez (sem acesso livre aos conteúdos das outras inteligências), fadiga ocular devido ao tempo de tela, ausência de um sistema de perguntas e respostas automatizado (como um chatbot) e curta duração da intervenção experimental.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

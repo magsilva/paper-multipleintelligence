@@ -42,34 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Whole page fixation duration (W-TFT)** | Total fixation duration on an entire page of the eBook, indicating the maintenance of gaze or attention span (sustained attention). | Coletada por meio de um rastreador ocular (eye tracker TobiiX 120) a 120 Hz enquanto as crianças liam um livro de figuras eletrônico (Mommy, Let’s Go Buy Mung Beans) exibido em tela LCD. |
-| **Initial fixation time on a page (W-FFT)** | Time a participant took to move his/her gaze away from a particular point to other points on a page, revealing attention orientation speed. | Coletada por rastreamento ocular para medir a velocidade de orientação da atenção em relação a estímulos visuais na página inteira. |
-| **Protagonist fixation duration (P-TFT)** | Total fixation duration on a protagonist area, representing sustained attention specifically directed toward characters. | Registrada pelo eye tracker na área de interesse delimitada contendo os personagens principais do livro eletrônico. |
-| **Initial fixation time on a protagonist area (P-FFT)** | First fixation time on a protagonist area, indicating how quickly children orient their attention toward the characters. | Medida através do rastreamento do movimento ocular ao fixar o olhar inicial na região dos protagonistas. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Whole page fixation duration (W-TFT)` | **Whole page fixation duration (W-TFT)** | - | Total fixation duration on an entire page of the eBook, indicating the maintenance of gaze or attention span (sustained attention). | Coletada por meio de um rastreador ocular (eye tracker TobiiX 120) a 120 Hz enquanto as crianças liam um livro de figuras eletrônico (Mommy, Let’s Go Buy Mung Beans) exibido em tela LCD. | Q1 | Legado (não classificado) | Espacial/Visual, Linguística | A duração da fixação visual na página inteira reflete a capacidade de processar informações visuais e narrativas presentes nas ilustrações e textos do livro eletrônico, conectando-se diretamente com as inteligências espacial e linguística estimuladas pelas atividades do aplicativo. |
+| `Initial fixation time on a page (W-FFT)` | **Initial fixation time on a page (W-FFT)** | - | Time a participant took to move his/her gaze away from a particular point to other points on a page, revealing attention orientation speed. | Coletada por rastreamento ocular para medir a velocidade de orientação da atenção em relação a estímulos visuais na página inteira. | Q1 | Legado (não classificado) | - | - |
+| `Protagonist fixation duration (P-TFT)` | **Protagonist fixation duration (P-TFT)** | - | Total fixation duration on a protagonist area, representing sustained attention specifically directed toward characters. | Registrada pelo eye tracker na área de interesse delimitada contendo os personagens principais do livro eletrônico. | Q1 | Legado (não classificado) | Interpessoal, Espacial/Visual | O foco prolongado nas áreas dos protagonistas envolve a interpretação de expressões, ações e interações sociais dos personagens, relacionando-se com a inteligência interpessoal (compreensão dos outros) e espacial. |
+| `Initial fixation time on a protagonist area (P-FFT)` | **Initial fixation time on a protagonist area (P-FFT)** | - | First fixation time on a protagonist area, indicating how quickly children orient their attention toward the characters. | Medida através do rastreamento do movimento ocular ao fixar o olhar inicial na região dos protagonistas. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Whole page fixation duration (W-TFT)** | Espacial/Visual, Linguística | A duração da fixação visual na página inteira reflete a capacidade de processar informações visuais e narrativas presentes nas ilustrações e textos do livro eletrônico, conectando-se diretamente com as inteligências espacial e linguística estimuladas pelas atividades do aplicativo. |
-| **Protagonist fixation duration (P-TFT)** | Interpessoal, Espacial/Visual | O foco prolongado nas áreas dos protagonistas envolve a interpretação de expressões, ações e interações sociais dos personagens, relacionando-se com a inteligência interpessoal (compreensão dos outros) e espacial. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Desempenho nas atividades do aplicativo** | Progressão de dificuldade baseada em regras (sistema dividido em 6 níveis de dificuldade crescentes de nível 1 a 6) e feedback imediato por personagem de desenho animado. | O aplicativo apresenta 27 atividades gamificadas que aumentam progressivamente em habilidade e desafio, oferecendo reforço positivo ou incentivo para tentar novamente caso a tarefa não seja concluída corretamente. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração de jogos sérios baseados na Teoria das Inteligências Múltiplas cobrindo cinco áreas de desenvolvimento (físico-saúde, social, cognitivo/STEMN, linguagem e arte)**: O grupo experimental que utilizou o aplicativo por 12 semanas (duas sessões semanais de 15 minutos) apresentou melhoria estatisticamente significativa na duração da fixação (W-TFT e P-TFT) em comparação ao grupo controle, demonstrando desenvolvimento aprimorado da atenção sustentada.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O uso do aplicativo educacional baseado em jogos sérios promoveu o desenvolvimento da atenção sustentada em crianças pré-escolares de 3 a 4 anos. Do ponto de vista técnico, a interface tátil, os elementos de gamificação (metas claras, feedback imediato, auto-escolha, narrativas e desafios crescentes) e a multimídia interativa aumentaram a motivação, o engajamento e a imersão das crianças.
-* **Desafios e Limitações:** O aplicativo não registrava logs de uso individuais detalhados de como cada criança jogava, o que dificultou a análise de quais atividades específicas atraíram mais as crianças. Além disso, a velocidade de orientação da fixação não apresentou diferença estatística significativa entre os grupos, possivelmente devido ao fato de as páginas mudarem automaticamente a cada 10 segundos. O estudo também carece de medidas de longo prazo.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O uso do aplicativo educacional baseado em jogos sérios promoveu o desenvolvimento da atenção sustentada em crianças pré-escolares de 3 a 4 anos. Do ponto de vista técnico, a interface tátil, os elementos de gamificação (metas claras, feedback imediato, auto-escolha, narrativas e desafios crescentes) e a multimídia interativa aumentaram a motivação, o engajamento e a imersão das crianças.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O aplicativo não registrava logs de uso individuais detalhados de como cada criança jogava, o que dificultou a análise de quais atividades específicas atraíram mais as crianças. Além disso, a velocidade de orientação da fixação não apresentou diferença estatística significativa entre os grupos, possivelmente devido ao fato de as páginas mudarem automaticamente a cada 10 segundos. O estudo também carece de medidas de longo prazo.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

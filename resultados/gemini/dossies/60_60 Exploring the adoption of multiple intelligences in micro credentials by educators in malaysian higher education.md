@@ -42,37 +42,31 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Frequência e Percentual de Indicadores de MI** | Métrica qualitativa baseada na contagem e frequência de uso dos oito indicadores de inteligências múltiplas nas micro-credenciais desenvolvidas pelos educadores. | Entrevistas qualitativas semiestruturadas com 20 educadores, cujos dados foram analisados via software NVivo e codificação temática baseada em Braun e Clarke. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Frequência e Percentual de Indicadores de MI` | **Frequência e Percentual de Indicadores de MI** | - | Métrica qualitativa baseada na contagem e frequência de uso dos oito indicadores de inteligências múltiplas nas micro-credenciais desenvolvidas pelos educadores. | Entrevistas qualitativas semiestruturadas com 20 educadores, cujos dados foram analisados via software NVivo e codificação temática baseada em Braun e Clarke. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Frequência de Indicadores de MI (Verbal/Linguística)** | Linguística | Uso de slides, vídeos gravados, áudios e textos escritos para entrega efetiva de conteúdo e comunicação natural. |
-| **Frequência de Indicadores de MI (Lógico-Matemática)** | Lógico-Matemática | Uso de tabelas, gráficos, diagramas e palavras-cruzadas para atrair a atenção, economizar tempo e reter informações. |
-| **Frequência de Indicadores de MI (Espacial/Visual)** | Espacial/Visual | Uso de quadrinhos, vídeos, diagramas, figuras e ilustrações para ilustrar conceitos e tornar o conteúdo mais interessante. |
-| **Frequência de Indicadores de MI (Musical)** | Musical | Uso de músicas pop, música gravada e trilhas sonoras de fundo para estabelecer o clima, evitar o tédio e engajar os alunos. |
-| **Frequência de Indicadores de MI (Corporal-Cinestésica)** | Corporal-Cinestésica | Uso de linguagem corporal em vídeos de preleção e passeios/trilhas virtuais para apoiar ideias e a compreensão prática. |
-| **Frequência de Indicadores de MI (Interpessoal)** | Interpessoal | Uso de fóruns, trabalhos em grupo e aprendizagem baseada em tarefas para promover colaboração, liderança e pensamento crítico. |
-| **Frequência de Indicadores de MI (Intrapessoal)** | Intrapessoal | Uso de questionários, Kahoot, relatórios curtos, autoavaliações e avaliações por pares para reflexão individual. |
-| **Frequência de Indicadores de MI (Naturalista)** | Naturalista | Uso de ambientes reais e visuais específicos de locais (como shoppings ou trilhas) para dar autenticidade e proximidade ao contexto. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Preferências de Inteligências Múltiplas dos Alunos** | Regras pedagógicas baseadas no Framework OpenCreds e diretrizes da MQA aplicadas na plataforma OpenLearning (learning4life) | Personalização do conteúdo das micro-credenciais integrando múltiplos recursos de mídia e ferramentas digitais alinhados aos oito perfis de inteligência. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração multimodal baseada nas Inteligências Múltiplas em Micro-credenciais**: Os autores relataram que a incorporação de recursos variados (como vídeos explicativos, música, elementos visuais e atividades colaborativas) quebrou a monotonia do ensino virtual, reduziu a fadiga, aumentou o engajamento e promoveu a retenção de informações e o pensamento de ordem superior.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Os principais benefícios pedagógicos incluem a quebra da monotonia no ambiente virtual de aprendizagem, a redução da exaustão dos alunos, o estímulo à aprendizagem ativa e autorregulada, e o suporte a habilidades do século 21 como colaboração, pensamento crítico e criatividade. Tecnicamente, viabilizou o uso eficaz da plataforma OpenLearning (learning4life) para entrega flexível de micro-credenciais.
-* **Desafios e Limitações:** A principal limitação apontada é que o estudo foi conduzido em um contexto específico na Malásia, limitando a generalização dos resultados. Além disso, alguns educadores demonstraram falta de compreensão ou criatividade para integrar certos indicadores (como naturalista e cinestésico) em disciplinas consideradas abstratas.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Os principais benefícios pedagógicos incluem a quebra da monotonia no ambiente virtual de aprendizagem, a redução da exaustão dos alunos, o estímulo à aprendizagem ativa e autorregulada, e o suporte a habilidades do século 21 como colaboração, pensamento crítico e criatividade. Tecnicamente, viabilizou o uso eficaz da plataforma OpenLearning (learning4life) para entrega flexível de micro-credenciais.
+* **Desafios e Limitações Reconhecidos pelos Autores:** A principal limitação apontada é que o estudo foi conduzido em um contexto específico na Malásia, limitando a generalização dos resultados. Além disso, alguns educadores demonstraram falta de compreensão ou criatividade para integrar certos indicadores (como naturalista e cinestésico) em disciplinas consideradas abstratas.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

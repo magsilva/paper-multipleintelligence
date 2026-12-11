@@ -42,33 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Inventory** | Questionário adaptado de Harms (baseado na teoria de Gardner) com 80 itens (10 por tipo de inteligência) avaliado em escala Likert de 5 pontos. | Aplicado via questionário online para determinar os tipos de inteligência dos estudantes, gerando pontuações de 1 a 5 para cada domínio da TIM. |
-| **E-content Type Preferences** | Avaliação da frequência de uso e preferência por 11 tipos diferentes de objetos educacionais digitais em escala de 1 a 5. | Coletada via questionário na primeira etapa para mensurar a importância atribuída pelos alunos a cada formato de conteúdo. |
-| **Student Interaction Logs** | Registros de interações dos alunos com os 11 tipos de e-conteúdos durante o processo educacional no LMS. | Coletados dinamicamente pelo sistema para recalcular os critérios e preferências de forma adaptativa e em tempo real. |
-| **Post-Evaluation Questionnaire (Satisfaction and Effectiveness)** | Questionário Likert de 5 pontos avaliando interesse, motivação, facilidade de aprendizado, diversão e adequação dos conteúdos sequenciados. | Aplicado após o uso do sistema para mensurar a eficácia comparativa entre os métodos FAHP e AHP. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Multiple Intelligence Inventory` | **Multiple Intelligence Inventory** | - | Questionário adaptado de Harms (baseado na teoria de Gardner) com 80 itens (10 por tipo de inteligência) avaliado em escala Likert de 5 pontos. | Aplicado via questionário online para determinar os tipos de inteligência dos estudantes, gerando pontuações de 1 a 5 para cada domínio da TIM. | Q1 | Legado (não classificado) | - | - |
+| `E-content Type Preferences` | **E-content Type Preferences** | - | Avaliação da frequência de uso e preferência por 11 tipos diferentes de objetos educacionais digitais em escala de 1 a 5. | Coletada via questionário na primeira etapa para mensurar a importância atribuída pelos alunos a cada formato de conteúdo. | Q1 | Legado (não classificado) | - | - |
+| `Student Interaction Logs` | **Student Interaction Logs** | - | Registros de interações dos alunos com os 11 tipos de e-conteúdos durante o processo educacional no LMS. | Coletados dinamicamente pelo sistema para recalcular os critérios e preferências de forma adaptativa e em tempo real. | Q1 | Legado (não classificado) | - | - |
+| `Post-Evaluation Questionnaire (Satisfaction and Effectiveness)` | **Post-Evaluation Questionnaire (Satisfaction and Effectiveness)** | - | Questionário Likert de 5 pontos avaliando interesse, motivação, facilidade de aprendizado, diversão e adequação dos conteúdos sequenciados. | Aplicado após o uso do sistema para mensurar a eficácia comparativa entre os métodos FAHP e AHP. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Inventory (Domínios C1 a C8)** | Corporal-Cinestésica, Interpessoal, Intrapessoal, Lógico-Matemática, Musical, Linguística, Espacial/Visual, Naturalista | Os escores obtidos no inventário mapeiam diretamente as preferências dos alunos nas 8 inteligências de Gardner, servindo como critérios principais (main criteria) no modelo de tomada de decisão multicritério para a ordenação de conteúdos. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Multiple Intelligence Inventory, E-content Type Preferences, Student Interaction Logs** | Fuzzy Analytic Hierarchy Process (FAHP) utilizando Números Fuzzy Triangulares (TFNs) e Método de Análise de Extensão de Chang | Sequenciamento e recomendação dinâmica de objetos educacionais (e-contents) integrados via API/plug-in em LMS (como Moodle), apresentando caminhos de aprendizagem personalizados de acordo com os perfis de inteligências múltiplas e interações contínuas dos alunos. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso de FAHP (Fuzzy Analytic Hierarchy Process) para o sequenciamento de e-conteúdos**: Apresentou pesos de critérios mais balanceados (desvio padrão de 0.018 contra 0.081 do AHP tradicional), obteve alta satisfação dos estudantes (84,6% demonstraram interesse) e médias superiores em termos de adequação (4.55/5), diversão (4.36/5), interesse (4.24/5), aumento de motivação (4.13/5) e facilidade de aprendizagem (3.86/5) em comparação ao método AHP.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Do ponto de vista pedagógico, o sistema personalizou o ambiente de aprendizagem alinhando os conteúdos às inteligências múltiplas e preferências dos alunos, gerando aumento significativo na motivação, engajamento, interesse e facilidade de aprendizagem. Do ponto de vista técnico, a abordagem baseada em FAHP permitiu lidar com a imprecisão e a incerteza das preferências humanas (onde estudantes possuem múltiplos tipos de inteligência simultaneamente), automatizando o sequenciamento de e-conteúdos de forma dinâmica e integrável a LMS de código aberto como o Moodle via API.
-* **Desafios e Limitações:** O estudo foi avaliado com um número limitado de alunos (82 estudantes de ensino superior em um único curso), e a comparação foi restrita ao método AHP, sugerindo avaliações futuras com amostras maiores, em diferentes níveis escolares e utilizando outros métodos de tomada de decisão multicritério (como TOPSIS).
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Do ponto de vista pedagógico, o sistema personalizou o ambiente de aprendizagem alinhando os conteúdos às inteligências múltiplas e preferências dos alunos, gerando aumento significativo na motivação, engajamento, interesse e facilidade de aprendizagem. Do ponto de vista técnico, a abordagem baseada em FAHP permitiu lidar com a imprecisão e a incerteza das preferências humanas (onde estudantes possuem múltiplos tipos de inteligência simultaneamente), automatizando o sequenciamento de e-conteúdos de forma dinâmica e integrável a LMS de código aberto como o Moodle via API.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo foi avaliado com um número limitado de alunos (82 estudantes de ensino superior em um único curso), e a comparação foi restrita ao método AHP, sugerindo avaliações futuras com amostras maiores, em diferentes níveis escolares e utilizando outros métodos de tomada de decisão multicritério (como TOPSIS).
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

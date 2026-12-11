@@ -42,40 +42,38 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **NormalTime** | Indica se o estudante passou mais de 2 segundos visualizando o recurso. | Coletado via interações do aluno com o computador, classificado como Sim ou Não com base no tempo limite otimizado. |
-| **LongTime** | Indica se o estudante passou mais de 15 segundos engajado com o recurso. | Coletado via logs de interação do sistema para medir engajamento prolongado, classificado como Sim ou Não. |
-| **FirstChoice** | Indica se o estudante visualizou o recurso em primeiro lugar na unidade. | Registrado pelo histórico de navegação no início de cada unidade de aprendizado (Sim ou Não). |
-| **OnlyOne** | Indica se o recurso foi o único visualizado pelo aluno na unidade. | Extraído dos caminhos de navegação do aluno para identificar exclusividade de uso (Sim ou Não). |
-| **Repeat** | Indica se o aluno visualizou o recurso mais de uma vez. | Rastreado através de revisitas aos painéis de recursos dentro da unidade (Sim ou Não). |
-| **QuestAtt** | Indica se o aluno visualizou o recurso e tentou responder a uma questão interativa. | Cruzamento entre visualização de recursos e tentativas de respostas a perguntas (Sim ou Não). |
-| **QuestRight** | Indica se o aluno visualizou o recurso e acertou a questão interativa. | Cruzamento entre visualização de recursos e acertos nas questões de transferência/avaliação (Sim ou Não). |
-| **Resource** | O tipo de recurso instrucional baseado na Teoria das Inteligências Múltiplas. | Classe alvo mapeada para Verbal/Linguística (VL), Lógico-Matemática (LM), Visual/Espacial (VS) e Musical/Rítmica (MR). |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `NormalTime` | **NormalTime** | - | Indica se o estudante passou mais de 2 segundos visualizando o recurso. | Coletado via interações do aluno com o computador, classificado como Sim ou Não com base no tempo limite otimizado. | Q1 | Legado (não classificado) | - | - |
+| `LongTime` | **LongTime** | - | Indica se o estudante passou mais de 15 segundos engajado com o recurso. | Coletado via logs de interação do sistema para medir engajamento prolongado, classificado como Sim ou Não. | Q1 | Legado (não classificado) | - | - |
+| `FirstChoice` | **FirstChoice** | - | Indica se o estudante visualizou o recurso em primeiro lugar na unidade. | Registrado pelo histórico de navegação no início de cada unidade de aprendizado (Sim ou Não). | Q1 | Legado (não classificado) | - | - |
+| `OnlyOne` | **OnlyOne** | - | Indica se o recurso foi o único visualizado pelo aluno na unidade. | Extraído dos caminhos de navegação do aluno para identificar exclusividade de uso (Sim ou Não). | Q1 | Legado (não classificado) | - | - |
+| `Repeat` | **Repeat** | - | Indica se o aluno visualizou o recurso mais de uma vez. | Rastreado através de revisitas aos painéis de recursos dentro da unidade (Sim ou Não). | Q1 | Legado (não classificado) | - | - |
+| `QuestAtt` | **QuestAtt** | - | Indica se o aluno visualizou o recurso e tentou responder a uma questão interativa. | Cruzamento entre visualização de recursos e tentativas de respostas a perguntas (Sim ou Não). | Q1 | Legado (não classificado) | - | - |
+| `QuestRight` | **QuestRight** | - | Indica se o aluno visualizou o recurso e acertou a questão interativa. | Cruzamento entre visualização de recursos e acertos nas questões de transferência/avaliação (Sim ou Não). | Q1 | Legado (não classificado) | - | - |
+| `Resource` | **Resource** | - | O tipo de recurso instrucional baseado na Teoria das Inteligências Múltiplas. | Classe alvo mapeada para Verbal/Linguística (VL), Lógico-Matemática (LM), Visual/Espacial (VS) e Musical/Rítmica (MR). | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Resource (Verbal/Linguística)** | Linguística | Mede o uso e a preferência por materiais baseados em texto, explicações verbais e leitura. |
-| **Resource (Lógico-Matemática)** | Lógico-Matemática | Mede o uso de recursos focados em raciocínio lógico, números e estruturação sistemática de conceitos científicos. |
-| **Resource (Visual/Espacial)** | Espacial/Visual | Mede a preferência por imagens, diagramas e animações na apresentação de conteúdos. |
-| **Resource (Musical/Rítmica)** | Musical | Mede o engajamento com recursos que utilizam áudio, ritmo e composições sonoras para transmitir o conteúdo. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **NormalTime, LongTime, FirstChoice, OnlyOne, Repeat, QuestAtt, QuestRight** | Classificador Naive Bayes operando online sem informações prévias | Previsão dinâmica no início de cada unidade de aprendizado sobre qual tipo de recurso preferido (baseado em Inteligências Múltiplas) o aluno irá utilizar e personalização da apresentação do material de estudo. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Previsão dinâmica do recurso preferido com base no histórico recente de interações.**: O sistema foi capaz de prever com 75% de acurácia que o aluno utilizaria o recurso predito como preferido. Quando o aluno utilizou o recurso predito, em 78% das vezes ele foi o primeiro a ser visitado.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O estudo demonstrou que é possível modelar características de aprendizagem de forma dinâmica e online sem necessidade de questionários psicométricos prévios e demorados. A acurácia subiu para 84% ao remover outliers (estudantes sem padrões discerníveis), mostrando que perfis baseados na Teoria das Inteligências Múltiplas podem ser efetivamente rastreados por motores preditivos baseados em Naive Bayes.
-* **Desafios e Limitações:** Alguns estudantes apresentaram processos de seleção complexos e sem padrões discerníveis (outliers), tornando difícil prever qual recurso seria escolhido primeiro (acurácia menor para a ordem inicial de visualização em casos específicos). O conjunto de dados por usuário é inicialmente esparso.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O estudo demonstrou que é possível modelar características de aprendizagem de forma dinâmica e online sem necessidade de questionários psicométricos prévios e demorados. A acurácia subiu para 84% ao remover outliers (estudantes sem padrões discerníveis), mostrando que perfis baseados na Teoria das Inteligências Múltiplas podem ser efetivamente rastreados por motores preditivos baseados em Naive Bayes.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Alguns estudantes apresentaram processos de seleção complexos e sem padrões discerníveis (outliers), tornando difícil prever qual recurso seria escolhido primeiro (acurácia menor para a ordem inicial de visualização em casos específicos). O conjunto de dados por usuário é inicialmente esparso.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

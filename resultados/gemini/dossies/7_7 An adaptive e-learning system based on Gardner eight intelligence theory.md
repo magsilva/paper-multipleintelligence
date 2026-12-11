@@ -42,34 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Questionnaire** | Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI. | Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário. |
-| **Achievement Test in Science (Testes Formativos)** | Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência. | Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno. |
-| **Achievement Post-test in Science** | Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação). | Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Multiple Intelligence Questionnaire` | **Multiple Intelligence Questionnaire** | - | Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI. | Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem. |
+| `Achievement Test in Science (Testes Formativos)` | **Achievement Test in Science (Testes Formativos)** | - | Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência. | Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno. | Q1 | Legado (não classificado) | - | - |
+| `Achievement Post-test in Science` | **Achievement Post-test in Science** | - | Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação). | Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Questionnaire** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem. |
-| **Achievement Test in Science** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Avalia o desempenho do aluno após a exposição a cenários de aprendizagem personalizados especificamente para cada uma das 8 inteligências. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Multiple Intelligence Questionnaire** | Atribuição de pesos ponderados às respostas do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do aluno e construir o modelo de usuário. | Apresentação inicial de conteúdos e cenários educacionais (mais de 100 tipos de conteúdos diferenciados) alinhados à primeira prioridade de inteligência do aluno. |
 | **Achievement Test in Science (Testes Formativos)** | Regra de decisão baseada em limiar de pontuação média obtida em três testes progressivos (30 questões no total por prioridade). | Se o limiar for atingido, o sistema confirma o diagnóstico da inteligência; caso contrário, atualiza o modelo do aluno migrando para a próxima prioridade ou selecionando novamente conteúdo da pontuação máxima anterior. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Cenários de aprendizagem diversificados (mais de 100 tipos de conteúdo) adaptados às 8 inteligências (ex: músicas para inteligência musical, animações para visual, arrastar e soltar para cinestésica, fóruns e chats para interpessoal).**: Os estudantes treinados com a estratégia baseada na TIM obtiveram notas significativamente superiores no pós-teste em comparação ao grupo controle (média de 24.45 contra 19 no grupo controle).
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.
-* **Desafios e Limitações:** Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

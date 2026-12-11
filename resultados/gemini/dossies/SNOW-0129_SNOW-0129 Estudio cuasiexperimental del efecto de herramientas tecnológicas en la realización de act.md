@@ -42,32 +42,33 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Test de Inteligencias Múltiples de Gardner** | Cuestionario psicométrico para identificar y organizar las habilidades e inteligencias predominantes de los estudiantes en ocho categorías. | Aplicado a través de cuestionarios presenciales para determinar la inteligencia predominante en cada curso de octavo grado. |
-| **Pretest Actitudinal** | Evaluación diagnóstica previa a la actividad para analizar el nivel de comprensión, motivación y cercanía de los estudiantes hacia los contenidos y las inteligencias evaluadas. | Instrumentos de papel aplicados antes de las dinámicas de clase para medir actitudes basadas en preferencias e intereses. |
-| **Postest / Autoevaluación** | Evaluación formativa posterior a la actividad o dinámica para medir el nivel de comprensión, motivación y participación del alumnado. | Rúbricas de autoevaluación y escalas de valoración conceptual (desde 'Por lograr' hasta 'Logrado con excelencia') aplicadas al finalizar las clases. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Test de Inteligencias Múltiples de Gardner` | **Test de Inteligencias Múltiples de Gardner** | - | Cuestionario psicométrico para identificar y organizar las habilidades e inteligencias predominantes de los estudiantes en ocho categorías. | Aplicado a través de cuestionarios presenciales para determinar la inteligencia predominante en cada curso de octavo grado. | Q1 | Legado (não classificado) | Musical/Rítmica, Corporal/Kinestésica, Interpersonal, Intrapersonal, Verbal/Linguística, Lógico-Matemática, Visual/Espacial | Permitió mapear directamente el perfil cognitivo y las preferencias de los estudiantes para categorizarlos en las tipologías teóricas de Howard Gardner. |
+| `Pretest Actitudinal` | **Pretest Actitudinal** | - | Evaluación diagnóstica previa a la actividad para analizar el nivel de comprensión, motivación y cercanía de los estudiantes hacia los contenidos y las inteligencias evaluadas. | Instrumentos de papel aplicados antes de las dinámicas de clase para medir actitudes basadas en preferencias e intereses. | Q1 | Legado (não classificado) | - | - |
+| `Postest / Autoevaluación` | **Postest / Autoevaluación** | - | Evaluación formativa posterior a la actividad o dinámica para medir el nivel de comprensión, motivación y participación del alumnado. | Rúbricas de autoevaluación y escalas de valoración conceptual (desde 'Por lograr' hasta 'Logrado con excelencia') aplicadas al finalizar las clases. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Test de Inteligencias Múltiples de Gardner** | Musical/Rítmica, Corporal/Kinestésica, Interpersonal, Intrapersonal, Verbal/Linguística, Lógico-Matemática, Visual/Espacial | Permitió mapear directamente el perfil cognitivo y las preferencias de los estudiantes para categorizarlos en las tipologías teóricas de Howard Gardner. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Test de Inteligencias Múltiples de Gardner** | Selección de aplicaciones tecnológicas basadas en el perfil de inteligencia predominante del grupo (Lingoclip para inteligencia musical y Wordwall para kinestésica) | Diseño e implementación de clases de inglés interactivas con TIC adaptadas al estímulo de la inteligencia musical o kinestésica frente a grupos de control con métodos tradicionales. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso de la aplicación digital 'Lingoclip' combinada con actividades de la inteligencia musical**: Los estudiantes alcanzaron el criterio óptimo ('LE - logrado con excelencia') debido a una comprensión más amplia de los ritmos, vocabulario y pronunciación, impulsada por el interés en las herramientas tecnológicas.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** El uso integrado de TIC y actividades alineadas con las inteligencias múltiples favoreció significativamente la motivación, la participación activa y la comprensión de los contenidos de inglés, generando aprendizajes más significativos en comparación con los métodos tradicionales sin tecnología.
-* **Desafios e Limitações:** Limitaciones teóricas por escasez de estudios previos en el contexto chileno, barreras burocráticas institucionales para la aplicación de instrumentos de evaluación y la marcada diferencia de recursos socioeconómicos y tecnológicos entre establecimientos públicos y privados.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** El uso integrado de TIC y actividades alineadas con las inteligencias múltiples favoreció significativamente la motivación, la participación activa y la comprensión de los contenidos de inglés, generando aprendizajes más significativos en comparación con los métodos tradicionales sin tecnología.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Limitaciones teóricas por escasez de estudios previos en el contexto chileno, barreras burocráticas institucionales para la aplicación de instrumentos de evaluación y la marcada diferencia de recursos socioeconómicos y tecnológicos entre establecimientos públicos y privados.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

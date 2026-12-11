@@ -42,32 +42,32 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Test** | Avaliação para identificar as tendências de inteligências múltiplas dominantes dos alunos (8 inteligências de Gardner). | Questionário psicométrico aplicado para classificar os estudantes de acordo com suas dominâncias de inteligência. |
-| **Physics Force and Motion Concept Test** | Teste tópico cobrindo 12 sub tópicos de força e movimento, compreendendo 20 questões objetivas e 3 questões subjetivas estruturadas (total de 40 marcas). | Testes de conhecimento aplicados em três momentos (Pré-teste, Pós-teste e Pós-teste II) para medir o desempenho e retenção da aprendizagem. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Multiple Intelligence Test` | **Multiple Intelligence Test** | - | Avaliação para identificar as tendências de inteligências múltiplas dominantes dos alunos (8 inteligências de Gardner). | Questionário psicométrico aplicado para classificar os estudantes de acordo com suas dominâncias de inteligência. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapersonal, Naturalista | Mapeia diretamente as oito dimensões da Teoria das Inteligências Múltiplas, permitindo correlacionar a dominância de cada aluno com o desempenho nas atividades online de física. |
+| `Physics Force and Motion Concept Test` | **Physics Force and Motion Concept Test** | - | Teste tópico cobrindo 12 sub tópicos de força e movimento, compreendendo 20 questões objetivas e 3 questões subjetivas estruturadas (total de 40 marcas). | Testes de conhecimento aplicados em três momentos (Pré-teste, Pós-teste e Pós-teste II) para medir o desempenho e retenção da aprendizagem. | Q1 | Legado (não classificado) | Lógico-Matemática, Interpessoal, Intrapersonal, Espacial/Visual, Linguística, Corporal-Cinestésica, Musical, Naturalista | Avalia o ganho cognitivo em conceitos de força e movimento, cujos resultados foram cruzados com os perfis de inteligência múltipla para identificar quais grupos obtiveram melhor desempenho. |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligence Test** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapersonal, Naturalista | Mapeia diretamente as oito dimensões da Teoria das Inteligências Múltiplas, permitindo correlacionar a dominância de cada aluno com o desempenho nas atividades online de física. |
-| **Physics Force and Motion Concept Test** | Lógico-Matemática, Interpessoal, Intrapersonal, Espacial/Visual, Linguística, Corporal-Cinestésica, Musical, Naturalista | Avalia o ganho cognitivo em conceitos de força e movimento, cujos resultados foram cruzados com os perfis de inteligência múltipla para identificar quais grupos obtiveram melhor desempenho. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Multiple Intelligence Test** | Abordagem baseada em regras de design instrucional integrando múltiplas inteligências e construtivismo para o uso de ferramentas online variadas. | Utilização de ferramentas diversificadas como Khan Academy, simulações Phet, Physlet, TinkerCad e WhatsApp para estimular diferentes perfis de inteligência de forma simultânea e centrada no aluno. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração de mídias interativas, simulações (Phet e Physlet) e design de carros aerodinâmicos (TinkerCad) combinados com discussões via WhatsApp**: Aumento significativo no desempenho geral dos alunos (médias subiram de 42.00 no pré-teste para 57.33 no pós-teste e 60.36 no pós-teste II), com destaque estatístico para os grupos com inteligências Lógico-Matemática, Interpessoal e Intrapersonal.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Melhoria significativa na retenção de conhecimento a longo prazo (após 6 semanas), redução da passividade dos alunos em sala de aula, maior engajamento em discussões colaborativas e aumento da autonomia e auto-direção na aprendizagem de física.
-* **Desafios e Limitações:** Dificuldade em estabelecer um grupo de controle perfeitamente balanceado devido à heterogeneidade inicial dos níveis de conhecimento dos estudantes, além do tamanho amostral limitado a uma única turma de 30 alunos.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Melhoria significativa na retenção de conhecimento a longo prazo (após 6 semanas), redução da passividade dos alunos em sala de aula, maior engajamento em discussões colaborativas e aumento da autonomia e auto-direção na aprendizagem de física.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Dificuldade em estabelecer um grupo de controle perfeitamente balanceado devido à heterogeneidade inicial dos níveis de conhecimento dos estudantes, além do tamanho amostral limitado a uma única turma de 30 alunos.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

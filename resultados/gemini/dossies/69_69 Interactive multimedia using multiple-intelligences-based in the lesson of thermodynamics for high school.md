@@ -42,34 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Expert Validation Result (EVR)** | Métrica baseada em avaliação por especialistas para mensurar a validade do material instrucional. | Formulário de validação do tipo Likert preenchido por 3 especialistas focando em conteúdo e layout. |
-| **Student Response Questionnaire (Practicality)** | Métrica para avaliar a praticidade do ambiente de multimídia interativa sob a perspectiva dos alunos. | Questionários aplicados nos estágios de avaliação one-to-one e small group usando escala Likert. |
-| **Learning Outcome Test (N-gain)** | Métrica de ganho normalizado (N-gain) para mensurar a efetividade do aprendizado comparando pré-teste e pós-teste. | Testes de conhecimento aplicados antes e depois da instrução em sala de aula (field test). |
-| **Multiple Intelligences Test Score** | Inventário para identificar o tipo de inteligência dominante de cada estudante segundo a Teoria das Inteligências Múltiplas. | Teste diagnóstico aplicado aos estudantes antes da instrução para mapear perfis dominantes. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Expert Validation Result (EVR)` | **Expert Validation Result (EVR)** | - | Métrica baseada em avaliação por especialistas para mensurar a validade do material instrucional. | Formulário de validação do tipo Likert preenchido por 3 especialistas focando em conteúdo e layout. | Q1 | Legado (não classificado) | - | - |
+| `Student Response Questionnaire (Practicality)` | **Student Response Questionnaire (Practicality)** | - | Métrica para avaliar a praticidade do ambiente de multimídia interativa sob a perspectiva dos alunos. | Questionários aplicados nos estágios de avaliação one-to-one e small group usando escala Likert. | Q1 | Legado (não classificado) | - | - |
+| `Learning Outcome Test (N-gain)` | **Learning Outcome Test (N-gain)** | - | Métrica de ganho normalizado (N-gain) para mensurar a efetividade do aprendizado comparando pré-teste e pós-teste. | Testes de conhecimento aplicados antes e depois da instrução em sala de aula (field test). | Q1 | Legado (não classificado) | - | - |
+| `Multiple Intelligences Test Score` | **Multiple Intelligences Test Score** | - | Inventário para identificar o tipo de inteligência dominante de cada estudante segundo a Teoria das Inteligências Múltiplas. | Teste diagnóstico aplicado aos estudantes antes da instrução para mapear perfis dominantes. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual | O teste mapeou o perfil da turma (84% visual-spatial, 10% verbal-linguistic, 6% logical-mathematical), direcionando o foco do desenvolvimento da multimídia interativa para atender a essas três inteligências predominantes. |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Multiple Intelligences Test Score** | Linguística, Lógico-Matemática, Espacial/Visual | O teste mapeou o perfil da turma (84% visual-spatial, 10% verbal-linguistic, 6% logical-mathematical), direcionando o foco do desenvolvimento da multimídia interativa para atender a essas três inteligências predominantes. |
-| **Learning Outcome Test (N-gain por grupo de inteligência)** | Lógico-Matemática, Espacial/Visual, Linguística | O desempenho no ganho de aprendizagem (N-gain) foi segregado por inteligência dominante, revelando que o grupo lógico-matemático obteve o maior ganho (0.49), seguido pelo visual-spatial (0.37) e verbal-linguistic (0.28). |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Multiple Intelligences Test Score** | Regra de decisão baseada na identificação do perfil de inteligência predominante do aluno através de teste diagnóstico. | Apresentação de materiais diversificados no software (gráficos, animações, textos e laboratório virtual) permitindo que os estudantes operem os conteúdos de termodinâmica de acordo com sua inteligência dominante ou preferência. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração de múltiplos recursos visuais, simulações, laboratório virtual interativo e textos explicativos adaptados aos perfis visual, lógico e verbal.**: O estudo comprovou ganho de aprendizagem efetivo (N-gain médio de 0.37, categorizado como médio), destacando maior eficácia para estudantes com inteligência lógico-matemática (N-gain 0.49) e espacial-visual (0.37), além de índices de praticidade superiores a 90%.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O ambiente multimídia interativo baseado em inteligências múltiplas promoveu aprendizagem centrada no aluno, permitiu flexibilidade e repetição para consolidação de conceitos complexos de termodinâmica, integrou um laboratório virtual interativo para visualização de estados gasosos e gerou avaliações instantâneas de desempenho.
-* **Desafios e Limitações:** O uso do sistema é limitado a escolas que possuem infraestrutura de computadores adequada, e apresentou dificuldades de uso por alunos não familiarizados com a operação de computadores.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O ambiente multimídia interativo baseado em inteligências múltiplas promoveu aprendizagem centrada no aluno, permitiu flexibilidade e repetição para consolidação de conceitos complexos de termodinâmica, integrou um laboratório virtual interativo para visualização de estados gasosos e gerou avaliações instantâneas de desempenho.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O uso do sistema é limitado a escolas que possuem infraestrutura de computadores adequada, e apresentou dificuldades de uso por alunos não familiarizados com a operação de computadores.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

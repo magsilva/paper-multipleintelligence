@@ -42,55 +42,52 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Att01_t** | Tempo gasto na resolução de conceitos e soluções de problemas em tarefas (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att01_n** | Número de acessos para resolver conceitos e soluções de problemas em tarefas (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att02_t** | Tempo gasto interagindo para desenvolver modelos e soluções de resolução de problemas em fóruns. | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att02_n** | Número de acessos de interação para desenvolver modelos e soluções de resolução de problemas em fóruns. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att03_t** | Tempo gasto estudando o aprofundamento do material (Book/Material). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att03_n** | Número de acessos no aprofundamento do material de aprendizagem. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att04_t** | Tempo gasto estudando/lendo o guia de estudo e acessando arquivos de áudio (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att04_n** | Número de acessos estudando/lendo guias de estudo e arquivos de áudio. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att05_t** | Tempo gasto aprendendo materiais em formatos ppt e pdf (Folder/Material). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att05_n** | Número de acessos aos materiais de aprendizagem em formatos ppt e pdf. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att06_t** | Tempo gasto interagindo e engajando em atividades de simulação de aprendizagem (Fórum, OU Blog, Questionário). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att06_n** | Número de pontos de acesso interagindo e engajando em atividades de simulação. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att07_t** | Tempo gasto estudando e acessando gravações de aulas (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att07_n** | Número de acessos para estudar e acessar gravações de aulas. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att08_t** | Tempo gasto engajando em colaboração e discussão explorando causas de problemas (Fórum). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att08_n** | Quantidade de acessos à colaboração e discussão para explorar as causas do problema. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att09_t** | Tempo gasto estudando resultados de discussões e reforço da aprendizagem (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att09_n** | Quantidade de acessos ao aprendizado a partir de discussões e reforço da aprendizagem. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att10_t** | Tempo dedicado a finalizar tarefas, criar planos de ação e reflexão (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att10_n** | Número de atividades de acesso para conclusão de tarefas e criação de planos de ação e reflexões. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
-| **Att11_t** | Tempo gasto em autoavaliação (UO Blog). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). |
-| **Att11_n** | Número de vezes realizando atividades de autoavaliação. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Att01_t` | **Att01_t** | - | Tempo gasto na resolução de conceitos e soluções de problemas em tarefas (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att01_n` | **Att01_n** | - | Número de acessos para resolver conceitos e soluções de problemas em tarefas (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att02_t` | **Att02_t** | - | Tempo gasto interagindo para desenvolver modelos e soluções de resolução de problemas em fóruns. | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att02_n` | **Att02_n** | - | Número de acessos de interação para desenvolver modelos e soluções de resolução de problemas em fóruns. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att03_t` | **Att03_t** | - | Tempo gasto estudando o aprofundamento do material (Book/Material). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att03_n` | **Att03_n** | - | Número de acessos no aprofundamento do material de aprendizagem. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att04_t` | **Att04_t** | - | Tempo gasto estudando/lendo o guia de estudo e acessando arquivos de áudio (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att04_n` | **Att04_n** | - | Número de acessos estudando/lendo guias de estudo e arquivos de áudio. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att05_t` | **Att05_t** | - | Tempo gasto aprendendo materiais em formatos ppt e pdf (Folder/Material). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att05_n` | **Att05_n** | - | Número de acessos aos materiais de aprendizagem em formatos ppt e pdf. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att06_t` | **Att06_t** | - | Tempo gasto interagindo e engajando em atividades de simulação de aprendizagem (Fórum, OU Blog, Questionário). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att06_n` | **Att06_n** | - | Número de pontos de acesso interagindo e engajando em atividades de simulação. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att07_t` | **Att07_t** | - | Tempo gasto estudando e acessando gravações de aulas (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att07_n` | **Att07_n** | - | Número de acessos para estudar e acessar gravações de aulas. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att08_t` | **Att08_t** | - | Tempo gasto engajando em colaboração e discussão explorando causas de problemas (Fórum). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att08_n` | **Att08_n** | - | Quantidade de acessos à colaboração e discussão para explorar as causas do problema. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att09_t` | **Att09_t** | - | Tempo gasto estudando resultados de discussões e reforço da aprendizagem (URL). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att09_n` | **Att09_n** | - | Quantidade de acessos ao aprendizado a partir de discussões e reforço da aprendizagem. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att10_t` | **Att10_t** | - | Tempo dedicado a finalizar tarefas, criar planos de ação e reflexão (Assignment). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att10_n` | **Att10_n** | - | Número de atividades de acesso para conclusão de tarefas e criação de planos de ação e reflexões. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
+| `Att11_t` | **Att11_t** | - | Tempo gasto em autoavaliação (UO Blog). | Coletado a partir de logs de atividades do LMS Moodle (tempo de interação). | Q1 | Legado (não classificado) | - | - |
+| `Att11_n` | **Att11_n** | - | Número de vezes realizando atividades de autoavaliação. | Coletado a partir de logs de atividades do LMS Moodle (frequência de acesso). | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Att01_t, Att01_n, Att02_t, Att02_n** | Lógico-Matemática | Mapeadas para a inteligência lógico-matemática pois envolvem resolução de problemas, raciocínio quantitativo e modelagem em tarefas e fóruns. |
-| **Att03_t, Att03_n, Att04_t, Att04_n** | Verbal-Linguistic | Mapeadas para a inteligência verbal-linguística através do estudo de materiais aprofundados, leitura de guias de estudo e acesso a conteúdos textuais e de áudio. |
-| **Att05_t, Att05_n, Att06_t, Att06_n, Att07_t, Att07_n** | Espacial/Visual | Mapeadas para a inteligência visual-espacial medindo o tempo e acessos a materiais em PDF/PPT, simulações de aprendizagem e gravações visuais. |
-| **Att08_t, Att08_n, Att09_t, Att09_n** | Interpessoal | Mapeadas para a inteligência interpessoal por meio da interação em fóruns de colaboração, discussão em grupo e estudo conjunto de resultados. |
-| **Att10_t, Att10_n, Att11_t, Att11_n** | Intrapersonal | Mapeadas para a inteligência intrapersonal através de atividades de planejamento individual, reflexão, conclusão de tarefas próprias e autoavaliação em blogs. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Att01_t a Att11_n (Dados de log do LMS com 22 atributos)** | Support Vector Machine (SVM) com kernel Radial (RBF), validado por 10-fold cross-validation e balanceado com Random Oversampling | Detecção e classificação automática do estilo de aprendizagem baseado em Inteligências Múltiplas do aluno no ambiente LMS para predição da inteligência dominante. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso do algoritmo SVM com Kernel Radial (RBF) combinado com técnicas de Random Oversampling**: Atingiu uma acurácia de classificação de 83.64%, superando outros kernels como Polynomial (72.20%), Anova (64.70%), Epachnenikov (82.65%), Dot (40.83%) e Multiquadric (22.27%).
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O estudo propõe com sucesso um modelo baseado em dados (data-driven) extraídos de logs do Moodle para detectar estilos de aprendizagem de inteligências múltiplas sem depender exclusivamente de questionários tradicionais, superando limitações de acurácia prévias na literatura para a Teoria das Inteligências Múltiplas em e-learning.
-* **Desafios e Limitações:** O dataset inicial apresentava desbalanceamento severo entre as classes (ex. 21 instâncias para intrapersonal contra apenas 6 para visual) e o tamanho da amostra (66 estudantes) ainda é considerado pequeno, exigindo técnicas de amostragem sintética (oversampling) e testes rigorosos para evitar overfitting.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O estudo propõe com sucesso um modelo baseado em dados (data-driven) extraídos de logs do Moodle para detectar estilos de aprendizagem de inteligências múltiplas sem depender exclusivamente de questionários tradicionais, superando limitações de acurácia prévias na literatura para a Teoria das Inteligências Múltiplas em e-learning.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O dataset inicial apresentava desbalanceamento severo entre as classes (ex. 21 instâncias para intrapersonal contra apenas 6 para visual) e o tamanho da amostra (66 estudantes) ainda é considerado pequeno, exigindo técnicas de amostragem sintética (oversampling) e testes rigorosos para evitar overfitting.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

@@ -42,32 +42,33 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Intentos incorrectos necessários para resolver um problema** | Métrica que quantifica o número de vezes que um estudante erra antes de conseguir solucionar com sucesso um exercício de programação. | Monitorada e coletada por meio de logs do sistema durante a resolução de 10 exercícios práticos ao longo de um semestre, servindo como critério de sucesso e eficácia da instrução. |
-| **Perfil de estilos de aprendizagem e tipos de inteligência** | Identificação das preferências cognitivas e dos tipos predominantes de inteligência de acordo com a Teoria das Inteligências Múltiplas. | Coletada através de questionários iniciais aplicados aos estudantes no registro da plataforma (cuestionario de estilos de aprendizaje e cuestionario de tipos de inteligencia). |
-| **Interações dos estudantes na plataforma (Trazas de uso)** | Registro de atividades como leitura de documentação, realização de tarefas, download de arquivos, participação em fóruns, chats e redes sociais. | Coletada por meio de rastreamento de interações (logs do sistema) para alimentar o modelo do aluno e o mapa dinâmico. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Intentos incorrectos necessários para resolver um problema` | **Intentos incorrectos necessários para resolver um problema** | - | Métrica que quantifica o número de vezes que um estudante erra antes de conseguir solucionar com sucesso um exercício de programação. | Monitorada e coletada por meio de logs do sistema durante a resolução de 10 exercícios práticos ao longo de um semestre, servindo como critério de sucesso e eficácia da instrução. | Q1 | Legado (não classificado) | - | - |
+| `Perfil de estilos de aprendizagem e tipos de inteligência` | **Perfil de estilos de aprendizagem e tipos de inteligência** | - | Identificação das preferências cognitivas e dos tipos predominantes de inteligência de acordo com a Teoria das Inteligências Múltiplas. | Coletada através de questionários iniciais aplicados aos estudantes no registro da plataforma (cuestionario de estilos de aprendizaje e cuestionario de tipos de inteligencia). | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O sistema utiliza o questionário de tipos de inteligência para mapear o perfil do aluno e gerar um mapa dinâmico de inteligências múltiplas baseado em conceitos, direcionando recursos multimídia ou colaborativos adequados às inteligências predominantes de cada estudante. |
+| `Interações dos estudantes na plataforma (Trazas de uso)` | **Interações dos estudantes na plataforma (Trazas de uso)** | - | Registro de atividades como leitura de documentação, realização de tarefas, download de arquivos, participação em fóruns, chats e redes sociais. | Coletada por meio de rastreamento de interações (logs do sistema) para alimentar o modelo do aluno e o mapa dinâmico. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Perfil de estilos de aprendizagem e tipos de inteligência** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O sistema utiliza o questionário de tipos de inteligência para mapear o perfil do aluno e gerar um mapa dinâmico de inteligências múltiplas baseado em conceitos, direcionando recursos multimídia ou colaborativos adequados às inteligências predominantes de cada estudante. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Perfil de estilos de aprendizagem e tipos de inteligência, Interações dos estudantes na plataforma** | Técnicas de mineração de dados, redes neurale e sistemas híbridos de inteligência artificial com base de conhecimento em regras | O modelo do tutor seleciona o método pedagógico de ensino adaptativo, sequencia os recursos ou objetos de aprendizagem adequados e define o modo de apresentação (recursos multimídia ou colaborativos) para planejar a rota ótima de aprendizagem. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Seleção dinâmica do método pedagógico e sequenciamento de recursos com base nas Inteligências Múltiplas e no desempenho do aluno**: O grupo experimental exposto ao STI adaptativo necessitou, em média, de um menor número de intentos incorrectos para solucionar os problemas em comparação ao grupo de controle, comprovado estatisticamente pelo teste U de Mann-Whitney (rejeitando a hipótese de igualdade de médias).
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O STI proporcionou ensino personalizado, maior flexibilidade e adaptação a novos domínios, auxiliando a potenciar as inteligências dos estudantes, a capacidade criativa e a diminuição de erros na resolução de problemas de Programação Orientada a Objetos.
-* **Desafios e Limitações:** Participação colaborativa deficiente relatada pelos sujeitos, reticência por parte dos professores em relação ao uso de STI, e falta de habilidades para o trabalho em equipe por parte de alguns docentes.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O STI proporcionou ensino personalizado, maior flexibilidade e adaptação a novos domínios, auxiliando a potenciar as inteligências dos estudantes, a capacidade criativa e a diminuição de erros na resolução de problemas de Programação Orientada a Objetos.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Participação colaborativa deficiente relatada pelos sujeitos, reticência por parte dos professores em relação ao uso de STI, e falta de habilidades para o trabalho em equipe por parte de alguns docentes.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

@@ -42,33 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Ease of Use** | Mede a percepção dos educadores sobre a facilidade de utilização das ferramentas de ensino online e o acesso simplificado às atividades via internet. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). |
-| **Enjoyment** | Mede o nível de prazer, empolgação e satisfação dos educadores ao utilizarem as ferramentas de ensino online em sala de aula. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). |
-| **Usefulness** | Mede a percepção de utilidade e valor prático das ferramentas no apoio e aprimoramento do processo de ensino e aprendizagem. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). |
-| **Self-Confidence** | Mede o aumento da autoconfiança e da motivação dos educadores para lecionar e adotar abordagens inovadoras. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Ease of Use` | **Ease of Use** | - | Mede a percepção dos educadores sobre a facilidade de utilização das ferramentas de ensino online e o acesso simplificado às atividades via internet. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). | Q1 | Legado (não classificado) | - | - |
+| `Enjoyment` | **Enjoyment** | - | Mede o nível de prazer, empolgação e satisfação dos educadores ao utilizarem as ferramentas de ensino online em sala de aula. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). | Q1 | Legado (não classificado) | - | - |
+| `Usefulness` | **Usefulness** | - | Mede a percepção de utilidade e valor prático das ferramentas no apoio e aprimoramento do processo de ensino e aprendizagem. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). | Q1 | Legado (não classificado) | - | - |
+| `Self-Confidence` | **Self-Confidence** | - | Mede o aumento da autoconfiança e da motivação dos educadores para lecionar e adotar abordagens inovadoras. | Questionário de Pesquisa de Motivação aplicado a 20 lecionadores de Politécnicos da Malásia (escala Likert). | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Ease of Use, Enjoyment, Usefulness, Self-Confidence** | Interpessoal | As métricas avaliam o impacto das ferramentas On-MITT focadas em atividades colaborativas e de interação social (como o método Jigsaw, whiteboards e sticky notes), que atendem diretamente a alunos e professores com forte inteligência interpessoal, promovendo empatia, comunicação e trabalho em grupo. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Número de grupos ou número de estudantes** | Regra de decisão e algoritmo de divisão automatizada de grupos a partir de parâmetros inseridos pelo educador. | O sistema divide automaticamente os estudantes em grupos colaborativos para a realização da atividade Jigsaw e disponibiliza ferramentas específicas (quadro branco online e notas adesivas) alinhadas às necessidades de interação interpessoal. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Módulo Interpessoal com ferramentas de colaboração em tempo real (Jigsaw, Online Whiteboard e Online Sticky Notes)**: Os testes com 20 lecionadores demonstraram altos índices médios de aprovação em facilidade de uso (média de até 4.48), empolgação/enjoyment (média de até 4.76), utilidade (média de até 4.67) e autoconfiança (média de até 4.71), comprovando que a ferramenta apoia efetivamente a prática pedagógica voltada para a inteligência interpessoal.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O On-MITT facilitou a preparação de e-conteúdos por educadores com conhecimentos mínimos de TI, promoveu atividades centradas no aluno, estimulou a aprendizagem cooperativa e colaborativa (método Jigsaw, quadros brancos em tempo real e notas adesivas), e aumentou significativamente a motivação, o engajamento e a autoconfiança dos docentes.
-* **Desafios e Limitações:** O escopo do estudo inicial do protótipo limitou-se estritamente às atividades de inteligência interpessoal, necessitando de expansão futura para contemplar as demais inteligências múltiplas de Gardner.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O On-MITT facilitou a preparação de e-conteúdos por educadores com conhecimentos mínimos de TI, promoveu atividades centradas no aluno, estimulou a aprendizagem cooperativa e colaborativa (método Jigsaw, quadros brancos em tempo real e notas adesivas), e aumentou significativamente a motivação, o engajamento e a autoconfiança dos docentes.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O escopo do estudo inicial do protótipo limitou-se estritamente às atividades de inteligência interpessoal, necessitando de expansão futura para contemplar as demais inteligências múltiplas de Gardner.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

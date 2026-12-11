@@ -42,34 +42,35 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Perfil de Inteligências Múltiplas (MIDAS)** | Avaliação das oito inteligências múltiplas de Howard Gardner (Linguística, Lógico-Matemática, Espacial, Musical, Cinestésica, Interpessoal, Intrapessoal e Naturalista). | Questionário psicométrico (MIDAS) com 119 questões de múltipla escolha respondidas diretamente pelos alunos. |
-| **Taxonomia de Bloom para Objetivos de Aprendizagem** | Classificação dos níveis cognitivos das tarefas de aprendizagem (Conhecimento, Compreensão, Aplicação, Análise, Síntese e Avaliação). | Combinada com a teoria das inteligências múltiplas para definir verbos de ação e classificar tarefas de aprendizagem. |
-| **Matriz de Incidência Aluno-Tarefa (LT)** | Métrica binária indicando se um aluno possui a capacidade mínima exigida para realizar uma determinada tarefa de aprendizagem. | Derivada da combinação da matriz de inteligência do aluno e da matriz de requisitos da tarefa (valor 1 se apto, 0 caso contrário). |
-| **Matriz de Inteligência Aluno-Tarefa (LTI)** | Pontuação exata da inteligência utilizada por um aluno específico para concluir uma tarefa de aprendizagem específica. | Calculada com base nas pontuações normalizadas do MIDAS e utilizada na função objetivo de alocação. |
-| **Função de Aptidão (Fitness Function)** | Avaliação da taxa de contribuição dos alunos do mesmo grupo para uma tarefa em comparação com outros grupos. | Utilizada no algoritmo genético para equilibrar a inteligência entre diferentes grupos realizando a mesma atividade de aprendizagem. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Perfil de Inteligências Múltiplas (MIDAS)` | **Perfil de Inteligências Múltiplas (MIDAS)** | - | Avaliação das oito inteligências múltiplas de Howard Gardner (Linguística, Lógico-Matemática, Espacial, Musical, Cinestésica, Interpessoal, Intrapessoal e Naturalista). | Questionário psicométrico (MIDAS) com 119 questões de múltipla escolha respondidas diretamente pelos alunos. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapersonal, Naturalista | Mapeia diretamente as pontuações dos alunos em cada um dos 8 domínios da teoria de Gardner, servindo de base para a criação de grupos heterogêneos equilibrados. |
+| `Taxonomia de Bloom para Objetivos de Aprendizagem` | **Taxonomia de Bloom para Objetivos de Aprendizagem** | - | Classificação dos níveis cognitivos das tarefas de aprendizagem (Conhecimento, Compreensão, Aplicação, Análise, Síntese e Avaliação). | Combinada com a teoria das inteligências múltiplas para definir verbos de ação e classificar tarefas de aprendizagem. | Q1 | Legado (não classificado) | - | - |
+| `Matriz de Incidência Aluno-Tarefa (LT)` | **Matriz de Incidência Aluno-Tarefa (LT)** | - | Métrica binária indicando se um aluno possui a capacidade mínima exigida para realizar uma determinada tarefa de aprendizagem. | Derivada da combinação da matriz de inteligência do aluno e da matriz de requisitos da tarefa (valor 1 se apto, 0 caso contrário). | Q1 | Legado (não classificado) | - | - |
+| `Matriz de Inteligência Aluno-Tarefa (LTI)` | **Matriz de Inteligência Aluno-Tarefa (LTI)** | - | Pontuação exata da inteligência utilizada por um aluno específico para concluir uma tarefa de aprendizagem específica. | Calculada com base nas pontuações normalizadas do MIDAS e utilizada na função objetivo de alocação. | Q1 | Legado (não classificado) | - | - |
+| `Função de Aptidão (Fitness Function)` | **Função de Aptidão (Fitness Function)** | - | Avaliação da taxa de contribuição dos alunos do mesmo grupo para uma tarefa em comparação com outros grupos. | Utilizada no algoritmo genético para equilibrar a inteligência entre diferentes grupos realizando a mesma atividade de aprendizagem. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Perfil de Inteligências Múltiplas (MIDAS)** | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapersonal, Naturalista | Mapeia diretamente as pontuações dos alunos em cada um dos 8 domínios da teoria de Gardner, servindo de base para a criação de grupos heterogêneos equilibrados. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Perfil de Inteligências Múltiplas (MIDAS), Requisitos de Inteligência da Tarefa** | Programação Linear (para resolver o Problema de Atribuição Generalizada - GAP) combinada com Algoritmo Genético (para otimização e balanceamento dos grupos) | Alocação dinâmica de alunos em grupos de aprendizagem cooperativa heterogêneos e designação de papéis específicos (como coordenador baseado na inteligência interpessoal e relator na linguística). |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Agrupamento Heterogêneo Baseado em Inteligências Múltiplas com Alinhamento de Tarefas**: O modelo proposto maximiza a inteligência necessária para a conclusão das atividades, promove a diversidade intra-grupo e o equilíbrio inter-grupo, garantindo que cada aluno execute tarefas adequadas ao seu perfil e desenvolvendo um sentimento de sucesso e realização.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Do ponto de vista pedagógico, a abordagem promove a aprendizagem cooperativa estruturada (método Jigsaw), valoriza as diferenças individuais e assegura que os grupos sejam heterogêneos e equilibrados em termos de competências. Do ponto de vista técnico, o uso de Programação Linear e Algoritmos Genéticos automatiza eficientemente o processo complexo de formação de equipes e alocação de tarefas.
-* **Desafios e Limitações:** O artigo foca estritamente na fase pré-aprendizagem (aquisição de conhecimento e agrupamento), deixando a implementação prática completa das fases de aprendizagem e pós-aprendizagem para trabalhos futuros. Além disso, a validação experimental exaustiva em ambientes reais de e-learning em larga escala ainda precisa ser expandida.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Do ponto de vista pedagógico, a abordagem promove a aprendizagem cooperativa estruturada (método Jigsaw), valoriza as diferenças individuais e assegura que os grupos sejam heterogêneos e equilibrados em termos de competências. Do ponto de vista técnico, o uso de Programação Linear e Algoritmos Genéticos automatiza eficientemente o processo complexo de formação de equipes e alocação de tarefas.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo foca estritamente na fase pré-aprendizagem (aquisição de conhecimento e agrupamento), deixando a implementação prática completa das fases de aprendizagem e pós-aprendizagem para trabalhos futuros. Além disso, a validação experimental exaustiva em ambientes reais de e-learning em larga escala ainda precisa ser expandida.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

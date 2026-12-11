@@ -42,35 +42,36 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Dificuldade da atividade** | Nível de dificuldade percebido ou parametrizado da atividade de aprendizagem recomendada. | Questionário explícito de feedback respondido pelo aluno após estudar a atividade. |
-| **Percentual de compreensão** | Grau de entendimento do aluno sobre o conteúdo da atividade de aprendizagem realizada. | Questionário explícito de feedback (escala de porcentagem/fuzzy) respondido pelo aluno. |
-| **Múltiplas Inteligências do Aprendiz** | Classificação do perfil cognitivo do aluno com base na Teoria das Inteligências Múltiplas de Gardner (dividido em grupos Analítico, Introspectivo e Interativo). | Questionário explícito de feedback para identificar o estilo/preferência de aprendizagem. |
-| **Notas de Pré-teste e Pós-teste** | Avaliação objetiva do conhecimento prévio e do desempenho final dos alunos cobrindo o conteúdo do curso de algoritmos. | Testes com 25 questões de múltipla escolha aplicados antes e depois da intervenção. |
-| **Satisfação do Aprendiz** | Medida da atitude, engajamento e percepção dos alunos em relação ao sistema adaptativo. | Questionário de satisfação baseado em escala Likert aplicado ao término da intervenção. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Dificuldade da atividade` | **Dificuldade da atividade** | - | Nível de dificuldade percebido ou parametrizado da atividade de aprendizagem recomendada. | Questionário explícito de feedback respondido pelo aluno após estudar a atividade. | Q1 | Legado (não classificado) | - | - |
+| `Percentual de compreensão` | **Percentual de compreensão** | - | Grau de entendimento do aluno sobre o conteúdo da atividade de aprendizagem realizada. | Questionário explícito de feedback (escala de porcentagem/fuzzy) respondido pelo aluno. | Q1 | Legado (não classificado) | - | - |
+| `Múltiplas Inteligências do Aprendiz` | **Múltiplas Inteligências do Aprendiz** | - | Classificação do perfil cognitivo do aluno com base na Teoria das Inteligências Múltiplas de Gardner (dividido em grupos Analítico, Introspectivo e Interativo). | Questionário explícito de feedback para identificar o estilo/preferência de aprendizagem. | Q1 | Legado (não classificado) | Lógico-Matemática, Musical, Naturalista, Intrapessoal, Espacial/Visual, Existencial, Linguística, Interpessoal, Corporal-Cinestésica | O estudo agrupa as nove inteligências de Gardner em três categorias (Analítica, Introspectiva e Interativa) para estimular o desenvolvimento de diferentes partes intelectuais e mapear os perfis dos alunos na interação com o sistema. |
+| `Notas de Pré-teste e Pós-teste` | **Notas de Pré-teste e Pós-teste** | - | Avaliação objetiva do conhecimento prévio e do desempenho final dos alunos cobrindo o conteúdo do curso de algoritmos. | Testes com 25 questões de múltipla escolha aplicados antes e depois da intervenção. | Q1 | Legado (não classificado) | - | - |
+| `Satisfação do Aprendiz` | **Satisfação do Aprendiz** | - | Medida da atitude, engajamento e percepção dos alunos em relação ao sistema adaptativo. | Questionário de satisfação baseado em escala Likert aplicado ao término da intervenção. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Múltiplas Inteligências do Aprendiz** | Lógico-Matemática, Musical, Naturalista, Intrapessoal, Espacial/Visual, Existencial, Linguística, Interpessoal, Corporal-Cinestésica | O estudo agrupa as nove inteligências de Gardner em três categorias (Analítica, Introspectiva e Interativa) para estimular o desenvolvimento de diferentes partes intelectuais e mapear os perfis dos alunos na interação com o sistema. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Percentual de compreensão, Dificuldade da atividade** | Teoria de Resposta ao Item Fuzzy (Fuzzy IRT) e Funções de Pertinência Fuzzy | Fuzzificação do percentual de compreensão do aluno em graus de entendimento (baixo, moderado, alto) para atualizar a estimativa de habilidade do aprendiz e recomendar atividades com níveis de dificuldade adequados. |
 | **Habilidade estimada do aluno, Parâmetro de dificuldade da atividade** | Estratégia de Máxima Informação (Maximum Information Strategy) | Cálculo do valor de informação de cada atividade com base na habilidade atual do aluno para selecionar e recomendar a sequência de atividades ideal com maior prioridade. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Recomendação de atividades baseada em Fuzzy IRT combinada com perfis de Inteligências Múltiplas e Estratégia de Máxima Informação**: Os estudantes de todos os três grupos (Analítico, Introspectivo e Interativo) melhoraram suas habilidades significativamente (p < 0,05) do pré-teste para o pós-teste, com altas médias de desempenho (passando de cerca de 13-14 para acima de 21 pontos) e alta satisfação geral.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Os principais benefícios reportados incluem a melhoria significativa no desempenho e habilidade dos alunos em todos os grupos de inteligências múltiplas, aceleração da eficiência de aprendizagem, alta satisfação dos estudantes (especialmente do grupo Interativo/refletores) e a facilidade de uso do sistema, exigindo apenas respostas a três perguntas simples.
-* **Desafios e Limitações:** O artigo não enfatiza limitações profundas no texto principal, mas foca na validação empírica com 79 estudantes de algoritmos em universidades argelinas, deixando a implementação de ferramentas mais complexas de diagnóstico e análise de trilhas para trabalhos futuros.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Os principais benefícios reportados incluem a melhoria significativa no desempenho e habilidade dos alunos em todos os grupos de inteligências múltiplas, aceleração da eficiência de aprendizagem, alta satisfação dos estudantes (especialmente do grupo Interativo/refletores) e a facilidade de uso do sistema, exigindo apenas respostas a três perguntas simples.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo não enfatiza limitações profundas no texto principal, mas foca na validação empírica com 79 estudantes de algoritmos em universidades argelinas, deixando a implementação de ferramentas mais complexas de diagnóstico e análise de trilhas para trabalhos futuros.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

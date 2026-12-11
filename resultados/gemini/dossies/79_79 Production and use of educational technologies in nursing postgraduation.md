@@ -42,30 +42,31 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Avaliação de Apresentação (Quantitativa e Qualitativa)** | Métrica baseada em itens específicos de desempenho na apresentação de trabalhos e tecnologias educacionais. | Utilização de fichas de avaliação contendo critérios como recursos utilizados na apresentação, postura, tom de voz, cumprimento do tempo e domínio do conteúdo, avaliados por docentes e discentes. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Avaliação de Apresentação (Quantitativa e Qualitativa)` | **Avaliação de Apresentação (Quantitativa e Qualitativa)** | - | Métrica baseada em itens específicos de desempenho na apresentação de trabalhos e tecnologias educacionais. | Utilização de fichas de avaliação contendo critérios como recursos utilizados na apresentação, postura, tom de voz, cumprimento do tempo e domínio do conteúdo, avaliados por docentes e discentes. | Q1 | Legado (não classificado) | Linguística, Interpessoal, Corporal-Cinestésica | A avaliação abrangeu o uso da fala, tom de voz e domínio textual (inteligência linguística), a postura e dramatizações (corporal-cinestésica) e a comunicação em grupo e interação durante as apresentações (interpessoal). |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Avaliação de Apresentação (Quantitativa e Qualitativa)** | Linguística, Interpessoal, Corporal-Cinestésica | A avaliação abrangeu o uso da fala, tom de voz e domínio textual (inteligência linguística), a postura e dramatizações (corporal-cinestésica) e a comunicação em grupo e interação durante as apresentações (interpessoal). |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Avaliação de Apresentação (Quantitativa e Qualitativa)** | Regras de decisão qualitativas e quantitativas baseadas em fichas de avaliação aplicadas por docentes e discentes. | Ajuste e direcionamento das estratégias pedagógicas e das tecnologias educacionais (jogos, vídeos, mapas conceituais, simulações) para contemplar diferentes perfis e estimular as múltiplas inteligências. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso de tecnologias educacionais diversificadas (jogos de dominó, vídeos educativos, paródias, mapas conceituais, simulações e quizzes interativos)**: Estímulo à criatividade, resolução de problemas, fixação de conteúdo, maior engajamento e aprimoramento da formação de mestres e doutores com foco no pensamento crítico e reflexivo.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Promoveu um processo de ensino-aprendizagem inovador, dinâmico e além do tradicionalismo; estimulou a autonomia, o protagonismo discente, a comunicação em grupo, a gestão do tempo, o pensamento crítico e a aplicabilidade de metodologias ativas tanto no ensino presencial quanto remoto.
-* **Desafios e Limitações:** O estudo limitou-se ao relato de apenas um grupo de discentes que cursou as disciplinas; não utilizou instrumento de avaliação formal para identificar a percepção dos docentes; e as tecnologias educacionais produzidas ainda não haviam sido validadas e registradas no Portal eduCapes.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Promoveu um processo de ensino-aprendizagem inovador, dinâmico e além do tradicionalismo; estimulou a autonomia, o protagonismo discente, a comunicação em grupo, a gestão do tempo, o pensamento crítico e a aplicabilidade de metodologias ativas tanto no ensino presencial quanto remoto.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo limitou-se ao relato de apenas um grupo de discentes que cursou as disciplinas; não utilizou instrumento de avaliação formal para identificar a percepção dos docentes; e as tecnologias educacionais produzidas ainda não haviam sido validadas e registradas no Portal eduCapes.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

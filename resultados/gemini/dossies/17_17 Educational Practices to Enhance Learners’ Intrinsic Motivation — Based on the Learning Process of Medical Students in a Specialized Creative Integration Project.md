@@ -42,33 +42,34 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Notas Médias e Desempenho Acadêmico** | Avaliação quantitativa do rendimento escolar e teórico-prático dos estudantes de medicina ao longo dos anos de formação. | Coletado por meio de registros institucionais de notas e médias acadêmicas em diferentes momentos (freshman, sophomore, junior, senior). |
-| **Escala de Múltiplas Inteligências** | Instrumento para mensurar o desenvolvimento nas oito inteligências de Gardner (linguística, lógico-matemática, espacial, corporal, musical, interpessoal, intrapessoal, naturalista). | Questionário psicométrico (Multiple Intelligence Scale compilada por Wu Wudian e ajustada por Jiang Huiyang) aplicado antes e após o treinamento. |
-| **Escala de Comportamento e Tendência Criativa de Williams** | Métrica para avaliar traços de personalidade criativa divididos em comportamento cognitivo e emocional (aventura, curiosidade, imaginação e desafio). | Questionário psicométrico de 50 itens aplicado em sessões de 40 minutos para medir o grau de desempenho criativo. |
-| **Probabilidade de Premiação em Competições** | Indicador de sucesso e competitividade baseado na proporção de projetos premiados em competições de alto nível (Challenge Cup e Internet +). | Análise quantitativa e comparativa de dados de premiações institucionais de 2019 a 2022. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Notas Médias e Desempenho Acadêmico` | **Notas Médias e Desempenho Acadêmico** | - | Avaliação quantitativa do rendimento escolar e teórico-prático dos estudantes de medicina ao longo dos anos de formação. | Coletado por meio de registros institucionais de notas e médias acadêmicas em diferentes momentos (freshman, sophomore, junior, senior). | Q1 | Legado (não classificado) | - | - |
+| `Escala de Múltiplas Inteligências` | **Escala de Múltiplas Inteligências** | - | Instrumento para mensurar o desenvolvimento nas oito inteligências de Gardner (linguística, lógico-matemática, espacial, corporal, musical, interpessoal, intrapessoal, naturalista). | Questionário psicométrico (Multiple Intelligence Scale compilada por Wu Wudian e ajustada por Jiang Huiyang) aplicado antes e após o treinamento. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal, Intrapessoal, Naturalista | O estudo mapeou diretamente as sub-escalas do teste de múltiplas inteligências, demonstrando melhorias significativas em áreas ligadas à investigação experimental, apresentações e trabalho em equipe, embora sem grandes alterações em inteligência corporal-cinestésica e musical. |
+| `Escala de Comportamento e Tendência Criativa de Williams` | **Escala de Comportamento e Tendência Criativa de Williams** | - | Métrica para avaliar traços de personalidade criativa divididos em comportamento cognitivo e emocional (aventura, curiosidade, imaginação e desafio). | Questionário psicométrico de 50 itens aplicado em sessões de 40 minutos para medir o grau de desempenho criativo. | Q1 | Legado (não classificado) | - | - |
+| `Probabilidade de Premiação em Competições` | **Probabilidade de Premiação em Competições** | - | Indicador de sucesso e competitividade baseado na proporção de projetos premiados em competições de alto nível (Challenge Cup e Internet +). | Análise quantitativa e comparativa de dados de premiações institucionais de 2019 a 2022. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Escala de Múltiplas Inteligências** | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal, Intrapessoal, Naturalista | O estudo mapeou diretamente as sub-escalas do teste de múltiplas inteligências, demonstrando melhorias significativas em áreas ligadas à investigação experimental, apresentações e trabalho em equipe, embora sem grandes alterações em inteligência corporal-cinestésica e musical. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Feedback dos estudantes, Necessidades do estágio do projeto** | Algoritmos de Aprendizagem Profunda (Deep Learning) e tecnologia de Big Data em um sistema de Aprendizagem Adaptativa Inovadora e Criativa. | O sistema recomenda conteúdos de aprendizagem personalizados com base no plano de estágio do projeto ou requisitos de investigação experimental do aluno, aumentando ou reduzindo a dificuldade do curso de acordo com o feedback. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Abordagem orientada a projetos reais ('um aluno, um projeto')**: Aumento significativo no escore total de inteligências múltiplas (especialmente em alunos do segundo ano) e elevação na pontuação média da escala de criatividade de 115 para 125, além de saltos na probabilidade de premiação em competições para cerca de 80%.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Melhoria substancial na motivação intrínseca, desenvolvimento expressivo das múltiplas inteligências e criatividade, aumento do desempenho acadêmico teórico-prático e alta taxa de sucesso em competições de inovação e empreendedorismo.
-* **Desafios e Limitações:** O sistema adaptativo computacional requer grande volume de entrada de dados e um longo período de ajuste (tuning) para atingir operação estável. Além disso, observou-se efeito de diminuição nos ganhos de desempenho nos anos posteriores da graduação.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Melhoria substancial na motivação intrínseca, desenvolvimento expressivo das múltiplas inteligências e criatividade, aumento do desempenho acadêmico teórico-prático e alta taxa de sucesso em competições de inovação e empreendedorismo.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O sistema adaptativo computacional requer grande volume de entrada de dados e um longo período de ajuste (tuning) para atingir operação estável. Além disso, observou-se efeito de diminuição nos ganhos de desempenho nos anos posteriores da graduação.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

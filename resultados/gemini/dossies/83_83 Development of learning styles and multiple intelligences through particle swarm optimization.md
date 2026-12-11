@@ -42,32 +42,33 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Kolb Learning Style Inventory (LSI)** | Mede as preferências e habilidades de aprendizagem divididas em quatro dimensões: Experiência Concreta (CE), Observação Reflexiva (RO), Conceituação Abstrata (AC) e Experimentação Ativa (AE). | Questionário psicométrico aplicado no início e avaliado dinamicamente durante o ciclo de aprendizagem do aluno. |
-| **Múltiplas Inteligências (MI)** | Mede percentuais de afinidade em inteligências específicas (Verbal/Linguística, Lógico-Matemática, Espacial/Visual e Corporal-Cinestésica). | Questionário psicométrico inicial complementado por rastreamento de uso de Objetos de Aprendizagem (LO). |
-| **Variável de Conhecimento (Knowledge)** | Valor que representa o desempenho do estudante e o progresso em relação aos objetos de aprendizagem. | Testes de conhecimento avaliados em conjunto com a cooperação entre os estudantes utilizando uma função probabilística. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Kolb Learning Style Inventory (LSI)` | **Kolb Learning Style Inventory (LSI)** | - | Mede as preferências e habilidades de aprendizagem divididas em quatro dimensões: Experiência Concreta (CE), Observação Reflexiva (RO), Conceituação Abstrata (AC) e Experimentação Ativa (AE). | Questionário psicométrico aplicado no início e avaliado dinamicamente durante o ciclo de aprendizagem do aluno. | Q1 | Legado (não classificado) | - | - |
+| `Múltiplas Inteligências (MI)` | **Múltiplas Inteligências (MI)** | - | Mede percentuais de afinidade em inteligências específicas (Verbal/Linguística, Lógico-Matemática, Espacial/Visual e Corporal-Cinestésica). | Questionário psicométrico inicial complementado por rastreamento de uso de Objetos de Aprendizagem (LO). | Q1 | Legado (não classificado) | - | - |
+| `Variável de Conhecimento (Knowledge)` | **Variável de Conhecimento (Knowledge)** | - | Valor que representa o desempenho do estudante e o progresso em relação aos objetos de aprendizagem. | Testes de conhecimento avaliados em conjunto com a cooperação entre os estudantes utilizando uma função probabilística. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Percentual de Inteligências Múltiplas (MI)** | Linguística, Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica | As métricas de MI são mapeadas para selecionar Objetos de Aprendizagem (LO) que correspondem à inteligência dominante do aluno, sendo incrementadas incrementalmente quando o aluno é bem-sucedido nas atividades. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Kolb LSI, Múltiplas Inteligências (MI), Variável de Conhecimento** | Particle Swarm Optimization (PSO) e versão modificada com decrescimento de gbest | Seleção automatizada e sequenciamento de Objetos de Aprendizagem (LO list) alinhados às dimensões de Kolb e inteligências múltiplas, atualizando dinamicamente os perfis de MI e estilos de aprendizagem. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Algoritmo PSO Modificado com ponderação do gbest**: Gerou curvas de aprendizagem muito mais suaves em comparação com abordagens aleatórias ou baseadas apenas em ordenação estática, demonstrando maior eficácia na detecção correta e correção da auto-avaliação inicial do estudante.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Integração bem-sucedida de duas teorias educacionais (Estilos de Aprendizagem de Kolb e Teoria das Inteligências Múltiplas) com otimização por enxame de partículas (PSO), permitindo a detecção e correção automática da auto-avaliação inicial do aluno e a melhoria progressiva das porcentagens de inteligência.
-* **Desafios e Limitações:** A necessidade de lidar com perfis de estudantes heterogêneos onde partículas individuais precisam encontrar suas próprias soluções sem convergência prematura para uma solução tendenciosa.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Integração bem-sucedida de duas teorias educacionais (Estilos de Aprendizagem de Kolb e Teoria das Inteligências Múltiplas) com otimização por enxame de partículas (PSO), permitindo a detecção e correção automática da auto-avaliação inicial do aluno e a melhoria progressiva das porcentagens de inteligência.
+* **Desafios e Limitações Reconhecidos pelos Autores:** A necessidade de lidar com perfis de estudantes heterogêneos onde partículas individuais precisam encontrar suas próprias soluções sem convergência prematura para uma solução tendenciosa.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

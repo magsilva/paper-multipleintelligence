@@ -42,33 +42,33 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Coeficiente de Dificuldade da Questão (dt)** | Mede o nível de dificuldade de uma questão musical com base na porcentagem de alunos que responderam corretamente. | Calculado a partir da proporção de respostas corretas em relação ao total de alunos no conjunto de dados de interação. |
-| **Habilidade de Aprendizagem Apreciativa Individual (at)** | Representa a capacidade atual de aprendizagem do aluno inferida a partir de sua sequência histórica de interações. | Calculada como a diferença entre a taxa de acertos e a taxa de erros do aluno ao longo do intervalo de índice de tempo [0, t]. |
-| **Pontuação de Capacidade de Apreciação Musical** | Métricas multidimensionais avaliando o senso musical, ressonância emocional, conhecimentos básicos, análise musical, história da música e habilidade de audição. | Coletadas por meio de testes pré-teste e pós-teste aplicados individualmente aos alunos e analisados estatisticamente via SPSS 23.0. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Coeficiente de Dificuldade da Questão (dt)` | **Coeficiente de Dificuldade da Questão (dt)** | - | Mede o nível de dificuldade de uma questão musical com base na porcentagem de alunos que responderam corretamente. | Calculado a partir da proporção de respostas corretas em relação ao total de alunos no conjunto de dados de interação. | Q1 | Legado (não classificado) | - | - |
+| `Habilidade de Aprendizagem Apreciativa Individual (at)` | **Habilidade de Aprendizagem Apreciativa Individual (at)** | - | Representa a capacidade atual de aprendizagem do aluno inferida a partir de sua sequência histórica de interações. | Calculada como a diferença entre a taxa de acertos e a taxa de erros do aluno ao longo do intervalo de índice de tempo [0, t]. | Q1 | Legado (não classificado) | - | - |
+| `Pontuação de Capacidade de Apreciação Musical` | **Pontuação de Capacidade de Apreciação Musical** | - | Métricas multidimensionais avaliando o senso musical, ressonância emocional, conhecimentos básicos, análise musical, história da música e habilidade de audição. | Coletadas por meio de testes pré-teste e pós-teste aplicados individualmente aos alunos e analisados estatisticamente via SPSS 23.0. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Pontuação de Capacidade de Apreciação Musical (Senso musical e Habilidade de audição)** | Musical | Mapeia diretamente a inteligência musical, avaliando a percepção auditiva, o discernimento e a sensibilidade aos elementos acústicos e estruturais das obras musicais. |
-| **Ressonância Emocional e Análise Musical** | Intrapessoal, Linguística, Lógico-Matemática | Envolve a interpretação interna dos sentimentos despertados pela música (intrapessoal) e a capacidade analítica de estruturar o conhecimento e a história musical. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Coeficiente de Dificuldade da Questão (dt), Habilidade de Aprendizagem Apreciativa (at), Respostas dos alunos (rit)** | Modelo de rastreamento de conhecimento em rede de memória com fusão multi-característica (MKVMN) combinado com a Teoria de Resposta ao Item (IRT) e redes LSTM. | Previsão da probabilidade de acerto do aluno em conceitos de conhecimento musical e personalização do nível de dificuldade e progressão do conteúdo no ambiente de ensino imersivo. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Modelo de ensino 'imersivo' de apreciação musical baseado na Teoria das Inteligências Múltiplas integrado ao rastreamento de conhecimento por rede de memória (MKVMN).**: O grupo experimental obteve uma pontuação total média de apreciação musical de 10.21 contra 7.78 do grupo controle, representando um ganho de 2.43 pontos (diferença estatisticamente significativa com p < 0.001).
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Melhoria estatisticamente significativa na habilidade global de apreciação musical dos estudantes, com destaque para ressonância emocional, análise musical e capacidade de escuta. Do ponto de vista técnico, o modelo MKVMN apresentou uma eficácia de rastreamento de conhecimento 0.15 a 0.21 superior aos modelos tradicionais.
-* **Desafios e Limitações:** O estudo focou em instituições politécnicas onde a educação musical costuma ser secundarizada, havendo limitações na generalização para outras áreas e necessidade de otimização contínua dos dados de características emocionais da música.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Melhoria estatisticamente significativa na habilidade global de apreciação musical dos estudantes, com destaque para ressonância emocional, análise musical e capacidade de escuta. Do ponto de vista técnico, o modelo MKVMN apresentou uma eficácia de rastreamento de conhecimento 0.15 a 0.21 superior aos modelos tradicionais.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo focou em instituições politécnicas onde a educação musical costuma ser secundarizada, havendo limitações na generalização para outras áreas e necessidade de otimização contínua dos dados de características emocionais da música.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

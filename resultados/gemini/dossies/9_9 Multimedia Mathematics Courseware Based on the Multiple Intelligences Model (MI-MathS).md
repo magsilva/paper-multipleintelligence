@@ -42,32 +42,33 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Readiness Test Score** | Avaliação diagnóstica do conhecimento prévio dos alunos sobre os tópicos de trigonometria antes de iniciar o conteúdo principal. | Testes de conhecimento aplicados no módulo de introdução. Notas acima de 80% direcionavam o aluno diretamente para o módulo de exploração, enquanto notas inferiores a 80% direcionavam para o módulo de revisão. |
-| **Mathematics Achievement Test (Pretest e Posttest)** | Testes de desempenho em matemática para medir a aquisição de conhecimento e o ganho de aprendizagem (learning gain) em trigonometria. | Testes de conhecimento aplicados antes (pretest) e depois (posttest) da intervenção de 10 sessões no ambiente digital. |
-| **Usability Constructs (Effectiveness, Learnability, Ease of use, Flexibility, User Attitude)** | Constructos de usabilidade avaliados por meio de checklists e questionários em escala Likert de 5 pontos. | Questionários psicométricos aplicados aos estudantes para medir a percepção sobre a facilidade de uso, aprendizado, flexibilidade e atitude em relação ao curso. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Readiness Test Score` | **Readiness Test Score** | - | Avaliação diagnóstica do conhecimento prévio dos alunos sobre os tópicos de trigonometria antes de iniciar o conteúdo principal. | Testes de conhecimento aplicados no módulo de introdução. Notas acima de 80% direcionavam o aluno diretamente para o módulo de exploração, enquanto notas inferiores a 80% direcionavam para o módulo de revisão. | Q1 | Legado (não classificado) | - | - |
+| `Mathematics Achievement Test (Pretest e Posttest)` | **Mathematics Achievement Test (Pretest e Posttest)** | - | Testes de desempenho em matemática para medir a aquisição de conhecimento e o ganho de aprendizagem (learning gain) em trigonometria. | Testes de conhecimento aplicados antes (pretest) e depois (posttest) da intervenção de 10 sessões no ambiente digital. | Q1 | Legado (não classificado) | - | - |
+| `Usability Constructs (Effectiveness, Learnability, Ease of use, Flexibility, User Attitude)` | **Usability Constructs (Effectiveness, Learnability, Ease of use, Flexibility, User Attitude)** | - | Constructos de usabilidade avaliados por meio de checklists e questionários em escala Likert de 5 pontos. | Questionários psicométricos aplicados aos estudantes para medir a percepção sobre a facilidade de uso, aprendizado, flexibilidade e atitude em relação ao curso. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Mathematics Achievement Test (Learning Gain) por Perfil de Inteligência** | Lógico-Matemática, Espacial/Visual, Linguística | O desempenho e o ganho de aprendizagem foram comparados entre grupos com diferentes perfis predominantes (Lógico-Matemático, Visual-Espacial e Verbal-Linguístico), mostrando que o alinhamento do material instrucional à inteligência preferida do aluno otimiza o aprendizado. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Multiple Intelligences Diagnostic Test (MIT), Readiness Test Score** | Regras de decisão condicionais baseadas em limiares (threshold de 80% no teste de prontidão) e diagnóstico de perfil de inteligência. | Direcionamento automático do aluno para o módulo de Revisão ou Exploração, além da adaptação do conteúdo instrucional (apresentado em três versões: Verbal-Linguística, Lógico-Matemática e Visual-Spacial) para corresponder à inteligência dominante do aluno. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Apresentação de materiais instrucionais adaptados e correspondentes ao perfil de inteligência predominante do aluno (grupo matched em comparação ao mismatched).**: O grupo experimental com materiais correspondentes às suas inteligências obteve um ganho de aprendizagem significativamente superior (t-test = -2.212, p = 0.031) em comparação ao grupo controle desalinhado.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O ambiente MI-MathS promoveu maior motivação, engajamento e ganhos de aprendizagem comprovados estatisticamente quando o conteúdo foi adaptado às inteligências múltiplas dos alunos. Técnicos e pedagogicamente, destacou-se a flexibilidade, a estrutura modular (Introduction, Revision, Exploration, Enrichment, E-test) e a autoavaliação automática.
-* **Desafios e Limitações:** A integração de múltiplas inteligências exigiu o desenvolvimento de três versões distintas de apresentação de conteúdo (verbal-linguística, lógico-matemática e visual-espacial). O estudo focou apenas em três das nove inteligências de Gardner.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O ambiente MI-MathS promoveu maior motivação, engajamento e ganhos de aprendizagem comprovados estatisticamente quando o conteúdo foi adaptado às inteligências múltiplas dos alunos. Técnicos e pedagogicamente, destacou-se a flexibilidade, a estrutura modular (Introduction, Revision, Exploration, Enrichment, E-test) e a autoavaliação automática.
+* **Desafios e Limitações Reconhecidos pelos Autores:** A integração de múltiplas inteligências exigiu o desenvolvimento de três versões distintas de apresentação de conteúdo (verbal-linguística, lógico-matemática e visual-espacial). O estudo focou apenas em três das nove inteligências de Gardner.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

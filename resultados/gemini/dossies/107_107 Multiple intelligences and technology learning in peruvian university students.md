@@ -42,34 +42,32 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Test de Inteligencias Múltiples** | Instrumento estandarizado con 74 preguntas para evaluar las ocho dimensiones de las inteligencias múltiples (matemática, lingüística, física-kinestésica, musical, espacial, interpersonal, intrapersonal y naturalista) mediante una escala Likert de 1 a 5. | Questionário psicométrico respondido pelos estudantes universitários. |
-| **Rúbrica de Aprendizaje de TIC (TIC II)** | Instrumento de evaluación basado en la observación no estructurada y fichaje para medir el nivel de adquisición de competencias en tecnologías de la información y comunicación. | Avaliação prática dividida em quatro dimensões (criação de páginas web, configuração de designs no Blogger, criação de entradas no Sway e processamento de exames auto-corrigíveis com Google Forms) em seis sessões de aula, pontuadas de 0 a 5. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Test de Inteligencias Múltiples` | **Test de Inteligencias Múltiples** | - | Instrumento estandarizado con 74 preguntas para evaluar las ocho dimensiones de las inteligencias múltiples (matemática, lingüística, física-kinestésica, musical, espacial, interpersonal, intrapersonal y naturalista) mediante una escala Likert de 1 a 5. | Questionário psicométrico respondido pelos estudantes universitários. | Q1 | Legado (não classificado) | - | - |
+| `Rúbrica de Aprendizaje de TIC (TIC II)` | **Rúbrica de Aprendizaje de TIC (TIC II)** | - | Instrumento de evaluación basado en la observación no estructurada y fichaje para medir el nivel de adquisición de competencias en tecnologías de la información y comunicación. | Avaliação prática dividida em quatro dimensões (criação de páginas web, configuração de designs no Blogger, criação de entradas no Sway e processamento de exames auto-corrigíveis com Google Forms) em seis sessões de aula, pontuadas de 0 a 5. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Test de Inteligencias Múltiples (Dimensión Lógico-Matemática)** | Lógico-Matemática | Relacionada ao raciocínio lógico e estruturação de algoritmos e exames auto-corrigíveis no ambiente digital, apresentando correlação forte (0,768) com o aprendizado de TIC. |
-| **Test de Inteligencias Múltiples (Dimensión Lingüística)** | Linguística | Envolve a habilidade com palavras e redação de conteúdos digitais (como blogs e entradas Sway), apresentando correlação forte (0,823) com o aprendizado de TIC. |
-| **Test de Inteligencias Múltiples (Dimensión Espacial)** | Espacial/Visual | Essencial para o design visual de páginas web e configuração de layouts no Blogger, mostrando forte correlação (0,831) com o desempenho em TIC. |
-| **Test de Inteligencias Múltiples (Dimensión Interpersonal e Intrapersonal)** | Interpessoal, Intrapersonal | Relacionadas à autogestão e colaboração mediada por redes e plataformas digitais, obtendo correlações altas e fortes (0,815 e 0,758 respectivamente). |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Test de Inteligencias Múltiples** | Análise correlacional estatística (Rho de Spearman) e orientações vocacionais baseadas no perfil de inteligências múltiplas. | Sugestão de aplicação do teste de IM nos processos de orientação vocacional para enfocar a aptidão dos estudantes para cursos alinhados ao seu perfil de inteligência mais desenvolvida, buscando potencializar o ensino através das TIC. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Integração de ferramentas TIC (Blogger, Sway, Google Forms) alinhadas às dimensões das Inteligências Múltiplas.**: Correlação positiva forte global de 0,841 (Rho de Spearman) entre as Inteligências Múltiplas e o Aprendizado de TIC, demonstrando que o desenvolvimento de estratégias multimodais impacta positivamente o desempenho acadêmico.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Evidenciou-se uma forte relação estatística entre o perfil de inteligências múltiplas dos estudantes e o sucesso no aprendizado de tecnologias da informação e comunicação (correlação de 0,841), indicando que abordagens pedagógicas multimodais que consideram as IM podem otimizar o desempenho acadêmico e a alfabetização digital.
-* **Desafios e Limitações:** Amostra restrita a 63 estudantes universitários de uma única instituição (UPLA, Peru) mediante amostragem não probabilística, limitando a generalização dos resultados para outras populações estudantis.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** Evidenciou-se uma forte relação estatística entre o perfil de inteligências múltiplas dos estudantes e o sucesso no aprendizado de tecnologias da informação e comunicação (correlação de 0,841), indicando que abordagens pedagógicas multimodais que consideram as IM podem otimizar o desempenho acadêmico e a alfabetização digital.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Amostra restrita a 63 estudantes universitários de uma única instituição (UPLA, Peru) mediante amostragem não probabilística, limitando a generalização dos resultados para outras populações estudantis.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado

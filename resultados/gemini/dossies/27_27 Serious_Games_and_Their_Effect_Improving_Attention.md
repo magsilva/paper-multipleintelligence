@@ -42,35 +42,36 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **D2 Quality of Attention (D2-TOT)** | Medida geral de desempenho e qualidade da atenção, calculada pelo total de respostas menos a soma dos erros de omissão e comissão. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. |
-| **D2 Concentration (D2-CON)** | Medida específica de atenção sustentada ou concentração, calculada pelo total de respostas corretas menos as comissões. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. |
-| **D2 Correct Responses (D2-CR)** | Medida de precisão de desempenho, avaliando o número de respostas corretas na identificação de estímulos relevantes. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. |
-| **EDAH Attention Deficit Symptoms (EDAH-AD)** | Subescala da escala EDAH para avaliar sintomas de déficit de atenção baseados no DSM-5. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). |
-| **EDAH Hyperactivity/Impulsivity Symptoms (EDAH-H/I)** | Subescala da escala EDAH para avaliar sintomas de hiperatividade e impulsividade. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). |
-| **EDAH ADHD Total (EDAH-ADHD)** | Escore total da escala EDAH combinando déficit de atenção e hiperatividade/impulsividade. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `D2 Quality of Attention (D2-TOT)` | **D2 Quality of Attention (D2-TOT)** | - | Medida geral de desempenho e qualidade da atenção, calculada pelo total de respostas menos a soma dos erros de omissão e comissão. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. | Q1 | Legado (não classificado) | - | - |
+| `D2 Concentration (D2-CON)` | **D2 Concentration (D2-CON)** | - | Medida específica de atenção sustentada ou concentração, calculada pelo total de respostas corretas menos as comissões. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. | Q1 | Legado (não classificado) | - | - |
+| `D2 Correct Responses (D2-CR)` | **D2 Correct Responses (D2-CR)** | - | Medida de precisão de desempenho, avaliando o número de respostas corretas na identificação de estímulos relevantes. | Teste de atenção seletiva e concentração (D2 Attention Test) aplicado pré e pós-intervenção. | Q1 | Legado (não classificado) | - | - |
+| `EDAH Attention Deficit Symptoms (EDAH-AD)` | **EDAH Attention Deficit Symptoms (EDAH-AD)** | - | Subescala da escala EDAH para avaliar sintomas de déficit de atenção baseados no DSM-5. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). | Q1 | Legado (não classificado) | - | - |
+| `EDAH Hyperactivity/Impulsivity Symptoms (EDAH-H/I)` | **EDAH Hyperactivity/Impulsivity Symptoms (EDAH-H/I)** | - | Subescala da escala EDAH para avaliar sintomas de hiperatividade e impulsividade. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). | Q1 | Legado (não classificado) | - | - |
+| `EDAH ADHD Total (EDAH-ADHD)` | **EDAH ADHD Total (EDAH-ADHD)** | - | Escore total da escala EDAH combinando déficit de atenção e hiperatividade/impulsividade. | Questionário de observação preenchido pelas famílias (avaliação comportamental pré e pós-intervenção). | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **D2 Quality of Attention (D2-TOT), D2 Concentration (D2-CON) e D2 Correct Responses (D2-CR)** | Espacial/Visual, Lógico-Matemática, Musical, Corporal-Cinestésica, Linguística, Interpessoal, Intrapessoal, Naturalista | O método Tree of Intelligences (ToI) utiliza 10 sub-jogos que cobrem as 8 inteligências de Gardner. Os testes de atenção mensuram o desempenho cognitivo que se beneficia quando os alunos utilizam suas áreas fortes (diferentes inteligências como rotas de acesso) para superar déficits atencionais e resolver problemas nos jogos. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Desempenho do jogador em tempo real nos sub-jogos, Perfil de inteligências múltiplas** | Algoritmo baseado na metodologia Tree of Intelligences (ToI) que mede o aproveitamento do jogador em tempo real. | O sistema fornece informações sobre o perfil de inteligências do usuário e recomenda orientações para fortalecer áreas fortes e compensar áreas mais fracas de forma simultânea. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Uso de jogos sérios baseados na Teoria das Inteligências Múltiplas divididos por faixa etária ('Boogies Academy' para crianças e 'Cuibrain' para adolescentes)**: O grupo experimental apresentou melhorias estatisticamente significativas nas medidas de desempenho de atenção (D2-TOT, D2-CON e D2-CR) em comparação ao grupo controle, com tamanhos de efeito grandes, destacando-se a precisão (respostas corretas).
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** Os principais benefícios pedagógicos e técnicos incluem o aumento significativo na atenção seletiva, concentração e precisão visual em estudantes com dificuldades de aprendizagem (TDAH e distúrbios específicos de aprendizagem), além do alto engajamento proporcionado pela mecânica de jogos sérios estruturados em múltiplas inteligências.
-* **Desafios e Limitações:** Tamanho de amostra pequeno, natureza heterogênea da amostra, ausência de um grupo controle sem dificuldades de aprendizagem, falta de medidas de acompanhamento de longo prazo (follow-up) e ausência de relatórios de múltiplos informantes (como professores).
-* **Neurodivergência e Acessibilidade:** Abordado explicitamente. O estudo foca em estudantes diagnosticados com Transtorno do Déficit de Atenção com Hiperatividade (TDAH) e Distúrbio Específico de Aprendizagem (SLD), utilizando critérios diagnósticos do DSM-5 e escalas específicas (EDAH, WISC-IV).
+* **Benefícios Reportados pelos Autores:** Os principais benefícios pedagógicos e técnicos incluem o aumento significativo na atenção seletiva, concentração e precisão visual em estudantes com dificuldades de aprendizagem (TDAH e distúrbios específicos de aprendizagem), além do alto engajamento proporcionado pela mecânica de jogos sérios estruturados em múltiplas inteligências.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Tamanho de amostra pequeno, natureza heterogênea da amostra, ausência de um grupo controle sem dificuldades de aprendizagem, falta de medidas de acompanhamento de longo prazo (follow-up) e ausência de relatórios de múltiplos informantes (como professores).
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Abordado explicitamente. O estudo foca em estudantes diagnosticados com Transtorno do Déficit de Atenção com Hiperatividade (TDAH) e Distúrbio Específico de Aprendizagem (SLD), utilizando critérios diagnósticos do DSM-5 e escalas específicas (EDAH, WISC-IV).

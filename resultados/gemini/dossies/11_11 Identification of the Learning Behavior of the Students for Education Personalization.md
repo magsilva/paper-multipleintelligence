@@ -42,42 +42,41 @@
 
 ## 3. Passada 3: Extração de Dados Aprofundada
 
-### 3.1 Inventário Detalhado de Métricas e Instrumentos
+### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
 
-| Métrica / Variável | Descrição | Como foi Utilizada na Prática |
-| :--- | :--- | :--- |
-| **Frequência de participação** | Número de vezes que o aluno interage ou acessa componentes específicos de atividade. | Coletado via logs de sistema do ambiente Moodle (LMS). |
-| **Precedência de acesso às atividades** | A ordem cronológica com que o estudante acessa diferentes tipos de materiais e recursos de aprendizagem. | Extraído por meio de perfis de rastreamento de logs do LMS. |
-| **Tempo gasto em cada atividade** | Duração temporal dedicada pelo aluno na realização ou visualização de uma tarefa específica. | Medido através de registros de tempo de permanência nos logs do LMS. |
-| **Número de saltos (skips) de atividades** | Quantidade de vezes que o estudante ignorou ou pulou determinados conteúdos ou tarefas propostas. | Identificado por meio de análise dos caminhos de navegação nos logs do LMS. |
-| **Número médio de postagens em fóruns** | Volume de contribuições textuais e participações ativas em fóruns de discussão. | Contagem direta extraída dos registros de interações em fóruns do LMS. |
-| **Notas obtidas e tarefas submetidas** | Desempenho acadêmico quantitativo em avaliações e frequência de envio de tarefas. | Extraído do histórico de notas e submissões registradas no LMS. |
-| **Taxa de acesso e frequência de login** | A periodicidade e regularidade com que o aluno entra no sistema de ensino a distância. | Calculado a partir de logs de autenticação e histórico de conexões. |
-| **Preferências de representação de conhecimento** | Preferência declarada do aluno por materiais visuais, auditivos ou cinestésicos. | Coletado via questionário psicométrico estruturado. |
-| **Campo de interesse pessoal** | Áreas de afinidade do aluno utilizadas para contextualizar o conteúdo educacional. | Obtenção por meio de perguntas específicas em questionário complementar. |
+| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
+| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
+| `Frequência de participação` | **Frequência de participação** | - | Número de vezes que o aluno interage ou acessa componentes específicos de atividade. | Coletado via logs de sistema do ambiente Moodle (LMS). | Q1 | Legado (não classificado) | - | - |
+| `Precedência de acesso às atividades` | **Precedência de acesso às atividades** | - | A ordem cronológica com que o estudante acessa diferentes tipos de materiais e recursos de aprendizagem. | Extraído por meio de perfis de rastreamento de logs do LMS. | Q1 | Legado (não classificado) | - | - |
+| `Tempo gasto em cada atividade` | **Tempo gasto em cada atividade** | - | Duração temporal dedicada pelo aluno na realização ou visualização de uma tarefa específica. | Medido através de registros de tempo de permanência nos logs do LMS. | Q1 | Legado (não classificado) | - | - |
+| `Número de saltos (skips) de atividades` | **Número de saltos (skips) de atividades** | - | Quantidade de vezes que o estudante ignorou ou pulou determinados conteúdos ou tarefas propostas. | Identificado por meio de análise dos caminhos de navegação nos logs do LMS. | Q1 | Legado (não classificado) | - | - |
+| `Número médio de postagens em fóruns` | **Número médio de postagens em fóruns** | - | Volume de contribuições textuais e participações ativas em fóruns de discussão. | Contagem direta extraída dos registros de interações em fóruns do LMS. | Q1 | Legado (não classificado) | - | - |
+| `Notas obtidas e tarefas submetidas` | **Notas obtidas e tarefas submetidas** | - | Desempenho acadêmico quantitativo em avaliações e frequência de envio de tarefas. | Extraído do histórico de notas e submissões registradas no LMS. | Q1 | Legado (não classificado) | - | - |
+| `Taxa de acesso e frequência de login` | **Taxa de acesso e frequência de login** | - | A periodicidade e regularidade com que o aluno entra no sistema de ensino a distância. | Calculado a partir de logs de autenticação e histórico de conexões. | Q1 | Legado (não classificado) | - | - |
+| `Preferências de representação de conhecimento` | **Preferências de representação de conhecimento** | - | Preferência declarada do aluno por materiais visuais, auditivos ou cinestésicos. | Coletado via questionário psicométrico estruturado. | Q1 | Legado (não classificado) | - | - |
+| `Campo de interesse pessoal` | **Campo de interesse pessoal** | - | Áreas de afinidade do aluno utilizadas para contextualizar o conteúdo educacional. | Obtenção por meio de perguntas específicas em questionário complementar. | Q1 | Legado (não classificado) | - | - |
 
-### 3.2 Tabela Q1: Relação das Métricas com as Inteligências Múltiplas (TIM)
+### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
-| Métrica | Inteligências Múltiplas Mapeadas | Como se Relaciona com a TIM |
-| :--- | :--- | :--- |
-| **Frequência de participação em fóruns e trabalhos em grupo** | Interpessoal | A participação em fóruns e trabalhos coletivos reflete a capacidade de interagir e cooperar com outros, alinhando-se à inteligência interpessoal. |
-| **Resolução de exercícios com equações e tarefas lógicas** | Lógico-Matemática | O engajamento com cálculos, raciocínio lógico e problemas estruturados mapeia diretamente o desenvolvimento e a preferência pela inteligência lógico-matemática. |
-| **Preferência por visualização de notas e recursos gráficos** | Espacial/Visual | O uso e a preferência por diagramas, notas visuais e representações gráficas conectam-se à inteligência espacial/visual. |
-
-### 3.3 Tabela Q2: Como o Processo de Adaptação Usou as Métricas
-
-| Métrica(s) de Entrada | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
+| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
 | **Frequência de participação, Precedência de acesso, Tempo gasto, Número de skips** | Regras de inferência baseadas em limiares (thresholds) e matrizes de pontuação ponderada | Identificação do comportamento dinâmico e estilo de aprendizagem para sugerir tipos específicos de objetos de aprendizagem no LMS. |
 | **Preferência de representação de conhecimento, Campo de interesse pessoal** | Questionário estruturado com atribuição de pesos (altamente contribui = 1, médio = 0.5, baixo = 0.2) | Personalização da apresentação de materiais de estudo e formulação de perguntas contextualizadas com o campo de interesse do aluno. |
 
-### 3.4 Melhores Adaptações Identificadas no Contexto do Artigo
+### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
 - **Customização dos objetos de aprendizagem baseada na sobreposição de dados estáticos (questionário) e dinâmicos (logs do LMS)**: O modelo permitiu cruzar perfis comportamentais para determinar com maior precisão o estilo dominante do aluno, viabilizando a entrega de conteúdos alinhados às suas preferências de aprendizagem.
 - **Integração de tópicos de interesse pessoal nas atividades práticas e questionários**: Aumento da motivação do estudante ao engajar-se em atividades contextualizadas com suas áreas de preferência.
 
-### 3.5 Síntese Pedagógica e Técnica
+### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados:** O estudo demonstrou a viabilidade técnica de extrair comportamentos estáticos e dinâmicos de alunos em cursos a distância por meio de logs de LMS combinados com questionários estruturados, permitindo um mapeamento detalhado dos estilos de aprendizagem para futuras personalizações de ambientes virtuais.
-* **Desafios e Limitações:** O estudo aponta que algumas preferências de aprendizagem não podem ser capturadas diretamente apenas pelos logs do LMS, exigindo o uso concomitante de questionários. Além disso, há divergências ocasionais entre o comportamento inferido no LMS e as respostas fornecidas nos questionários.
-* **Neurodivergência e Acessibilidade:** Não abordado
+* **Benefícios Reportados pelos Autores:** O estudo demonstrou a viabilidade técnica de extrair comportamentos estáticos e dinâmicos de alunos em cursos a distância por meio de logs de LMS combinados com questionários estruturados, permitindo um mapeamento detalhado dos estilos de aprendizagem para futuras personalizações de ambientes virtuais.
+* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo aponta que algumas preferências de aprendizagem não podem ser capturadas diretamente apenas pelos logs do LMS, exigindo o uso concomitante de questionários. Além disso, há divergências ocasionais entre o comportamento inferido no LMS e as respostas fornecidas nos questionários.
+
+### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
+
+_Nenhum problema verificável adicional identificado pelo avaliador._
+
+### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
+
+Não abordado
