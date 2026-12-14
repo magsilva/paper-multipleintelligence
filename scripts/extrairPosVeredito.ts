@@ -193,7 +193,10 @@ function extrairJsonSeguro<T>(textoBruto: string): T {
 async function chamarLlmConsolidacao(prompt: string, forcarGemini = false): Promise<{ texto: string; truncou: boolean }> {
   if (!forcarGemini && process.env.ANTHROPIC_API_KEY) {
     const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
-    const modelName = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest';
+    const modelName =
+      process.env.ANTHROPIC_MODEL_CONSOLIDACAO ||
+      process.env.ANTHROPIC_MODEL ||
+      'claude-3-5-sonnet-latest';
     const maxTokens = parseInt(process.env.ANTHROPIC_MAX_TOKENS_EXTRACAO || '64000', 10);
     const niveis = Array.from(new Set([maxTokens, 32768, 16384, 8192].filter(t => t <= maxTokens)));
 
@@ -563,6 +566,9 @@ async function main(): Promise<void> {
   const forcar = args.includes('--forcar') || args.includes('-f');
   const forcarExtracao = args.includes('--forcar-extracao') || args.includes('--reextrair');
   const exigirV2 = args.includes('--v2') || forcarExtracao;
+  const permitirParcial = args.includes('--permitir-parcial');
+  const argLimite = args.find(a => a.startsWith('--limite='))?.split('=')[1];
+  const limiteLote = argLimite ? parseInt(argLimite, 10) : Infinity;
   const idsAlvo = args
     .filter(a => !a.startsWith('-'))
     .flatMap(a => a.split(',').map(s => s.trim()).filter(Boolean));
@@ -613,9 +619,15 @@ async function main(): Promise<void> {
     mapaPdfs.set(pdf.id, pdf);
   }
 
+  const modeloAnthropicExt = process.env.ANTHROPIC_MODEL || 'padrão';
+  const modeloAnthropicCons = process.env.ANTHROPIC_MODEL_CONSOLIDACAO || modeloAnthropicExt;
+  const modeloGeminiExt = process.env.GEMINI_MODEL || 'padrão';
+
   console.log('========================================================================');
   console.log('  EXTRAÇÃO CONSOLIDADA PÓS-VEREDITO (ANTHROPIC + COMPLEMENTAÇÃO GEMINI)');
-  console.log(`  Artigos aceitos no veredito final: ${aceitos.length}`);
+  console.log(`  Artigos aceitos no veredito final: ${aceitos.length}${Number.isFinite(limiteLote) ? ` | Limite deste lote: ${limiteLote}` : ''}`);
+  console.log(`  Anthropic (PDF): ${modeloAnthropicExt} | Anthropic (Consolidação): ${modeloAnthropicCons}`);
+  console.log(`  Gemini (PDF):    ${modeloGeminiExt} | Parcial sem ambas IAs: ${permitirParcial ? 'Sim' : 'Bloqueado'}`);
   console.log('========================================================================');
 
   if (dryRun) {
@@ -661,6 +673,10 @@ async function main(): Promise<void> {
   };
 
   const consolidados: ExtracaoConsolidadaDossie[] = [];
+  let processadosNesteLote = 0;
+
+  const isErroCotaOuSaldo = (msg: string) =>
+    /429|quota|too many requests|rate.?limit|credit balance|billing|insufficient/i.test(msg);
 
   for (const item of aceitos) {
     const caminhoConsolidado = path.join(pastaSaidaDados, `${item.id}_consolidado.json`);
@@ -673,44 +689,20 @@ async function main(): Promise<void> {
       }
     }
 
+    if (processadosNesteLote >= limiteLote) {
+      console.log(`\n🛑 Limite do lote atingido (${limiteLote} artigo(s) processado(s)). Encerrando de forma segura.`);
+      break;
+    }
+
     const pdf = mapaPdfs.get(item.id);
     if (!pdf) {
       console.warn(`⚠️ [ID ${item.id}] PDF não encontrado em artigos/. Pulando.`);
       continue;
     }
 
-    console.log(`\n📄 [ID ${item.id}] ${pdf.nomeArquivo}`);
+    console.log(`\n📄 [ID ${item.id}] ${pdf.nomeArquivo} (lote: ${processadosNesteLote + 1}${Number.isFinite(limiteLote) ? `/${limiteLote}` : ''})`);
 
-    // 1) Anthropic (Base principal) — prioriza v2 já extraído
-    let extracaoA = forcarExtracao
-      ? null
-      : (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, true)
-        || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, true)
-        || (!exigirV2
-          ? (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, false)
-            || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, false))
-          : null));
-    let origemA: ExtracaoConsolidadaDossie['origemAnthropic'] = extracaoA ? 'CACHE_PASSADA3' : 'FALHA';
-
-    if (!extracaoA) {
-      try {
-        console.log('   🟠 Executando Passada 3 (v2) com Anthropic...');
-        extracaoA = await obterAnthropic().executarPassada3Extracao(pdf, promptExtracao);
-        origemA = 'NOVA_EXTRACAO';
-        fs.writeFileSync(
-          path.join(pastaExtraAnthropic, `${item.id}_extracao.json`),
-          JSON.stringify({ id: item.id, extracao: extracaoA }, null, 2),
-          'utf8'
-        );
-        await delay(delayMs);
-      } catch (err: any) {
-        console.error(`   ❌ Falha na extração Anthropic (ID ${item.id}): ${err.message}`);
-      }
-    } else {
-      console.log(`   🟠 Anthropic carregado do cache (${isExtracaoV2(extracaoA) ? 'v2' : 'v1 legado'}).`);
-    }
-
-    // 2) Gemini (Complementação) — prioriza v2 já extraído
+    // 1) Gemini primeiro: se bater cota diária (RPD), paramos antes de gastar créditos na Anthropic!
     let extracaoG = forcarExtracao
       ? null
       : (buscarExtracaoEmCache(pastaCacheGemini, item.id, true)
@@ -720,10 +712,11 @@ async function main(): Promise<void> {
             || buscarExtracaoEmCache(pastaExtraGemini, item.id, false))
           : null));
     let origemG: ExtracaoConsolidadaDossie['origemGemini'] = extracaoG ? 'CACHE_PASSADA3' : 'FALHA';
+    let erroGeminiMsg = '';
 
     if (!extracaoG) {
       try {
-        console.log('   🔷 Executando Passada 3 (v2) com Gemini...');
+        console.log(`   🔷 Executando Passada 3 (v2) com Gemini (${modeloGeminiExt})...`);
         extracaoG = await obterGemini().executarPassada3Extracao(pdf, promptExtracao);
         origemG = 'NOVA_EXTRACAO';
         fs.writeFileSync(
@@ -733,10 +726,50 @@ async function main(): Promise<void> {
         );
         await delay(delayMs);
       } catch (err: any) {
-        console.error(`   ❌ Falha na extração Gemini (ID ${item.id}): ${err.message}`);
+        erroGeminiMsg = String(err?.message || err);
+        console.error(`   ❌ Falha na extração Gemini (ID ${item.id}): ${erroGeminiMsg}`);
+        if (isErroCotaOuSaldo(erroGeminiMsg)) {
+          console.warn('\n🛑 Cota/limite do Gemini atingido (429/quota). Encerrando lote sem gastar Anthropic nem salvar consolidado incompleto.');
+          break;
+        }
       }
     } else {
       console.log(`   🔷 Gemini carregado do cache (${isExtracaoV2(extracaoG) ? 'v2' : 'v1 legado'}).`);
+    }
+
+    // 2) Anthropic (Base principal) — prioriza v2 já extraído
+    let extracaoA = forcarExtracao
+      ? null
+      : (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, true)
+        || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, true)
+        || (!exigirV2
+          ? (buscarExtracaoEmCache(pastaCacheAnthropic, item.id, false)
+            || buscarExtracaoEmCache(pastaExtraAnthropic, item.id, false))
+          : null));
+    let origemA: ExtracaoConsolidadaDossie['origemAnthropic'] = extracaoA ? 'CACHE_PASSADA3' : 'FALHA';
+    let erroAnthropicMsg = '';
+
+    if (!extracaoA) {
+      try {
+        console.log(`   🟠 Executando Passada 3 (v2) com Anthropic (${modeloAnthropicExt})...`);
+        extracaoA = await obterAnthropic().executarPassada3Extracao(pdf, promptExtracao);
+        origemA = 'NOVA_EXTRACAO';
+        fs.writeFileSync(
+          path.join(pastaExtraAnthropic, `${item.id}_extracao.json`),
+          JSON.stringify({ id: item.id, extracao: extracaoA }, null, 2),
+          'utf8'
+        );
+        await delay(delayMs);
+      } catch (err: any) {
+        erroAnthropicMsg = String(err?.message || err);
+        console.error(`   ❌ Falha na extração Anthropic (ID ${item.id}): ${erroAnthropicMsg}`);
+        if (isErroCotaOuSaldo(erroAnthropicMsg)) {
+          console.warn('\n🛑 Saldo/cota da Anthropic atingido. A extração do Gemini (se obtida) ficou salva em cache. Encerrando lote.');
+          break;
+        }
+      }
+    } else {
+      console.log(`   🟠 Anthropic carregado do cache (${isExtracaoV2(extracaoA) ? 'v2' : 'v1 legado'}).`);
     }
 
     if (!extracaoA && !extracaoG) {
@@ -744,8 +777,15 @@ async function main(): Promise<void> {
       continue;
     }
 
+    if (!permitirParcial && (!extracaoA || !extracaoG)) {
+      console.warn(
+        `   ⚠️ Pulando consolidação do Artigo ${item.id} pois uma das IAs falhou (Anthropic=${origemA}, Gemini=${origemG}). Extrações individuais bem-sucedidas ficaram salvas em cache. Use --permitir-parcial se quiser consolidar com apenas uma IA.`
+      );
+      continue;
+    }
+
     // 3) Consolidação semântica
-    console.log('   ⚖️  Consolidando Anthropic (base) + Gemini (complementação)...');
+    console.log(`   ⚖️  Consolidando Anthropic (base) + Gemini (complementação) via ${modeloAnthropicCons}...`);
     const resultado = await consolidarExtracoes(item.id, extracaoA, extracaoG);
 
     const dossieFinal: ExtracaoConsolidadaDossie = {
@@ -770,6 +810,7 @@ async function main(): Promise<void> {
     );
 
     consolidados.push(dossieFinal);
+    processadosNesteLote++;
     console.log(`   ✅ Consolidado (${resultado.complementado ? 'com complementação do Gemini' : 'base Anthropic'}).`);
     await delay(1000);
   }
