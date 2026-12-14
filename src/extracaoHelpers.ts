@@ -6,6 +6,94 @@ import type {
 } from './types.ts';
 
 /**
+ * Normaliza variações de nomenclatura das 8 Inteligências Múltiplas de Gardner
+ * para uma lista fechada e padronizada (evitando duplicidades em filtros/CSVs).
+ */
+export function normalizarNomeInteligencia(nome: string): string {
+  const limpo = String(nome || '').trim();
+  if (!limpo) return '';
+
+  const base = limpo
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[_/]+/g, ' ')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  if (base.includes('logic') || base.includes('matemat') || base.includes('math')) {
+    return 'Lógico-Matemática';
+  }
+  if (base.includes('lingu') || base.includes('verbal')) {
+    return 'Linguística';
+  }
+  if (base.includes('espac') || base.includes('spati') || base.includes('visual')) {
+    return 'Espacial/Visual';
+  }
+  if (base.includes('music') || base.includes('ritm') || base.includes('rhythm')) {
+    return 'Musical';
+  }
+  if (base.includes('cinest') || base.includes('kinest') || base.includes('kinet') || base.includes('corpor') || base.includes('bodil')) {
+    return 'Corporal-Cinestésica';
+  }
+  if (base.includes('interpess') || base.includes('interpers')) {
+    return 'Interpessoal';
+  }
+  if (base.includes('intrapess') || base.includes('intrapers')) {
+    return 'Intrapessoal';
+  }
+  if (base.includes('natural')) {
+    return 'Naturalista';
+  }
+
+  return limpo;
+}
+
+/**
+ * Valida se uma extração v2 está completa (sem truncamento de campos finais).
+ * Retorna lista de problemas de completude (vazia = completa).
+ */
+export function validarCompletudeExtracao(ext?: ExtracaoResultado | null): string[] {
+  const erros: string[] = [];
+  if (!ext || typeof ext !== 'object') {
+    return ['Objeto de extração nulo ou inválido'];
+  }
+  if (!Array.isArray(ext.metricas) || ext.metricas.length === 0) {
+    erros.push('Campo "metricas" ausente ou vazio');
+  }
+  if (!Array.isArray(ext.processo_adaptacao)) {
+    erros.push('Campo "processo_adaptacao" ausente (provável truncamento)');
+  }
+  if (!Array.isArray(ext.melhores_adaptacoes)) {
+    erros.push('Campo "melhores_adaptacoes" ausente (provável truncamento)');
+  }
+  if (
+    !ext.sintese_artigo ||
+    !String(ext.sintese_artigo.beneficios_reportados || '').trim() ||
+    !String(ext.sintese_artigo.desafios_limitacoes_reportados || '').trim()
+  ) {
+    erros.push('Campo "sintese_artigo" ausente ou incompleto (provável truncamento)');
+  }
+  if (!String(ext.neurodivergencia_acessibilidade || '').trim()) {
+    erros.push('Campo "neurodivergencia_acessibilidade" ausente (provável truncamento)');
+  }
+  if (Array.isArray(ext.avaliacao_critica_avaliador)) {
+    const ultimoProb = ext.avaliacao_critica_avaliador[ext.avaliacao_critica_avaliador.length - 1];
+    if (ultimoProb && (!String(ultimoProb.descricao || '').trim() || !String(ultimoProb.evidencia_localizacao || '').trim())) {
+      erros.push('Último item de "avaliacao_critica_avaliador" está incompleto (provável truncamento)');
+    }
+  }
+  return erros;
+}
+
+/**
+ * Verifica se a extração está no formato v2 E completa (sem truncamento).
+ */
+export function isExtracaoV2Completa(ext?: ExtracaoResultado | null): boolean {
+  return isExtracaoV2(ext) && validarCompletudeExtracao(ext).length === 0;
+}
+
+/**
  * Verifica se a extração está no formato v2 (métricas unificadas + separação artigo/avaliador).
  */
 export function isExtracaoV2(ext?: ExtracaoResultado | null): boolean {
@@ -41,7 +129,13 @@ export function normalizarMetricas(ext?: ExtracaoResultado | null): MetricaExtra
               : 'Nao_Relacionada_no_Artigo';
 
       const inteligencias = Array.isArray(rel.inteligencias_relacionadas)
-        ? rel.inteligencias_relacionadas.map((i: any) => String(i).trim()).filter(Boolean)
+        ? Array.from(
+            new Set(
+              rel.inteligencias_relacionadas
+                .map((i: any) => normalizarNomeInteligencia(String(i)))
+                .filter(Boolean)
+            )
+          )
         : [];
 
       const questoes = Array.isArray(m?.questoes_pesquisa)
@@ -82,7 +176,9 @@ export function normalizarMetricas(ext?: ExtracaoResultado | null): MetricaExtra
     const chave = String(r.metrica || '').trim().toLowerCase();
     const lista = (r as any).inteligencias_relacionadas || (r as any).inteligences_relacionadas || [];
     mapaRel.set(chave, {
-      ints: Array.isArray(lista) ? lista.map((x: any) => String(x).trim()).filter(Boolean) : [],
+      ints: Array.isArray(lista)
+        ? Array.from(new Set(lista.map((x: any) => normalizarNomeInteligencia(String(x))).filter(Boolean)))
+        : [],
       como: String(r.como_se_relaciona || '-').trim(),
     });
   }

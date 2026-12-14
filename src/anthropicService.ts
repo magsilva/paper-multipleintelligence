@@ -7,6 +7,7 @@ import type {
   ExtracaoResultado 
 } from './types.ts';
 import type { ILlmService } from './interfaces/llmService.ts';
+import { validarCompletudeExtracao } from './extracaoHelpers.ts';
 
 /**
  * Serviço especializado na comunicação com a API da Anthropic (Claude),
@@ -166,13 +167,15 @@ export class AnthropicService implements ILlmService {
   }
 
   /**
-   * Envia prompt e PDF para o Claude via Messages API.
+   * Envia prompt e PDF para o Claude via Messages API (usando streaming em chamadas longas
+   * para suportar até o teto máximo de tokens do modelo sem erro de timeout).
+   * Faz fallback automático de max_tokens caso o modelo configurado tenha teto menor.
    */
   private async chamarClaudeComPdf(
-    caminhoPdf: string, 
-    instrucao: string, 
+    caminhoPdf: string,
+    instrucao: string,
     maxTokens = 4096
-  ): Promise<string> {
+  ): Promise<{ texto: string; stopReason: string | null; outputTokens: number }> {
     if (!fs.existsSync(caminhoPdf)) {
       throw new Error(`Arquivo PDF não encontrado: ${caminhoPdf}`);
     }
@@ -180,38 +183,73 @@ export class AnthropicService implements ILlmService {
     const pdfBuffer = fs.readFileSync(caminhoPdf);
     const pdfBase64 = pdfBuffer.toString('base64');
 
-    const resposta = await this.executarComRetry(() => 
-      this.client.messages.create({
-        model: this.modeloNome,
-        max_tokens: maxTokens,
-        messages: [
-          {
-            role: 'user',
-            content: [
-              {
-                type: 'document',
-                source: {
-                  type: 'base64',
-                  media_type: 'application/pdf',
-                  data: pdfBase64
-                }
-              },
-              {
-                type: 'text',
-                text: `${instrucao}\n\nIMPORTANTE: Sua resposta DEVE ser estritamente o código JSON solicitado, sem introdução, sem explicações e sem tags de bloco markdown.`
-              }
-            ]
-          }
-        ]
-      })
+    const niveisTokens = Array.from(
+      new Set([maxTokens, 32768, 16384, 8192, 4096].filter(t => t <= maxTokens))
     );
+
+    let resposta: Anthropic.Message | null = null;
+    let ultimoErro: any = null;
+
+    for (const tokensTentativa of niveisTokens) {
+      try {
+        const params: Anthropic.MessageCreateParamsNonStreaming = {
+          model: this.modeloNome,
+          max_tokens: tokensTentativa,
+          messages: [
+            {
+              role: 'user',
+              content: [
+                {
+                  type: 'document',
+                  source: {
+                    type: 'base64',
+                    media_type: 'application/pdf',
+                    data: pdfBase64
+                  }
+                },
+                {
+                  type: 'text',
+                  text: `${instrucao}\n\nIMPORTANTE: Sua resposta DEVE ser estritamente o código JSON solicitado, sem introdução, sem explicações e sem tags de bloco markdown.`
+                }
+              ]
+            }
+          ]
+        };
+
+        resposta = await this.executarComRetry(async () => {
+          if (tokensTentativa > 8192) {
+            const stream = this.client.messages.stream(params);
+            return await stream.finalMessage();
+          }
+          return await this.client.messages.create(params);
+        });
+        break;
+      } catch (err: any) {
+        ultimoErro = err;
+        const msg = String(err?.message || err);
+        const isLimiteTokens = err?.status === 400 && /max_tokens/i.test(msg);
+        if (isLimiteTokens && tokensTentativa !== niveisTokens[niveisTokens.length - 1]) {
+          console.warn(`   [Aviso Anthropic] Modelo '${this.modeloNome}' rejeitou max_tokens=${tokensTentativa}. Tentando teto inferior...`);
+          continue;
+        }
+        throw err;
+      }
+    }
+
+    if (!resposta) {
+      throw ultimoErro || new Error('Falha ao obter resposta do Claude.');
+    }
 
     const blocoTexto = resposta.content.find(c => c.type === 'text');
     if (!blocoTexto || !('text' in blocoTexto)) {
       throw new Error('Nenhum conteúdo textual retornado pelo Claude.');
     }
 
-    return blocoTexto.text;
+    return {
+      texto: blocoTexto.text,
+      stopReason: resposta.stop_reason ?? null,
+      outputTokens: resposta.usage?.output_tokens ?? 0,
+    };
   }
 
   /**
@@ -229,8 +267,8 @@ Nome do Arquivo: ${artigo.nomeArquivo}
 Lembre-se: Extraia apenas dados factuais e citações literais do PDF. Retorne estritamente o JSON solicitado.
 `;
     const promptFinal = `${promptTriagem}\n\n${instrucaoContexto}`;
-    const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 4096);
-    return this.extrairJsonSeguro<TriagemResultado>(respostaTexto);
+    const { texto } = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 4096);
+    return this.extrairJsonSeguro<TriagemResultado>(texto);
   }
 
   /**
@@ -248,17 +286,21 @@ Nome do Arquivo: ${artigo.nomeArquivo}
 Lembre-se: Atribua apenas o grau (0.0, 0.5 ou 1.0) e a justificativa para cada CQ. Não faça contas de soma nem cálculos de notas ponderadas.
 `;
     const promptFinal = `${promptQualidade}\n\n${instrucaoContexto}`;
-    const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 4096);
-    return this.extrairJsonSeguro<QualidadeResultado>(respostaTexto);
+    const { texto } = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 4096);
+    return this.extrairJsonSeguro<QualidadeResultado>(texto);
   }
 
   /**
    * Executa a Passada 3 (Extração Profunda de Dados, Métricas, TIM e Adaptações).
+   * Usa o teto máximo de tokens (padrão 64000, com fallback automático) e bloqueia
+   * truncamento silencioso com validação de completude e retry em modo compacto.
    */
   public async executarPassada3Extracao(
     artigo: ArtigoInfo, 
     promptExtracao: string
   ): Promise<ExtracaoResultado> {
+    const maxTokensExtracao = parseInt(process.env.ANTHROPIC_MAX_TOKENS_EXTRACAO || '64000', 10);
+
     const instrucaoContexto = `
 [CONTEXTO DO ARQUIVO]
 ID: ${artigo.id}
@@ -267,10 +309,50 @@ Nome do Arquivo: ${artigo.nomeArquivo}
 Lembre-se:
 - Retorne versao_schema: 2 com a lista unificada "metricas" contendo "nome_original_artigo" (sem traduzir) e "nome_pt".
 - NÃO infira relação com a TIM por conta própria: use "Explicita_no_Artigo" apenas com evidência direta do texto/tabela; nos demais casos use "Nao_Relacionada_no_Artigo" com lista vazia [].
+- Use estritamente os nomes padronizados das 8 inteligências: Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista.
 - Separe rigorosamente "sintese_artigo" (reportado pelos autores) de "avaliacao_critica_avaliador" (retorne null se não houver problemas concretos e verificáveis; não force críticas).
+- Seja conciso e objetivo em cada métrica (evite repetir frases longas idênticas quando houver muitas variáveis) para garantir que TODAS as seções finais (processo_adaptacao, melhores_adaptacoes, sintese_artigo, avaliacao_critica_avaliador, neurodivergencia_acessibilidade) sejam geradas integralmente.
 `;
-    const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}`;
-    const respostaTexto = await this.chamarClaudeComPdf(artigo.caminhoCompleto, promptFinal, 16384);
-    return this.extrairJsonSeguro<ExtracaoResultado>(respostaTexto);
+
+    for (let tentativa = 1; tentativa <= 2; tentativa++) {
+      const reforcoCompacto =
+        tentativa === 2
+          ? `\n\n[ATENÇÃO CRÍTICA - TENTATIVA 2 EM MODO COMPACTO]\nA tentativa anterior foi truncada por limite de tokens. Retorne JSON MINIFICADO (sem espaços extras/indentação desnecessária) e mantenha descrições e evidências curtas e diretas (1 frase por campo), garantindo OBRIGATORIAMENTE o fechamento completo de TODAS as seções até "neurodivergencia_acessibilidade".`
+          : '';
+
+      const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}${reforcoCompacto}`;
+      const { texto, stopReason, outputTokens } = await this.chamarClaudeComPdf(
+        artigo.caminhoCompleto,
+        promptFinal,
+        maxTokensExtracao
+      );
+
+      let parsed: ExtracaoResultado | null = null;
+      let erroParse: string | null = null;
+      try {
+        parsed = this.extrairJsonSeguro<ExtracaoResultado>(texto);
+      } catch (e: any) {
+        erroParse = e?.message || String(e);
+      }
+
+      const errosCompletude = parsed ? validarCompletudeExtracao(parsed) : [erroParse || 'JSON inválido'];
+      const truncou = stopReason === 'max_tokens' || errosCompletude.length > 0;
+
+      if (!truncou && parsed) {
+        return parsed;
+      }
+
+      console.warn(
+        `   [Aviso Anthropic] Resposta incompleta/truncada na Passada 3 (tentativa ${tentativa}/2 | stop_reason=${stopReason} | output_tokens=${outputTokens}): ${errosCompletude.join('; ')}`
+      );
+
+      if (tentativa === 2) {
+        throw new Error(
+          `Extração Passada 3 truncada/incompleta na Anthropic após 2 tentativas (stop_reason=${stopReason}, output_tokens=${outputTokens}): ${errosCompletude.join('; ')}`
+        );
+      }
+    }
+
+    throw new Error('Falha inesperada na Passada 3 da Anthropic.');
   }
 }

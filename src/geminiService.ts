@@ -7,6 +7,7 @@ import type {
 } from './types.ts';
 import type { ILlmService } from './interfaces/llmService.ts';
 import { ArtigoService } from './artigoService.ts';
+import { validarCompletudeExtracao } from './extracaoHelpers.ts';
 
 /**
  * Serviço especializado na comunicação com a API do Google Gemini,
@@ -212,17 +213,27 @@ Lembre-se: Atribua apenas o grau (0.0, 0.5 ou 1.0) e a justificativa para cada C
 
   /**
    * Executa a Passada 3 (Extração Profunda de Dados, Métricas, TIM e Adaptações).
+   * Valida finishReason e completude do JSON para evitar truncamento silencioso.
    */
   public async executarPassada3Extracao(
     artigo: ArtigoInfo, 
     promptExtracao: string
   ): Promise<ExtracaoResultado> {
-    const model = this.genAI.getGenerativeModel({ 
+    const maxOutputTokensEnv = process.env.GEMINI_MAX_TOKENS_EXTRACAO
+      ? parseInt(process.env.GEMINI_MAX_TOKENS_EXTRACAO, 10)
+      : undefined;
+
+    const generationConfig: Record<string, any> = {
+      responseMimeType: 'application/json',
+      temperature: 0.2,
+    };
+    if (maxOutputTokensEnv && !isNaN(maxOutputTokensEnv)) {
+      generationConfig.maxOutputTokens = maxOutputTokensEnv;
+    }
+
+    const model = this.genAI.getGenerativeModel({
       model: this.modeloNome,
-      generationConfig: {
-        responseMimeType: 'application/json',
-        temperature: 0.2
-      }
+      generationConfig,
     });
 
     const instrucaoContexto = `
@@ -233,14 +244,50 @@ Nome do Arquivo: ${artigo.nomeArquivo}
 Lembre-se:
 - Retorne versao_schema: 2 com a lista unificada "metricas" contendo "nome_original_artigo" (sem traduzir) e "nome_pt".
 - NÃO infira relação com a TIM por conta própria: use "Explicita_no_Artigo" apenas com evidência direta do texto/tabela; nos demais casos use "Nao_Relacionada_no_Artigo" com lista vazia [].
+- Use estritamente os nomes padronizados das 8 inteligências: Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista.
 - Separe rigorosamente "sintese_artigo" (reportado pelos autores) de "avaliacao_critica_avaliador" (retorne null se não houver problemas concretos e verificáveis; não force críticas).
+- Seja conciso e objetivo em cada métrica para garantir que todas as seções finais sejam geradas integralmente.
 `;
 
-    const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}`;
     const pdfAnexo = ArtigoService.carregarPdfComoAnexo(artigo.caminhoCompleto);
 
-    const resultado = await this.executarComRetry(() => model.generateContent([promptFinal, pdfAnexo]));
-    const respostaTexto = resultado.response.text();
-    return this.extrairJsonSeguro<ExtracaoResultado>(respostaTexto);
+    for (let tentativa = 1; tentativa <= 2; tentativa++) {
+      const reforcoCompacto =
+        tentativa === 2
+          ? `\n\n[ATENÇÃO CRÍTICA - TENTATIVA 2 EM MODO COMPACTO]\nA tentativa anterior foi truncada. Retorne JSON compacto e objetivo (1 frase por campo), garantindo o fechamento completo de todas as seções até "neurodivergencia_acessibilidade".`
+          : '';
+
+      const promptFinal = `${promptExtracao}\n\n${instrucaoContexto}${reforcoCompacto}`;
+      const resultado = await this.executarComRetry(() => model.generateContent([promptFinal, pdfAnexo]));
+      const finishReason = resultado.response.candidates?.[0]?.finishReason || 'UNKNOWN';
+      const respostaTexto = resultado.response.text();
+
+      let parsed: ExtracaoResultado | null = null;
+      let erroParse: string | null = null;
+      try {
+        parsed = this.extrairJsonSeguro<ExtracaoResultado>(respostaTexto);
+      } catch (e: any) {
+        erroParse = e?.message || String(e);
+      }
+
+      const errosCompletude = parsed ? validarCompletudeExtracao(parsed) : [erroParse || 'JSON inválido'];
+      const truncou = finishReason === 'MAX_TOKENS' || errosCompletude.length > 0;
+
+      if (!truncou && parsed) {
+        return parsed;
+      }
+
+      console.warn(
+        `   [Aviso Gemini] Resposta incompleta/truncada na Passada 3 (tentativa ${tentativa}/2 | finishReason=${finishReason}): ${errosCompletude.join('; ')}`
+      );
+
+      if (tentativa === 2) {
+        throw new Error(
+          `Extração Passada 3 truncada/incompleta no Gemini após 2 tentativas (finishReason=${finishReason}): ${errosCompletude.join('; ')}`
+        );
+      }
+    }
+
+    throw new Error('Falha inesperada na Passada 3 do Gemini.');
   }
 }

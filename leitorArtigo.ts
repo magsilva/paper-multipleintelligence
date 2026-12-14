@@ -7,9 +7,11 @@ import {
   RegrasService, 
   TabelaService,
   isExtracaoV2,
+  isExtracaoV2Completa,
   normalizarMetricas,
   obterProblemasAvaliador,
-  temExtracaoValida
+  temExtracaoValida,
+  validarCompletudeExtracao
 } from './src/index.ts';
 import type { 
   ArtigoInfo, 
@@ -238,10 +240,16 @@ async function main() {
       // -------------------------------------------------------------
       // PASSADA 3: Extração Profunda de Dados, Métricas, TIM e Adaptações
       // -------------------------------------------------------------
+      const extracaoV2Incompleta = isExtracaoV2(dossie.extracao) && !isExtracaoV2Completa(dossie.extracao);
+      if (extracaoV2Incompleta) {
+        console.warn(`   [Aviso Cache] Extração v2 em cache estava incompleta/truncada (${validarCompletudeExtracao(dossie.extracao).join('; ')}). Será reextraída.`);
+      }
+
       const precisaExtrair =
         isForcarExtracao ||
         !temExtracaoValida(dossie.extracao) ||
-        (isAtualizarV2 && !isExtracaoV2(dossie.extracao));
+        extracaoV2Incompleta ||
+        (isAtualizarV2 && !isExtracaoV2Completa(dossie.extracao));
 
       if (precisaExtrair) {
         console.log(`-> [Passada 3] Extraindo Métricas Unificadas (v2), TIM Explícita e Adaptações com ${llm.nomeProvedor}...`);

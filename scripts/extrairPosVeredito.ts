@@ -9,11 +9,13 @@ import {
   formatarCategoriaProblema,
   formatarOrigemRelacaoTim,
   isExtracaoV2,
+  isExtracaoV2Completa,
   normalizarMetricas,
   obterBeneficiosArtigo,
   obterDesafiosLimitacoesArtigo,
   obterProblemasAvaliador,
   temExtracaoValida,
+  validarCompletudeExtracao,
 } from '../src/index.ts';
 import type { ArtigoInfo, DossieArtigo, ExtracaoResultado, ILlmService } from '../src/index.ts';
 
@@ -110,7 +112,14 @@ function buscarExtracaoEmCache(pastaDados: string, id: string, exigirV2 = false)
   try {
     const dossie = JSON.parse(fs.readFileSync(path.join(pastaDados, arquivo), 'utf8')) as DossieArtigo;
     if (temExtracaoValida(dossie.extracao)) {
-      if (exigirV2 && !isExtracaoV2(dossie.extracao)) return null;
+      if (exigirV2) {
+        if (!isExtracaoV2Completa(dossie.extracao)) {
+          if (isExtracaoV2(dossie.extracao)) {
+            console.warn(`   ⚠️ Cache v2 incompleto/truncado detectado em ${path.basename(pastaDados)} para ID ${id} (${validarCompletudeExtracao(dossie.extracao).join('; ')}). Será reextraído.`);
+          }
+          return null;
+        }
+      }
       return dossie.extracao!;
     }
   } catch {
@@ -181,17 +190,34 @@ function extrairJsonSeguro<T>(textoBruto: string): T {
   throw new Error(`Resposta não contém JSON válido: ${textoBruto.substring(0, 200)}`);
 }
 
-async function chamarLlmConsolidacao(prompt: string, forcarGemini = false): Promise<string> {
+async function chamarLlmConsolidacao(prompt: string, forcarGemini = false): Promise<{ texto: string; truncou: boolean }> {
   if (!forcarGemini && process.env.ANTHROPIC_API_KEY) {
     const client = new Anthropic({ apiKey: process.env.ANTHROPIC_API_KEY });
     const modelName = process.env.ANTHROPIC_MODEL || 'claude-3-5-sonnet-latest';
-    const res = await client.messages.create({
-      model: modelName,
-      max_tokens: 16384,
-      messages: [{ role: 'user', content: prompt }],
-    });
-    const bloco = res.content.find(c => c.type === 'text');
-    return bloco && 'text' in bloco ? bloco.text : '{}';
+    const maxTokens = parseInt(process.env.ANTHROPIC_MAX_TOKENS_EXTRACAO || '64000', 10);
+    const niveis = Array.from(new Set([maxTokens, 32768, 16384, 8192].filter(t => t <= maxTokens)));
+
+    for (const tokensTentativa of niveis) {
+      try {
+        const params: Anthropic.MessageCreateParamsNonStreaming = {
+          model: modelName,
+          max_tokens: tokensTentativa,
+          messages: [{ role: 'user', content: prompt }],
+        };
+        const res = tokensTentativa > 8192
+          ? await client.messages.stream(params).finalMessage()
+          : await client.messages.create(params);
+        const bloco = res.content.find(c => c.type === 'text');
+        const texto = bloco && 'text' in bloco ? bloco.text : '{}';
+        return { texto, truncou: res.stop_reason === 'max_tokens' };
+      } catch (err: any) {
+        const isLimiteTokens = err?.status === 400 && /max_tokens/i.test(String(err?.message || err));
+        if (isLimiteTokens && tokensTentativa !== niveis[niveis.length - 1]) {
+          continue;
+        }
+        throw err;
+      }
+    }
   }
 
   if (process.env.GEMINI_API_KEY) {
@@ -202,7 +228,8 @@ async function chamarLlmConsolidacao(prompt: string, forcarGemini = false): Prom
       generationConfig: { responseMimeType: 'application/json', temperature: 0.1 },
     });
     const res = await model.generateContent(prompt);
-    return res.response.text();
+    const finishReason = res.response.candidates?.[0]?.finishReason;
+    return { texto: res.response.text(), truncou: finishReason === 'MAX_TOKENS' };
   }
 
   throw new Error('Nenhuma API key configurada no .env para consolidar as extrações.');
@@ -237,12 +264,13 @@ Sua tarefa é gerar UMA ÚNICA extração consolidada (schema v2) para o Artigo 
 2. A extração do **GEMINI** como COMPLEMENTAÇÃO para preencher lacunas, adicionar métricas/detalhes válidos ausentes na base principal ou corrigir campos vazios/incompletos.
 
 REGRAS ESTRITAS:
-- Alinhe e deduplica métricas usando "nome_original_artigo" (sem traduzir o nome original do artigo). Não perca granularidade nem detalhes técnicos/numéricos da base principal.
+- Alinhe e deduplique métricas usando "nome_original_artigo" (sem traduzir o nome original do artigo). Não perca granularidade nem detalhes técnicos/numéricos da base principal.
+- Use EXCLUSIVAMENTE os 8 nomes padronizados das inteligências: "Linguística", "Lógico-Matemática", "Espacial/Visual", "Musical", "Corporal-Cinestésica", "Interpessoal", "Intrapessoal", "Naturalista".
 - PROIBIDO INFERIR RELAÇÃO COM A TIM: marque "origem_relacao": "Explicita_no_Artigo" SOMENTE quando houver evidência explícita no artigo ("evidencia_artigo"). Caso contrário, marque "Nao_Relacionada_no_Artigo", deixe "inteligencias_relacionadas": [] e "evidencia_artigo": null.
-- Em "processo_adaptacao.metricas_usadas", referencie os mesmos "nome_original_artigo" da lista "metricas".
+- Em "processo_adaptacao.metricas_usadas", referencie os mesmos "nome_original_artigo" da lista "metricas", incluindo APENAS métricas de ENTRADA do algoritmo/adaptação (NÃO inclua métricas de avaliação de resultado como Accuracy, Precision, Recall, F1-Score, p-value).
 - Separe rigorosamente "sintese_artigo" (apenas benefícios, desafios e limitações reportados pelos próprios autores) de "avaliacao_critica_avaliador" (problemas objetivos e verificáveis percebidos pelo avaliador).
 - "avaliacao_critica_avaliador" é OPCIONAL: se nenhuma das extrações apontou problemas concretos e verificáveis, retorne exatamente null. Não invente críticas.
-- Retorne estritamente o JSON no schema v2 abaixo, em português claro e objetivo (exceto "nome_original_artigo", que permanece no idioma/código original).
+- Retorne estritamente o JSON no schema v2 abaixo, conciso e completo (sem omitir nenhuma seção final), em português claro e objetivo (exceto "nome_original_artigo", que permanece no idioma/código original).
 
 [EXTRAÇÃO BASE - ANTHROPIC]:
 ${JSON.stringify(anthropicData, null, 2)}
@@ -288,13 +316,21 @@ Retorne ESTRITAMENTE um JSON válido com esta estrutura:
 
   let parsed: any;
   try {
-    const bruto = await chamarLlmConsolidacao(prompt, false);
+    const { texto: bruto, truncou } = await chamarLlmConsolidacao(prompt, false);
     parsed = extrairJsonSeguro(bruto);
+    const errosComp = validarCompletudeExtracao(parsed?.extracao);
+    if (truncou || errosComp.length > 0) {
+      throw new Error(`Consolidação truncada/incompleta (${errosComp.join('; ')})`);
+    }
   } catch (err: any) {
     if (process.env.GEMINI_API_KEY) {
       console.warn(`   ⚠️ Falha ao consolidar via Anthropic (${err.message}). Tentando fallback via Gemini...`);
-      const brutoFallback = await chamarLlmConsolidacao(prompt, true);
+      const { texto: brutoFallback, truncou: truncouFallback } = await chamarLlmConsolidacao(prompt, true);
       parsed = extrairJsonSeguro(brutoFallback);
+      const errosFallback = validarCompletudeExtracao(parsed?.extracao);
+      if (truncouFallback || errosFallback.length > 0) {
+        throw new Error(`Consolidação fallback via Gemini também incompleta (${errosFallback.join('; ')})`);
+      }
     } else {
       throw err;
     }
@@ -608,7 +644,7 @@ async function main(): Promise<void> {
     const caminhoConsolidado = path.join(pastaSaidaDados, `${item.id}_consolidado.json`);
     if (fs.existsSync(caminhoConsolidado) && !forcar && !forcarExtracao) {
       const existente = JSON.parse(fs.readFileSync(caminhoConsolidado, 'utf8')) as ExtracaoConsolidadaDossie;
-      if (!exigirV2 || isExtracaoV2(existente.extracaoConsolidada)) {
+      if (!exigirV2 || isExtracaoV2Completa(existente.extracaoConsolidada)) {
         console.log(`⚡ [ID ${item.id}] Consolidação já carregada do cache.`);
         consolidados.push(existente);
         continue;
