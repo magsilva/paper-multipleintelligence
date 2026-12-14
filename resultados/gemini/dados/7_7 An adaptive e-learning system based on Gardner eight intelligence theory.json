@@ -1,7 +1,7 @@
 {
   "id": "7",
   "nomeArquivo": "7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf",
-  "titulo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+  "titulo": "An adaptive e-learning system based on Gardner’s eight intelligence theory",
   "triagem": {
     "titulo_identificado": "An adaptive e-learning system based on Gardner's eight intelligence theory",
     "ano_publicacao": 2014,
@@ -53,7 +53,7 @@
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-11-06T21:12:00.100Z",
+  "processadoEm": "2026-12-11T14:29:10.645Z",
   "qualidade": {
     "CQ1": {
       "grau": 1,
@@ -84,83 +84,79 @@
     "atingiu_corte": true
   },
   "extracao": {
-    "titulo_artigo": "An adaptive e-learning system based on Gardner's eight intelligence theory",
+    "versao_schema": 2,
+    "titulo_artigo": "An adaptive e-learning system based on Gardner’s eight intelligence theory",
     "autores": [
       "Sara Mazaheri",
       "Omid Fatemi"
     ],
     "ano": 2014,
-    "inventario_metricas": [
+    "metricas": [
       {
-        "nome": "Multiple Intelligence Questionnaire",
-        "descricao": "Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI.",
-        "como_foi_utilizada": "Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário."
-      },
-      {
-        "nome": "Achievement Test in Science (Testes Formativos)",
-        "descricao": "Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência.",
-        "como_foi_utilizada": "Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno."
-      },
-      {
-        "nome": "Achievement Post-test in Science",
-        "descricao": "Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação).",
-        "como_foi_utilizada": "Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle."
-      }
-    ],
-    "relacao_metricas_tim": [
-      {
-        "metrica": "Multiple Intelligence Questionnaire",
-        "inteligencias_relacionadas": [
-          "Linguística",
-          "Lógico-Matemática",
-          "Espacial/Visual",
-          "Musical",
-          "Corporal-Cinestésica",
-          "Interpessoal",
-          "Intrapessoal",
-          "Naturalista"
+        "nome_original_artigo": "Gardner's multiple intelligence questionnaire",
+        "nome_pt": "Questionário de inteligências múltiplas de Gardner",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Questionário de 80 perguntas em escala Likert de 5 pontos medindo as oito componentes da teoria das inteligências múltiplas de Gardner.",
+        "como_foi_utilizada": "Aplicado inicialmente no sistema para determinar as três prioridades de inteligência de cada usuário com base em pesos inspirados em testes de QI.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem."
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical",
+            "Corporal-Cinestésica",
+            "Interpessoal",
+            "Intrapessoal",
+            "Naturalista"
+          ],
+          "como_se_relaciona": "O questionário foi construído explicitamente para medir os oito componentes da Teoria das Inteligências Múltiplas de Gardner.",
+          "evidencia_artigo": "Seção III, página 3: 'a questionnaire of 80 questions measuring multiple intelligences based on Likert scale... in eight components each containing 10 questions'"
+        }
       },
       {
-        "metrica": "Achievement Test in Science",
-        "inteligencias_relacionadas": [
-          "Linguística",
-          "Lógico-Matemática",
-          "Espacial/Visual",
-          "Musical",
-          "Corporal-Cinestésica",
-          "Interpessoal",
-          "Intrapessoal",
-          "Naturalista"
+        "nome_original_artigo": "Achievement Questionnaire",
+        "nome_pt": "Questionário de aproveitamento / testes de conhecimento",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Testes compostos por questões baseadas nos conteúdos mostrados (divididos em três seções de 10 perguntas cada, totalizando 30 questões em pré e pós-testes).",
+        "como_foi_utilizada": "Utilizado para avaliar o conhecimento e progresso educacional após cada seção e para comparar os grupos experimental e controle em pré-testes e pós-testes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "Avalia o desempenho do aluno após a exposição a cenários de aprendizagem personalizados especificamente para cada uma das 8 inteligências."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Multiple Intelligence Questionnaire"
+          "Gardner's multiple intelligence questionnaire",
+          "Achievement Questionnaire"
         ],
-        "tecnica_computacional": "Atribuição de pesos ponderados às respostas do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do aluno e construir o modelo de usuário.",
-        "mecanismo_adaptacao": "Apresentação inicial de conteúdos e cenários educacionais (mais de 100 tipos de conteúdos diferenciados) alinhados à primeira prioridade de inteligência do aluno."
-      },
-      {
-        "metricas_usadas": [
-          "Achievement Test in Science (Testes Formativos)"
-        ],
-        "tecnica_computacional": "Regra de decisão baseada em limiar de pontuação média obtida em três testes progressivos (30 questões no total por prioridade).",
-        "mecanismo_adaptacao": "Se o limiar for atingido, o sistema confirma o diagnóstico da inteligência; caso contrário, atualiza o modelo do aluno migrando para a próxima prioridade ou selecionando novamente conteúdo da pontuação máxima anterior."
+        "tecnica_computacional": "Modelo explícito de estudante baseado em pontuações ponderadas de questionário e limiares de acerto em testes progressivos (fácil, médio, difícil).",
+        "mecanismo_adaptacao": "O sistema apresenta conteúdos personalizados em mais de 100 formatos adaptados para cada uma das oito inteligências (ex.: músicas para musical, animações para visual, jogos para lingual, etc.) seguindo a primeira prioridade do aluno e atualizando o modelo dinamicamente com base no desempenho nos testes."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Cenários de aprendizagem diversificados (mais de 100 tipos de conteúdo) adaptados às 8 inteligências (ex: músicas para inteligência musical, animações para visual, arrastar e soltar para cinestésica, fóruns e chats para interpessoal).",
-        "evidencia_ou_resultado": "Os estudantes treinados com a estratégia baseada na TIM obtiveram notas significativamente superiores no pós-teste em comparação ao grupo controle (média de 24.45 contra 19 no grupo controle)."
+        "adaptacao": "Estratégia de e-learning adaptativo baseada na Teoria das Inteligências Múltiplas com definição de três prioridades e conteúdos personalizados para a 5ª série do ensino fundamental.",
+        "evidencia_ou_resultado": "O grupo experimental apresentou média no pós-test de 24,45 (dp = 3,56) contra 19,00 (dp = 4,41) do grupo controle no Moodle, com diferenças estatisticamente significativas via ANCOVA e MANCOVA."
       }
     ],
-    "beneficios": "Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.",
-    "desafios_limitacoes": "Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.",
-    "neurodivergencia_acessibilidade": "Não abordado"
+    "sintese_artigo": {
+      "beneficios_reportados": "O aprendizado baseado em inteligências múltiplas melhora o progresso educacional, o desempenho dos alunos e as atitudes em relação ao aprendizado de ciências, oferecendo um currículo significativo e personalizado alinhado às necessidades de desenvolvimento dos estudantes.",
+      "desafios_limitacoes_reportados": "Fadiga dos usuários, baixa concentração, falta de familiaridade com computadores e o risco de uma identificação incorreta da inteligência dominante se apenas uma única tentativa ou teste for considerado."
+    },
+    "avaliacao_critica_avaliador": null,
+    "neurodivergencia_acessibilidade": "Não abordado. A amostra consistiu em 82 alunos do 5th grade do ensino fundamental sem menção a distúrbios de neurodivergência ou acessibilidade cognitiva específica."
   }
 }

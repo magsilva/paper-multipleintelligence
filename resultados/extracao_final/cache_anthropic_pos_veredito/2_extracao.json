@@ -1,212 +1,431 @@
 {
   "id": "2",
   "extracao": {
-    "titulo_artigo": "A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences",
+    "versao_schema": 2,
+    "titulo_artigo": "A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences",
     "autores": [
       "Mohamed Hafidi",
       "Mahnane Lamia"
     ],
     "ano": null,
-    "inventario_metricas": [
+    "metricas": [
       {
-        "nome": "Percepção de dificuldade da atividade",
-        "descricao": "Avaliação subjetiva do nível de dificuldade de uma atividade recomendada, em escala de cinco níveis (Very easy, Easy, Moderate, Hard, Very Hard).",
-        "como_foi_utilizada": "Coletada por questionário de feedback do aluno (Question 1 da interface de feedback, Fig. 2) após o estudo da atividade. O texto não detalha como essa resposta entra no cálculo da habilidade; o foco do modelo é o percentual de compreensão."
-      },
-      {
-        "nome": "Percentual de compreensão do conteúdo da atividade",
-        "descricao": "Autoavaliação numérica (0 a 100%) do quanto o aluno compreendeu o conteúdo estudado, usada como entrada do modelo após fuzzificação.",
-        "como_foi_utilizada": "Coletada por controle deslizante de 0 a 100% (Question 2, Fig. 2). O valor é convertido em grau fuzzy U_u(x) pelas funções de pertinência lowly (x<0,4), moderately (0,4 a 0,6) e highly (x>0,6), com operador MAX. Esse grau atualiza a habilidade estimada do aluno."
-      },
-      {
-        "nome": "Estilo de aprendizagem / inteligência múltipla autodeclarada",
-        "descricao": "Preferência de aprendizagem do aluno, declarada entre as oito categorias de inteligências (Logical, Linguistic, Spatial, Bodily, Musical, Interpersonal, Intra, Natural).",
-        "como_foi_utilizada": "Coletada por pergunta de escolha única (Question 3, Fig. 2) no feedback. Armazenada no perfil do aluno. O texto não mostra o uso desse dado no algoritmo de recomendação, embora afirme que a recomendação considera inteligências múltiplas."
-      },
-      {
-        "nome": "Habilidade estimada do aluno (θ)",
-        "descricao": "Traço latente de competência do aluno estimado pela TRI difusa (fuzzy IRT), atualizado a cada atividade concluída.",
-        "como_foi_utilizada": "Calculada por estimação Bayesiana com quadratura Hermite-Gauss sobre a verossimilhança das respostas (compreendeu ou não). Atualizada pela regra recursiva θ_{j+1} por faixas de compreensão, e registrada no perfil do aluno."
-      },
-      {
-        "nome": "Parâmetro de dificuldade da atividade (b_j)",
-        "descricao": "Dificuldade de cada atividade (courseware) no modelo de Rasch de parâmetro único.",
-        "como_foi_utilizada": "Usado na função característica do item P_j(θ)=exp(D(θ-b_j))/(1+exp(D(θ-b_j))), com D=1,702, para modelar a probabilidade de compreensão de cada atividade. Os valores de b_j não são reportados numericamente."
-      },
-      {
-        "nome": "Informação da atividade I_j(θ)",
-        "descricao": "Função de informação de Fisher do item, que indica o quanto uma atividade discrimina o nível de habilidade do aluno.",
-        "como_foi_utilizada": "Calculada por I_j(θ)=(1,7)^2 / [e^{1,7(θ-b_j)} (1+e^{-1,7(θ-b_j)})^2]. As atividades são ranqueadas pela informação para gerar a recomendação (estratégia de máxima informação)."
-      },
-      {
-        "nome": "Trajetórias de aprendizagem",
-        "descricao": "Sequência de atividades estudadas pelo aluno, incluindo as que ele escolhe fora da recomendação principal.",
-        "como_foi_utilizada": "Registrada automaticamente no perfil do aluno durante o processo de aprendizagem. O artigo não reporta análise quantitativa desses dados."
-      },
-      {
-        "nome": "Escore de conhecimento (pré-teste e pós-teste)",
-        "descricao": "Desempenho em testes objetivos de conhecimento sobre algoritmos, com 25 questões de múltipla escolha cada, com itens espelhados.",
-        "como_foi_utilizada": "Aplicados antes e depois do uso do sistema. Confiabilidade alfa de Cronbach de 0,76 (pré) e 0,89 (pós). Analisados por média, desvio padrão, teste t pareado e ANOVA entre grupos de estilo."
-      },
-      {
-        "nome": "Grupo de inteligência (analítico, introspectivo, interativo)",
-        "descricao": "Classificação do aluno em um dos três grupos de inteligências usados na análise.",
-        "como_foi_utilizada": "Usada para segmentar a amostra de 79 participantes (26 analíticos, 19 introspectivos e 34 interativos) nas comparações de pré/pós-teste, ANOVA e satisfação. A origem da classificação não é detalhada."
-      },
-      {
-        "nome": "Satisfação do aluno",
-        "descricao": "Percepção subjetiva do aluno sobre o sistema, medida em escala Likert de 5 pontos em sete afirmações (interesse, eficácia, adequação de dificuldade, compreensão, utilidade e clareza do procedimento).",
-        "como_foi_utilizada": "Coletada por questionário após o uso do sistema. Médias por grupo analisadas por ANOVA de um fator (F=8,50; p<0,001)."
-      }
-    ],
-    "relacao_metricas_tim": [
-      {
-        "metrica": "Percepção de dificuldade da atividade",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática"
+        "nome_original_artigo": "Question 1 (difficulty level)",
+        "nome_pt": "Nível de dificuldade percebido da atividade",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Avaliação do aprendiz sobre a dificuldade da atividade recomendada, em escala de cinco níveis (Very easy a Very Hard).",
+        "como_foi_utilizada": "Resposta da interface de feedback (Fig. 2) coletada após o estudo do conteúdo; registrada no perfil do aprendiz. Não aparece nas fórmulas do algoritmo descrito.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "A avaliação de dificuldade envolve julgamento racional e análise de complexidade de conteúdo, competências associadas à inteligência lógico-matemática. O artigo não faz essa ligação explicitamente; a relação é uma inferência dos autores da presente extração."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Percentual de compreensão do conteúdo da atividade",
-        "inteligencias_relacionadas": [
-          "Intrapessoal"
+        "nome_original_artigo": "understanding percentage",
+        "nome_pt": "Percentual de compreensão do conteúdo",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Percentual (0 a 100%) informado pelo aprendiz sobre quanto entendeu do conteúdo da atividade (Question 2: Can you understand the content of the activity?).",
+        "como_foi_utilizada": "Entrada do feedback (Fig. 2, campo de 50%); fuzzificada para obter Uu(x) e atualizar a habilidade estimada θ.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "A autoavaliação da própria compreensão é um processo metacognitivo de autoconhecimento e monitoramento do progresso, ligado à inteligência intrapessoal. O artigo não faz essa ligação explicitamente; a relação é uma inferência."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Estilo de aprendizagem / inteligência múltipla autodeclarada",
-        "inteligencias_relacionadas": [
-          "Linguística",
-          "Lógico-Matemática",
-          "Espacial/Visual",
-          "Corporal-Cinestésica",
-          "Musical",
-          "Interpessoal",
-          "Intrapessoal",
-          "Naturalista"
+        "nome_original_artigo": "Question 3 (learning style)",
+        "nome_pt": "Estilo de aprendizagem / inteligência predominante declarada",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Autodeclaração do aprendiz sobre seu estilo de aprendizagem, com opções nomeadas como inteligências múltiplas.",
+        "como_foi_utilizada": "Resposta da interface de feedback (Fig. 2) armazenada no perfil do aprendiz (Fig. 1). Não há uso explícito dessa variável nas fórmulas de estimação ou ranqueamento descritas.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "É a métrica que representa diretamente as oito inteligências. O artigo cita nove áreas de Gardner, incluindo a existencial, que não aparece na interface. Os próprios autores usam uma agrupação em três grupos (analítico, introspectivo, interativo) que não corresponde à taxonomia clássica de Gardner, o que gera inconsistência conceitual."
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical",
+            "Corporal-Cinestésica",
+            "Interpessoal",
+            "Intrapessoal",
+            "Naturalista"
+          ],
+          "como_se_relaciona": "As opções da pergunta (Logical, Linguistic, Spatial, Bodily, Musical, Interpersonal, Intra, Natural) correspondem às inteligências múltiplas. Não inclui a Existencial, apesar de listada na Seção II.A.",
+          "evidencia_artigo": "Fig. 2 (Question 3: What's Your Learning Style?); Seção II.A"
+        }
       },
       {
-        "metrica": "Habilidade estimada do aluno (θ)",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática"
+        "nome_original_artigo": "Uu(x)",
+        "nome_pt": "Grau fuzzy final de compreensão",
+        "tipo_metrica": "Outro",
+        "descricao": "Grau fuzzy final obtido pelo operador máximo MAX{Ulowly(x), Umoderately(x), Uhighly(x)} a partir do percentual de compreensão x.",
+        "como_foi_utilizada": "Calculado no pipeline de feedback; define o ajuste da habilidade estimada θ (θj+1).",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "A modelagem por TRI, com estimativas probabilísticas e funções logísticas, é um raciocínio formal e quantitativo. A própria métrica representa competência cognitiva medida, não uma inteligência múltipla. A ligação é conceitual e não é tratada pelos autores como um mapeamento direto."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Parâmetro de dificuldade da atividade (b_j)",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática"
+        "nome_original_artigo": "Ulowly(x)",
+        "nome_pt": "Função de pertinência de compreensão baixa",
+        "tipo_metrica": "Outro",
+        "descricao": "Função fuzzy exp(-((x/0.5)^2)) aplicada para x < 0,4.",
+        "como_foi_utilizada": "Uma das três funções de fuzzificação do percentual de compreensão.",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "A parametrização matemática da dificuldade é uma operação típica do raciocínio lógico-matemático, mas o artigo não associa b_j a inteligências. A relação aqui é indireta."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Informação da atividade I_j(θ)",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática"
+        "nome_original_artigo": "Umoderately(x)",
+        "nome_pt": "Função de pertinência de compreensão moderada",
+        "tipo_metrica": "Outro",
+        "descricao": "Função fuzzy exp(-(((x-0,5)/0,125)^2)) aplicada para 0,4 ≤ x ≤ 0,6.",
+        "como_foi_utilizada": "Uma das três funções de fuzzificação; indica manutenção da habilidade estimada.",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "A função de informação é um critério formal de seleção baseado em cálculo, correspondendo à competência lógico-matemática do próprio sistema. Não há mapeamento com inteligências do aluno no texto."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Trajetórias de aprendizagem",
-        "inteligencias_relacionadas": [
-          "Espacial/Visual"
+        "nome_original_artigo": "Uhighly(x)",
+        "nome_pt": "Função de pertinência de compreensão alta",
+        "tipo_metrica": "Outro",
+        "descricao": "Função fuzzy exp(-(((x-1)/0,5)^2)) aplicada para x > 0,6.",
+        "como_foi_utilizada": "Uma das três funções de fuzzificação; indica promoção da habilidade estimada.",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "A navegação por uma sequência de atividades pode ser associada à representação espacial de caminhos e mapas de conteúdo. O artigo registra as trajetórias, mas não analisa essa relação; a associação é uma inferência fraca."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Escore de conhecimento (pré-teste e pós-teste)",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática",
-          "Linguística"
+        "nome_original_artigo": "θ",
+        "nome_pt": "Habilidade estimada do aprendiz",
+        "tipo_metrica": "Outro",
+        "descricao": "Habilidade latente do aprendiz estimada pela TRI difusa, com estimação bayesiana por quadratura Hermite-Gauss.",
+        "como_foi_utilizada": "Atualizada a cada feedback (θj+1) e usada para ranquear atividades. Valores numéricos estimados não são reportados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "O teste de algoritmos com questões de múltipla escolha, verdadeiro/falso e 'não sei' mede raciocínio formal e compreensão de texto técnico. Os autores não mapeiam o escore a inteligências específicas; a relação é inferida pelo tipo de tarefa."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Grupo de inteligência (analítico, introspectivo, interativo)",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática",
-          "Musical",
-          "Naturalista",
-          "Intrapessoal",
-          "Espacial/Visual",
-          "Linguística",
-          "Interpessoal",
-          "Corporal-Cinestésica"
+        "nome_original_artigo": "bj",
+        "nome_pt": "Dificuldade da atividade j",
+        "tipo_metrica": "Outro",
+        "descricao": "Parâmetro de dificuldade do item (atividade) no modelo de Rasch com um parâmetro.",
+        "como_foi_utilizada": "Usado em Pj(θ) e Ij(θ) para modelar cada atividade. Valores por atividade não são reportados.",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "Os autores agrupam as inteligências em analítico (lógico-matemática, musical, naturalista), introspectivo (intrapessoal, espacial, existencial) e interativo (linguística, interpessoal, cinestésica). Essa agrupação é a que o próprio artigo usa, mas não é a classificação usual de Gardner, e a existencial não está entre as oito mapeadas."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       },
       {
-        "metrica": "Satisfação do aluno",
-        "inteligencias_relacionadas": [
-          "Intrapessoal",
-          "Interpessoal"
+        "nome_original_artigo": "Pj(θ)",
+        "nome_pt": "Probabilidade de compreensão da atividade j",
+        "tipo_metrica": "Outro",
+        "descricao": "Probabilidade exp(D(θ-bj))/(1+exp(D(θ-bj))), com D = 1,702.",
+        "como_foi_utilizada": "Usada na função de verossimilhança para estimar θ.",
+        "questoes_pesquisa": [
+          "Q2"
         ],
-        "como_se_relaciona": "Itens sobre interesse pessoal, aumento de tempo de estudo e percepção de eficácia remetem à motivação e autoconhecimento (intrapessoal). Itens sobre o sistema como ferramenta de ensino remetem parcialmente à relação com o contexto de aprendizagem (interpessoal). A associação é inferida."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Ij(θ)",
+        "nome_pt": "Informação da atividade j no nível θ",
+        "tipo_metrica": "Outro",
+        "descricao": "Função de informação máxima da atividade j, definida pela fórmula com constante 1,7.",
+        "como_foi_utilizada": "Critério de ranqueamento das atividades para recomendação (maior informação, maior prioridade).",
+        "questoes_pesquisa": [
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "learner profile",
+        "nome_pt": "Perfil do aprendiz (trajetórias de aprendizagem e feedbacks)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Registro das trajetórias de aprendizagem e das respostas de feedback durante o processo de aprendizagem.",
+        "como_foi_utilizada": "Armazenado pelo sistema durante o uso (Fig. 1 e Seção III, passo 4); fonte de dados para a estimação de θ e a recomendação.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Pre-test",
+        "nome_pt": "Pré-teste de conhecimento (25 questões)",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Teste de múltipla escolha de 25 questões aplicado antes do uso do sistema para medir conhecimento prévio.",
+        "como_foi_utilizada": "Aplicado aos 79 participantes; médias por grupo na Tabela I; alfa de Cronbach de 0,76.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical",
+            "Corporal-Cinestésica",
+            "Interpessoal",
+            "Intrapessoal",
+            "Naturalista"
+          ],
+          "como_se_relaciona": "Médias são reportadas por grupo (Analytic, Introspective, Interactive), que o artigo define como agrupamentos das inteligências múltiplas.",
+          "evidencia_artigo": "Tabela I (Seção V.A); Seção II.A"
+        }
+      },
+      {
+        "nome_original_artigo": "Post-test",
+        "nome_pt": "Pós-teste de conhecimento (25 questões)",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Versão pareada e reordenada do pré-teste, aplicada após o uso do sistema.",
+        "como_foi_utilizada": "Comparação de médias pré/pós por grupo (Tabela I) e ANOVA entre grupos (Tabela II); alfa de Cronbach de 0,89.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical",
+            "Corporal-Cinestésica",
+            "Interpessoal",
+            "Intrapessoal",
+            "Naturalista"
+          ],
+          "como_se_relaciona": "Médias são reportadas por grupo (Analytic, Introspective, Interactive), derivados das inteligências múltiplas.",
+          "evidencia_artigo": "Tabela I e Tabela II (Seção V.A); Seção II.A"
+        }
+      },
+      {
+        "nome_original_artigo": "Analytic group / Introspective group / Interactive group",
+        "nome_pt": "Grupos de inteligências múltiplas (Analítico, Introspectivo, Interativo)",
+        "tipo_metrica": "Outro",
+        "descricao": "Agrupamento das inteligências múltiplas em três grupos, usado para classificar os participantes.",
+        "como_foi_utilizada": "Variável de segmentação para comparar pré/pós-testes (Tabela I), ANOVA (Tabela II) e satisfação (Tabela III). Tamanhos: 26, 19 e 34 participantes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática",
+            "Musical",
+            "Naturalista",
+            "Intrapessoal",
+            "Espacial/Visual",
+            "Linguística",
+            "Interpessoal",
+            "Corporal-Cinestésica"
+          ],
+          "como_se_relaciona": "Analytic = Lógico-Matemática, Musical, Naturalista; Introspective = Intrapessoal, Espacial; Interactive = Linguística, Interpessoal, Corporal-Cinestésica. A Existencial não consta dos 8 nomes padronizados.",
+          "evidencia_artigo": "Seção II.A (agrupamento das inteligências); Tabela I e Tabela III (Seção V)"
+        }
+      },
+      {
+        "nome_original_artigo": "Satisfaction questionnaire (7 statements, Table III)",
+        "nome_pt": "Questionário de satisfação com o sistema (7 afirmações)",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Escala de satisfação com sete afirmações sobre interesse, efetividade, adequação de dificuldade, compreensão, benefício e clareza do procedimento.",
+        "como_foi_utilizada": "Médias e desvios-padrão por grupo (Tabela III: total 4,20; 4,24; 4,43) e ANOVA (Tabela IV, p<0,001).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical",
+            "Corporal-Cinestésica",
+            "Interpessoal",
+            "Intrapessoal",
+            "Naturalista"
+          ],
+          "como_se_relaciona": "Resultados são apresentados por grupo de inteligências múltiplas (Analytic, Introspective, Interactive).",
+          "evidencia_artigo": "Tabela III e Tabela IV (Seção V.B); Seção II.A"
+        }
+      },
+      {
+        "nome_original_artigo": "alpha coefficient",
+        "nome_pt": "Coeficiente alfa de Cronbach (confiabilidade dos testes)",
+        "tipo_metrica": "Outro",
+        "descricao": "Medida de consistência interna dos pré e pós-testes.",
+        "como_foi_utilizada": "Pré-teste 0,76 e pós-teste 0,89 (Seção IV.B).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "t-test and ANOVA (p-value)",
+        "nome_pt": "Testes estatísticos t pareado e ANOVA (p-valor)",
+        "tipo_metrica": "Outro",
+        "descricao": "Testes inferenciais usados para avaliar melhoria pré/pós e diferenças entre grupos e satisfação.",
+        "como_foi_utilizada": "Resultados: t de 13,37, 10,15 e 18,88 (p<0,05); ANOVA de desempenho p=0,856; ANOVA de satisfação p<0,001.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Percentual de compreensão do conteúdo da atividade",
-          "Percepção de dificuldade da atividade"
+          "understanding percentage",
+          "Uu(x)",
+          "Ulowly(x)",
+          "Umoderately(x)",
+          "Uhighly(x)",
+          "θ"
         ],
-        "tecnica_computacional": "Fuzzificação do percentual com três funções de pertinência (lowly, moderately, highly) e agregação pelo operador MAX para obter U_u(x), seguida de atualização de θ por regra por faixas (x<0,4: θ_w; 0,4 a 0,6: mantém θ_j; x>0,6: θ_c). A dificuldade percebida não entra explicitamente na equação.",
-        "mecanismo_adaptacao": "Se a compreensão for inferior a 40%, o sistema reduz a estimativa de habilidade e recomenda atividades mais fáceis para reforço. Se for superior a 60%, aumenta a estimativa e avança o nível. Entre 40% e 60%, mantém a habilidade e recomenda atividades de dificuldade semelhante."
+        "tecnica_computacional": "Fuzzificação do percentual de compreensão por três funções de pertinência, agregação pelo operador MAX e atualização da habilidade θ (θj+1) com três regimes: x<0,4 (θw), 0,4≤x≤0,6 (manutenção) e x>0,6 (θc).",
+        "mecanismo_adaptacao": "Se compreensão <40%, a habilidade é reduzida e o sistema recomenda revisão de atividade mais fácil. Se 40-60%, a habilidade é mantida e são recomendadas atividades de dificuldade similar. Se >60%, a habilidade é elevada. Os valores numéricos de θw e θc não são definidos no texto."
       },
       {
         "metricas_usadas": [
-          "Habilidade estimada do aluno (θ)",
-          "Parâmetro de dificuldade da atividade (b_j)",
-          "Percentual de compreensão do conteúdo da atividade"
+          "θ",
+          "bj",
+          "Pj(θ)",
+          "Ij(θ)",
+          "learner profile"
         ],
-        "tecnica_computacional": "TRI de Rasch com parâmetro único de dificuldade, estimação Bayesiana EAP com quadratura Hermite-Gauss sobre a verossimilhança das respostas binárias (U_j = 1 ou 0), e extensão difusa do modelo para respostas parciais.",
-        "mecanismo_adaptacao": "Estima a habilidade do aluno após cada atividade e permite ao sistema ajustar o nível de conteúdo seguinte às respostas do aluno, em um processo de personalização contínua."
-      },
-      {
-        "metricas_usadas": [
-          "Habilidade estimada do aluno (θ)",
-          "Parâmetro de dificuldade da atividade (b_j)"
-        ],
-        "tecnica_computacional": "Função de informação de máxima informação I_j(θ) com ranqueamento decrescente das atividades disponíveis no banco de courseware para o θ atual do aluno.",
-        "mecanismo_adaptacao": "Gera uma lista ordenada de atividades, com a de maior informação em primeiro lugar. O aluno pode aceitar a primeira recomendação ou escolher outra, e o sistema registra a escolha no perfil."
-      },
-      {
-        "metricas_usadas": [
-          "Estilo de aprendizagem / inteligência múltipla autodeclarada",
-          "Habilidade estimada do aluno (θ)"
-        ],
-        "tecnica_computacional": "O artigo afirma que a recomendação combina habilidade e inteligências múltiplas, mas o algoritmo descrito usa apenas θ e I_j(θ). Não há regra explícita que use o estilo de aprendizagem.",
-        "mecanismo_adaptacao": "Declarado como personalização por inteligência, mas não operacionalizado no fluxo descrito. Trata-se de lacuna entre a proposta e a implementação."
-      },
-      {
-        "metricas_usadas": [
-          "Trajetórias de aprendizagem",
-          "Percentual de compreensão do conteúdo da atividade",
-          "Habilidade estimada do aluno (θ)"
-        ],
-        "tecnica_computacional": "Registro no perfil do aluno (learner profile) e atualização cíclica da base de dados do aluno, usada na próxima estimativa de θ e na recomendação.",
-        "mecanismo_adaptacao": "Histórico do aluno é mantido para as próximas recomendações. O artigo não descreve o uso desse histórico além do ciclo de atualização."
+        "tecnica_computacional": "Estimação bayesiana de θ por quadratura Hermite-Gauss (função de verossimilhança com Pj(θ) de Rasch, D=1,702) e ranqueamento das atividades pelo critério de máxima informação Ij(θ).",
+        "mecanismo_adaptacao": "Ranqueamento das atividades por informação, com recomendação em ordem de prioridade ao aprendiz. O sistema registra trajetórias e feedbacks no perfil do aprendiz. O estilo de aprendizagem (Question 3) é armazenado e citado como entrada da recomendação (Introdução e Fig. 1), mas não aparece nas fórmulas descritas. A dificuldade percebida (Question 1) também não aparece nas fórmulas."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Recomendação de atividades por TRI difusa com estimativa de habilidade e ranqueamento por máxima informação, combinada com ajuste de dificuldade conforme percentual de compreensão.",
-        "evidencia_ou_resultado": "Ganhos significativos pré/pós-teste nos três grupos: analítico (M 14,23 para 21,00; t=13,37), introspectivo (M 13,47 para 21,05; t=10,15) e interativo (M 13,68 para 21,21; t=18,88), todos com p<0,05. Os autores afirmam que o sistema pode acelerar a eficiência e a eficácia do aprendizado, mas essa afirmação não foi medida diretamente."
-      },
-      {
-        "adaptacao": "Ausência de diferença significativa de desempenho pós-teste entre os grupos de inteligência, indicando que o sistema beneficia diferentes perfis de forma semelhante.",
-        "evidencia_ou_resultado": "ANOVA pós-teste com F=0,26 e p=0,856, sem diferença significativa entre grupos. Os autores interpretam como sucesso da adaptação, mas o desenho não tem grupo controle para isolar o efeito da personalização."
-      },
-      {
-        "adaptacao": "Maior satisfação em grupo específico, com média mais alta para o grupo interativo.",
-        "evidencia_ou_resultado": "Médias de satisfação de 4,20 (analítico), 4,24 (introspectivo) e 4,43 (interativo), com diferença significativa (F=8,50; p<0,001). Os autores também citam que 'reflectors' estariam mais satisfeitos, categoria não definida no texto."
+        "adaptacao": "Recomendação de atividades por TRI difusa (ajuste de θ pelo grau fuzzy de compreensão e ranqueamento por máxima informação), avaliada com os três grupos de inteligências múltiplas.",
+        "evidencia_ou_resultado": "Pré/pós-teste (Tabela I): Analytic 14,23→21,00 (t=13,37); Introspective 13,47→21,05 (t=10,15); Interactive 13,68→21,21 (t=18,88); todos p<0,05. ANOVA pós-teste entre grupos sem diferença significativa (F=0,26; p=0,856; Tabela II). Satisfação média 4,20; 4,24; 4,43 com diferença significativa (p<0,001; Tabela IV). Não há grupo controle nem comparação entre configurações de adaptação; não foi validada pedagogicamente nenhuma adaptação específica por inteligência."
       }
     ],
-    "beneficios": "Os autores reportam ganhos de conhecimento estatisticamente significativos nos três grupos, recomendação personalizada com base em habilidade e compreensão, e requisito de resposta mínima (três perguntas simples) para o aluno. Reportam também alta satisfação média (acima de 4 em escala de 5) e atitudes positivas. Tecnicamente, propõem estender a TRI clássica para respostas difusas, com nova função de estimação de habilidade. Mencionam como trabalhos futuros o diagnóstico de aprendizagem e a análise de trajetórias.",
-    "desafios_limitacoes": "Não há grupo controle, o que impede atribuir o ganho exclusivamente ao sistema. Não há medida de tempo ou eficiência, embora a conclusão cite aceleração do aprendizado. As inteligências múltiplas são coletadas, mas não aparecem no algoritmo de recomendação. A classificação em três grupos é inconsistente com a taxonomia de Gardner e a categoria 'reflectors' não é definida. Os parâmetros dos itens e os critérios de calibração dos b_j não são reportados. A amostra de 79 participantes é de uma única disciplina (algoritmos) em universidades argelinas, o que limita a generalização. A descrição do item de satisfação e a análise de dados são pouco detalhadas e há erros de referência (ex.: 'table 4' citado no texto da tabela III). Também há erros de citação, como a referência [10] atribuída a Gardner, que na verdade é um artigo de Gardner e Korth sobre trabalho em equipe.",
-    "neurodivergencia_acessibilidade": "Não abordado"
+    "sintese_artigo": {
+      "beneficios_reportados": "Os autores reportam que o sistema recomenda atividades adequadas às habilidades estimadas, com a TRI difusa aceitando respostas não binárias. Relatam melhoria significativa de desempenho nos três grupos de inteligências múltiplas, satisfação positiva (médias de 4,20 a 4,43 em escala de 5 pontos) e que o aprendiz precisa responder apenas três perguntas simples.",
+      "desafios_limitacoes_reportados": "Os autores reconhecem a necessidade de considerar ferramentas como diagnóstico personalizado de aprendizagem e análise de trajetória de aprendizagem em pesquisas futuras. Não há seção de limitações explícita no texto."
+    },
+    "avaliacao_critica_avaliador": [
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Os quadrados médios da ANOVA de desempenho não são consistentes com SS e os graus de liberdade de um estudo com 79 participantes e 3 grupos. MS entre grupos = 7,74/3 = 2,58, mas deveria usar df=2 (3,87). MS dentro dos grupos = 1180,79/10,01 implica cerca de 118 graus de liberdade, enquanto N-k = 76.",
+        "evidencia_localizacao": "Tabela II (Seção V.A)"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "A ordem descrita não corresponde aos valores. No pré-teste, Introspective (13,47) é menor que Interactive (13,68), mas o texto lista Introspective antes de Interactive. No pós-teste, os valores 21,00 < 21,05 < 21,21 estão em ordem crescente, mas o texto diz 'from most to least'.",
+        "evidencia_localizacao": "Seção V.A, texto sobre Tabela I"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Na Tabela III, muitos desvios-padrão se repetem entre colunas de grupos diferentes na mesma linha (ex.: 0,65 nas três colunas da afirmação 6; 0,70 nas colunas Introspective e Interactive da afirmação 5). Padrão atípico que sugere erro de transcrição. O tamanho amostral por grupo na satisfação não é informado.",
+        "evidencia_localizacao": "Tabela III (Seção V.B)"
+      },
+      {
+        "categoria": "Referencia_Errada_ou_Inconsistente",
+        "descricao": "Howard Gardner é citado como fundador da teoria das inteligências múltiplas com a referência [10], que é B. S. Gardner e S. J. Korth, 'A framework for learning to work in teams' (1998), sobre trabalho em equipe. A referência [9] (Chen e Duh) é descrita como sistema móvel de vocabulário em inglês, mas o título é um sistema de tutoria web baseado em TRI difusa.",
+        "evidencia_localizacao": "Seção II.A (citação [10]); Seção II.B (citação [9]); Seção VII (Referências)"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "A constante D aparece com valores diferentes: 1,702 na função de probabilidade de Rasch e 1,7 na função de informação.",
+        "evidencia_localizacao": "Seção III, Passo 2 e Passo 3"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "O resumo promete investigar como o feedback e as inteligências múltiplas se relacionam com os resultados de aprendizagem, mas não há análise de correlação ou regressão. Só são feitas comparações de médias entre grupos. O desenho pré/pós não tem grupo controle, então os ganhos não podem ser atribuídos à adaptação. Os valores de θw e θc não são definidos numericamente.",
+        "evidencia_localizacao": "Resumo; Seção III (Passo 2); Seção V.A (Hipótese 1)"
+      },
+      {
+        "categoria": "Afirmacao_Sem_Evidencia",
+        "descricao": "A conclusão afirma que o sistema acelera a eficiência e a efetividade da aprendizagem, e a Hipótese 1 diz que 'all styles can be best improved'. Nenhuma métrica de tempo ou eficiência é reportada, e não há comparação com um método alternativo. As explicações da discussão ('variety in course delivery', 'well-designed teaching') não são fundamentadas. A categoria 'reflectors' citada na discussão não é definida nem corresponde às categorias do estudo.",
+        "evidencia_localizacao": "Seção VI (Conclusão); Seção V.A (Hipótese 1); Seção V.C (Discussão); Seção V.B (última parte)"
+      }
+    ],
+    "neurodivergencia_acessibilidade": "Não abordado. A amostra é composta por 79 estudantes de graduação de universidades argelinas que se voluntariaram para testar o sistema na disciplina de algoritmos. O texto não menciona neurodivergência, nem acessibilidade cognitiva, nem adaptações para essas condições."
   }
 }

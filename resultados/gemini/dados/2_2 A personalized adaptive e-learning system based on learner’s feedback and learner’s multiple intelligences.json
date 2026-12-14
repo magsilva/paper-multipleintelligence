@@ -53,7 +53,7 @@
     },
     "veredito": "Aprovado"
   },
-  "processadoEm": "2026-11-02T22:32:33.668Z",
+  "processadoEm": "2026-12-14T13:03:46.495Z",
   "qualidade": {
     "CQ1": {
       "grau": 0.5,
@@ -84,82 +84,148 @@
     "atingiu_corte": true
   },
   "extracao": {
+    "versao_schema": 2,
     "titulo_artigo": "A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences",
     "autores": [
       "Mohamed Hafidi",
       "Mahnane Lamia"
     ],
-    "ano": 2022,
-    "inventario_metricas": [
+    "ano": 2017,
+    "metricas": [
       {
-        "nome": "Dificuldade da atividade",
-        "descricao": "Nível de dificuldade percebido ou parametrizado da atividade de aprendizagem recomendada.",
-        "como_foi_utilizada": "Questionário explícito de feedback respondido pelo aluno após estudar a atividade."
-      },
-      {
-        "nome": "Percentual de compreensão",
-        "descricao": "Grau de entendimento do aluno sobre o conteúdo da atividade de aprendizagem realizada.",
-        "como_foi_utilizada": "Questionário explícito de feedback (escala de porcentagem/fuzzy) respondido pelo aluno."
-      },
-      {
-        "nome": "Múltiplas Inteligências do Aprendiz",
-        "descricao": "Classificação do perfil cognitivo do aluno com base na Teoria das Inteligências Múltiplas de Gardner (dividido em grupos Analítico, Introspectivo e Interativo).",
-        "como_foi_utilizada": "Questionário explícito de feedback para identificar o estilo/preferência de aprendizagem."
-      },
-      {
-        "nome": "Notas de Pré-teste e Pós-teste",
-        "descricao": "Avaliação objetiva do conhecimento prévio e do desempenho final dos alunos cobrindo o conteúdo do curso de algoritmos.",
-        "como_foi_utilizada": "Testes com 25 questões de múltipla escolha aplicados antes e depois da intervenção."
-      },
-      {
-        "nome": "Satisfação do Aprendiz",
-        "descricao": "Medida da atitude, engajamento e percepção dos alunos em relação ao sistema adaptativo.",
-        "como_foi_utilizada": "Questionário de satisfação baseado em escala Likert aplicado ao término da intervenção."
-      }
-    ],
-    "relacao_metricas_tim": [
-      {
-        "metrica": "Múltiplas Inteligências do Aprendiz",
-        "inteligencias_relacionadas": [
-          "Lógico-Matemática",
-          "Musical",
-          "Naturalista",
-          "Intrapessoal",
-          "Espacial/Visual",
-          "Existencial",
-          "Linguística",
-          "Interpessoal",
-          "Corporal-Cinestésica"
+        "nome_original_artigo": "difficulty level",
+        "nome_pt": "Nível de dificuldade",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Avaliação feita pelo aluno sobre o nível de dificuldade da atividade recomendada.",
+        "como_foi_utilizada": "Coletada através da interface de feedback para estimar a habilidade do aluno e adaptar a recomendação de atividades.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
         ],
-        "como_se_relaciona": "O estudo agrupa as nove inteligências de Gardner em três categorias (Analítica, Introspectiva e Interativa) para estimular o desenvolvimento de diferentes partes intelectuais e mapear os perfis dos alunos na interação com o sistema."
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "comprehension percentage",
+        "nome_pt": "Percentual de compreensão",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Percentual estimado pelo aluno referente ao seu entendimento do conteúdo da atividade aprendida.",
+        "como_foi_utilizada": "Coletada via feedback e convertida em grau de compreensão fuzzy para recalcular a habilidade do aluno.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "learners' multiple intelligences",
+        "nome_pt": "Inteligências múltiplas dos alunos",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Identificação do estilo de inteligência múltipla predominante do aluno (agrupados em analítico, introspectivo e interativo).",
+        "como_foi_utilizada": "Coletada na interface de feedback para classificar os alunos em grupos e analisar os resultados do aprendizado.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática",
+            "Musical",
+            "Naturalista",
+            "Intrapessoal",
+            "Espacial/Visual",
+            "Linguística",
+            "Interpessoal",
+            "Corporal-Cinestésica"
+          ],
+          "como_se_relaciona": "O artigo classifica os alunos com base nas inteligências múltiplas divididas em três grupos (Analítico, Introspectivo e Interativo).",
+          "evidencia_artigo": "Seção II.A e Seção III, Passo 1"
+        }
+      },
+      {
+        "nome_original_artigo": "Pre-test scores",
+        "nome_pt": "Pontuações do pré-teste",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Avaliação objetiva com 25 questões de múltipla escolha para medir o conhecimento prévio dos alunos sobre algoritmos.",
+        "como_foi_utilizada": "Aplicada antes da intervenção para avaliar o conhecimento prévio e assegurar que os grupos tinham habilidades semelhantes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Post-test scores",
+        "nome_pt": "Pontuações do pós-teste",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Avaliação com 25 questões de múltipla escolha para medir a capacidade dos alunos após o uso do sistema.",
+        "como_foi_utilizada": "Aplicada após a intervenção e comparada com o pré-teste via testes t pareados para avaliar a melhoria dos alunos.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Students' satisfaction",
+        "nome_pt": "Satisfação dos estudantes",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Questionário aplicado para medir a satisfação dos alunos com o sistema adaptativo proposto.",
+        "como_foi_utilizada": "Analisada por meio de média, desvio padrão e ANOVA unidirecional para comparar a satisfação entre os três grupos de inteligências.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
       }
     ],
     "processo_adaptacao": [
       {
         "metricas_usadas": [
-          "Percentual de compreensão",
-          "Dificuldade da atividade"
+          "difficulty level",
+          "comprehension percentage",
+          "learners' multiple intelligences"
         ],
-        "tecnica_computacional": "Teoria de Resposta ao Item Fuzzy (Fuzzy IRT) e Funções de Pertinência Fuzzy",
-        "mecanismo_adaptacao": "Fuzzificação do percentual de compreensão do aluno em graus de entendimento (baixo, moderado, alto) para atualizar a estimativa de habilidade do aprendiz e recomendar atividades com níveis de dificuldade adequados."
-      },
-      {
-        "metricas_usadas": [
-          "Habilidade estimada do aluno",
-          "Parâmetro de dificuldade da atividade"
-        ],
-        "tecnica_computacional": "Estratégia de Máxima Informação (Maximum Information Strategy)",
-        "mecanismo_adaptacao": "Cálculo do valor de informação de cada atividade com base na habilidade atual do aluno para selecionar e recomendar a sequência de atividades ideal com maior prioridade."
+        "tecnica_computacional": "Fuzzy Item Response Theory (Fuzzy IRT) combinada com funções de pertinência fuzzy, estimação bayesiana via quadratura de Hermite-Gauss e estratégia de máxima informação.",
+        "mecanismo_adaptacao": "O sistema atualiza a habilidade estimada do aluno com base nas respostas em formato fuzzy e recomenda atividades de aprendizagem subsequentes com base na ordenação do valor da função de informação."
       }
     ],
     "melhores_adaptacoes": [
       {
-        "adaptacao": "Recomendação de atividades baseada em Fuzzy IRT combinada com perfis de Inteligências Múltiplas e Estratégia de Máxima Informação",
-        "evidencia_ou_resultado": "Os estudantes de todos os três grupos (Analítico, Introspectivo e Interativo) melhoraram suas habilidades significativamente (p < 0,05) do pré-teste para o pós-teste, com altas médias de desempenho (passando de cerca de 13-14 para acima de 21 pontos) e alta satisfação geral."
+        "adaptacao": "Recomendação de atividades baseada na Teoria de Resposta ao Item Fuzzy e Inteligências Múltiplas",
+        "evidencia_ou_resultado": "Os estudantes de todos os grupos melhoraram significativamente após o experimento (p < 0,05), com médias de pós-teste subindo para o grupo analítico (M = 21,00), introspectivo (M = 21,05) e interativo (M = 21,21)."
       }
     ],
-    "beneficios": "Os principais benefícios reportados incluem a melhoria significativa no desempenho e habilidade dos alunos em todos os grupos de inteligências múltiplas, aceleração da eficiência de aprendizagem, alta satisfação dos estudantes (especialmente do grupo Interativo/refletores) e a facilidade de uso do sistema, exigindo apenas respostas a três perguntas simples.",
-    "desafios_limitacoes": "O artigo não enfatiza limitações profundas no texto principal, mas foca na validação empírica com 79 estudantes de algoritmos em universidades argelinas, deixando a implementação de ferramentas mais complexas de diagnóstico e análise de trilhas para trabalhos futuros.",
+    "sintese_artigo": {
+      "beneficios_reportados": "Os autores relatam que o sistema proposto estima com precisão as habilidades dos alunos, acelera a eficiência e eficácia da aprendizagem, exige que os alunos respondam apenas a três perguntas simples para personalização e promove melhorias significativas nas notas dos testes de todos os grupos de inteligências.",
+      "desafios_limitacoes_reportados": "O artigo não discute explicitamente limitações técnicas ou metodológicas profundas na seção de conclusão, focando nos resultados positivos obtidos."
+    },
+    "avaliacao_critica_avaliador": null,
     "neurodivergencia_acessibilidade": "Não abordado"
   }
 }

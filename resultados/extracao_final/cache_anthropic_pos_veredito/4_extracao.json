@@ -1,0 +1,554 @@
+{
+  "id": "4",
+  "extracao": {
+    "versao_schema": 2,
+    "titulo_artigo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "autores": [
+      "Gerzon Jokomen Maulany",
+      "Paulus Insap Santosa",
+      "Indriana Hidayah"
+    ],
+    "ano": 2024,
+    "metricas": [
+      {
+        "nome_original_artigo": "Att01_T",
+        "nome_pt": "Tempo em atividade de Assignment (Lógico-Matemática)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo destinado à formulação de conceitos e estratégias de resolução de problemas na atividade Assignment do LMS.",
+        "como_foi_utilizada": "Derivada dos logs de interação do Moodle (componente Assignment); atributo de entrada do dataset de 66 alunos, com SMOTE-Tomek, ICA/SVD e classificadores K-NN, RF e SVM.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Mathematical-Logical Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Mathematical-Logical Intelligence', atributo Att01_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att01_N",
+        "nome_pt": "Quantidade de acessos em Assignment (Lógico-Matemática)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos a recursos de conceitos e soluções para resolução de problemas na atividade Assignment.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle; atributo de entrada do dataset processado no RapidMiner.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Mathematical-Logical Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Mathematical-Logical Intelligence', atributo Att01_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att02_T",
+        "nome_pt": "Tempo em Fórum de colaboração (Lógico-Matemática)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Duração do tempo de colaboração para criar modelos e respostas para resolução de problemas no Fórum.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente Forum); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Mathematical-Logical Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Mathematical-Logical Intelligence', atributo Att02_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att02_N",
+        "nome_pt": "Quantidade de acessos ao Fórum (Lógico-Matemática)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos para interagir no desenvolvimento de modelos de resolução de problemas e soluções no Fórum.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente Forum); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Mathematical-Logical Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Mathematical-Logical Intelligence', atributo Att02_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att03_T",
+        "nome_pt": "Tempo em Book/Material de aprofundamento (Linguística)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Duração do tempo de estudo de material para aprofundamento.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente Book/Material); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Verbal-Linguistic Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Verbal-Linguistic Intelligence', atributo Att03_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att03_N",
+        "nome_pt": "Quantidade de acessos a Book/Material (Linguística)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos ao material de aprofundamento.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente Book/Material); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Verbal-Linguistic Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Verbal-Linguistic Intelligence', atributo Att03_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att04_T",
+        "nome_pt": "Tempo em URL de estudo/leitura e áudios (Linguística)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto estudando/lendo o guia de estudo e acessando arquivos de áudio.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Verbal-Linguistic Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Verbal-Linguistic Intelligence', atributo Att04_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att04_N",
+        "nome_pt": "Quantidade de acessos a URL de áudio e instruções (Linguística)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos aos arquivos de áudio e às instruções de estudo/leitura.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Verbal-Linguistic Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Verbal-Linguistic Intelligence', atributo Att04_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att05_T",
+        "nome_pt": "Tempo em Folder/Material em PPT e PDF (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto com materiais de aprendizagem em formato PPT e PDF.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente Folder/Material); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att05_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att05_N",
+        "nome_pt": "Quantidade de acessos a Folder/Material em PPT e PDF (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos a materiais de aprendizagem em PPT e PDF.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente Folder/Material); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att05_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att06_T",
+        "nome_pt": "Tempo em atividades de simulação (Fórum, OU Blog, Questionário) (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Duração da interação e engajamento em atividades de aprendizagem simulada.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componentes Forum, OU Blog e Questionnaire); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att06_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att06_N",
+        "nome_pt": "Quantidade de acessos a atividades de simulação (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos para interagir e engajar-se em atividades de simulação de aprendizagem.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componentes Forum, OU Blog e Questionnaire); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att06_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att07_T",
+        "nome_pt": "Tempo em URL de gravações de aprendizagem (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto estudando e acessando gravações de aprendizagem.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att07_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att07_N",
+        "nome_pt": "Quantidade de acessos a URL de gravações (Espacial/Visual)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos para estudar e acessar gravações de aprendizagem.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Visual-Spatial Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Visual-Spatial Intelligence', atributo Att07_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att08_T",
+        "nome_pt": "Tempo em colaboração e discussão no Fórum (Interpessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto em colaboração e discussão para explorar as causas do problema.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente Forum); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Interpersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Interpersonal Intelligence', atributo Att08_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att08_N",
+        "nome_pt": "Quantidade de acessos a colaboração e discussão no Fórum (Interpessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos à colaboração e discussão para explorar as causas do problema.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente Forum); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Interpersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Interpersonal Intelligence', atributo Att08_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att09_T",
+        "nome_pt": "Tempo em URL de estudo de discussões e reforço (Interpessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto estudando resultados de discussões e reforçando a aprendizagem.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Interpersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Interpersonal Intelligence', atributo Att09_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att09_N",
+        "nome_pt": "Quantidade de acessos a URL de discussões e reforço (Interpessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos para aprender a partir de discussões e reforçar a aprendizagem.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente URL); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Interpersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Interpersonal Intelligence', atributo Att09_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att10_T",
+        "nome_pt": "Tempo em Assignment de conclusão de tarefas e reflexão (Intrapessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo dedicado à conclusão de tarefas, elaboração de planos de ação e reflexão.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente Assignment); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Intrapersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Intrapersonal Intelligence', atributo Att10_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att10_N",
+        "nome_pt": "Quantidade de acessos a Assignment de conclusão de tarefas e reflexão (Intrapessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Número de acessos para concluir tarefas, elaborar planos de ação e refletir.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente Assignment); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Intrapersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Intrapersonal Intelligence', atributo Att10_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Att11_T",
+        "nome_pt": "Tempo em UO Blog de introspecção e autoavaliação (Intrapessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Tempo gasto em introspecção e autoavaliação.",
+        "como_foi_utilizada": "Derivada dos logs do Moodle (componente UO Blog); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Intrapersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Intrapersonal Intelligence', atributo Att11_T."
+        }
+      },
+      {
+        "nome_original_artigo": "Att11_N",
+        "nome_pt": "Quantidade de acessos a UO Blog de autoavaliação (Intrapessoal)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Frequência de engajamento em atividades de autoavaliação.",
+        "como_foi_utilizada": "Contagem de acessos extraída dos logs do Moodle (componente UO Blog); atributo de entrada do dataset.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O artigo associa o atributo à classe Intrapersonal Intelligence.",
+          "evidencia_artigo": "Tabela I (Seção III.B): classe 'Intrapersonal Intelligence', atributo Att11_N."
+        }
+      },
+      {
+        "nome_original_artigo": "Multiple Intelligences Inventory (MII)",
+        "nome_pt": "Inventário de Múltiplas Inteligências (MII)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Questionário, desenvolvido por Walter McKenzie com base na teoria de Howard Gardner, usado para determinar a inteligência dominante de cada aluno e rotular a classe-alvo.",
+        "como_foi_utilizada": "Aplicado aos alunos para obter o rótulo da classe dominante (rótulo-alvo do dataset de 66 alunos).",
+        "questoes_pesquisa": [
+          "Q1"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática",
+            "Linguística",
+            "Espacial/Visual",
+            "Interpessoal",
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O instrumento é baseado na teoria de Gardner e fornece o rótulo das cinco classes de inteligência usadas no estudo.",
+          "evidencia_artigo": "Resumo ('Multiple Intelligences Inventory to obtain the dominant intelligence class value'); Seção III.A: 'questionnaire to determine the dominant intelligence of learners developed by Walter Mckenzie based on the concept of multiple intelligences presented by Harward Gardner'."
+        }
+      },
+      {
+        "nome_original_artigo": "Moodle activity log fields (time, event context, component, event name, description, IP address)",
+        "nome_pt": "Registros de log de interação do LMS (Moodle)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Registros de interação do aluno com o LMS, contendo tempo, contexto do evento, componente, nome do evento, descrição e endereço IP.",
+        "como_foi_utilizada": "Fonte bruta de coleta do LMS (módulo do Diretorado Geral de Professores e Tenaga Kependidikan, Kemendikbudristek) para construir as variáveis Att01 a Att11; amostra de 66 de 69 alunos do PPG na Universitas Musamus, ao longo de três meses.",
+        "questoes_pesquisa": [
+          "Q1"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Accuracy",
+        "nome_pt": "Acurácia do classificador",
+        "tipo_metrica": "Métrica de avaliação de ML",
+        "descricao": "Proporção de classificações corretas sobre o total de instâncias avaliadas.",
+        "como_foi_utilizada": "Calculada com validação cruzada de 10 folds (Python 3.10.12 e RapidMiner 10.1) para comparar K-NN, RF e SVM nos datasets DS_SMOTE_Tomek, +ICA e +SVD.",
+        "questoes_pesquisa": [
+          "Q2",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Precision",
+        "nome_pt": "Precisão do classificador",
+        "tipo_metrica": "Métrica de avaliação de ML",
+        "descricao": "Proporção de predições positivas corretas sobre o total de predições positivas, calculada a partir da matriz de confusão multiclasse.",
+        "como_foi_utilizada": "Calculada em Python a partir da matriz de confusão para os classificadores e datasets avaliados (Tabela V).",
+        "questoes_pesquisa": [
+          "Q2",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Recall",
+        "nome_pt": "Revocação (recall) do classificador",
+        "tipo_metrica": "Métrica de avaliação de ML",
+        "descricao": "Proporção de instâncias positivas corretamente identificadas sobre o total de instâncias positivas reais.",
+        "como_foi_utilizada": "Calculada em Python a partir da matriz de confusão para os classificadores e datasets avaliados (Tabela V).",
+        "questoes_pesquisa": [
+          "Q2",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "F1-Score",
+        "nome_pt": "F1-score do classificador",
+        "tipo_metrica": "Métrica de avaliação de ML",
+        "descricao": "Média harmônica entre precisão e recall.",
+        "como_foi_utilizada": "Calculada em Python a partir da matriz de confusão para comparar os modelos (Tabela V).",
+        "questoes_pesquisa": [
+          "Q2",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "p-value (Wilcoxon signed-rank with Bonferroni correction)",
+        "nome_pt": "Valor-p do teste de Wilcoxon com correção de Bonferroni",
+        "tipo_metrica": "Teste estatístico",
+        "descricao": "Valor-p de comparação pareada não paramétrica entre o desempenho dos classificadores; p < 0,05 indica diferença significativa.",
+        "como_foi_utilizada": "Aplicado em pares aos resultados dos classificadores (Tabela VI).",
+        "questoes_pesquisa": [
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo"
+        }
+      }
+    ]
+  }
+}

@@ -1,10 +1,10 @@
-# Dossiê RSL: Artigo ID 7 - An adaptive e-learning system based on Gardner's eight intelligence theory
+# Dossiê RSL: Artigo ID 7 - An adaptive e-learning system based on Gardner’s eight intelligence theory
 
 * **Arquivo:** `7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf`
-* **Título Oficial:** An adaptive e-learning system based on Gardner's eight intelligence theory
+* **Título Oficial:** An adaptive e-learning system based on Gardner’s eight intelligence theory
 * **Autores:** Sara Mazaheri, Omid Fatemi
 * **Ano:** 2014
-* **Data do Processamento:** 2026-11-06T21:12:00.100Z
+* **Data do Processamento:** 2026-12-11T14:29:10.645Z
 
 ---
 
@@ -46,25 +46,23 @@
 
 | Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
 | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Multiple Intelligence Questionnaire` | **Multiple Intelligence Questionnaire** | - | Questionário de 80 perguntas baseado na escala Likert (muito baixo, baixo, médio, alto e muito alto), dividido em 8 componentes com 10 questões cada, utilizado para determinar as três inteligências prioritárias de cada usuário com base em pesos inspirados em testes de QI. | Questionário psicométrico aplicado no início do sistema para modelagem inicial do perfil do usuário. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Mapeia diretamente o perfil do aluno nas oito dimensões da Teoria das Inteligências Múltiplas para definir três prioridades de aprendizagem. |
-| `Achievement Test in Science (Testes Formativos)` | **Achievement Test in Science (Testes Formativos)** | - | Testes de 10 perguntas divididos em três seções (progressivamente de fácil a difícil) aplicados após cada bloco de conteúdo correspondente a uma prioridade de inteligência. | Testes de conhecimento aplicados no LMS para avaliar o aprendizado, fornecer feedback e validar ou atualizar as prioridades de inteligência do aluno. | Q1 | Legado (não classificado) | - | - |
-| `Achievement Post-test in Science` | **Achievement Post-test in Science** | - | Questionário final de 30 questões formulado de acordo com os níveis do domínio cognitivo de Bloom (Conhecimento, Compreensão, Uso, Análise, Combinação e Avaliação). | Teste de conhecimento aplicado após todas as fases de treinamento para comparar o desempenho dos grupos experimental e controle. | Q1 | Legado (não classificado) | - | - |
+| `Gardner's multiple intelligence questionnaire` | **Questionário de inteligências múltiplas de Gardner** | Questionário psicométrico | Questionário de 80 perguntas em escala Likert de 5 pontos medindo as oito componentes da teoria das inteligências múltiplas de Gardner. | Aplicado inicialmente no sistema para determinar as três prioridades de inteligência de cada usuário com base em pesos inspirados em testes de QI. | Q1, Q2 | Sim (Explícita no artigo) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O questionário foi construído explicitamente para medir os oito componentes da Teoria das Inteligências Múltiplas de Gardner. *(Evidência: Seção III, página 3: 'a questionnaire of 80 questions measuring multiple intelligences based on Likert scale... in eight components each containing 10 questions')* |
+| `Achievement Questionnaire` | **Questionário de aproveitamento / testes de conhecimento** | Teste de conhecimento | Testes compostos por questões baseadas nos conteúdos mostrados (divididos em três seções de 10 perguntas cada, totalizando 30 questões em pré e pós-testes). | Utilizado para avaliar o conhecimento e progresso educacional após cada seção e para comparar os grupos experimental e controle em pré-testes e pós-testes. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
 
 ### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
 
 | Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
 | :--- | :--- | :--- |
-| **Multiple Intelligence Questionnaire** | Atribuição de pesos ponderados às respostas do questionário (estilo teste de QI) para determinar as três prioridades de inteligência do aluno e construir o modelo de usuário. | Apresentação inicial de conteúdos e cenários educacionais (mais de 100 tipos de conteúdos diferenciados) alinhados à primeira prioridade de inteligência do aluno. |
-| **Achievement Test in Science (Testes Formativos)** | Regra de decisão baseada em limiar de pontuação média obtida em três testes progressivos (30 questões no total por prioridade). | Se o limiar for atingido, o sistema confirma o diagnóstico da inteligência; caso contrário, atualiza o modelo do aluno migrando para a próxima prioridade ou selecionando novamente conteúdo da pontuação máxima anterior. |
+| **Gardner's multiple intelligence questionnaire, Achievement Questionnaire** | Modelo explícito de estudante baseado em pontuações ponderadas de questionário e limiares de acerto em testes progressivos (fácil, médio, difícil). | O sistema apresenta conteúdos personalizados em mais de 100 formatos adaptados para cada uma das oito inteligências (ex.: músicas para musical, animações para visual, jogos para lingual, etc.) seguindo a primeira prioridade do aluno e atualizando o modelo dinamicamente com base no desempenho nos testes. |
 
 ### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
 
-- **Cenários de aprendizagem diversificados (mais de 100 tipos de conteúdo) adaptados às 8 inteligências (ex: músicas para inteligência musical, animações para visual, arrastar e soltar para cinestésica, fóruns e chats para interpessoal).**: Os estudantes treinados com a estratégia baseada na TIM obtiveram notas significativamente superiores no pós-teste em comparação ao grupo controle (média de 24.45 contra 19 no grupo controle).
+- **Estratégia de e-learning adaptativo baseada na Teoria das Inteligências Múltiplas com definição de três prioridades e conteúdos personalizados para a 5ª série do ensino fundamental.**: O grupo experimental apresentou média no pós-test de 24,45 (dp = 3,56) contra 19,00 (dp = 4,41) do grupo controle no Moodle, com diferenças estatisticamente significativas via ANCOVA e MANCOVA.
 
 ### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
 
-* **Benefícios Reportados pelos Autores:** Melhoria estatisticamente significativa no desempenho educacional e no progresso dos alunos no ensino de ciências, além do aumento das atitudes positivas em relação à aprendizagem, permitindo que os alunos processem dados por meio de suas capacidades dominantes.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Possibilidade de fadiga do usuário, baixa concentração ou falta de familiaridade com computadores ao responder questionários longos, o que pode incorrer em falhas na identificação inicial da inteligência exigindo rotinas de retestagem.
+* **Benefícios Reportados pelos Autores:** O aprendizado baseado em inteligências múltiplas melhora o progresso educacional, o desempenho dos alunos e as atitudes em relação ao aprendizado de ciências, oferecendo um currículo significativo e personalizado alinhado às necessidades de desenvolvimento dos estudantes.
+* **Desafios e Limitações Reconhecidos pelos Autores:** Fadiga dos usuários, baixa concentração, falta de familiaridade com computadores e o risco de uma identificação incorreta da inteligência dominante se apenas uma única tentativa ou teste for considerado.
 
 ### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
 
@@ -72,4 +70,4 @@ _Nenhum problema verificável adicional identificado pelo avaliador._
 
 ### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
 
-Não abordado
+Não abordado. A amostra consistiu em 82 alunos do 5th grade do ensino fundamental sem menção a distúrbios de neurodivergência ou acessibilidade cognitiva específica.
