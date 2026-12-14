@@ -559,6 +559,7 @@ function salvarTabelasConsolidadas(dossies: ExtracaoConsolidadaDossie[], pastaSa
 async function main(): Promise<void> {
   const args = process.argv.slice(2);
   const dryRun = args.includes('--dry-run');
+  const apenasTabelas = args.includes('--apenas-tabelas');
   const forcar = args.includes('--forcar') || args.includes('-f');
   const forcarExtracao = args.includes('--forcar-extracao') || args.includes('--reextrair');
   const exigirV2 = args.includes('--v2') || forcarExtracao;
@@ -578,6 +579,27 @@ async function main(): Promise<void> {
   const pastaSaidaDossies = path.join(pastaSaida, 'dossies');
   const pastaExtraAnthropic = path.join(pastaSaida, 'cache_anthropic_pos_veredito');
   const pastaExtraGemini = path.join(pastaSaida, 'cache_gemini_pos_veredito');
+
+  if (apenasTabelas) {
+    if (!fs.existsSync(pastaSaidaDados)) {
+      console.log('⚠️ Nenhum dado consolidado encontrado em resultados/extracao_final/dados/.');
+      return;
+    }
+    const todosSalvos: ExtracaoConsolidadaDossie[] = fs.readdirSync(pastaSaidaDados)
+      .filter(f => f.endsWith('_consolidado.json'))
+      .map(f => JSON.parse(fs.readFileSync(path.join(pastaSaidaDados, f), 'utf8')) as ExtracaoConsolidadaDossie)
+      .sort((a, b) => {
+        const snowA = /^SNOW-(\d+)$/i.exec(a.id);
+        const snowB = /^SNOW-(\d+)$/i.exec(b.id);
+        if (!snowA && !snowB) return parseInt(a.id, 10) - parseInt(b.id, 10);
+        if (snowA && !snowB) return 1;
+        if (!snowA && snowB) return -1;
+        return parseInt(snowA![1], 10) - parseInt(snowB![1], 10);
+      });
+    salvarTabelasConsolidadas(todosSalvos, pastaSaida);
+    console.log(`✅ Tabelas de extração final sincronizadas (${todosSalvos.length} artigo(s)).`);
+    return;
+  }
 
   let aceitos = carregarIdsAceitosVeredito(caminhoVeredito);
   if (idsAlvo.length > 0) {
