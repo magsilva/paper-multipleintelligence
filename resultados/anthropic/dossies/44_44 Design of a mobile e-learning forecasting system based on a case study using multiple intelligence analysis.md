@@ -2,7 +2,7 @@
 
 * **Arquivo:** `44 Design of a mobile e-learning forecasting system based on a case study using multiple intelligence analysis.pdf`
 * **Título Oficial:** DESIGN OF A MOBILE E-LEARNING FORECASTING SYSTEM BASED ON A CASE STUDY USING MULTIPLE INTELLIGENCE ANALYSIS
-* **Autores:** Thongchai Kaewkiriya
+* **Autores:** -
 * **Ano:** 2016
 * **Data do Processamento:** 2026-11-02T22:15:14.685Z
 
@@ -40,43 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Perfil do aprendiz (learner profile)` | **Perfil do aprendiz (learner profile)** | - | Conjunto de atributos demográficos e acadêmicos do estudante (sexo, idade, ano de estudo e GPA), usados como variáveis independentes para caracterizar o aluno. | Registrada no momento do login do estudante no sistema; os dados são comparados com a base de padrões (Pattern base) pelo módulo de Mapeamento (Mapping module) para estimar a aptidão inicial. Também foi coletada por questionário na etapa de criação da base de padrões, com 2.000 estudantes do Thai-Nichi Institute of Technology. | Q1 | Legado (não classificado) | - | - |
-| `Exame de Inteligências Múltiplas (variável dependente)` | **Exame de Inteligências Múltiplas (variável dependente)** | - | Instrumento que identifica a predominância das inteligências múltiplas do aluno, definido pelo autor como variável dependente na construção da base de padrões. | Aplicado por meio de questionário na fase de criação da Pattern base (survey de 2.000 estudantes); os resultados foram analisados por mineração de dados para classificar os padrões de aprendizagem em três grupos (analítico, introspectivo e interativo). | Q1 | Legado (não classificado) | Lógico-Matemática, Musical, Naturalista, Intrapessoal, Espacial/Visual, Existencial, Linguística, Interpessoal, Corporal-Cinestésica | Instrumento central que mede a predominância das inteligências. Segundo o artigo, as nove inteligências são agrupadas em três grupos: Analítico (lógico-matemática, musical, naturalista), Introspectivo (intrapessoal, espacial, existencial) e Interativo (linguística, interpessoal, cinestésica). Cada grupo gera um tipo de conteúdo de estudo de caso. |
-| `Fatores afetados pela atitude em Inteligências Múltiplas (variáveis independentes adicionais)` | **Fatores afetados pela atitude em Inteligências Múltiplas (variáveis independentes adicionais)** | - | Fatores complementares associados às atitudes de MI, extraídos de pesquisas anteriores e validados por entrevistas com cinco especialistas. | Incluídos no questionário de coleta da base de padrões e usados como variáveis preditoras nos algoritmos de classificação. O artigo não detalha quais fatores foram utilizados. | Q1 | Legado (não classificado) | - | - |
-| `Pontuação em teste de conhecimento (desempenho em Ciência e Tecnologia)` | **Pontuação em teste de conhecimento (desempenho em Ciência e Tecnologia)** | - | Medida do aprendizado obtida por meio de teste objetivo de 25 questões de ciências, validado por especialista da área. | Aplicado antes e depois da intervención nos três grupos amostrais (150 estudantes no total), com as mesmas questões do sistema e-learning normal, porém com alternativas trocadas. As médias foram comparadas por teste t pareado. | Q1 | Legado (não classificado) | - | - |
-| `Escore de teste para adaptação de trilha (avaliação diagnóstica durante o curso)` | **Escore de teste para adaptação de trilha (avaliação diagnóstica durante o curso)** | - | Avaliação do estudante durante o curso para verificar se a trilha de aprendizagem deve ser adaptada. | Usada pelo Módulo Adaptativo (Adaptive module): estudantes com maiores escores têm trilha encurtada e avançam mais rápido; estudantes com escores baixos recebem conteúdo adicional ou revisão. | Q1 | Legado (não classificado) | - | - |
-| `Precisão de predição (% de predição)` | **Precisão de predição (% de predição)** | - | Percentual de acerto dos algoritmos de classificação na previsão da aptidão (perfil de MI) do estudante a partir dos dados do perfil. | Calculada para comparar os algoritmos J48, ID3 e Naïve Bayes na construção da base de padrões. O J48 obteve 88,286%, o ID3 78,217% e o Naïve Bayes 71,824%. | Q1 | Legado (não classificado) | - | - |
-| `Nível de satisfação com o sistema` | **Nível de satisfação com o sistema** | - | Percepção do estudante sobre o uso do sistema de m-learning. | O artigo menciona que o desvio padrão determinaria o nível de satisfação, mas não apresenta dados de questionário de satisfação nem resultados específicos sobre isso. | Q1 | Legado (não classificado) | Interpessoal, Intrapessoal | A satisfação com a experiência pode refletir a dimensão afetiva e social do aprendizado. A relação é inferida, pois o artigo não apresenta dados de satisfação. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Perfil do aprendiz (sexo, idade, ano de estudo, GPA), Exame de Inteligências Múltiplas (variável dependente), Fatores afetados pela atitude em MI** | Mineração de dados com algoritmos de classificação (J48, ID3 e Naïve Bayes) para construir a base de padrões (Pattern base), com classificação em três grupos de MI (analítico, introspectivo e interativo). | Ao fazer login, o Módulo de Mapeamento compara o perfil do estudante com a Pattern base. O Módulo de Previsão (Forecasting module) determina o tipo de estudo de caso (analítico, introspectivo ou interativo) e entrega o conteúdo correspondente pelo Portal de Aprendizagem. |
-| **Escore de teste para adaptação de trilha** | Regra de decisão baseada em escore: escores altos acionam encurtamento da trilha; escores baixos acionam conteúdo complementar ou revisão. | O Módulo Adaptativo ajusta a trilha de aprendizagem durante o curso, com envio automático de instruções e conteúdos de reforço para estudantes que precisam de assistência. |
-| **Perfil do aprendiz, Exame de Inteligências Múltiplas** | Regra de correspondência (matching) entre o perfil do aprendiz e o conteúdo de estudo de caso categorizado por MI, executada pelo Módulo de Previsão. | Seleção dinâmica de estudos de caso (Learning content based on case study module) adequados à aptidão predominante do estudante, em vez de conteúdo único para todos. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Entrega de estudos de caso alinhados à aptidão predominante de MI (sistema de m-learning com previsão e mapeamento de perfil), em comparação com o e-learning normal, que oferece o mesmo conteúdo a todos.**: Grupo 1: média de 19,02 (e-learning normal) vs. 20,98 (sistema proposto), t = 7,577, p < 0,05. Grupo 2: 18,96 vs. 20,16, t = 3,684, p < 0,05. Grupo 3: 15,18 vs. 19,28, t = 15,190, p < 0,05. O maior ganho foi no Grupo 3, com cerca de 4,1 pontos.
-- **Classificação do perfil de aprendizagem por algoritmo J48 (árvore de decisão) para determinar a aptidão e o conteúdo correspondente.**: O J48 obteve a maior precisão de predição, 88,286%, superior ao ID3 (78,217%) e ao Naïve Bayes (71,824%).
-- **Adaptação da trilha de aprendizagem pelo Módulo Adaptativo, com encurtamento para alunos de alto desempenho e reforço para alunos de baixo desempenho.**: O artigo descreve a estratégia, mas não apresenta dados empíricos específicos sobre seu impacto isolado.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Pedagógicos: maior média de desempenho em testes de conhecimento com o sistema adaptativo em relação ao e-learning normal, nos três grupos amostrais; conteúdo de estudo de caso alinhado às aptidões de MI; trilha ajustada ao desempenho; orientação automática ao estudante. Técnicos: arquitetura modular de seis componentes (padrões, mapeamento, previsão, portal, adaptação e conteúdo); uso de mineração de dados para construir a base de padrões; protótipo de m-learning com integração entre módulos.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo apresenta apenas parte da estrutura conceitual e um protótipo. A avaliação de conhecimento restringe-se a 25 questões de ciências em amostra de 150 estudantes divididos em três grupos. Há inconsistência metodológica: o texto afirma que as amostras são independentes, mas usa teste t pareado. A satisfação é mencionada, porém sem dados apresentados. A validação dos fatores de atitude se baseou em entrevistas com cinco especialistas. Os autores indicam que a investigação futura focará na precisão de predição com base na habilidade do estudante. Não há discussão explícita de limitações nem de generalização para outros contextos.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

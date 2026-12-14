@@ -2,7 +2,7 @@
 
 * **Arquivo:** `82 Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory.pdf`
 * **Título Oficial:** Self-Standardizing Cognitive Profile Based on Gardner's Multiple Intelligence Theory
-* **Autores:** Krisztián Pomázi, László Gazdi, Bertalan Radostyán, Máté Szabó, Luca Szegletes, Bertalan Forstner Ph.D.
+* **Autores:** -
 * **Ano:** 2016
 * **Data do Processamento:** 2026-11-02T22:41:52.692Z
 
@@ -40,36 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Heart Rate Variability (HRV)` | **Heart Rate Variability (HRV)** | - | Métrica baseada na variação dos batimentos cardíacos que reflete o esforço mental e a carga de trabalho cognitiva. | Coletada via sensores biofeedback integrados a dispositivos móveis, onde um aumento da carga mental reduz a potência da faixa de frequência média (MF, 0.07-0.15 Hz). | Q1 | Legado (não classificado) | - | - |
-| `EEG Signals (Ondas Alfa, Beta e Theta)` | **EEG Signals (Ondas Alfa, Beta e Theta)** | - | Registro da atividade elétrica cerebral que fornece dados diretos sobre desempenho cognitivo, atenção e fadiga. | Coletado por sensores EEG; ondas alfa indicam desempenho cognitivo, ondas beta baixas fornecem informações de atenção e ondas theta marcam mudanças no processamento devido à fadiga. | Q1 | Legado (não classificado) | - | - |
-| `Pupil Size` | **Pupil Size** | - | Medida do diâmetro da pupila utilizada para monitorar o estado de ativação e carga cognitiva durante a tarefa. | Coletada via sensores biofeedback em conjunto com sinais dinâmicos da sessão de jogo. | Q1 | Legado (não classificado) | - | - |
-| `Desempenho em Jogos de Inteligências Múltiplas (Eventos de Jogo)` | **Desempenho em Jogos de Inteligências Múltiplas (Eventos de Jogo)** | - | Métricas de acertos, erros, tempo de resposta, toques e gestos de deslize (touch/swipe) realizados durante os jogos educacionais adaptativos. | Coletadas como parâmetros de saída (ex: stepNumber, previousCorrect, correctAnswer) enviados ao servidor em tempo real para compor o perfil cognitivo. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Sinais de EEG, Heart Rate Variability (HRV), Desempenho anterior no jogo** | Classificador SVM linear (Support Vector Machine) e regras de decisão baseadas em parâmetros de entrada/saída do framework AdaptEd. | Ajuste dinâmico da dificuldade do jogo, parametrização dos níveis de desafio (como número de discos, duração, exibição de dicas) e fine-tuning em tempo real via aplicação do supervisor. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Sistema de perfil cognitivo auto-estandardizado acoplado ao framework AdaptEd com biofeedback**: Permite comparar um indivíduo com um grupo de referência com características semelhantes (por exemplo, comparar uma criança com discalculia apenas com outras que possuem habilidades semelhantes, em vez da média geral), otimizando a experiência de aprendizagem e reduzindo o estresse.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Automatização da avaliação das inteligências múltiplas por meio de jogos educacionais móveis; integração de dados fisiológicos (EEG, HRV) para eliminar fraudes e mensurar com precisão a carga de trabalho mental; criação de perfis cognitivos detalhados para personalização do ensino.
-* **Desafios e Limitações Reconhecidos pelos Autores:** A intercorrelação entre diferentes campos de inteligência dependendo do teste; a necessidade de treinamento individualizado dos modelos de classificação de esforço mental; o treinamento do modelo SVM para cada usuário é citado como escopo de pesquisa concorrente e não totalmente detalhado no artigo.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Abordado de forma pontual no estudo através da menção ao uso do sistema para contextualizar resultados de crianças com necessidades específicas, como um caso de estudo citado envolvendo um estudante de 8 anos com discalculia comparado a pares com habilidades semelhantes.

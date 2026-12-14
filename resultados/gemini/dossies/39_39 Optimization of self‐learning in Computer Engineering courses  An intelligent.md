@@ -2,7 +2,7 @@
 
 * **Arquivo:** `39 Optimization of self‐learning in Computer Engineering courses  An intelligent.pdf`
 * **Título Oficial:** Optimization of Self-Learning in Computer Engineering Courses: An Intelligent Software System Supported by Artificial Neural Network and Vortex Optimization Algorithm
-* **Autores:** Utku Kose, Ahmet Arslan
+* **Autores:** -
 * **Ano:** 2017
 * **Data do Processamento:** 2026-11-06T21:24:19.232Z
 
@@ -40,36 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Níveis de Inteligências Múltiplas (RIMI Test)` | **Níveis de Inteligências Múltiplas (RIMI Test)** | - | Avaliação dos perfis e pontuações do estudante nas 8 inteligências múltiplas de Gardner (Linguística, Musical, Lógico-Matemática, Espacial, Corporal-Cinestésica, Intrapessoal, Interpessoal, Naturalista) em uma escala numérica de 0 a 100. | Coletado por meio de questionário psicométrico (The Rogers Indicator of Multiple Intelligences - RIMI) contendo 56 declarações respondidas em escala Likert de 5 pontos. | Q1 | Legado (não classificado) | Linguística, Musical, Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica, Intrapessoal, Interpessoal, Naturalista | O questionário RIMI mapeia diretamente os escores dos estudantes nas 8 inteligências múltiplas de Gardner, que são utilizados pelo sistema inteligente para correlacionar o perfil do aluno com as tags de inteligência associadas a cada material didático pelos professores. |
-| `Feedback de Pertinência de Material` | **Feedback de Pertinência de Material** | - | Avaliação subjetiva do aluno sobre o grau de adequação do material didático fornecido em relação aos seus interesses e dominância de inteligência. | Coletado por meio de botões na interface do software ('I Approve', 'No Idea', 'Disapprove') exibidos após a visualização de cada material de estudo. | Q1 | Legado (não classificado) | - | - |
-| `Notas de Desempenho Acadêmico (Sucesso Escolar)` | **Notas de Desempenho Acadêmico (Sucesso Escolar)** | - | Mensuração do rendimento acadêmico dos estudantes nas disciplinas técnicas avaliadas (Programação Orientada a Objetos, Estruturas de Dados e Modelos, Redes de Computadores). | Calculado através de avaliações institucionais formais (somatório de 40% da nota da prova parcial/visa e 60% da nota do exame final), considerando aprovados os alunos com média igual ou superior a 60. | Q1 | Legado (não classificado) | - | - |
-| `Erro Quadrático Médio (MSE) para Treinamento de IA` | **Erro Quadrático Médio (MSE) para Treinamento de IA** | - | Métrica de desempenho técnico utilizada para avaliar a precisão do modelo de inteligência artificial durante o treinamento e validação. | Calculada estatisticamente comparando os valores de saída obtidos pela rede neural artificial em relação aos valores de saída desejados/esperados no conjunto de dados. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Níveis de Inteligências Múltiplas (RIMI Test), Tags de Inteligência Múltipla dos Materiais** | Rede Neural Artificial (ANN) treinada pelo Algoritmo de Otimização por Vórtice (Vortex Optimization Algorithm - VOA) | O sistema compara os escores instantâneos de inteligência múltipla do aluno com os níveis exigidos e definidos pelos professores para cada material didático, selecionando e exibindo na interface os materiais mais ótimos e compatíveis com o perfil do estudante. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Personalização dinâmica de materiais didáticos baseada na correspondência entre o perfil de inteligências múltiplas do estudante (via ANN-VOA) e os metadados dos conteúdos (textos, vídeos, animações, ferramentas interativas e áudios).**: O grupo experimental que utilizou o sistema inteligente obteve melhor desempenho em todas as três disciplinas técnicas avaliadas em comparação ao grupo de controle (ex: média de 74.49 vs 52.41 em Programação Orientada a Objetos; 76.17 vs 58.49 em Redes de Computadores), além de altas taxas de aprovação e aprovação majoritária dos materiais na avaliação de pertinência.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os principais benefícios reportados incluem a otimização significativa do processo de autoaprendizagem em disciplinas técnicas e abstratas difíceis de engenharia da computação, melhora expressiva no desempenho acadêmico e nas notas dos alunos, aumento da autoconfiança, engajamento e satisfação geral dos estudantes, além de validação técnica superior do algoritmo VOA em comparação com outros algoritmos bioinspirados (PSO, GA, CS, FA, BA).
-* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo aponta a necessidade de interfaces mais sociais (integração com ferramentas de redes sociais para comunicação entre usuários e professores) e o cuidado metodológico necessário para controlar fatores ambientais externos durante a avaliação experimental de longo prazo.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

@@ -2,7 +2,7 @@
 
 * **Arquivo:** `88 Use of multiple intelligences and instructional technologies in learning theory of computation An experimental case study.pdf`
 * **Título Oficial:** Use of Multiple Intelligences and Instructional Technologies in Learning Theory of Computation: An Experimental Case Study
-* **Autores:** Lakshmi Dhandabani, Rajeev Sukumaran
+* **Autores:** -
 * **Ano:** 2015
 * **Data do Processamento:** 2026-11-09T21:15:25.323Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Quiz Performance` | **Quiz Performance** | - | Avaliação do desempenho dos estudantes por meio de questionários formativos ao final de cada sessão de ensino. | Testes de conhecimento aplicados no ambiente MOODLE para a avaliação formativa (classificação de desempenho com corte em 0.5). | Q1 | Legado (não classificado) | - | - |
-| `Internal Assessment (IA) Performance` | **Internal Assessment (IA) Performance** | - | Avaliação somativa tradicional do desempenho acadêmico dos estudantes. | Testes tradicionais/exames somativos utilizados para mensurar o rendimento acumulado e cruzar com os dados do LMS. | Q1 | Legado (não classificado) | - | - |
-| `Resource Utilization Count` | **Resource Utilization Count** | - | Contagem de acessos dos alunos a diferentes tipos de recursos de aprendizagem disponibilizados no MOODLE. | Extraído de relatórios de atividade e participação do MOODLE, mensurando o volume de interações com materiais como fóruns, animações, PPTs e vídeos. | Q1 | Legado (não classificado) | - | - |
-| `Multiple Intelligences Score` | **Multiple Intelligences Score** | - | Identificação da inteligência inata do aprendiz baseada na Teoria das Inteligências Múltiplas de Howard Gardner. | Questionário psicométrico com 80 perguntas aplicado aos estudantes e processado via Excel. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Multiple Intelligences Score, Resource Utilization Count** | Análise estatística descritiva e cruzamento de dados em planilhas Excel para mapeamento de perfis de inteligência versus preferências de recursos. | Organização e estruturação personalizada de materiais educacionais no MOODLE (como animações, áudios, fóruns e tutoriais em JFLAP) para atender aos diferentes perfis de inteligência. |
-| **Quiz Performance, Internal Assessment (IA) Performance** | Matriz de quadrantes baseada em notas de corte (0.5) para classificação de desempenho. | Geração de relatórios específicos (Quiz Defaulters Report, Daily Progress Report) para direcionar orientação técnica e aconselhamento educacional a alunos com baixo desempenho. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Disponibilização diversificada de recursos multimídia e ferramentas de simulação (como JFLAP, animações e fóruns estruturados com base na TIM)**: Aumento significativo na satisfação geral dos usuários, maior engajamento em disciplinas abstratas de computação e estímulo à curiosidade e vontade de aprender dos alunos.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** A integração da Teoria das Inteligências Múltiplas com tecnologias instrucionais no MOODLE promoveu maior engajamento, flexibilidade no autoestudo (24x7) e melhoria na retenção de conhecimento em tópicos abstratos de ciência da computação.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Necessidade de esforço contínuo dos docentes para estruturar a apresentação de materiais de forma a engajar múltiplas inteligências, além da dependência de infraestrutura tecnológica estável.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

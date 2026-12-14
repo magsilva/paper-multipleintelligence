@@ -2,7 +2,7 @@
 
 * **Arquivo:** `8 Multiple Intelligence Learning Style Detection in E learning using Support Vector Machine (SVM) Algorithm.pdf`
 * **Título Oficial:** Multiple Intelligence Learning Style Detection in E-learning using Support Vector Machine (SVM) Algorithm
-* **Autores:** Gerzon Jokomen Maulany, Paulus Insap Santosa, Indriana Hidayah
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-02T22:10:30.849Z
 
@@ -40,46 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Att01_t e Att01_n: tempo e número de acessos em Assignment (resolução de problemas)` | **Att01_t e Att01_n: tempo e número de acessos em Assignment (resolução de problemas)** | - | Tempo despendido e frequência de acessos a tarefas de resolução de conceitos e soluções de problemas, associadas ao domínio lógico-matemático. | Coletada a partir de arquivos de log do Moodle (LMS) de 66 estudantes do Programa PPG da Universidade Musamus, por três meses. Usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att02_t e Att02_n: tempo e número de acessos em Fórum (desenvolvimento de modelos de resolução de problemas)` | **Att02_t e Att02_n: tempo e número de acessos em Fórum (desenvolvimento de modelos de resolução de problemas)** | - | Tempo e frequência de interação em fóruns voltados à construção de modelos e soluções para problemas. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM para o domínio lógico-matemático. | Q1 | Legado (não classificado) | - | - |
-| `Att03_t e Att03_n: tempo e número de acessos em Book/Material (aprofundamento de material)` | **Att03_t e Att03_n: tempo e número de acessos em Book/Material (aprofundamento de material)** | - | Tempo e frequência de estudo de materiais de aprofundamento, associados ao domínio verbal-linguístico. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att04_t e Att04_n: tempo e número de acessos em URL (guias de estudo e arquivos de áudio)` | **Att04_t e Att04_n: tempo e número de acessos em URL (guias de estudo e arquivos de áudio)** | - | Tempo e frequência de leitura de guias de estudo e acesso a arquivos de áudio, relacionados à linguagem verbal e auditiva. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att05_t e Att05_n: tempo e número de acessos em Folder/Material (arquivos PPT e PDF)` | **Att05_t e Att05_n: tempo e número de acessos em Folder/Material (arquivos PPT e PDF)** | - | Tempo e frequência de acesso a materiais em formatos PPT e PDF, associados ao domínio visual-espacial. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att06_t e Att06_n: tempo e número de acessos em Fórum, OU Blog e Questionário (simulações de aprendizagem)` | **Att06_t e Att06_n: tempo e número de acessos em Fórum, OU Blog e Questionário (simulações de aprendizagem)** | - | Tempo e frequência de interação com atividades de simulação de aprendizagem, associadas ao domínio visual-espacial. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att07_t e Att07_n: tempo e número de acessos em URL (gravações de aulas)` | **Att07_t e Att07_n: tempo e número de acessos em URL (gravações de aulas)** | - | Tempo e frequência de estudo e acesso a gravações de aprendizagem, associados ao domínio visual-espacial. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att08_t e Att08_n: tempo e número de acessos em Fórum (colaboração e discussão sobre causas de problemas)` | **Att08_t e Att08_n: tempo e número de acessos em Fórum (colaboração e discussão sobre causas de problemas)** | - | Tempo e frequência de colaboração e discussão para explorar causas de problemas, associados ao domínio interpessoal. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att09_t e Att09_n: tempo e número de acessos em URL (resultados de discussões e reforço)` | **Att09_t e Att09_n: tempo e número de acessos em URL (resultados de discussões e reforço)** | - | Tempo e frequência de estudo dos resultados de discussões e de reforço da aprendizagem, associados ao domínio interpessoal. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att10_t e Att10_n: tempo e número de acessos em Assignment (conclusão de tarefas, planos de ação e reflexão)` | **Att10_t e Att10_n: tempo e número de acessos em Assignment (conclusão de tarefas, planos de ação e reflexão)** | - | Tempo e frequência dedicados à conclusão de tarefas, elaboração de planos de ação e reflexão, associados ao domínio intrapessoal. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Att11_t e Att11_n: tempo e número de acessos em UO Blog (autoavaliação)` | **Att11_t e Att11_n: tempo e número de acessos em UO Blog (autoavaliação)** | - | Tempo despendido e número de vezes em atividades de autoavaliação, associadas ao domínio intrapessoal. | Extraída dos logs do Moodle e usada como atributo de entrada do SVM. | Q1 | Legado (não classificado) | - | - |
-| `Inventário de Inteligências Múltiplas (questionário psicométrico)` | **Inventário de Inteligências Múltiplas (questionário psicométrico)** | - | Instrumento de autorrelato para identificar a inteligência dominante do estudante. | Usado para determinar a inteligência dominante (rótulo de classe) dos estudantes, servindo como ground truth. Não é variável de entrada do modelo. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Att01_t a Att11_n (22 atributos de tempo e número de acessos extraídos dos logs do Moodle)** | Support Vector Machine (SVM) com seis kernels testados (Dot, Radial, Polynomial, Anova, Epanechnikov e Multiquadric), com oversampling aleatório para balanceamento e validação por 10-fold cross-validation. Processamento em RapidMiner e Python. | Não descrito pelo artigo. O estudo se limita à classificação da inteligência dominante e à predição para novos dados de teste (três estudantes, IDs 150, 151 e 152). Não há implementação de adaptação de conteúdo, interface ou trilha de aprendizagem no LMS. |
-| **Inventário de Inteligências Múltiplas (rótulos de classe)** | Rotulagem supervisionada das classes de inteligência dominante (lógico-matemática, verbal-linguística, visual-espacial, interpessoal e intrapessoal). | Não descrito pelo artigo. Os rótulos servem apenas para treinamento e avaliação do classificador, sem uso direto na personalização do ambiente. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Classificador SVM com kernel Radial (RBF) para detecção da inteligência dominante, com oversampling aleatório (dados de treino balanceados para 21 instâncias por classe).**: Acurácia de 83,64%, precisão de 87%, recall de 84% e F1 de 83%. O teste t pareado não mostrou diferença significativa entre Radial e Epanechnikov (p = 0,841) nem entre Radial e Polynomial (p = 0,086). O Radial superou Dot, Anova e Multiquadric (p < 0,01). Os autores afirmam que o desempenho acima de 76% (valor reportado por Rasheed e Wahid, 2021) representa melhoria, mas não medem ganhos de aprendizagem, engajamento ou desempenho dos estudantes.
-- **Kernel Epanechnikov como alternativa ao Radial.**: Acurácia de 82,65%, sem diferença estatisticamente significativa em relação ao Radial. Os autores o apontam como segunda melhor opção.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os autores relatam que o uso de SVM com kernel Radial alcançou acurácia de 83,64% na detecção de inteligências múltiplas a partir de logs do LMS, superando a faixa de cerca de 76% de estudos anteriores. Apontam que a abordagem baseada em dados de interação pode viabilizar a detecção automática de estilos de aprendizagem em e-learning, sem depender exclusivamente de questionários. Também relatam que a metodologia de comparação de kernels e de testes estatísticos pareados oferece base para escolher o classificador adequado a cada conjunto de dados. Não há ganhos pedagógicos mensurados (aprendizagem, engajamento ou desempenho).
-* **Desafios e Limitações Reconhecidos pelos Autores:** Amostra pequena (66 estudantes de 69 matriculados, 54 de treino e 12 de teste) e número reduzido de instâncias, reconhecido pelos próprios autores. Desbalanceamento de classes (intrapessoal com 21 instâncias e visual com 6), tratado por oversampling aleatório, que pode gerar sobreajuste. Exclusão da inteligência corporal-cinestésica por dificuldade de detecção em ambiente online. Dependência de questionário para os rótulos. Ambiguidade metodológica: o texto descreve divisão 80/20 e também validação 10-fold, e o parâmetro C = 0,0 é reportado para todos os kernels, o que é incomum e pouco explicado. Inconsistências na Tabela VI, em que a precisão da classe intrapessoal (55%) não corresponde à descrição do texto (100% para várias classes). O kernel Multiquadric obteve 22,27% de acurácia, o que indica baixa adequação. Os resultados partem de três estudantes de teste para a predição final. Os próprios autores indicam necessidade de mais dados reais, de testes com conjunto de teste proporcionalmente balanceado e de análise da relação entre atributos e inteligências.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

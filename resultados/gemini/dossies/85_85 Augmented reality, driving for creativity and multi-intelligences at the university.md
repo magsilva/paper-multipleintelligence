@@ -2,7 +2,7 @@
 
 * **Arquivo:** `85 Augmented reality, driving for creativity and multi-intelligences at the university.pdf`
 * **Título Oficial:** Realidad aumentada, impulso de la creatividad y las multi-inteligencias en la universidad
-* **Autores:** Pablo Martín Ramallal, Andrea Bertola Garbellini, David Polo Serrano
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-09T21:14:32.663Z
 
@@ -40,34 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Cuestionario Likert de Percepción` | **Cuestionario Likert de Percepción** | - | Instrumento psychométrico para evaluar la aceptación y la creencia de los estudiantes sobre la capacidad de la realidad aumentada para fomentar las inteligencias múltiples. | Aplicado a una muestra de 23 estudiantes universitarios evaluadores heurísticos mediante una escala Likert de 5 puntos (desde totalmente en desacuerdo hasta totalmente de acuerdo). | Q1 | Legado (não classificado) | Lógico-Matemática, Linguística, Espacial/Visual, Musical, Corporal-Cinestésica, Intrapessoal, Interpessoal, Naturalista | El cuestionario evaluó aplicaciones específicas de realidad aumentada mapeadas directamente a cada una de las ocho inteligencias de Gardner, cuantificando el grado de acuerdo de los estudiantes sobre su efectividad pedagógica. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Cuestionario Likert de Percepción** | Análisis descriptivo-exploratorio de respuestas y evaluación heurística por parte de estudiantes expertos | Validación de diversas aplicaciones móviles de Realidad Aumentada (como Arloon Geometry, Google Translate, Star Chart, AR Pianist, Hado, LinkReader, Wallame y TaleBlazer) para su integración personalizada en los planes formativos universitarios según la tipología de inteligencia. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Aplicación de RA para Inteligencia Espacial (4d Anatomy)**: Obtuvo la mayor valoración positiva de acuerdo (69,6% en el nivel máximo 5) entre los estudiantes evaluadores.
-- **Aplicación de RA para Inteligencia Lingüística (Google Translate)**: 65,2% de la máxima puntuación positiva, destacando por su simplicidad y eficacia en la traducción y mejora de la dicción.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** La realidad aumentada mejora la participación en el aula, aumenta la motivación de los estudiantes, facilita procesos de aprendizaje personalizados mediante la teoría de las inteligencias múltiples, fomenta el pensamiento divergente y crítico, y aprovecha la ubiquidad de los teléfonos inteligentes sin requerir grandes inversiones económicas al utilizar herramientas gratuitas o de código abierto.
-* **Desafios e Limitações Reconhecidos pelos Autores:** La mayoría de los desarrollos son de índole comercial, las aplicaciones pueden ser falibles requiriendo monitorización, y existen retos tecnológicos asociados a la implementación de tecnologías inmersivas en la educación superior.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

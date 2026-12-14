@@ -83,56 +83,5 @@
     "cq5_nota": 0,
     "score_total": 8.5,
     "atingiu_corte": true
-  },
-  "extracao": {
-    "titulo_artigo": "The Effect of Interactive Multiple Intelligences Activities Flip Module: Its Effects on Students’ Multiple Intelligences",
-    "autores": [
-      "Nurulwahida Azid",
-      "Ridzuan Hashim",
-      "Tee Tze Kiong",
-      "Yee Mei Heong"
-    ],
-    "ano": 2019,
-    "inventario_metricas": [
-      {
-        "nome": "Questionário de Inventário de Múltiplas Inteligências (Pré-teste e Pós-teste)",
-        "descricao": "Instrumento baseado em questionário psicométrico adaptado para mensurar os níveis em oito categorias de inteligência múltipla (verbal-linguística, lógico-matemática, visual-espacial, cinestésica, musical, interpersonal, intrapessoal e naturalista).",
-        "como_foi_utilizada": "Aplicado por meio de um questionário com 8 categorias (10 itens por categoria, totalizando 80 itens), onde os respondentes assinalavam com um 'visto' os itens descritivos. Os escores foram transformados linearmente (multiplicados por 10) para obter percentuais de 0% a 100%."
-      }
-    ],
-    "relacao_metricas_tim": [
-      {
-        "metrica": "Questionário de Inventário de Múltiplas Inteligências",
-        "inteligencias_relacionadas": [
-          "Linguística",
-          "Lógico-Matemática",
-          "Espacial/Visual",
-          "Musical",
-          "Corporal-Cinestésica",
-          "Interpessoal",
-          "Intrapessoal",
-          "Naturalista"
-        ],
-        "como_se_relaciona": "A métrica mensura diretamente cada uma das oito dimensões da Teoria das Inteligências Múltiplas de Howard Gardner através de subescalas específicas, avaliando o perfil cognitivo dos estudantes antes e depois da intervenção com o módulo digital."
-      }
-    ],
-    "processo_adaptacao": [
-      {
-        "metricas_usadas": [
-          "Questionário de Inventário de Múltiplas Inteligências (Pré-teste)"
-        ],
-        "tecnica_computacional": "Desenvolvimento instrucional baseado no modelo ADDIE, alinhamento construtivo e educação baseada em resultados, utilizando o software Flip PDF Professional para estruturar sete unidades de aprendizagem correspondentes aos tipos de inteligência.",
-        "mecanismo_adaptacao": "Fornecimento de um módulo de enriquecimento interativo baseado em multimídia (texto, gráficos, animação, áudio e vídeo) contendo atividades de resolução de problemas voltadas para estimular diferentes inteligências e permitir que os alunos explorem conforme suas tendências dominantes."
-      }
-    ],
-    "melhores_adaptacoes": [
-      {
-        "adaptacao": "Unidades interativas multimídia no Flip Module direcionadas à resolução de problemas para inteligências Verbal-Linguística, Visual-Espacial, Interpessoal e Intrapessoal.",
-        "evidencia_ou_resultado": "Os testes estatísticos MANCOVA e Pillai's Trace revelaram impactos significativos positivos (F(7,105) = 3.95, p < 0.05), demonstrando que o grupo de tratamento superou o grupo de controle no incremento dos escores pós-teste na maioria das inteligências múltiplas avaliadas."
-      }
-    ],
-    "beneficios": "O uso de materiais multimídia baseados em computador auxiliou na aprendizagem de conceitos abstratos, aumentou a motivação dos estudantes e demonstrou eficácia estatística em estimular e desenvolver o potencial de múltiplas inteligências dos alunos do ensino secundário.",
-    "desafios_limitacoes": "A inteligência cinestésica apresentou resultados em que o grupo controle superou o grupo de tratamento, indicando limitações nas atividades de movimento corporal do módulo digital que necessitam de fortalecimento em investigações futuras.",
-    "neurodivergencia_acessibilidade": "Não abordado"
   }
 }

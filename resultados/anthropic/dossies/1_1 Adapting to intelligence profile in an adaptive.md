@@ -2,7 +2,7 @@
 
 * **Arquivo:** `1 Adapting to intelligence profile in an adaptive.pdf`
 * **Título Oficial:** Adapting to intelligence profile in an adaptive educational system
-* **Autores:** Declan Kelly, Brendan Tangney
+* **Autores:** -
 * **Ano:** 2006
 * **Data do Processamento:** 2026-11-02T22:04:06.399Z
 
@@ -40,46 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Ganho de aprendizagem relativo (Relative learning gain)` | **Ganho de aprendizagem relativo (Relative learning gain)** | - | Diferença proporcional entre o escore do pós-teste e do pré-teste, calculada como (pós-teste - pré-teste)/pré-teste; indicador principal de desempenho de aprendizagem. | Pré-teste e pós-teste de 10 questões de múltipla escolha, idênticas entre si e extraídas das questões online das tutoriais, aplicados antes e depois de cada sessão de aproximadamente 25 min (dias 2 e 3 do experimento). | Q1 | Legado (não classificado) | - | - |
-| `Nível de atividade (Activity level / navigation profile)` | **Nível de atividade (Activity level / navigation profile)** | - | Percentual de recursos MI utilizados pelo estudante em cada unidade de aprendizagem, incluindo painéis visitados, diversidade de recursos, reuso de recursos e direção de navegação. | Registro de navegação (logs do sistema) do EDUCE; média percentual entre as condições least e most preferred, categorizada em grupos baixo, médio e alto por tercis de estudantes. | Q1 | Legado (não classificado) | - | - |
-| `Engajamento (Engagement)` | **Engajamento (Engagement)** | - | Medida da progressão do estudante no tutorial e das tentativas de responder perguntas interativas, em função de acertos e erros. | Logs de interação com questões online: pontuação dada a cada acerto e subtraída de um ponto por erro; correlacionada ao pós-teste (Pearson). | Q1 | Legado (não classificado) | - | - |
-| `Conhecimento prévio (Prior knowledge)` | **Conhecimento prévio (Prior knowledge)** | - | Nível de conhecimento anterior do estudante no domínio de ciências. | Escore obtido no teste de Natal (Christmas test) aplicado no meio do ano letivo, usado como covariável em correlações com pré-teste, pós-teste e engajamento. | Q1 | Legado (não classificado) | - | - |
-| `Perfil de inteligência dominante (Dominant intelligence / MI profile)` | **Perfil de inteligência dominante (Dominant intelligence / MI profile)** | - | Inteligência múltipla de maior pontuação do estudante (Verbal/Linguística, Lógico-Matemática, Visual/Espacial, Musical/Rítmica). | Questionário psicométrico MIDAS MI Inventory aplicado no dia 1 do experimento; usado para classificar participantes e analisar diferenças de desempenho entre perfis (ANOVA). | Q1 | Legado (não classificado) | - | - |
-| `Perfil MI dinâmico (Dynamic MI profile)` | **Perfil MI dinâmico (Dynamic MI profile)** | - | Perfil de preferências por recurso MI construído e atualizado continuamente a partir do comportamento do estudante. | Coletado por logs do sistema via motor preditivo (Naive Bayes, Weka) a partir de atributos: tempo no recurso, primeiro recurso selecionado, único recurso, outros recursos selecionados, questão tentada; usado na condição de escolha 'Dynamic'. | Q1 | Legado (não classificado) | - | - |
-| `Tempo em recurso (Time on resource)` | **Tempo em recurso (Time on resource)** | - | Tempo gasto em cada recurso MI, usado para distinguir engajamento real de mera visualização rápida. | Registrado pelo sistema (logs); tempo mínimo define não engajamento e tempo longo indica preferência; atributo de entrada do classificador Naive Bayes. | Q1 | Legado (não classificado) | - | - |
-| `Ordem de seleção e reuso de recursos (First selected / Repeated viewing)` | **Ordem de seleção e reuso de recursos (First selected / Repeated viewing)** | - | Recurso escolhido primeiro e número de revisitas ao mesmo recurso, indicadores de preferência forte. | Capturados nos logs de navegação e usados como atributos do classificador preditivo. | Q1 | Legado (não classificado) | - | - |
-| `Taxa de acerto em questões (Question attempted/correct)` | **Taxa de acerto em questões (Question attempted/correct)** | - | Indica se o estudante tentou e acertou uma questão após visualizar um recurso, sugerindo aprendizagem mais profunda. | Registro de respostas às questões interativas (multiescolha de quatro opções) durante o tutorial. | Q1 | Legado (não classificado) | - | - |
-| `Escore de pós-teste (Post-test score)` | **Escore de pós-teste (Post-test score)** | - | Desempenho absoluto ao final da sessão. | Teste de múltipla escolha de 10 itens aplicado após cada tutorial; analisado por ANOVA com nível de atividade e estratégia de apresentação. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Perfil MI estático (MIDAS)** | Regra de decisão baseada na análise do inventário MI (sem aprendizado de máquina) | Na condição Single/Inventory, o sistema apresenta primeiro o recurso MI mais compatível com o perfil estático; no modo Adaptive, a navegação é guiada diretamente (direct guidance) ao recurso indicado e outros recursos ficam ocultos até o avanço (link hiding). |
-| **Tempo em recurso, Primeiro recurso selecionado, Recurso único vs. múltiplos, Reuso de recurso, Tentativa de questão, Acerto de questão** | Classificador Naive Bayes (Weka) em um motor preditivo que prediz, no início de cada unidade, o recurso MI preferido (predicted preferred resource), aprendendo online sem informação prévia | Na condição Dynamic, o sistema apresenta primeiro o recurso predito como mais preferido (estratégia Most preferred) ou o menos preferido (estratégia Least preferred), usando page variants (variantes de página por inteligência) e direct guidance. |
-| **Perfil MI dinâmico, Perfil MI estático** | Seleção de variante de página via adaptive presentation (page variants) com base em informações do modelo do estudante | Apresentação do mesmo conteúdo em quatro variantes MI (verbal, lógica, visual, musical) selecionadas conforme o modelo, com estratégias pedagógicas de preferência, restrição, guiamento por sistema ou exposição a recursos não preferidos. |
-| **Perfil de escolha do estudante (Free/Adaptive)** | Controle de modo de operação definido pelo próprio aluno (learner control) versus adaptividade ativa | O aluno escolhe no início e ao longo do tutorial entre modo Adaptive (sistema guia e oculta links) e Free (todos os recursos acessíveis). |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Apresentação prioritária de recursos MI não preferidos (estratégia Least preferred) para estudantes de baixo nível de atividade, combinada com a condição de escolha dinâmica/inventário**: Ganho relativo médio significativamente maior na condição least preferred (M=76,2; DP=99,5) do que na most preferred (M=38,9; DP=51,9), F(1,43)=4,944, p=.031, η²=.103. Para estudantes de baixa atividade, o ganho relativo no grupo least foi de 174,07 (DP=160,75) contra 46,30 na condição most, com interação ativity x strategy marginal (p=.077). Os autores concluem que estudantes de baixa atividade são os que mais se beneficiam de estratégias adaptativas de apresentação.
-- **Ativação de guiamento adaptativo (adaptive presentation e direct guidance) para estudantes de atividade baixa**: Estudantes de atividade alta e média não apresentaram diferença significativa entre as estratégias, indicando que a adaptação beneficia especificamente aqueles que exploram pouco o ambiente. Os autores relatam que a estratégia não alterou o nível de atividade (correlação r=.65, p<.01 entre condições).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Ganhos de aprendizagem maiores para estudantes de baixa atividade quando expostos a recursos não preferidos; modelagem dinâmica do perfil MI sem informação prévia via Naive Bayes; arquitetura de sistema adaptativo com modelos de estudante, domínio, pedagógico, de apresentação e preditivo; relação positiva entre engajamento e desempenho (r=.527); possibilidade de personalização com motivação via desafio, conforme a analogia com jogos (Prensky, 2001).
-* **Desafios e Limitações Reconhecidos pelos Autores:** Amostra pequena e homogênea (47 meninos de uma escola, idade média de 13 anos); distribuição desigual entre grupos (20 single, 18 inventory, 9 dynamic); diferenças entre grupos de escolha não significativas; ausência de efeito significativo do perfil MI sobre desempenho; baixa sensibilidade do ganho relativo aos escores de pré-teste (correlação negativa r=-.485); pouca clareza sobre o papel da estratégia no engajamento; modelo MI limitado a quatro inteligências; resultados contrários à hipótese original, exigindo replicação; teste idêntico ao pré-teste pode gerar efeitos de aprendizagem; a relação entre atividade e ganho ainda não é causal; a predição do perfil dinâmico tem validação limitada; não há estudo de longo prazo.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

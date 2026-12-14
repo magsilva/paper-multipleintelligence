@@ -2,7 +2,7 @@
 
 * **Arquivo:** `37 A new recommendation method for pertinent collaborative learners based on their intelligence  and a fuzzy measure.pdf`
 * **Título Oficial:** A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure
-* **Autores:** Saida Hank, Azeddine Chikh
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-09T21:07:50.960Z
 
@@ -40,36 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Similaridade de Múltiplas Inteligências (SIM_MI)` | **Similaridade de Múltiplas Inteligências (SIM_MI)** | - | Mede a proximidade ou semelhança entre os perfis de múltiplas inteligências de dois alunos (ativo e potencial colaborador). | Calculada através da medida de similaridade de cosseno aplicada ao vetor de pontuações das 8 inteligências múltiplas obtidas pelo questionário MIDAS. | Q1 | Legado (não classificado) | - | - |
-| `Melhores Múltiplas Inteligências (B_MI)` | **Melhores Múltiplas Inteligências (B_MI)** | - | Avalia se o aluno colaborador possui pontuação superior ou igual à do aluno ativo nas inteligências específicas exigidas pela tarefa atual. | Utiliza as pontuações das 8 inteligências múltiplas mapeadas pelo MIDAS e comparadas com os requisitos da tarefa 'i'. | Q1 | Legado (não classificado) | - | - |
-| `Melhor Inteligência Triárquica (B_TI)` | **Melhor Inteligência Triárquica (B_TI)** | - | Avalia se o colaborador possui uma posição intelectual (analítica, prática ou criativa) superior à do aluno ativo, alinhada ao nível da taxonomia de Bloom da tarefa. | Calculada através das escalas do MIDAS que mapeiam para inteligência analítica, prática e criativa, comparando o aluno colaborador com o aluno ativo. | Q1 | Legado (não classificado) | - | - |
-| `Nível de Colaboração (LEV_COL)` | **Nível de Colaboração (LEV_COL)** | - | Representa o nível de colaboração do aluno colaborador baseado em sua inteligência interpessoal. | Extraída diretamente da componente de inteligência interpessoal (escala MIDAS) do perfil do aluno colaborador. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **SIM_MI, B_MI, B_TI, LEV_COL** | Integral de Choquet baseada em medida fuzzy (teoria de capacidade não-aditiva) | Agregação multicritério ponderada que considera a importância individual de cada métrica e suas interações (complementaridade e redundância), gerando um ranking ordenado de colaboradores mais pertinentes para o aluno. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Recomendação de colaboradores utilizando a Integral de Choquet considerando interações entre critérios**: A abordagem demonstrou que a consideração da complementaridade entre critérios secundários (como nível de colaboração/interpessoal) e inteligências básicas (múltiplas e triárquicas) permite priorizar alunos com habilidades superiores de colaboração mesmo quando outros aspectos são ligeiramente inferiores, superando a média ponderada tradicional.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Do ponto de vista pedagógico, o sistema promove a aprendizagem colaborativa personalizada alinhada às diferenças individuais dos alunos fundamentada na Teoria das Inteligências Múltiplas e na Teoria Triárquica, integrando a taxonomia de Bloom. Do ponto de vista técnico, introduz um modelo de recomendação inovador baseado na Integral de Choquet e medidas fuzzy capaz de modelar interações complexas (como complementaridade e redundância) entre os critérios de recomendação.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo apresenta um protótipo conceitual e um exemplo ilustrativo, apontando como trabalho futuro a necessidade de validação empírica em larga escala em um ambiente de framework real, além da utilização de ontologias para garantir maior interoperabilidade na representação da inteligência.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

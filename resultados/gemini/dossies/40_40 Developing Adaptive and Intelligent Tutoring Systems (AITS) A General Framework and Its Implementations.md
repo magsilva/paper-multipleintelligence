@@ -2,7 +2,7 @@
 
 * **Arquivo:** `40 Developing Adaptive and Intelligent Tutoring Systems (AITS) A General Framework and Its Implementations.pdf`
 * **Título Oficial:** Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations
-* **Autores:** Mohamed Hafidi, Tahar Bensebaa
+* **Autores:** -
 * **Ano:** 2014
 * **Data do Processamento:** 2026-11-16T21:45:56.623Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Nível de Habilidade do Conceito (Alpha - α)` | **Nível de Habilidade do Conceito (Alpha - α)** | - | Representa o domínio de um conceito específico do domínio de conhecimento, variando de 0 (não adquirido) a 1 (totalmente adquirido). | Coletada inicialmente por meio de testes pré-avaliação (pre-test) e atualizada continuamente após cada atividade de aprendizagem. | Q1 | Legado (não classificado) | - | - |
-| `Ganho de Aprendizagem (Sigma - σ)` | **Ganho de Aprendizagem (Sigma - σ)** | - | Métrica que quantifica a evolução do conhecimento em um conceito após a realização de uma atividade. | Calculada por meio da análise de desempenho nas atividades interativas e testes de avaliação. | Q1 | Legado (não classificado) | - | - |
-| `Controle de Lacuna (Gap Control - GC)` | **Controle de Lacuna (Gap Control - GC)** | - | Diferença entre o nível de habilidade obtido após a realização da atividade e o nível de habilidade inicial. | Utilizada para mensurar o progresso real do aluno e reavaliar seu modelo de conhecimento. | Q1 | Legado (não classificado) | - | - |
-| `Controle Potencial (PC)` | **Controle Potencial (PC)** | - | O nível máximo de habilidade que o aluno pode atingir ao realizar uma atividade corretamente. | Utilizado para normalizar e dimensionar o potencial de aprendizagem do aluno. | Q1 | Legado (não classificado) | - | - |
-| `Taxa de Sucesso de Aprendizagem (Learning Success Rate - LSR)` | **Taxa de Sucesso de Aprendizagem (Learning Success Rate - LSR)** | - | Quantifica a magnitude do que foi aprendido considerando o potencial de aprendizagem do aluno na atividade. | Computada a partir dos resultados de testes de avaliação para verificar se o aluno atingiu o limiar mínimo de 50% para avançar. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Nível de Habilidade Inicial (Pre-test), Perfil de Inteligências Múltiplas (MI-Test), Taxa de Sucesso de Aprendizagem (LSR)** | Algoritmo de sequenciamento baseado em regras de precedência e suficiência de conceitos, combinado com teste de itens e votação colaborativa. | Geração de um caminho de aprendizagem remedial personalizado (P-AITS) e modificação dinâmica do nível de dificuldade e apresentação da atividade. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Sequenciamento personalizado de caminhos de aprendizagem remedial (P-AITS)**: O grupo experimental (P-AITS) obteve média significativamente maior no pós-teste (85.71) em comparação ao grupo controle O-AITS (80.00), além de relatar maior facilidade para encontrar rotas de estudo e menor sensação de desorientação.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Melhoria estatisticamente comprovada no desempenho pós-teste dos alunos, redução da sensação de desorientação ('getting lost'), maior engajamento e personalização eficaz baseada em múltiplos traços e inteligências.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Alguns alunos do sistema P-AITS apontaram que o conteúdo foi considerado um pouco detalhado em excesso, e o escopo do estudo focou em um domínio específico (algoritmos) em universidades argelinas.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

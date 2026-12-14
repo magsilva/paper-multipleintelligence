@@ -2,7 +2,7 @@
 
 * **Arquivo:** `107 Multiple intelligences and technology learning in peruvian university students.pdf`
 * **Título Oficial:** Inteligencias múltiples y el aprendizaje de tecnologías en universitarios peruanos
-* **Autores:** Edith Mariela Quispe Sanabria, Lisette Paola Campos Carpena, Lizet Doriela Mantari Mincami
+* **Autores:** -
 * **Ano:** 2021
 * **Data do Processamento:** 2026-11-09T21:18:44.663Z
 
@@ -40,34 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Test de Inteligencias Múltiples` | **Test de Inteligencias Múltiples** | - | Instrumento estandarizado con 74 preguntas para evaluar las ocho dimensiones de las inteligencias múltiples (matemática, lingüística, física-kinestésica, musical, espacial, interpersonal, intrapersonal y naturalista) mediante una escala Likert de 1 a 5. | Questionário psicométrico respondido pelos estudantes universitários. | Q1 | Legado (não classificado) | - | - |
-| `Rúbrica de Aprendizaje de TIC (TIC II)` | **Rúbrica de Aprendizaje de TIC (TIC II)** | - | Instrumento de evaluación basado en la observación no estructurada y fichaje para medir el nivel de adquisición de competencias en tecnologías de la información y comunicación. | Avaliação prática dividida em quatro dimensões (criação de páginas web, configuração de designs no Blogger, criação de entradas no Sway e processamento de exames auto-corrigíveis com Google Forms) em seis sessões de aula, pontuadas de 0 a 5. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Test de Inteligencias Múltiples** | Análise correlacional estatística (Rho de Spearman) e orientações vocacionais baseadas no perfil de inteligências múltiplas. | Sugestão de aplicação do teste de IM nos processos de orientação vocacional para enfocar a aptidão dos estudantes para cursos alinhados ao seu perfil de inteligência mais desenvolvida, buscando potencializar o ensino através das TIC. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração de ferramentas TIC (Blogger, Sway, Google Forms) alinhadas às dimensões das Inteligências Múltiplas.**: Correlação positiva forte global de 0,841 (Rho de Spearman) entre as Inteligências Múltiplas e o Aprendizado de TIC, demonstrando que o desenvolvimento de estratégias multimodais impacta positivamente o desempenho acadêmico.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Evidenciou-se uma forte relação estatística entre o perfil de inteligências múltiplas dos estudantes e o sucesso no aprendizado de tecnologias da informação e comunicação (correlação de 0,841), indicando que abordagens pedagógicas multimodais que consideram as IM podem otimizar o desempenho acadêmico e a alfabetização digital.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Amostra restrita a 63 estudantes universitários de uma única instituição (UPLA, Peru) mediante amostragem não probabilística, limitando a generalização dos resultados para outras populações estudantis.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

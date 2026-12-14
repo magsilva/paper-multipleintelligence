@@ -2,7 +2,7 @@
 
 * **Arquivo:** `81 Multiple intelligence tutoring systems for mobile learners.pdf`
 * **Título Oficial:** Multiple Intelligence Tutoring Systems for Mobile Learners
-* **Autores:** Ramón Zatarain Cabada, María Lucía Barrón Estrada, Eduardo Urías Barrientos, Moisés Osorio Velásquez, Carlos Alberto Reyes García
+* **Autores:** -
 * **Ano:** 2008
 * **Data do Processamento:** 2026-11-09T21:13:59.525Z
 
@@ -40,35 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Answer selection order` | **Answer selection order** | - | A ordem em que o aluno seleciona as respostas durante as avaliações. | Utilizada como variável de entrada (Fuzzy Input) no módulo inteligente para inferência do estilo de aprendizagem. | Q1 | Legado (não classificado) | - | - |
-| `Correct answers` | **Correct answers** | - | Número ou proporção de respostas corretas obtidas pelo aluno nos testes. | Utilizada como variável de entrada (Fuzzy Input) para avaliar o desempenho e ajustar o perfil de inteligência do estudante. | Q1 | Legado (não classificado) | - | - |
-| `Quiz spent time` | **Quiz spent time** | - | O tempo total gasto pelo aluno para responder aos questionários. | Utilizada como variável de entrada (Fuzzy Input) para mensurar o comportamento temporal do aluno no ambiente móvel. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Answer selection order, Correct answers, Quiz spent time** | Teoria da Lógica Fuzzy (Fuzzy Logic Theory) com funções de pertinência e regras de inferência | O sistema processa as variáveis de entrada para mapear o estilo de aprendizagem predominante do aluno e exibe materiais de curso personalizados em dispositivos móveis (PDAs, celulares e smartphones) correspondentes a quatro instâncias de inteligências múltiplas. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Criação de múltiplos conteúdos baseados em instâncias de estilos de inteligência (Visual/Espacial, Lógico-Matemática, Verbal/Lingüística e Musical/Rítmica) para dispositivos móveis**: Os autores testaram com sucesso a ferramenta criando diferentes sistemas de tutoria, permitindo a autores de cursos desenvolver aplicações adaptativas para m-learning de forma gráfica e visual.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Desenvolvimento de uma ferramenta de autoria gráfica (MLTutor) que facilita a criação de sistemas tutores inteligentes adaptados à Teoria das Inteligências Múltiplas e compatíveis com dispositivos móveis e padrões como SCORM, garantindo portabilidade de plataforma.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo aponta como trabalho futuro a necessidade de incorporar uma rede neural para ajustar dinamicamente o estilo de aprendizagem do aluno.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

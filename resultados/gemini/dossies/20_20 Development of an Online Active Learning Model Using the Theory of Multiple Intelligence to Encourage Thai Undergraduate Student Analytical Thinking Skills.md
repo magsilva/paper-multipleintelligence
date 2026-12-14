@@ -2,7 +2,7 @@
 
 * **Arquivo:** `20 Development of an Online Active Learning Model Using the Theory of Multiple Intelligence to Encourage Thai Undergraduate Student Analytical Thinking Skills.pdf`
 * **Título Oficial:** Development of an Online Active Learning Model Using the Theory of Multiple Intelligence to Encourage Thai Undergraduate Student Analytical Thinking Skills
-* **Autores:** Bovornwich Rodrangsee, Somkiat Tuntiwongwanich, Paitoon Pimdee, Sangutai Moto
+* **Autores:** -
 * **Ano:** 2022
 * **Data do Processamento:** 2026-11-06T21:16:24.966Z
 
@@ -40,33 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Avaliação de Especialistas sobre o Modelo PPICE` | **Avaliação de Especialistas sobre o Modelo PPICE** | - | Métrica baseada em questionário de escala de opinião de cinco níveis aplicado a especialistas para avaliar princípios, objetivos, componentes, aplicação de TIC, processos de ensino-aprendizagem e mensuração/avaliação do modelo OAL. | Questionário estruturado com avaliação por média (M) e desvio padrão (SD), analisado por dois grupos de especialistas (desenvolvimento e certificação). | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Interpessoal, Intrapessoal | O modelo PPICE incorpora os conceitos da Teoria das Inteligências Múltiplas (TIM) de Gardner para permitir que os alunos desenvolvam métodos de aprendizagem alinhados aos seus perfis individuais de inteligência durante as atividades de estudo e coleta de informações em grupo. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Avaliação de Especialistas sobre o Modelo PPICE** | Análise estatística descritiva (média e desvio padrão) e validação por especialistas em ensino ativo e TIC. | Refinamento e melhoria dos componentes e passos do modelo OAL (PPICE) para promover o pensamento analítico dos estudantes universitários. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Modelo PPICE de Aprendizagem Ativa Online (OAL) baseado em 9 componentes e 5 etapas integrando a TIM.**: A avaliação global do modelo pelos especialistas atingiu o nível 'best' com média de 4.63 (SD = 0.048), destacando os componentes (4.74) e a mensuração e avaliação (4.70).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Promoção de habilidades de pensamento analítico em estudantes universitários tailandeses por meio de aprendizagem ativa online estruturada, unindo colaboração, ferramentas de nuvem e personalização baseada nas inteligências múltiplas.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Curva de acentuado aprendizado para professores e alunos, falta de robustez na infraestrutura de TIC em áreas rurais e necessidade de reduzir o número excessivo de ferramentas para facilitar a compreensão.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

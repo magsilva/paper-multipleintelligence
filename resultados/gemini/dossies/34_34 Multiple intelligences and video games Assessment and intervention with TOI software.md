@@ -2,7 +2,7 @@
 
 * **Arquivo:** `34 Multiple intelligences and video games Assessment and intervention with TOI software.pdf`
 * **Título Oficial:** Multiple intelligences and video games: Assessment and intervention with software TOI
-* **Autores:** Pablo Garmen, Celestino Rodríguez, Patricia García-Redondo, Juan-Carlos San-Pedro-Veledo
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-02T22:37:50.188Z
 
@@ -40,38 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Successes (Sucessos / Acertos)` | **Successes (Sucessos / Acertos)** | - | Número total de respostas corretas ou acertos obtidos pelo jogador ao resolver os desafios propostos em cada jogo. | Coletado internamente pelo software e exibido em tempo real na interface para fins de gamificação e avaliação de desempenho. | Q1 | Legado (não classificado) | - | - |
-| `Errors (Erros)` | **Errors (Erros)** | - | Número total de respostas incorretas ou falhas cometidas pelo jogador durante a execução dos desafios. | Registrado pelo algoritmo para calcular a precisão e ajustar a dificuldade, diminuindo o tempo de jogo restante em caso de erro. | Q1 | Legado (não classificado) | - | - |
-| `Total playing time (Tempo total de jogo)` | **Total playing time (Tempo total de jogo)** | - | Duração total da sessão de jogo, iniciada em 60 segundos e modulada dinamicamente pelo desempenho. | Monitorado internamente; aumenta com respostas corretas e diminui com erros, determinando a persistência e o tempo de reação. | Q1 | Legado (não classificado) | - | - |
-| `Accuracy (Precisão)` | **Accuracy (Precisão)** | - | Taxa ou índice percentual de acertos em relação ao total de interações ou tentativas realizadas pelo jogador. | Calculada pelo sistema para avaliar o nível de acurácia e o domínio da habilidade correspondente ao teste. | Q1 | Legado (não classificado) | - | - |
-| `Gamma elements (Elementos de gamificação)` | **Gamma elements (Elementos de gamificação)** | - | Contagem de troféus, moedas virtuais e pontuações ponderadas acumuladas pelo usuário. | Utilizados para engajamento e reforço positivo na interface do usuário através de mecânicas de gamificação. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Successes, Errors** | Algoritmo de inferência baseado em regras de contagem de acertos e erros, ajustando o cronômetro e a velocidade de aparecimento dos objetos. | O tempo de duração do jogo (inicialmente 60 segundos) aumenta em resposta a acertos e diminui em resposta a erros, moldando a dificuldade da sessão em tempo real. |
-| **Successes ponderados por jogo, Erros, Tempo** | Algoritmo de pontuação ponderada do TOI Method cruzado com o banco de dados de desempenho normativo de outros usuários. | Geração em tempo real do perfil de inteligências do usuário (gráfico de barras e percentis), exibindo áreas fortes e fracas e fornecendo recomendações de atividades complementares analógicas e digitais. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração de mecânicas de jogos sérios (serious games) com design instrucional fundamentado na Teoria das Inteligências Múltiplas.**: O estudo comprovou que 9 de 10 jogos apresentaram distribuição normal nas métricas da amostra (372 alunos), indicando que o nível de dificuldade e o design pedagógico são adequados para crianças de 5 a 9 anos, gerando alto engajamento sem que os alunos percebam que estão sendo avaliados.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O software TOI proporciona uma avaliação contínua, sistemática, dinâmica e motivadora das inteligências múltiplas em tempo real, servindo tanto como instrumento diagnóstico quanto como base para intervenções personalizadas. Do ponto de vista técnico, a ferramenta é multiplataforma (iOS, Android e Windows 10) e integra elementos de gamificação (troféus, moedas e feedback visual por percentis).
-* **Desafios e Limitações Reconhecidos pelos Autores:** A necessidade de validação psicométrica formal da ferramenta; a limitação de amostra restrita a escolas privadas (potencial viés de amostragem); a dificuldade técnica em avaliar de forma robusta as inteligências inter e intrapessoal (apenas um jogo as aborda); e a assimetria negativa identificada no jogo 'Electric colours', exigindo ajustes futuros de design.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado no escopo atual do artigo, embora os autores citem explicitamente no final do trabalho o objetivo futuro de verificar a validade e confiabilidade do TOI para intervenção com grupos com necessidades educacionais específicas, como altas capacidades ou TDAH.

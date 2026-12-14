@@ -2,7 +2,7 @@
 
 * **Arquivo:** `65 A Multiple Intelligences Theory-based 3D Virtual Lab Environment for Digital Systems Teaching.pdf`
 * **Título Oficial:** A multiple intelligences theory-based 3D virtual lab environment for digital systems teaching.
-* **Autores:** Toni Amorim, Leandro Tapparo, Norian Marranghello, Alexandre C.R. Silva, Aledir S. Pereira
+* **Autores:** -
 * **Ano:** 2014
 * **Data do Processamento:** 2026-11-02T22:40:02.630Z
 
@@ -40,33 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Questionário de Avaliação do Ambiente e Aprendizagem` | **Questionário de Avaliação do Ambiente e Aprendizagem** | - | Questionário online contendo 6 perguntas divididas em dois conjuntos para avaliar a aceitação do ambiente de aprendizagem 3D e a facilidade de aprendizado. | Aplicado aos estudantes após uma aula experimental de aproximadamente 30 minutos. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica, Interpessoal, Intrapessoal, Musical | O questionário avalia a percepção geral sobre o laboratório virtual 3D concebido para estimular as sete inteligências de Gardner através de chats, construção de circuitos, navegação espacial, vídeos e trabalhos em grupo. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Questionário de Avaliação do Ambiente e Aprendizagem** | Regras de decisão baseadas em feedback qualitativo e estatísticas descritivas (gráficos de satisfação). | Ajustes estruturais e planejamento de novas ferramentas (como jogos educacionais e mapas de Karnaugh) para futuras fases do ambiente virtual. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração do OpenSim (mundo 3D) com Moodle via plugin Sloodle (ferramentas como Chat, QuizChair, Presenter e MetaGloss).**: A aceitação dos estudantes em relação à parte estrutural, locomoção e atividades no ambiente 3D foi considerada majoritariamente boa (71% de aprovação no primeiro conjunto de questões).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Uso bem-sucedido de tecnologias imersivas (OpenSim e Moodle/Sloodle) para criar um laboratório virtual voltado ao ensino de sistemas digitais alinhado à Teoria das Inteligências Múltiplas, promovendo alta interatividade, colaboração via chat e engajamento dos alunos.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Fase inicial de desenvolvimento com limitações de ferramentas pedagógicas implementadas, gerando divisão nas opiniões dos alunos quanto à facilidade de aprendizado, além de restrições de acesso na fase piloto (apenas usuários da UNESP).
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

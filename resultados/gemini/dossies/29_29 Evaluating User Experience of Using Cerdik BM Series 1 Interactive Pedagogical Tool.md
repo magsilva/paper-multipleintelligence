@@ -2,7 +2,7 @@
 
 * **Arquivo:** `29 Evaluating User Experience of Using Cerdik BM Series 1 Interactive Pedagogical Tool.pdf`
 * **Título Oficial:** Evaluating User Experience of Using Cerdik BM Series 1 Interactive Pedagogical Tool
-* **Autores:** Nurulwahida Azid, Nuraini Yusoff, Rafizah Rawian, Nuryazida Sabarudin, Mohd Zaini Ishak
+* **Autores:** -
 * **Ano:** 2020
 * **Data do Processamento:** 2026-11-09T21:07:08.555Z
 
@@ -40,35 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Scores de Desempenho e Conquistas` | **Scores de Desempenho e Conquistas** | - | Pontuações obtidas pelos alunos nas atividades de aprendizagem e avaliações baseadas em jogos do construto do idioma malaio. | Pop-up de pontuação de conquistas exibido na interface do aplicativo após a resposta correta do aluno. | Q1 | Legado (não classificado) | Lógico-Matemática | O sistema utiliza escores para respostas corretas e organiza o conteúdo e avaliações de forma lógica, baseada em estágios de dificuldade e na Taxonomia de Bloom. |
-| `Avaliação de Usabilidade e Design por Especialistas` | **Avaliação de Usabilidade e Design por Especialistas** | - | Métrica baseada em questionários para avaliar o design de informação, interação e apresentação, além do currículo do software. | Questionários com escala de Likert aplicados a um painel de especialistas acadêmicos (ICC e Alfa de Cronbach). | Q1 | Legado (não classificado) | - | - |
-| `Feedback de Experiência do Usuário (Alunos e Professores)` | **Feedback de Experiência do Usuário (Alunos e Professores)** | - | Avaliação de critérios como interface, som, engajamento/motivação, facilidade de uso e amigabilidade das instruções. | Rubricas de avaliação respondidas por alunos (n=30) e professores (n=6) após testarem o aplicativo. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Scores de Desempenho e Conquistas** | Regras de decisão baseadas em feedback interativo condicional ('try and retry') | Exibição de palavras motivacionais ('try again', 'congratulations you have succeeded', 'marvelous'), sons de comemoração e pop-ups de pontuação para encorajar o aluno a tentar novamente. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração de Múltiplas Inteligências em cada interface combinada com elementos de aprendizagem baseada em jogos (fun learning)**: 60% dos alunos pontuaram na faixa 'Great' (escore máximo) e 100% dos professores avaliaram positivamente o engajamento e a facilidade de uso, destacando melhorias no estímulo às habilidades de leitura e escrita.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O ambiente digital Cerdik BM Series 1 promoveu alta motivação e engajamento de alunos do programa LINUS em remedial de língua malaia, estimulando o pensamento crítico, a alfabetização (leitura e escrita) e proporcionando um ambiente de aprendizado divertido (fun learning) acessível via computadores comuns.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Necessidade de simplificar e compactar algumas instruções baseadas em texto para torná-las mais rápidas e fáceis de compreender pelo nível cognitivo dos alunos em recuperação.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado explicitamente em termos de transtornos clínicos específicos (como TEA, TDAH ou Dislexia), sendo focado pedagogicamente em alunos com dificuldades gerais de alfabetização e remediação do programa LINUS.

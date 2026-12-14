@@ -2,7 +2,7 @@
 
 * **Arquivo:** `SNOW-0172 Uso de las tecnologías de la información y la comunicación para el desarrollo de las intel.pdf`
 * **Título Oficial:** Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente
-* **Autores:** Liliana Acosta Cotes, Carolina Salamanca Leguizamón
+* **Autores:** -
 * **Ano:** 2025
 * **Data do Processamento:** 2026-11-23T11:31:35.905Z
 
@@ -40,39 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Frecuencia de uso de herramientas tecnológicas` | **Frecuencia de uso de herramientas tecnológicas** | - | Métrica cuantitativa para medir la disponibilidad y el uso regular (computador, tablet, celular, video beam, televisor, parlantes, internet, software) por parte de docentes y practicantes. | Listas de chequeo en encuestas estructuradas analizadas mediante estadística descriptiva (SPSS) y porcentajes. | Q1 | Legado (não classificado) | - | - |
-| `Frecuencia de uso de recursos tecnológicos` | **Frecuencia de uso de recursos tecnológicos** | - | Indicador del tipo de recursos digitales empleados (redes sociales, videos, PowerPoint, páginas web, apps, interactivos, simuladores, LMS). | Listas de chequeo aplicadas a docentes y estudiantes practicantes en encuestas escritas. | Q1 | Legado (não classificado) | - | - |
-| `Competencias digitales en los estudiantes` | **Competencias digitales en los estudiantes** | - | Nivel de dominio y conocimiento en habilidades digitales como navegar, buscar y seleccionar información, compartir contenido y analizar críticamente contenido digital. | Evaluación porcentual mediante listas de chequeo y análisis cuantitativo. | Q1 | Legado (não classificado) | - | - |
-| `Propósitos del uso de las TIC en el aula` | **Propósitos del uso de las TIC en el aula** | - | Categorización de los objetivos pedagógicos perseguidos al integrar tecnología (motivación, lúdica, atención, ampliación de conocimiento, personalización). | Preguntas cerradas y abiertas evaluadas mediante estadística descriptiva y análisis de contenido. | Q1 | Legado (não classificado) | - | - |
-| `Aportes de las TIC a las Inteligencias Múltiples (IM)` | **Aportes de las TIC a las Inteligencias Múltiples (IM)** | - | Percepción cualitativa sobre el impacto de las TIC en el desarrollo de habilidades específicas asociadas a las inteligencias múltiples. | Preguntas abiertas analizadas a través de análisis de contenido discursivo y codificación temática. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Frecuencia de uso de herramientas tecnológicas, Frecuencia de uso de recursos tecnológicos** | Reglas de decisión docente basadas en la disponibilidad de infraestructura (estrategias off-line y descargas previas ante la carencia de internet). | Combinación creativa de TIC con recursos tradicionales y adaptación de contenidos para su uso sin conexión a internet (descarga previa de videos de YouTube y juegos). |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Uso de videos de YouTube (canciones, rondas y cuentos tradicionales)**: Destacados por su alta accesibilidad y por facilitar el aprendizaje, la memorización, la comprensión lectora y el estímulo multisensorial cuando se usan bajo la orientación docente.
-- **Gamificación digital y juegos virtuales**: Estrategia pedagógica efectiva que se adapta al desarrollo cognitivo infantil, transversalizando áreas, estimulando la atención, la motivación y múltiples inteligencias.
-- **Combinación de TIC con recursos tradicionales y actividades off-line**: Mitigación exitosa de la falta de conectividad e infraestructura mediante la creatividad de los docentes en formación, promoviendo habilidades manuales y creativas.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Enriquecimiento del proceso educativo, fomento de la motivación, la lúdica, la atención, el aprendizaje activo y colaborativo, y el desarrollo integral de las inteligencias múltiples y competencias digitales en la educación infantil.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Escasez de herramientas y recursos tecnológicos en las aulas, falta de acceso continuo a internet (brecha digital de acceso y uso), bajo nivel de habilidades digitales en algunos docentes, y resistencia institucional o limitaciones de políticas educativas.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

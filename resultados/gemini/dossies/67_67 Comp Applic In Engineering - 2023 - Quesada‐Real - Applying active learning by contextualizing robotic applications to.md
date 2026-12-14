@@ -2,7 +2,7 @@
 
 * **Arquivo:** `67 Comp Applic In Engineering - 2023 - Quesada‐Real - Applying active learning by contextualizing robotic applications to.pdf`
 * **Título Oficial:** Applying active learning by contextualizing robotic applications to historical heritage
-* **Autores:** Francisco J. Quesada-Real, Fernando Perez-Peña, Arturo Morgado-Estévez, Juan J. Ruiz-Lendínez
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-02T22:40:47.513Z
 
@@ -40,38 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Performance rate` | **Performance rate** | - | Proporção de estudantes que concluem o curso (não abandonam) | Calculado com base nas matrículas totais versus evasões no curso de Micro-Robotics Applications | Q1 | Legado (não classificado) | - | - |
-| `Success rate` | **Success rate** | - | Proporção de estudantes que passam no curso entre os que não desistiram | Calculado através das notas finais e aprovações nas avaliações somativas (provas intermediárias e projeto final) | Q1 | Legado (não classificado) | - | - |
-| `Average mark` | **Average mark** | - | Nota média dos estudantes na disciplina em uma escala de 0 a 10 | Média aritmética das notas obtidas pelos alunos ao longo das avaliações do curso | Q1 | Legado (não classificado) | - | - |
-| `Surveys about Cádiz's monuments (Initial and Final)` | **Surveys about Cádiz's monuments (Initial and Final)** | - | Questionários avaliando o conhecimento geral e termos específicos sobre os monumentos históricos de Cádiz | Aplicado no início (fevereiro) e após as apresentações (abril) via campus virtual da Universidade de Cádiz | Q1 | Legado (não classificado) | - | - |
-| `Student feedback / session surveys` | **Student feedback / session surveys** | - | Questionários de opinião ('like vs. dislike') sobre as 15 sessões práticas e questionário geral final | Coleta de opiniões no campus virtual para avaliar engajamento, preferência por Project-Based Learning e percepção de desenvolvimento de habilidades | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Student feedback / session surveys, Surveys about Cádiz's monuments** | Análise estatística descritiva de feedback e aplicação de metodologias ativas mistas (PBL, Aprendizagem por Descoberta, Tutoria entre Pares, Scaffolding e Teoria das Inteligências Múltiplas) | Adaptação curricular e contextualização de materiais práticos de robótica para o tema transversal do patrimônio histórico de Cádiz, ajustando as atividades para engajar diferentes perfis de inteligência e solucionar problemas reais de posicionamento com braços robóticos. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Contextualização dos exercícios de robótica com maquetes 3D do patrimônio histórico de Cádiz**: Aumento do engajamento e taxa de sucesso de 100%, com os alunos registrando cerca de 8 horas extras voluntárias por grupo para aprimorar as maquetes e a aderência das peças.
-- **Abordagem eclética combinando metodologias ativas (PBL, Cooperative Learning, Discovery Learning, Peer Tutoring, Scaffolding) com a Teoria das Inteligências Múltiplas**: Elevação da nota média para 7.9/10 (aumento de 0.8 pontos em relação aos anos anteriores) e taxa de retenção/conclusão de 100% mesmo com o dobro de alunos matriculados.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Melhoria expressiva no desempenho acadêmico, taxa de aprovação de 100%, eliminação da evasão (zero attrition rate), aumento considerável da motivação, criatividade e comprometimento dos alunos, além do desenvolvimento de competências transversais como resolução de problemas, trabalho em equipe e adaptação a mudanças.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Problemas técnicos com impressoras 3D (tempo de impressão de cerca de 70h para 14 maquetes), comportamento instável e impreciso de sensores de cor de baixo custo que exigiam calibrações constantes, quebras de peças nos braços robóticos, restrições logísticas devido à pandemia de COVID-19 e limitação do estudo a uma amostra de 56 estudantes.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

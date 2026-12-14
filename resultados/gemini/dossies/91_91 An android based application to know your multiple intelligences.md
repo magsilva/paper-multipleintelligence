@@ -2,7 +2,7 @@
 
 * **Arquivo:** `91 An android based application to know your multiple intelligences.pdf`
 * **Título Oficial:** AN ANDROID BASED APPLICATION TO KNOW YOUR MULTIPLE INTELLIGENCES
-* **Autores:** Chunnu Khawas, Softya Sebastian
+* **Autores:** -
 * **Ano:** 2016
 * **Data do Processamento:** 2026-11-09T21:16:05.112Z
 
@@ -40,33 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Inventário de Múltiplas Inteligências de Walter McKenzie` | **Inventário de Múltiplas Inteligências de Walter McKenzie** | - | Métrica baseada em questionário psicométrico que avalia a proporção de 9 tipos de inteligência em um indivíduo (Musical, Visual-Espacial, Verbal-Linguística, Lógico-Matemática, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista e Existencial). | Questionário psicométrico aplicado via aplicativo Android com 9 seções contendo 10 afirmações cada, totalizando 90 declarações onde o usuário marca caixas de seleção (checkboxes) para descrever suas características. | Q1 | Legado (não classificado) | Musical, Espacial/Visual, Linguística, Lógico-Matemática, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista, Existencial | O instrumento mapeia diretamente todas as nove dimensões da Teoria das Inteligências Múltiplas de Howard Gardner, calculando pontuações individuais para cada área para identificar qual delas representa o ponto forte do usuário. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Inventário de Múltiplas Inteligências de Walter McKenzie** | Regras de pontuação baseadas no inventário padrão implementadas com lógica Java e banco de dados SQLite em ambiente Android | Cálculo automático dos escores das inteligências múltiplas do usuário, armazenamento local seguro no dispositivo móvel, geração de resultados semânticos e exibição de interpretações textuais personalizadas sobre as áreas fortes. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Plataforma móvel automatizada de autoavaliação com inventário autêntico**: Eliminação de cálculos manuais complexos, armazenamento persistente dos resultados no dispositivo para acesso futuro e fornecimento de interpretações claras sobre cada tipo de inteligência e profissões relacionadas, superando limitações de ferramentas concorrentes que geravam desmotivação ou ocultavam pontuações parciais.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O aplicativo democratiza o acesso à avaliação de inteligências múltiplas de forma totalmente gratuita, eliminando a necessidade de suporte psicológico caro, removendo a necessidade de cálculos manuais e fornecendo orientações práticas sobre como utilizar os resultados no cotidiano e na escolha de carreiras.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O aplicativo é estritamente dependente do sistema operacional Android, restrito a smartphones e tablets (não funcionando em PCs ou iOS), e o inventário limita-se aos nove tipos de inteligência conhecidos no escopo do estudo.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

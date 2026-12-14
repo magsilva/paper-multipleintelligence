@@ -2,7 +2,7 @@
 
 * **Arquivo:** `5 An_Artificial_Neural_Networks_Based_Software_System_for_Improved_Learning_Experience.pdf`
 * **Título Oficial:** An Artificial Neural Networks based Software System for Improved Learning Experience
-* **Autores:** Utku Kose
+* **Autores:** -
 * **Ano:** 2013
 * **Data do Processamento:** 2026-11-09T21:05:51.185Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Níveis de Inteligências Múltiplas (RIMI)` | **Níveis de Inteligências Múltiplas (RIMI)** | - | Avaliação dos perfis dos alunos com base na Teoria das Inteligências Múltiplas de Howard Gardner, medindo 8 tipos de inteligência através de 56 declarações. | Questionário psicométrico (The Rogers Indicator of Multiple Intelligences – RIMI) respondido pelos alunos em escala Likert de 5 pontos. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O questionário RIMI mapeia diretamente as oito inteligências de Gardner. Os valores obtidos alimentam a rede neural para determinar o status de aprendizagem e filtrar os conteúdos de acordo com as afinidades e pontos fortes cognitivos dos alunos, especialmente adaptados para cursos voltados ao visual programming. |
-| `Notas de exames (Visa e Final)` | **Notas de exames (Visa e Final)** | - | Desempenho acadêmico quantitativo do estudante nas avaliações formais da disciplina. | Testes de conhecimento e exames tradicionais (compostos por 40% de exames de visto e 60% de exames finais). | Q1 | Legado (não classificado) | - | - |
-| `Pontos atribuídos pelo professor` | **Pontos atribuídos pelo professor** | - | Avaliação qualitativa/quantitativa adicional fornecida pelo instrutor para cada estudante. | Atribuição direta pelo professor no sistema com base no acompanhamento pedagógico. | Q1 | Legado (não classificado) | - | - |
-| `Contagem de visualizações (View count)` | **Contagem de visualizações (View count)** | - | Métrica de engajamento que registra o número de acessos aos conteúdos de curso. | Logs de sistema coletados automaticamente pelo ambiente web. | Q1 | Legado (não classificado) | - | - |
-| `Tempo gasto no conteúdo (Spend time values)` | **Tempo gasto no conteúdo (Spend time values)** | - | Métrica de engajamento que mede a duração da interação do aluno com cada material de estudo. | Logs de sistema coletados automaticamente pelo ambiente web. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Níveis de Inteligências Múltiplas (RIMI), Notas de exames, Pontos do professor** | Redes Neuronais Artificiais (RNA) usando o modelo Multilayer Perceptron com aprendizagem supervisionada | Ajuste automático do fluxo de conteúdos de aprendizagem exibidos na interface do aluno, entregando materiais compatíveis com o status de inteligência e desempenho determinados pela rede neural. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Filtragem e recomendação de conteúdos baseados nos perfis de Inteligências Múltiplas combinados com o desempenho acadêmico via Redes Neurais Artificiais.**: O grupo experimental que utilizou o sistema obteve uma taxa de aprovação de 80% em comparação com 48% do grupo controle, além de uma média de notas superior (78,13 contra 53,20).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Melhoria significativa no desempenho acadêmico dos alunos, aumento na taxa de aprovação na disciplina de Programação Visual, maior engajamento e percepção positiva dos estudantes em relação à adequação dos conteúdos aos seus interesses.
-* **Desafios e Limitações Reconhecidos pelos Autores:** A necessidade de conhecimento técnico avançado em Redes Neurais Artificiais por parte dos professores caso desejem reconfigurar ou criar novas estruturas de avaliação do zero.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

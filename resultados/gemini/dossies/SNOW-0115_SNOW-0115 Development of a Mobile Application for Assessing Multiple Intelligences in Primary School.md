@@ -2,7 +2,7 @@
 
 * **Arquivo:** `SNOW-0115 Development of a Mobile Application for Assessing Multiple Intelligences in Primary School.pdf`
 * **Título Oficial:** Development of a Mobile Application for Assessing Multiple Intelligences in Primary School Students
-* **Autores:** Suthawan Harnkajornsuk, Khwanying Sriprasertpap
+* **Autores:** -
 * **Ano:** 2025
 * **Data do Processamento:** 2026-11-23T11:29:33.335Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Escala de Frequência de Comportamentos Observáveis` | **Escala de Frequência de Comportamentos Observáveis** | - | Métrica baseada em 64 itens comportamentais distribuídos igualmente em oito domínios de inteligência, avaliando a frequência com que a criança demonstra determinados comportamentos. | Utilizou uma escala Likert de 5 pontos (0 a 4) preenchida por professores e pais através do aplicativo móvel Android. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | Os 64 itens comportamentais foram estruturados em 8 itens para cada um dos 8 domínios da Teoria das Inteligências Múltiplas de Howard Gardner, permitindo mapear os pontos fortes e potenciais emergentes de cada aluno em todas as dimensões da teoria. |
-| `Índice de Congruência Item-Objetivo (IOC)` | **Índice de Congruência Item-Objetivo (IOC)** | - | Métrica de validação de conteúdo avaliada por especialistas para medir a clareza, relevância e alinhamento teórico dos itens. | Avaliação por cinco especialistas, cujos escores variaram de 0,60 a 1,00. | Q1 | Legado (não classificado) | - | - |
-| `Consistência Interna (Alfa de Cronbach)` | **Consistência Interna (Alfa de Cronbach)** | - | Métrica de confiabilidade para avaliar a consistência dos subníveis de cada domínio de inteligência. | Calculada para cada uma das oito subescalas, apresentando valores entre 0,83 e 0,90. | Q1 | Legado (não classificado) | - | - |
-| `Confiabilidade Teste-Reteste` | **Confiabilidade Teste-Reteste** | - | Métrica de estabilidade temporal da ferramenta de avaliação ao longo do tempo. | Aplicada duas vezes com um subgrupo de 30 professores em um intervalo de duas semanas, obtendo correlação de Pearson de 0,79. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Escala de Frequência de Comportamentos Observáveis** | Sistema de recomendação baseado em regras de decisão de acordo com escores de corte definidos por especialistas (classificados em Área de Força, Potencial Emergente e Área de Apoio). | Geração automática de recomendações personalizadas: estratégias de sala de aula e adaptações de aulas para professores; atividades baseadas em brincadeiras e técnicas de comunicação para pais. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Geração automatizada de perfis personalizados e recomendações sob medida para professores e pais.**: O feedback dos usuários indicou altos níveis de satisfação e percepção de que as recomendações foram relevantes, específicas e aplicáveis tanto no contexto escolar quanto no doméstico.
-- **Recursos de comparação visual por meio de gráficos de radar (radar charts).**: Ajudaram a revelar padrões consistentes e diferenças de perspectivas entre professores e pais, fomentando o diálogo colaborativo entre escola e lar.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Desenvolvimento de uma ferramenta móvel válida e confiável para avaliação e planejamento educacional baseado em forças. Promove a colaboração entre pais e professores, evita rotulações estigmatizantes (como superdotado/não superdotado) e apoia a aprendizagem centrada no aluno.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Tamanho da amostra limitado a um grupo específico de escolas (afetando a generalização), dependência exclusiva de observações adultas sem incorporar autoavaliação dos alunos ou tarefas baseadas em desempenho.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

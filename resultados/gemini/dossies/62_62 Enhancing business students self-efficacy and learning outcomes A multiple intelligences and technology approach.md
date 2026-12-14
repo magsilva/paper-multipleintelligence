@@ -2,7 +2,7 @@
 
 * **Arquivo:** `62 Enhancing business students self-efficacy and learning outcomes A multiple intelligences and technology approach.pdf`
 * **Título Oficial:** Enhancing business students’ self-efficacy and learning outcomes: A multiple intelligences and technology approach
-* **Autores:** Sri Gunawan, Chich-Jen Shieh
+* **Autores:** -
 * **Ano:** 2023
 * **Data do Processamento:** 2026-11-09T21:11:14.844Z
 
@@ -40,39 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `High Expectations (Expectativas Elevadas)` | **High Expectations (Expectativas Elevadas)** | - | Dimensão de estratégias de ensino baseada em inteligências múltiplas que assume cada estudante como talentoso desde o início do design instrucional. | Questionário psicométrico (escala de ensino com inteligências múltiplas) avaliado por itens validados por especialistas. | Q1 | Legado (não classificado) | - | - |
-| `Change of Viewpoint (Mudança de Ponto de Vista)` | **Change of Viewpoint (Mudança de Ponto de Vista)** | - | Dimensão pedagógica voltada para compreender os alunos de acordo com seus pontos fortes e tendências de inteligência vantajosas. | Questionário psicométrico aplicado ao final do curso. | Q1 | Legado (não classificado) | - | - |
-| `Return to Subject (Retorno ao Assunto)` | **Return to Subject (Retorno ao Assunto)** | - | Abordagem de treinamento de inteligências múltiplas que utiliza múltiplos canais para despertar o interesse na discussão aprofundada do conteúdo. | Questionários respondidos pelos alunos ao término da implementação curricular. | Q1 | Legado (não classificado) | - | - |
-| `Self-Concept (Autoconceito)` | **Self-Concept (Autoconceito)** | - | Dimensão de autoeficácia refletindo a crença do aluno em planejar e realizar ações para atingir objetivos. | Escala psicométrica adaptada de Ng e Stillman (2007) com itens analisados via análise fatorial exploratória. | Q1 | Legado (não classificado) | - | - |
-| `Ability and Motivation (Habilidade e Motivação)` | **Ability and Motivation (Habilidade e Motivação)** | - | Fator de autoeficácia relacionado à capacidade percebida e ao esforço direcionado à aprendizagem. | Escala psicométrica integrada ao questionário de autoeficácia. | Q1 | Legado (não classificado) | - | - |
-| `Learning Effect (Efeito de Aprendizagem)` | **Learning Effect (Efeito de Aprendizagem)** | - | Primeiro fator da confiança na aprendizagem medindo o impacto imediato do processo instrucional. | Escala psicométrica de confiança baseada em literatura prévia, validada por especialistas e análise fatorial. | Q1 | Legado (não classificado) | - | - |
-| `Learning Gain (Ganho de Aprendizagem)` | **Learning Gain (Ganho de Aprendizagem)** | - | Segundo fator da confiança na aprendizagem avaliando a evolução e retenção de conhecimentos. | Escala psicométrica de confiança aplicada pós-curso. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **High Expectations, Change of Viewpoint, Return to Subject** | Modelagem de Equações Estruurais baseada em Mínimos Quadrados Parciais (PLS-SEM) | Personalização curricular baseada em atividades mistas em ambientes enriquecidos por tecnologia (plataformas interativas, realidade virtual, tutoriais online) mapeadas para perfis de inteligências múltiplas. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração de Tecnologias Enriquecidas (Realidade Virtual, Plataformas Interativas e Simulações de Negócios) com Atividades de Inteligências Múltiplas**: O modelo estrutural demonstrou efeitos moderados e significativos no efeito de aprendizagem (R² = 46.6%) e no ganho de aprendizagem (R² = 50.9%), comprovando que altas expectativas e mudanças de perspectiva impulsionam o autoconceito e a motivação.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Aumento significativo da autoeficácia, do autoconceito, da motivação e dos resultados de aprendizagem dos estudantes de administração através da personalização com ferramentas digitais alinhadas à TIM.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo foi conduzido em uma única universidade com amostra restrita a um departamento de administração, dependência de medidas auto-relatadas (sujeitas a viés), pressuposição de alfabetização digital prévia e duração limitada a um semestre.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

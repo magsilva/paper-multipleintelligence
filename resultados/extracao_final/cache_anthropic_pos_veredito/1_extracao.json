@@ -1,0 +1,388 @@
+{
+  "id": "1",
+  "extracao": {
+    "versao_schema": 2,
+    "titulo_artigo": "Adapting to intelligence profile in an adaptive educational system",
+    "autores": [
+      "Declan Kelly",
+      "Brendan Tangney"
+    ],
+    "ano": 2006,
+    "metricas": [
+      {
+        "nome_original_artigo": "MIDAS Inventory (static MI profile)",
+        "nome_pt": "Inventário MIDAS (perfil estático de IM)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Inventário de Inteligências Múltiplas (Shearer, 1996) que fornece o perfil estático de IM do aluno.",
+        "como_foi_utilizada": "Aplicado no dia 1 a todos os 47 alunos. Definiu o recurso inicial nos grupos Single e Inventory e a inteligência dominante usada nas análises.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "O inventário mede o perfil de IM. O sistema modela quatro inteligências (LM, VL, VS, MR), e os resultados reportam alunos com dominância VL, LM, VS e MR.",
+          "evidencia_artigo": "Seção 4.1 (static MI profile completed using an MI inventory); Seção 4 (four intelligences); Seção 6.5"
+        }
+      },
+      {
+        "nome_original_artigo": "Dominant Intelligence",
+        "nome_pt": "Inteligência dominante",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Inteligência de maior ranking de cada aluno no MIDAS.",
+        "como_foi_utilizada": "Usada em ANOVAs de uma via com pós-teste, ganho relativo e conhecimento prévio (Seção 6.5; Tabelas 4 e 5). Nenhum efeito significativo (ex.: pós-teste F(2,42)=1.758, p=.185).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Variável definida diretamente como a inteligência de maior ranking do perfil de IM (VL, LM, VS, MR).",
+          "evidencia_artigo": "Tabela 1 (Dominant Intelligence: highest ranking intelligence as recorded by MIDAS Inventory); Seção 6.5"
+        }
+      },
+      {
+        "nome_original_artigo": "Time on resource?",
+        "nome_pt": "Tempo no recurso",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Indica se o aluno gastou tempo mínimo ou tempo longo em um recurso, sinal de engajamento ou de simples olhada.",
+        "como_foi_utilizada": "Atributo de entrada do classificador Naïve Bayes para predizer o recurso preferido a cada unidade.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Cada recurso é construído sobre uma inteligência dominante. O atributo alimenta a classificação do recurso em VL, LM, VS ou MR.",
+          "evidencia_artigo": "Fig. 6; Seção 4.1; Seção 4.2 (each resource uses dominantly one intelligence)"
+        }
+      },
+      {
+        "nome_original_artigo": "First Selected?",
+        "nome_pt": "Primeiro recurso selecionado",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Qual recurso o aluno usou primeiro na unidade (indicador de preferência forte).",
+        "como_foi_utilizada": "Atributo de entrada do Naïve Bayes no perfil dinâmico.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "A escolha do primeiro recurso MI-diferenciado indica a inteligência preferida.",
+          "evidencia_artigo": "Fig. 6; Seção 4.1"
+        }
+      },
+      {
+        "nome_original_artigo": "Only resource?",
+        "nome_pt": "Uso de apenas um recurso",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Indica se o aluno usou só um recurso ou vários na unidade.",
+        "como_foi_utilizada": "Atributo de entrada do Naïve Bayes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Usar um só recurso indica preferência por uma inteligência. Distribuir o uso indica ausência de preferência distinta.",
+          "evidencia_artigo": "Fig. 6; Seção 4.1"
+        }
+      },
+      {
+        "nome_original_artigo": "Others selected?",
+        "nome_pt": "Outros recursos selecionados / reuso",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Uso de outros recursos além do primeiro. O reuso do mesmo recurso (Seção 4.1) indica preferência forte.",
+        "como_foi_utilizada": "Atributo de entrada do Naïve Bayes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Alimenta a classificação do recurso/inteligência preferida.",
+          "evidencia_artigo": "Fig. 6; Seção 4.1"
+        }
+      },
+      {
+        "nome_original_artigo": "Question attempted?",
+        "nome_pt": "Questão tentada após o recurso",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Se o aluno tentou (e acertou, Seção 4.1) uma questão após ver o recurso, indicando motivação ou compreensão.",
+        "como_foi_utilizada": "Atributo de entrada do Naïve Bayes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Associa o tipo de recurso MI utilizado à motivação e ao acerto em questões, para inferir a preferência.",
+          "evidencia_artigo": "Fig. 6; Seção 4.1"
+        }
+      },
+      {
+        "nome_original_artigo": "Navigation history / time per learning unit / answers / reflective feedback",
+        "nome_pt": "Histórico de navegação, tempo por unidade, respostas e feedback reflexivo",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Informações adicionais do modelo do aluno (caminho de navegação, tempo por unidade, respostas às questões, feedback do aluno sobre escolhas).",
+        "como_foi_utilizada": "Armazenadas no modelo do aluno (MySQL). Base para o perfil de navegação e a atividade. O feedback reflexivo não é analisado nos resultados.",
+        "questoes_pesquisa": [
+          "Q1"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Presentation strategy (Least preferred / Most preferred)",
+        "nome_pt": "Estratégia de apresentação (menos/mais preferido)",
+        "tipo_metrica": "Outro",
+        "descricao": "Variável independente intra-sujeito: o recurso inicial é o mais ou o menos preferido do aluno.",
+        "como_foi_utilizada": "Cada aluno cursou dois tutoriais em dias diferentes, um em cada estratégia, com ordem contrabalançada.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "O perfil de IM e a estratégia determinam qual dos quatro recursos MI é mostrado primeiro.",
+          "evidencia_artigo": "Seção 5.1 (The MI profile and the presentation strategy determine which resource is shown first)"
+        }
+      },
+      {
+        "nome_original_artigo": "Choice level (Single, Inventory, Dynamic)",
+        "nome_pt": "Nível de escolha (Single, Inventory, Dynamic)",
+        "tipo_metrica": "Outro",
+        "descricao": "Variável independente entre-sujeitos. Single: só um recurso. Inventory: recurso inicial pelo MIDAS, com possibilidade de voltar. Dynamic: recurso inicial pelo perfil dinâmico, com possibilidade de voltar.",
+        "como_foi_utilizada": "Alunos distribuídos aleatoriamente (20 Single, 18 Inventory, 9 Dynamic).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística",
+            "Lógico-Matemática",
+            "Espacial/Visual",
+            "Musical"
+          ],
+          "como_se_relaciona": "Os níveis diferem na fonte do perfil de IM (estático via MIDAS ou dinâmico via motor preditivo) e no acesso aos recursos MI.",
+          "evidencia_artigo": "Seção 5.1 (itens 1–3)"
+        }
+      },
+      {
+        "nome_original_artigo": "Relative learning gain",
+        "nome_pt": "Ganho relativo de aprendizagem",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "(Pós-teste − pré-teste)/pré-teste.",
+        "como_foi_utilizada": "Variável dependente principal em ANOVA mista (Seção 6.1). Também analisada por grupo de atividade e MI.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Pre-test / Post-test score",
+        "nome_pt": "Pontuação de pré-teste e pós-teste",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Teste de 10 questões de múltipla escolha (4 opções), idêntico no pré e no pós, com questões retiradas do tutorial.",
+        "como_foi_utilizada": "Aplicado antes e depois de cada sessão de cerca de 25 min. Base do ganho relativo e das correlações.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Activity level / Activity groups (Low, Medium, High)",
+        "nome_pt": "Nível de atividade de aprendizagem e grupos de atividade",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Percentual de recursos usados (painéis visitados, recursos distintos, reuso, direção da navegação). Os alunos foram divididos em tercis.",
+        "como_foi_utilizada": "Média das duas condições. Apenas os grupos Inventory e Dynamic (n=27, 9 por nível) foram analisados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Engagement",
+        "nome_pt": "Engajamento (questões online)",
+        "tipo_metrica": "Log de interação",
+        "descricao": "Função das questões tentadas e corretas no tutorial, com pontuação reduzida em um ponto por tentativa errada.",
+        "como_foi_utilizada": "Correlacionado com o pós-teste (r=.527, p<.01). Não houve efeito significativo da estratégia ou da escolha.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Prior knowledge (Christmas test)",
+        "nome_pt": "Conhecimento prévio (teste de Natal)",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Nota do teste escolar de meio de ano.",
+        "como_foi_utilizada": "Correlacionada com pré-teste (r=.425), pós-teste (r=.595) e engajamento (r=.482). Sem correlação com a atividade.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "MIDAS Inventory (static MI profile)",
+          "Presentation strategy (Least preferred / Most preferred)"
+        ],
+        "tecnica_computacional": "Análise do perfil estático do MIDAS (ranking de inteligências) pelo gerenciador pedagógico para definir o recurso MI mais ou menos preferido de cada unidade.",
+        "mecanismo_adaptacao": "Grupo Single: orientação direta (botão 'next') e ocultação de links, de modo que o aluno vê apenas o recurso escolhido. Grupo Inventory: o aluno é guiado ao recurso inicial, mas pode voltar e ver os outros. Seleção de variantes de página por inteligência."
+      },
+      {
+        "metricas_usadas": [
+          "Time on resource?",
+          "First Selected?",
+          "Only resource?",
+          "Others selected?",
+          "Question attempted?",
+          "Presentation strategy (Least preferred / Most preferred)"
+        ],
+        "tecnica_computacional": "Classificador Naïve Bayes (Weka/Java) que opera online, sem informação prévia, com um modelo por aluno. Prediz o recurso preferido (VL, LM, VS, MR) no início de cada unidade.",
+        "mecanismo_adaptacao": "Grupo Dynamic: orientação direta ao recurso previsto como mais ou menos preferido, conforme a condição, com possibilidade de voltar a outros recursos. Adaptação por variantes de página (apresentação) e por orientação direta e ocultação de links (navegação). O modo Free, sem adaptação, existe no sistema, mas não aparece como condição experimental."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Apresentar primeiro o recurso MENOS preferido (estratégia 'least preferred') em vez do mais preferido",
+        "evidencia_ou_resultado": "Ganho relativo médio de 76.17 (DP 99.55) contra 38.92 (DP 51.93). Efeito intra-sujeito Wilks Lambda=.897, F(1,43)=4.944, p=.031, η²=.103. Por grupo (least vs most): Inventory 97.46 vs 45.93, Dynamic 87.78 vs 35.00, Single 50.50 vs 34.15. Sem diferença significativa entre os níveis de escolha."
+      },
+      {
+        "adaptacao": "Recursos não preferidos para alunos de baixa atividade (usam ~1 recurso por unidade)",
+        "evidencia_ou_resultado": "Ganho relativo de 174.07 (DP 160.75) no least contra 46.30 (DP 48.42) no most (n=9). Médios: 48.07 vs 30.00. Altos: 60.56 vs 50.56. Efeito principal da estratégia F(1,24)=5.332, p=.03, η²=.182. A interação com a atividade só foi significativa a p<.1 (F(2,24)=2.851, p=.077)."
+      }
+    ],
+    "sintese_artigo": {
+      "beneficios_reportados": "A apresentação inicial de recursos não preferidos aumentou o ganho relativo, principalmente para alunos de baixa atividade, que usam poucos recursos. Alta atividade se associou aos maiores pós-testes. Engajamento e conhecimento prévio correlacionaram com o desempenho. Não houve viés do pós-teste a favor de perfis de IM específicos. Os autores sugerem que o desafio e a ampliação dos modos de pensar beneficiam a aprendizagem.",
+      "desafios_limitacoes_reportados": "Os autores reconhecem que construir sistemas adaptativos a características de aprendizagem é difícil, que a pesquisa é dividida e que a aplicação de IM a sistemas online é incipiente. Nada conclusivo pôde ser dito sobre o nível de escolha (resultados não significativos). A interação atividade × estratégia só foi significativa a p<.1. O número de alunos MR foi pequeno demais para análise. A estratégia não alterou atividade nem engajamento, e não está claro o que influencia a atividade. O trabalho futuro prevê investigar o papel do desafio, o efeito de tipos de recurso e os fatores que influenciam a atividade."
+    },
+    "avaliacao_critica_avaliador": [
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Os tamanhos amostrais são inconsistentes. O texto cita 47 alunos (20/18/9). A Tabela 2 soma 46 (Single N=19). Os graus de liberdade F(1,43) sugerem 45 alunos. A Tabela 4 soma 56 alunos (VL 17, LM 28, VS 8, MR 3), contra o texto (15, 22, 8, 2), e o ANOVA usa F(2,42).",
+        "evidencia_localizacao": "Seção 6; Tabela 2; Tabela 4; Seção 6.5"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Na Tabela 5 o ganho relativo total (58.1) é incompatível com as médias dos subgrupos (56.0, 28.3, −4.8) e é maior que todas as médias de grupo. Os df do ANOVA diferem entre pós-teste (17) e ganho (16) sem explicação.",
+        "evidencia_localizacao": "Tabela 5; Seção 6.5"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Na Fig. 7 os rótulos Single/Inventory parecem trocados em relação à Tabela 2. A linha rotulada Single começa em ~95% no 'least', mas a Tabela 2 dá 50.50 para Single e 97.46 para Inventory.",
+        "evidencia_localizacao": "Fig. 7 vs. Tabela 2"
+      },
+      {
+        "categoria": "Afirmacao_Sem_Evidencia",
+        "descricao": "Afirma-se 'significativamente maior' ganho no 'least' para alunos de baixa atividade, mas só se reporta uma interação marginal (p=.077) e nenhum teste post-hoc ou simples para esse grupo. Afirma-se que esses alunos 'usaram uma grande variedade de recursos' no 'least' e 'tinham perfis MI diferentes', sem dados nos Resultados. Isso também parece contradizer a conclusão de que a atividade não mudou entre condições.",
+        "evidencia_localizacao": "Seção 6.2; Seção 7"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "O pré e o pós usam as mesmas questões que aparecem no tutorial, com feedback imediato. O ganho relativo, dividido pelo pré-teste, é instável para pré-testes baixos e correlaciona-se negativamente com ele (r=−.485), o que sugere regressão à média. Os grupos de 9 alunos têm DP muito alto (160.75). Cada condição usa um tutorial diferente, e a equivalência de conteúdo e dificuldade não é demonstrada, nem os efeitos de ordem do contrabalanceamento. A precisão do motor preditivo, necessária para sustentar a condição Dynamic (n=9), não é relatada. O 'least preferred' do grupo Dynamic depende dessa previsão.",
+        "evidencia_localizacao": "Seções 5.1, 5.2, 6.1, 6.2, 6.4"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "A amostra tem só 47 meninos de uma escola, o que limita a generalização, e isso não é discutido como limitação. O texto fala em 'four groups defined by the levels of choice' (Seção 5.1), mas há três níveis. A afirmação de que a adaptação beneficia o desempenho não se sustenta para a adaptação baseada em IM, já que a comparação é 'least' vs 'most' dentro de um mesmo esquema.",
+        "evidencia_localizacao": "Seção 5.1; Seção 6"
+      },
+      {
+        "categoria": "Referencia_Errada_ou_Inconsistente",
+        "descricao": "A nota de rodapé 1 contém um comentário informal sobre erros tipográficos na referência de Hölscher e Strube. A lista de referências traz 'Holsccherl, C., Strubel, G.' e 'Cambpell', e o texto cita 'Lazaer' e 'Cambpell and Campbell'. Também há uma inconsistência de formatação de autoria nas referências.",
+        "evidencia_localizacao": "Seção 7 (rodapé 1); Referências"
+      }
+    ],
+    "neurodivergencia_acessibilidade": "Não abordado. O artigo não trata de estudantes neurodivergentes (TEA, TDAH, dislexia etc.) nem de acessibilidade cognitiva. A amostra é de 47 meninos de uma escola de habilidade mista (idade média 13, faixa 12–14) em ciências, sem identificação de necessidades especiais."
+  }
+}

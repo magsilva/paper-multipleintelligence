@@ -2,7 +2,7 @@
 
 * **Arquivo:** `7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf`
 * **Título Oficial:** An adaptive e-learning system based on Gardner’s eight intelligence theory
-* **Autores:** Sara Mazaheri, Omid Fatemi
+* **Autores:** -
 * **Ano:** 2014
 * **Data do Processamento:** 2026-12-11T14:29:10.645Z
 
@@ -40,34 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Gardner's multiple intelligence questionnaire` | **Questionário de inteligências múltiplas de Gardner** | Questionário psicométrico | Questionário de 80 perguntas em escala Likert de 5 pontos medindo as oito componentes da teoria das inteligências múltiplas de Gardner. | Aplicado inicialmente no sistema para determinar as três prioridades de inteligência de cada usuário com base em pesos inspirados em testes de QI. | Q1, Q2 | Sim (Explícita no artigo) | Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista | O questionário foi construído explicitamente para medir os oito componentes da Teoria das Inteligências Múltiplas de Gardner. *(Evidência: Seção III, página 3: 'a questionnaire of 80 questions measuring multiple intelligences based on Likert scale... in eight components each containing 10 questions')* |
-| `Achievement Questionnaire` | **Questionário de aproveitamento / testes de conhecimento** | Teste de conhecimento | Testes compostos por questões baseadas nos conteúdos mostrados (divididos em três seções de 10 perguntas cada, totalizando 30 questões em pré e pós-testes). | Utilizado para avaliar o conhecimento e progresso educacional após cada seção e para comparar os grupos experimental e controle em pré-testes e pós-testes. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Gardner's multiple intelligence questionnaire, Achievement Questionnaire** | Modelo explícito de estudante baseado em pontuações ponderadas de questionário e limiares de acerto em testes progressivos (fácil, médio, difícil). | O sistema apresenta conteúdos personalizados em mais de 100 formatos adaptados para cada uma das oito inteligências (ex.: músicas para musical, animações para visual, jogos para lingual, etc.) seguindo a primeira prioridade do aluno e atualizando o modelo dinamicamente com base no desempenho nos testes. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Estratégia de e-learning adaptativo baseada na Teoria das Inteligências Múltiplas com definição de três prioridades e conteúdos personalizados para a 5ª série do ensino fundamental.**: O grupo experimental apresentou média no pós-test de 24,45 (dp = 3,56) contra 19,00 (dp = 4,41) do grupo controle no Moodle, com diferenças estatisticamente significativas via ANCOVA e MANCOVA.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O aprendizado baseado em inteligências múltiplas melhora o progresso educacional, o desempenho dos alunos e as atitudes em relação ao aprendizado de ciências, oferecendo um currículo significativo e personalizado alinhado às necessidades de desenvolvimento dos estudantes.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Fadiga dos usuários, baixa concentração, falta de familiaridade com computadores e o risco de uma identificação incorreta da inteligência dominante se apenas uma única tentativa ou teste for considerado.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado. A amostra consistiu em 82 alunos do 5th grade do ensino fundamental sem menção a distúrbios de neurodivergência ou acessibilidade cognitiva específica.

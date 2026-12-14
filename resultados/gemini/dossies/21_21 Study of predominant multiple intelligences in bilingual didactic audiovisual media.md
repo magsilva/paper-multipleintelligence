@@ -2,7 +2,7 @@
 
 * **Arquivo:** `21 Study of predominant multiple intelligences in bilingual didactic audiovisual media.pdf`
 * **Título Oficial:** Estudio de las inteligencias múltiples predominantes en medios audiovisuales didácticos bilingües
-* **Autores:** Cristina Morilla García, Roberto Espejo Mohedano
+* **Autores:** -
 * **Ano:** 2022
 * **Data do Processamento:** 2026-11-06T21:17:21.019Z
 
@@ -40,40 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Presencia de Inteligencia Lingüística` | **Presencia de Inteligencia Lingüística** | - | Mede a ocorrência ou ausência de conteúdos focados no uso da linguagem oral e escrita, sintaxis e narrativas nos vídeos didáticos. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Linguística | Mapeia diretamente a habilidade de manipular a estrutura do idioma, fundamental para contextos de ensino bilíngue (AICLE) através de narrativas e diálogos. |
-| `Presencia de Inteligencia Lógico-Matemática` | **Presencia de Inteligencia Lógico-Matemática** | - | Mede a ocorrência ou ausência de raciocínio lógico, números, operações, proporções e resolução de problemas estruturados. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Lógico-Matemática | Mapeia a capacidade de raciocínio dedutivo, números e proporções presentes nos conteúdos instrucionais. |
-| `Presencia de Inteligencia Visual-Espacial` | **Presencia de Inteligencia Visual-Espacial** | - | Mede a ocorrência ou ausência de sensibilidade a cores, linhas, formas, espaço e representações tridimensionais. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Espacial/Visual | Mapeia a sensibilidade a elementos gráficos, cores, formas e representações espaciais nos vídeos. |
-| `Presencia de Inteligencia Musical` | **Presencia de Inteligencia Musical** | - | Mede a ocorrência ou ausência de pautas musicais, ritmo, discriminação auditiva e entonação. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Musical | Mapeia o uso de ritmos e padrões musicais para auxiliar na discriminação auditiva, fonêmica e aquisição de vocabulário em língua estrangeira. |
-| `Presencia de Inteligencia Corporal-Cinestésica` | **Presencia de Inteligencia Corporal-Cinestésica** | - | Mede a ocorrência ou ausência de movimento corporal, mimese, expressão de sentimentos e resolução física de problemas. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Corporal-Cinestésica | Mapeia conteúdos que estimulam o movimento e a expressão corporal ligados à representação de conceitos. |
-| `Presencia de Inteligencia Naturalista` | **Presencia de Inteligencia Naturalista** | - | Mede a ocorrência ou ausência de conexão com o meio ambiente, fauna, flora e espaços naturais. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Naturalista | Mapeia cenários e conteúdos ambientais focados em elementos da natureza, fauna e flora. |
-| `Presencia de Inteligencia Interpersonal` | **Presencia de Inteligencia Interpersonal** | - | Mede a ocorrência ou ausência de atividades voltadas para a empatia, trabalho em grupo e compreensão de emoções alheias. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Interpessoal | Mapeia interações sociais, empatia e trabalho colaborativo retratados ou estimulados no material. |
-| `Presencia de Inteligencia Intrapersonal` | **Presencia de Inteligencia Intrapersonal** | - | Mede a ocorrência ou ausência de momentos de reflexão, autoconsciência, autocompreensão e automotivação. | Avaliação categórica (presença/ausência) realizada por especialistas em uma amostra de 98 vídeos analisados. | Q1 | Legado (não classificado) | Intrapessoal | Mapeia momentos de introspecção, autoconsciência e reflexão emocional promovidos pelos vídeos. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Presencia de Inteligencia Lingüística, Presencia de Inteligencia Intrapersonal, Presencia de Inteligencia Lógico-Matemática, Presencia de Inteligencia Visual-Espacial, Presencia de Inteligencia Musical, Presencia de Inteligencia Corporal-Cinestésica, Presencia de Inteligencia Naturalista, Presencia de Inteligencia Interpersonal** | Análise estatística descritiva, teste Q de Cochran, teste de McNemar com correção de Bonferroni e Análise de Conglomerados Hierárquicos (SPSS v.28) | Catalogação e auditoria pedagógica dos recursos digitais da plataforma para identificar desbalanceamentos na oferta de inteligências múltiplas, priorizando o direcionamento de conteúdos adaptados para a educação bilíngue. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Catalogação de vídeos didáticos baseada na Teoria das Inteligências Múltiplas com forte ênfase nas dimensões lingüística e intrapersonal**: Os testes estatísticos comprovaram que a inteligência lingüística (presente em 97% dos vídeos) e a intrapersonal (presente em 43,4%) são significativamente superiores às demais, formando grupos distintos que estruturam a maior parte do acervo voltado para o bilinguismo.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Identificação de que a catalogação de recursos audiovisuais baseada nas inteligências múltiplas auxilia na compreensão de conteúdos não linguísticos em contextos de ensino bilíngue (AICLE), promovendo maior interação, motivação, criatividade e desenvolvimento cognitivo dos estudantes.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Constatação de um desbalanceamento significativo na plataforma analisada, onde a maioria das inteligências (lógico-matemática, visual-espacial, musical, cinestésica e interpersonal) formam um grupo homogêneo com baixíssima incidência (média de 14,36%), evidenciando carência de diversificação em relação ao modelo de Gardner.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

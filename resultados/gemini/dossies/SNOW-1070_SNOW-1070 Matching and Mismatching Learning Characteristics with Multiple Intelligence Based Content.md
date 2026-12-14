@@ -2,7 +2,7 @@
 
 * **Arquivo:** `SNOW-1070 Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content.pdf`
 * **Título Oficial:** Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content
-* **Autores:** Declan Kelly, Brendan Tangney
+* **Autores:** -
 * **Ano:** 2004
 * **Data do Processamento:** 2026-11-23T11:34:36.268Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Relative Learning Gain` | **Relative Learning Gain** | - | Ganho relativo de aprendizagem calculado pela diferença entre a pontuação do pós-teste e do pré-teste dividida pela pontuação do pré-teste. | Testes de conhecimento (pré-teste e pós-teste) compostos por 10 questões de múltipla escolha aplicados antes e depois da utilização dos tutoriais no sistema EDUCE. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical | O ganho de aprendizagem foi mensurado em tutoriais de ciências que continham materiais instrucionais divididos com base nas quatro inteligências (verbal/linguística, lógico-matemática, visual/espacial e musical/rítmica). |
-| `Learning Activity Level` | **Learning Activity Level** | - | Medida da atividade de aprendizagem baseada no perfil de navegação e na porcentagem de recursos disponíveis utilizados. | Logs de sistema contendo rastreamento de painéis visitados, número de recursos utilizados, reutilização de recursos específicos e direção da navegação. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical | A atividade de navegação reflete como os estudantes interagem com os diferentes recursos baseados em inteligências múltiplas (seja acessando materiais preferidos ou não preferidos). |
-| `MIDAS MI Inventory Score` | **MIDAS MI Inventory Score** | - | Perfil estático das inteligências múltiplas do estudante avaliando suas preferências dominantes. | Questionário psicométrico (MIDAS MI Inventory) respondido pelos alunos antes de iniciarem os tutoriais. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Musical | Mapeia diretamente a inteligência dominante do aluno de acordo com a Teoria das Inteligências Múltiplas, categorizando o perfil estático para personalização de conteúdo. |
-| `Prior Ability` | **Prior Ability** | - | Conhecimento prévio do aluno na disciplina. | Notas obtidas em testes de classe anteriores fornecidos pela escola. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **MIDAS MI Inventory Score** | Regras de decisão baseadas no perfil estático de inteligências múltiplas | Apresentação inicial de um recurso de aprendizagem específico (correspondente ao mais ou menos preferido) em um sistema de escolha única ou com inventário de retorno. |
-| **Navigational and temporal features (logs de interação)** | Algoritmo de Naive Bayes (motor preditivo do EDUCE) | Atualização dinâmica do modelo do aluno para determinar automaticamente os recursos mais e menos preferidos com base no comportamento online e direcionar a apresentação inicial do conteúdo. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Estratégia de apresentação direcionando alunos para materiais menos preferidos (Least Preferred Presentation Strategy)**: O ganho relativo médio de aprendizagem na condição menos preferida (M=76.2) foi estatisticamente e significativamente maior do que na condição mais preferida (M=38.9), especialmente beneficiando alunos com baixos níveis de atividade de aprendizagem.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O estudo demonstrou que sistemas adaptativos baseados em inteligências múltiplas podem influenciar positivamente o desempenho de alunos com baixos níveis de atividade acadêmica ao desafiá-los com conteúdos fora de sua zona de conforto (recursos não preferidos), promovendo maior ganho de aprendizagem.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O tamanho da amostra foi restrito a 47 meninos de uma única escola, com divisão desigual entre os grupos experimentais (especialmente no grupo dinâmico com 9 participantes), e os efeitos dos níveis de escolha (Single, Inventory, Dynamic) não apresentaram significância estatística conclusiva.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

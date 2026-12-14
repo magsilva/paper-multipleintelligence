@@ -2,7 +2,7 @@
 
 * **Arquivo:** `86 Design and validation smart teaching materials oriented multiple intelligences on global warming (stm2i-glow) Rasch model analysis.pdf`
 * **Título Oficial:** Design and validation smart teaching materials oriented multiple intelligences on global warming (STM2I-GLOW): Rasch model analysis
-* **Autores:** I S Rosa, W Liliawati, R Efendi
+* **Autores:** -
 * **Ano:** 2021
 * **Data do Processamento:** 2026-11-09T21:15:03.621Z
 
@@ -40,34 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Outfit Mean Square (MNSQ) e Z-standard Outfit (ZSTD)` | **Outfit Mean Square (MNSQ) e Z-standard Outfit (ZSTD)** | - | Medidas estatísticas do modelo de Rasch utilizadas para determinar o nível de adequação e validade dos itens de avaliação (item fit) de um instrumento. | Calculadas através do software MINISTEP 4.3.1 a partir das avaliações de cinco especialistas para validar os aspectos de mídia, material e orientação do sistema. | Q1 | Legado (não classificado) | - | - |
-| `Questionários e Entrevistas de Inteligências Múltiplas` | **Questionários e Entrevistas de Inteligências Múltiplas** | - | Instrumentos psicométricos aplicados para identificar e classificar os perfis de inteligências dominantes dos estudantes antes do uso do ambiente. | Aplicados previamente com os alunos para mapear as preferências e domínios de acordo com as oito inteligências de Gardner. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Questionários e entrevistas de inteligências múltiplas** | Regras de decisão baseadas no perfil de inteligência dominante do aluno e registro em sistema web. | Após o registro no ambiente web (STM2I-GLOW), os estudantes escolhem grupos de estudo e tarefas alinhadas às suas inteligências dominantes, selecionando entre vídeos, áudios, textos e relatórios de entrevistas. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Recursos multimídia integrados para as diferentes inteligências (vídeos, animações, simulações e gravações de som)**: A maioria dos indicadores de orientação e mídia foi validada e aceita (MNSQ entre 0,5 e 1,5), indicando que o material suporta adequadamente a personalização para múltiplos perfis cognitivos, facilitando discussões e aprendizado sobre o aquecimento global.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O ambiente web STM2I-GLOW permite que os alunos estudem em qualquer lugar e a qualquer momento, acomodando suas inteligências múltiplas e facilitando o entendimento de conceitos abstratos de física e ciências ambientais por meio de múltiplos formatos de mídia.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Foram identificadas limitações na validação inicial do sistema, incluindo problemas de facilidade de acesso decorrentes de erros frequentes no login, baixa atratividade em alguns estilos de exposição de conteúdo e rejeição de alguns indicadores de orientação que precisaram de melhorias.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

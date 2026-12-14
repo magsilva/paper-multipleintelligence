@@ -2,7 +2,7 @@
 
 * **Arquivo:** `16 Practical teaching of music curriculum in colleges and universities based.pdf`
 * **Título Oficial:** Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory
-* **Autores:** Tao Sun
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-06T21:14:29.950Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Nível de Conhecimento Cognitivo (Fuzzy-CDF)` | **Nível de Conhecimento Cognitivo (Fuzzy-CDF)** | - | Quantificação do nível cognitivo do estudante em relação aos pontos de conhecimento de piano com base em respostas de testes, considerando fatores de descuido e adivinhação. | Modelagem matemática baseada na Teoria de Resposta ao Item (IRT) e conjuntos fuzzy para avaliar o domínio dos tópicos a partir de questionários aplicados na plataforma. | Q1 | Legado (não classificado) | - | - |
-| `Resultados de Testes de Habilidades de Piano` | **Resultados de Testes de Habilidades de Piano** | - | Avaliação de desempenho em dimensões como harmonia ao teclado, arranjo de canções, tocar e cantar, teoria musical, audição, memória rítmica e melódica. | Questionários e testes pré e pós-experimentais aplicados em classes experimental e de controle. | Q1 | Legado (não classificado) | - | - |
-| `Capacidade de Reconhecimento de Notas` | **Capacidade de Reconhecimento de Notas** | - | Mensuração da habilidade de leitura à primeira vista e reconhecimento de notas musicais sob condições controladas (andamento 55, execução única sem pré-visualização). | Testes práticos individuais com 20 peças selecionadas do 'Piano Sight-reading and Rhythm Training Tutorial'. | Q1 | Legado (não classificado) | - | - |
-| `Múltiplas Inteligências (8 Dimensões)` | **Múltiplas Inteligências (8 Dimensões)** | - | Avaliação do desenvolvimento de competências associadas à Teoria das Inteligências Múltiplas (linguística, musical, lógico-matemática, espacial, corporal-cinestésica, auto-cognitiva, interpessoal e museológica). | Testes estatísticos (T-test para amostras independentes) aplicados no final do semestre para correlacionar o aprendizado personalizado com as inteligências múltiplas. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Nível de Conhecimento Cognitivo (Fuzzy-CDF), Conjunto de Pontos de Conhecimento Não Dominados** | Algoritmo Apriori para mineração de regras de associação combinado com grafo de conhecimento | Geração automatizada de uma sequência personalizada de pontos de conhecimento adequada ao perfil de lacunas de aprendizado do aluno. |
-| **Sequência de Pontos de Conhecimento, Nível Cognitivo do Aluno** | Algoritmo de Enxame de Partículas Binário com inicialização caótica (NFSBPSO), estratégia de atualização de piores partículas e perturbação de partículas ótimas | Recomendação personalizada de recursos de aprendizagem de música para piano (vídeos, materiais e tarefas) alinhados às necessidades específicas do estudante. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Modelo de Ensino Híbrido Múltiplo baseado na Teoria das Inteligências Múltiplas e Sala de Aula Invertida com Recomendações Personalizadas por Algoritmos Evolutivos**: A classe experimental apresentou uma média geral de 92.33 pontos (10.21 pontos superior à classe controle). A memória melódica aumentou 18.78% e a habilidade de reconhecimento de notas apresentou diferença média pré/pós-teste de 8.4 pontos (contra 2.6 no grupo controle).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O modelo híbrido promoveu melhoria significativa nas habilidades musicais, aumento do engajamento emocional, personalização eficiente dos conteúdos conforme a dificuldade e profundidade desejadas, e estímulo ao pensamento independente por meio da sala de aula invertida.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo não relata explicitamente limitações técnicas ou computacionais no artigo, focando nos resultados positivos da implementação prática em uma instituição.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

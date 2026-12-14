@@ -2,7 +2,7 @@
 
 * **Arquivo:** `60 Exploring the adoption of multiple intelligences in micro credentials by educators in malaysian higher education.pdf`
 * **Título Oficial:** Exploring the Adoption of Multiple Intelligences in Micro Credentials by Educators in Malaysian Higher Education
-* **Autores:** Mohd Elmagzoub Eltahir, Nagaletchimee Annamalai, Samer H Zyoud, Najah Rajeh Al Salhi, Bilal Zakarneh
+* **Autores:** -
 * **Ano:** 2023
 * **Data do Processamento:** 2026-11-09T21:10:26.923Z
 
@@ -40,33 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Frequência e Percentual de Indicadores de MI` | **Frequência e Percentual de Indicadores de MI** | - | Métrica qualitativa baseada na contagem e frequência de uso dos oito indicadores de inteligências múltiplas nas micro-credenciais desenvolvidas pelos educadores. | Entrevistas qualitativas semiestruturadas com 20 educadores, cujos dados foram analisados via software NVivo e codificação temática baseada em Braun e Clarke. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Preferências de Inteligências Múltiplas dos Alunos** | Regras pedagógicas baseadas no Framework OpenCreds e diretrizes da MQA aplicadas na plataforma OpenLearning (learning4life) | Personalização do conteúdo das micro-credenciais integrando múltiplos recursos de mídia e ferramentas digitais alinhados aos oito perfis de inteligência. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração multimodal baseada nas Inteligências Múltiplas em Micro-credenciais**: Os autores relataram que a incorporação de recursos variados (como vídeos explicativos, música, elementos visuais e atividades colaborativas) quebrou a monotonia do ensino virtual, reduziu a fadiga, aumentou o engajamento e promoveu a retenção de informações e o pensamento de ordem superior.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os principais benefícios pedagógicos incluem a quebra da monotonia no ambiente virtual de aprendizagem, a redução da exaustão dos alunos, o estímulo à aprendizagem ativa e autorregulada, e o suporte a habilidades do século 21 como colaboração, pensamento crítico e criatividade. Tecnicamente, viabilizou o uso eficaz da plataforma OpenLearning (learning4life) para entrega flexível de micro-credenciais.
-* **Desafios e Limitações Reconhecidos pelos Autores:** A principal limitação apontada é que o estudo foi conduzido em um contexto específico na Malásia, limitando a generalização dos resultados. Além disso, alguns educadores demonstraram falta de compreensão ou criatividade para integrar certos indicadores (como naturalista e cinestésico) em disciplinas consideradas abstratas.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

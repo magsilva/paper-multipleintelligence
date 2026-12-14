@@ -2,7 +2,7 @@
 
 * **Arquivo:** `28 The Effect of Interactive Multiple Intelligences Activities Flip Module Its Effects on Students Multiple Intelligences.pdf`
 * **Título Oficial:** The Effect of Interactive Multiple Intelligences Activities Flip Module: Its Effects on Students’ Multiple Intelligences
-* **Autores:** Nurulwahida Azid, Ridzuan Hashim, Tee Tze Kiong, Yee Mei Heong
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-06T21:20:44.053Z
 
@@ -40,33 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Questionário de Inventário de Múltiplas Inteligências (Pré-teste e Pós-teste)` | **Questionário de Inventário de Múltiplas Inteligências (Pré-teste e Pós-teste)** | - | Instrumento baseado em questionário psicométrico adaptado para mensurar os níveis em oito categorias de inteligência múltipla (verbal-linguística, lógico-matemática, visual-espacial, cinestésica, musical, interpersonal, intrapessoal e naturalista). | Aplicado por meio de um questionário com 8 categorias (10 itens por categoria, totalizando 80 itens), onde os respondentes assinalavam com um 'visto' os itens descritivos. Os escores foram transformados linearmente (multiplicados por 10) para obter percentuais de 0% a 100%. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Questionário de Inventário de Múltiplas Inteligências (Pré-teste)** | Desenvolvimento instrucional baseado no modelo ADDIE, alinhamento construtivo e educação baseada em resultados, utilizando o software Flip PDF Professional para estruturar sete unidades de aprendizagem correspondentes aos tipos de inteligência. | Fornecimento de um módulo de enriquecimento interativo baseado em multimídia (texto, gráficos, animação, áudio e vídeo) contendo atividades de resolução de problemas voltadas para estimular diferentes inteligências e permitir que os alunos explorem conforme suas tendências dominantes. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Unidades interativas multimídia no Flip Module direcionadas à resolução de problemas para inteligências Verbal-Linguística, Visual-Espacial, Interpessoal e Intrapessoal.**: Os testes estatísticos MANCOVA e Pillai's Trace revelaram impactos significativos positivos (F(7,105) = 3.95, p < 0.05), demonstrando que o grupo de tratamento superou o grupo de controle no incremento dos escores pós-teste na maioria das inteligências múltiplas avaliadas.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** O uso de materiais multimídia baseados em computador auxiliou na aprendizagem de conceitos abstratos, aumentou a motivação dos estudantes e demonstrou eficácia estatística em estimular e desenvolver o potencial de múltiplas inteligências dos alunos do ensino secundário.
-* **Desafios e Limitações Reconhecidos pelos Autores:** A inteligência cinestésica apresentou resultados em que o grupo controle superou o grupo de tratamento, indicando limitações nas atividades de movimento corporal do módulo digital que necessitam de fortalecimento em investigações futuras.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

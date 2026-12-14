@@ -2,7 +2,7 @@
 
 * **Arquivo:** `105 Desarrollo de inteligencias multiples usando tecnologıas.pdf`
 * **Título Oficial:** Desarrollo de inteligencias múltiples usando tecnologías
-* **Autores:** William Lenin Chenche Jácome, Segundo Vicente Echeverría Desiderio, Jaime Gabriel Espinosa Izquierdo, Digna Rocío Mejía Caguana
+* **Autores:** -
 * **Ano:** 2022
 * **Data do Processamento:** 2026-11-09T21:42:42.237Z
 
@@ -40,36 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Frequência percebida de uso de tecnologias pelos docentes (escala de 5 pontos: siempre, casi siempre, algunas veces, casi nunca, nunca)` | **Frequência percebida de uso de tecnologias pelos docentes (escala de 5 pontos: siempre, casi siempre, algunas veces, casi nunca, nunca)** | - | Medida autorreportada da frequência com que os estudantes percebem que seus docentes promovem o uso de determinadas tecnologias. Constitui a variável central do estudo, expressa em frequências absolutas e percentuais. | Coletada por questionário de 40 itens fechados aplicado via Google Forms a 120 estudantes da carreira de Literatura (censo). Os dados foram tabulados em distribuições de frequência no SPSS 25 e apresentados em 8 tabelas (uma por dimensão) e na Figura 1. | Q1 | Legado (não classificado) | - | - |
-| `Frequência percebida por dimensão de inteligência múltipla (agregado de 8 dimensões)` | **Frequência percebida por dimensão de inteligência múltipla (agregado de 8 dimensões)** | - | Percentual da resposta modal de cada dimensão, correspondente às oito inteligências de Gardner, utilizado para sintetizar a tendência de promoção tecnológica por inteligência. | Calculada a partir das tabelas de frequência e representada na Figura 1 (por exemplo, 71,83% em siempre para a inteligência linguística; 80,83% em nunca para a lógico-matemática; 91,33% em nunca para a naturalista). | Q1 | Legado (não classificado) | Linguística, Interpessoal, Intrapessoal, Espacial/Visual, Lógico-Matemática, Musical, Corporal-Cinestésica, Naturalista | Resultados por inteligência: a Linguística (71,83% em siempre) e a Interpessoal (45,50% em siempre) aparecem como as mais promovidas; a Intrapessoal e a Espacial/Visual se concentram em casi siempre (32,17% e 31%); a Lógico-Matemática (80,83%), a Naturalista (91,33%), a Corporal-Cinestésica (46,50%) e a Musical (39,17% em casi nunca) são as menos promovidas. Os autores interpretam o predomínio linguístico pelo perfil de formação em Literatura. |
-| `Frequência percebida por ferramenta tecnológica específica` | **Frequência percebida por ferramenta tecnológica específica** | - | Medida de uso de ferramentas concretas (processadores de texto, e-books, Excel, GeoGebra, Sketch Up, Prezi, Flickr, Audacity, redes sociais, videoconferência, mapas conceptuais, entre outras), agrupadas nos 40 itens do questionário. | Cada item do questionário corresponde a uma ferramenta ou recurso; por exemplo, procesadores de texto obtiveram 91,67% em siempre e redes sociais 79,17% em siempre. Os resultados foram descritos item a item nas Tabelas 1 a 8. | Q1 | Legado (não classificado) | Linguística, Lógico-Matemática, Espacial/Visual, Corporal-Cinestésica, Musical, Intrapessoal, Interpessoal, Naturalista | Cada ferramenta foi associada a uma inteligência conforme a proposta de Viñas (2011). Exemplos: processadores de texto e e-books para a Linguística; Excel, GeoGebra e WebQuest para a Lógico-Matemática; Sketch Up e Prezi para a Espacial/Visual; câmera de vídeo para a Corporal-Cinestésica; Audacity e karaokê para a Musical; blog pessoal e mapas conceituais para a Intrapessoal; presentações grupais e redes sociais para a Interpessoal; excursões virtuais e foros conservacionistas para a Naturalista. A relação é teórica e não é medida diretamente sobre os estudantes. |
-| `Confiabilidade interna do instrumento (Alfa de Cronbach)` | **Confiabilidade interna do instrumento (Alfa de Cronbach)** | - | Coeficiente de consistência interna que indica o grau de confiabilidade do instrumento de medida. | Calculado sobre o questionário, obtendo valor de 0,83, interpretado como muito alto segundo Hernández et al. (2014). A validação de conteúdo foi feita por cinco especialistas em educação e tecnologia. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Não aplicável** | Não aplicável. O estudo é descritivo e exploratório, com análise por distribuição de frequências no SPSS 25. Não há algoritmo de inteligência artificial, modelo de aprendizado ou regra de decisão automatizada. | Não aplicável. O artigo não implementa nem descreve um sistema adaptativo ou de personalização. Não há fluxo de métricas de entrada, processamento e saída de adaptação. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Não identificada. O artigo não apresenta nenhuma intervenção ou adaptação implementada.**: Não há ganhos empíricos de aprendizagem, engajamento ou desempenho medidos. Os autores apenas reportam frequências de uso percebido. A proposta de um plano de formação docente é apresentada como recomendação futura e não foi avaliada.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os autores destacam que o uso de tecnologias no ensino superior é uma oportunidade para potencializar o desenvolvimento das inteligências múltiplas e que o modelo de Gardner permite aprender por diferentes vias. Como ganhos técnicos, citam ferramentas acessíveis e de uso prático, como processadores de texto na nuvem, videoconferências, redes sociais e mapas conceituais. Os resultados sugerem que a inteligência linguística e a interpessoal são as mais estimuladas tecnologicamente.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Desenho transversal, não experimental e sem manipulação de variáveis, o que impede inferências causais. Amostra restrita a 120 estudantes de uma única carreira (Literatura) em uma única universidade, com resultados não generalizáveis. Medição apenas autorreportada por questionário, sem observação de práticas docentes, logs de sistema ou testes de desempenho. Não há medição de ganhos de aprendizagem. Há inconsistências internas, como o resumo que fala em uso mediano para a intrapessoal e a visual-espacial enquanto a Figura 1 indica casi siempre. O questionário não cobre todas as ferramentas citadas na revisão. O estudo também não considera o efeito da pandemia de covid-19 sobre o uso de tecnologias, embora a mencione na introdução.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

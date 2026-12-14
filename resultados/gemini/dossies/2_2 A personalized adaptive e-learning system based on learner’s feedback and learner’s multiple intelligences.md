@@ -2,8 +2,8 @@
 
 * **Arquivo:** `2 A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences.pdf`
 * **Título Oficial:** A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences
-* **Autores:** Mohamed Hafidi, Mahnane Lamia
-* **Ano:** 2017
+* **Autores:** -
+* **Ano:** 2022
 * **Data do Processamento:** 2026-12-14T13:03:46.495Z
 
 ---
@@ -40,38 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `difficulty level` | **Nível de dificuldade** | Questionário de percepção/satisfação | Avaliação feita pelo aluno sobre o nível de dificuldade da atividade recomendada. | Coletada através da interface de feedback para estimar a habilidade do aluno e adaptar a recomendação de atividades. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-| `comprehension percentage` | **Percentual de compreensão** | Questionário de percepção/satisfação | Percentual estimado pelo aluno referente ao seu entendimento do conteúdo da atividade aprendida. | Coletada via feedback e convertida em grau de compreensão fuzzy para recalcular a habilidade do aluno. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-| `learners' multiple intelligences` | **Inteligências múltiplas dos alunos** | Questionário psicométrico | Identificação do estilo de inteligência múltipla predominante do aluno (agrupados em analítico, introspectivo e interativo). | Coletada na interface de feedback para classificar os alunos em grupos e analisar os resultados do aprendizado. | Q1, Q2 | Sim (Explícita no artigo) | Lógico-Matemática, Musical, Naturalista, Intrapessoal, Espacial/Visual, Linguística, Interpessoal, Corporal-Cinestésica | O artigo classifica os alunos com base nas inteligências múltiplas divididas em três grupos (Analítico, Introspectivo e Interativo). *(Evidência: Seção II.A e Seção III, Passo 1)* |
-| `Pre-test scores` | **Pontuações do pré-teste** | Teste de conhecimento | Avaliação objetiva com 25 questões de múltipla escolha para medir o conhecimento prévio dos alunos sobre algoritmos. | Aplicada antes da intervenção para avaliar o conhecimento prévio e assegurar que os grupos tinham habilidades semelhantes. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-| `Post-test scores` | **Pontuações do pós-teste** | Teste de conhecimento | Avaliação com 25 questões de múltipla escolha para medir a capacidade dos alunos após o uso do sistema. | Aplicada após a intervenção e comparada com o pré-teste via testes t pareados para avaliar a melhoria dos alunos. | Q1, Q2 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-| `Students' satisfaction` | **Satisfação dos estudantes** | Questionário de percepção/satisfação | Questionário aplicado para medir a satisfação dos alunos com o sistema adaptativo proposto. | Analisada por meio de média, desvio padrão e ANOVA unidirecional para comparar a satisfação entre os três grupos de inteligências. | Q1, Q3 | Não | - | Não relacionada explicitamente à TIM pelo artigo. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **difficulty level, comprehension percentage, learners' multiple intelligences** | Fuzzy Item Response Theory (Fuzzy IRT) combinada com funções de pertinência fuzzy, estimação bayesiana via quadratura de Hermite-Gauss e estratégia de máxima informação. | O sistema atualiza a habilidade estimada do aluno com base nas respostas em formato fuzzy e recomenda atividades de aprendizagem subsequentes com base na ordenação do valor da função de informação. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Recomendação de atividades baseada na Teoria de Resposta ao Item Fuzzy e Inteligências Múltiplas**: Os estudantes de todos os grupos melhoraram significativamente após o experimento (p < 0,05), com médias de pós-teste subindo para o grupo analítico (M = 21,00), introspectivo (M = 21,05) e interativo (M = 21,21).
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os autores relatam que o sistema proposto estima com precisão as habilidades dos alunos, acelera a eficiência e eficácia da aprendizagem, exige que os alunos respondam apenas a três perguntas simples para personalização e promove melhorias significativas nas notas dos testes de todos os grupos de inteligências.
-* **Desafios e Limitações Reconhecidos pelos Autores:** O artigo não discute explicitamente limitações técnicas ou metodológicas profundas na seção de conclusão, focando nos resultados positivos obtidos.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

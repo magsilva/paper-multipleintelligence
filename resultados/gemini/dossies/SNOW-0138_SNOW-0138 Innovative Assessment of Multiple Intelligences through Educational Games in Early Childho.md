@@ -2,7 +2,7 @@
 
 * **Arquivo:** `SNOW-0138 Innovative Assessment of Multiple Intelligences through Educational Games in Early Childho.pdf`
 * **Título Oficial:** Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education
-* **Autores:** Jauharotur Rihlah, Afib Rulyansah, Andini Hardiningrum, Savira Zaniar
+* **Autores:** -
 * **Ano:** 2025
 * **Data do Processamento:** 2026-11-23T11:30:35.719Z
 
@@ -40,36 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Spatial Reasoning and Manipulation` | **Spatial Reasoning and Manipulation** | - | Capability to visualize objects in three dimensions, manipulate shapes, and navigate virtual environments. | Classroom observations of children solving puzzles, drawing, and interacting with visual tasks in edugames. | Q1 | Legado (não classificado) | Espacial/Visual | Directly evaluates the visual-spatial domain by measuring how well children visualize objects and navigate virtual environments. |
-| `Linguistic and Language Development` | **Linguistic and Language Development** | - | Proficiency in storytelling, vocabulary selection, and language-based interactions. | Observations and teacher assessments of children participating in interactive storytelling activities where they select words or phrases. | Q1 | Legado (não classificado) | Linguística | Assesses verbal proficiency and language comprehension through interactive storytelling and vocabulary selection tasks. |
-| `Interpersonal and Social Skills` | **Interpersonal and Social Skills** | - | Abilities related to empathy, collaboration, leadership, and assisting peers in group-based activities. | Qualitative classroom observations during cooperative tasks in edugames, noting leadership and peer support. | Q1 | Legado (não classificado) | Interpessoal | Maps to interpersonal intelligence by observing collaboration, empathy, and leadership roles assumed during group gameplay. |
-| `Bodily-Kinesthetic and Motor Skills` | **Bodily-Kinesthetic and Motor Skills** | - | Physical coordination, fine motor control, and manipulation of items on screen or through physical gestures. | Observations of physical interactions with tablets, such as dragging objects or performing gestures. | Q1 | Legado (não classificado) | Corporal-Cinestésica | Measures physical coordination and fine motor control through screen manipulation, gestures, and interactive movements. |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Spatial Reasoning and Manipulation, Linguistic and Language Development, Interpessoal, Corporal-Cinestésica** | Qualitative thematic analysis and teacher-led observation rules (manual decision making) | System logs and teacher assessment records used to track progress over time; identification of needs for future adaptive features such as automatic difficulty adjustment. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integration of edugames targeting diverse intelligence domains (puzzles, drawing, interactive storytelling, cooperative tasks)**: Provided high engagement and enthusiasm among children while allowing educators to assess skills often overlooked by traditional testing methods.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Edugames offered a more inclusive, dynamic, and accurate assessment approach compared to traditional methods, successfully engaging young children and providing real-time formative insights into cognitive, spatial, linguistic, and social abilities.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Challenges included limited technological infrastructure (tablet availability and internet connectivity), a learning curve for teachers, the need to balance screen time with non-digital activities, and the current lack of automated adaptive game features causing frustration for children facing overly difficult tasks.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

@@ -2,7 +2,7 @@
 
 * **Arquivo:** `28 The Effect of Interactive Multiple Intelligences Activities Flip Module Its Effects on Students Multiple Intelligences.pdf`
 * **Título Oficial:** The Effect of Interactive Multiple Intelligences Activities Flip Module: Its Effects on Students' Multiple Intelligences
-* **Autores:** Nurulwahida Azid, Ridzuan Hashim, Tee Tze Kiong, Yee Mei Heong
+* **Autores:** -
 * **Ano:** 2019
 * **Data do Processamento:** 2026-11-06T21:37:20.053Z
 
@@ -40,41 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Escore de Inteligências Múltiplas (pré-teste e pós-teste)` | **Escore de Inteligências Múltiplas (pré-teste e pós-teste)** | - | Pontuação percentual por inteligência, calculada pelo número de itens assinalados (√) em cada categoria, multiplicado por 10. Cada categoria tem 10 itens, portanto o escore varia de 0 a 100%. Representa a autopercepção do estudante sobre sua força em cada inteligência. | Questionário psicométrico de autorrelato (inventário de inteligências múltiplas adaptado de McKenzie, traduzido e modificado para o malaio), aplicado antes e depois do programa de dois meses. Os escores pré-teste foram usados como covariáveis e os pós-teste como variáveis dependentes na MANCOVA. | Q1 | Legado (não classificado) | - | - |
-| `Classificação do nível de inteligência por faixas` | **Classificação do nível de inteligência por faixas** | - | Categorização do escore percentual em quatro níveis: baixo (0-40%), médio (50-60%), alto (70-80%) e muito alto (90-100%). Os autores afirmam que as faixas derivam de classificações de estudos anteriores. | Usada para descrever o perfil de inteligências da amostra antes do tratamento (Tabela 4), com contagens e percentuais por inteligência. Não há evidência de que essa classificação tenha sido usada para decidir algo no ambiente. | Q1 | Legado (não classificado) | - | - |
-| `Pertencimento ao grupo (controle ou tratamento)` | **Pertencimento ao grupo (controle ou tratamento)** | - | Variável independente categórica que indica se o estudante recebeu o módulo interativo (tratamento) ou não (controle). | Atribuição aleatória de 60 estudantes a cada grupo, distribuídos em três escolas (20 por grupo em cada escola). Foi o fator principal na MANCOVA, com efeito significativo (Pillai's Trace = .209, F(7,105) = 3.955, p = .001). | Q1 | Legado (não classificado) | - | - |
-| `Sexo (gênero) dos participantes` | **Sexo (gênero) dos participantes** | - | Variável demográfica categórica (masculino e feminino). | Registrada como dado descritivo: 40 homens (33,33%) e 80 mulheres (66,67%). Não foi usada como covariável nem como moderador. | Q1 | Legado (não classificado) | - | - |
-| `Confiabilidade interavaliadores (Coeficiente de Correlação Intraclasse - ICC)` | **Confiabilidade interavaliadores (Coeficiente de Correlação Intraclasse - ICC)** | - | Medida de concordância entre avaliadores especialistas sobre a qualidade do módulo, que indica o grau de consistência das avaliações. | Avaliação do módulo por 10 especialistas (currículo, psicologia, medição e avaliação, tecnologia instrucional, língua e matemática). Modelo two-way mixed com medidas médias: ICC = .771, IC 95% [.520; .931], F(9,486) = 4.644, p < .001. | Q1 | Legado (não classificado) | - | - |
-| `Assimetria (Skewness) e curtose (Kurtosis)` | **Assimetria (Skewness) e curtose (Kurtosis)** | - | Estatísticas descritivas da forma da distribuição dos dados, usadas para verificar a normalidade. | Aplicadas como etapa de revisão e refinamento dos dados. Todos os valores ficaram dentro de ±2,0 (assimetria entre -1,246 e -0,052; curtose entre -0,149 e 2,370), o que sustentou a suposição de normalidade. | Q1 | Legado (não classificado) | - | - |
-| `Homogeneidade de variância (Teste de Levene)` | **Homogeneidade de variância (Teste de Levene)** | - | Teste que verifica se as variâncias dos grupos são homogêneas, pressuposto da ANOVA e da MANCOVA. | Aplicado aos escores pré-teste de cada inteligência. Nenhum resultado foi significativo (p entre .054 e .985), o que indica homogeneidade entre os grupos antes do tratamento. | Q1 | Legado (não classificado) | - | - |
-| `Efeito multivariado (MANCOVA, Pillai's Trace e Wilks' Lambda)` | **Efeito multivariado (MANCOVA, Pillai's Trace e Wilks' Lambda)** | - | Estatística inferencial que compara os grupos nas oito inteligências pós-teste, controlando os escores pré-teste como covariáveis. | Usada para testar a hipótese nula. Os efeitos de covariáveis significativos foram verbal-linguística (p = .003), visual-espacial (p = .030) e intrapessoal (p = .025). O efeito do grupo foi significativo (p = .001). | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Não reportado** | Não reportado. O artigo não descreve algoritmo de IA, sistema de recomendação, regra de inferência nem lógica de decisão baseada em métricas em tempo de execução. | Não reportado. O módulo foi desenvolvido com o modelo ADDIE (análise, design, desenvolvimento, implementação e avaliação) e com a ferramenta Flip PDF Professional. As sete unidades correspondem a tipos de inteligência, mas o mesmo conteúdo é entregue a todos os estudantes do grupo de tratamento. Não há personalização dinâmica com base nas métricas. |
-| **Escore de Inteligências Múltiplas (pré-teste)** | Análise estatística de covariância (MANCOVA) usada apenas para avaliação, sem uso em tempo de execução. O pré-teste foi usado como covariável para controlar diferenças iniciais. | Não há mecanismo de adaptação no ambiente. O pré-teste serviu para análise de efeito, não para ajustar o conteúdo ou a sequência do módulo durante o uso. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Módulo interativo flip organizado em sete unidades, cada uma correspondente a um tipo de inteligência, com atividades de resolução de problemas alinhadas a resultados de aprendizagem (alinhamento construtivo e Educação Baseada em Resultados), usando texto, áudio, vídeo, gráficos e animações.**: Após dois meses de intervenção, o grupo de tratamento teve escores pós-teste maiores que o controle nas inteligências verbal-linguística, lógico-matemática, visual-espacial, musical, interpessoal e intrapessoal. O efeito do grupo foi significativo (Pillai's Trace = .209, F(7,105) = 3.955, p = .001). A validade de conteúdo foi confirmada pela ICC = .771 entre dez especialistas. Os autores ressaltam que o ganho é relativo ao tratamento e ao controle, e não há medida de efeito padronizada (como eta-quadrado) nem comparações post hoc por inteligência.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os autores relatam que o módulo pode nutrir, estimular e desenvolver múltiplas inteligências por meio de atividades de enriquecimento baseadas em computador. Destacam que a multimídia (texto, vídeo, áudio, gráficos e animação) facilita a aprendizagem de conceitos abstratos, aumenta a motivação, cria um ambiente divertido e amplia o número de sentidos envolvidos. Apontam que o material apoia os professores na criação de atividades alinhadas às inteligências dos estudantes. Do ponto de vista técnico, afirmam que o módulo foi estruturado segundo princípios de desenvolvimento de aplicações de aprendizagem multimídia, com validação por especialistas (ICC = .771).
-* **Desafios e Limitações Reconhecidos pelos Autores:** O estudo não utiliza adaptação dinâmica nem métricas de interação (logs, tempo de uso, desempenho nas atividades), o que limita a afirmação de que se trata de um ambiente adaptativo. A medida de inteligência é autorrelato com marcações de verificação, sujeito a viés de desejabilidade social e de autopercepção, e o instrumento é adaptado e traduzido sem validação psicométrica completa no contexto. O grupo de controle superou o de tratamento na inteligência cinestésica, o que os autores atribuem à necessidade de mais atividades de movimento corporal. A amostra é de 120 estudantes da 2ª série (14 anos) em três escolas da região leste da Malásia, sem medida de longo prazo. Há inconsistências internas: o texto cita sete inteligências, enquanto o inventário e a Tabela 2 trazem oito, incluindo a naturalista, que não é analisada. A descrição de 20 estudantes sorteados por grupo contradiz os 60 por grupo da Tabela 1. A tabela de Levene aparece com valores de F que não batem com o texto, e não há tamanho de efeito reportado. O estudo também não detalha o conteúdo das atividades, o que dificulta a replicação.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-Não abordado

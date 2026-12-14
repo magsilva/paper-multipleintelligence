@@ -2,7 +2,7 @@
 
 * **Arquivo:** `14 Can serious games measure your cognitive profile in adults An innovative proposal to evaluate and stimulate cognitive skills.pdf`
 * **Título Oficial:** Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills
-* **Autores:** Pablo Garmen, Débora Areces, Trinidad García, Juan Carlos San-Pedro, Celestino Rodríguez
+* **Autores:** -
 * **Ano:** 2024
 * **Data do Processamento:** 2026-11-02T22:35:20.360Z
 
@@ -40,37 +40,3 @@
 
 ---
 
-## 3. Passada 3: Extração de Dados Aprofundada
-
-### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM
-
-| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |
-| `Respostas corretas` | **Respostas corretas** | - | Número de acertos realizados pelo usuário durante a execução dos desafios nos jogos sérios. | Coletado automaticamente em tempo real pelas interações na aplicação TOI Software (Cutie Cuis). | Q1 | Legado (não classificado) | - | - |
-| `Erros` | **Erros** | - | Quantidade de falhas ou respostas incorretas cometidas pelo participante ao resolver os enigmas dos jogos. | Registrado automaticamente pelo sistema durante o gameplay na plataforma TOI Software. | Q1 | Legado (não classificado) | - | - |
-| `Tempo gasto no jogo` | **Tempo gasto no jogo** | - | Duração total despendida pelo usuário para concluir as tarefas e fases propostas. | Mensurado por logs do sistema em tempo real na ferramenta digital de serious games. | Q1 | Legado (não classificado) | - | - |
-| `Índice de precisão` | **Índice de precisão** | - | Métrica de exatidão na execução das tarefas lógicas, espaciais, motoras ou linguísticas do jogo. | Calculada automaticamente a partir das interações entre o participante e a ferramenta digital. | Q1 | Legado (não classificado) | - | - |
-| `Velocidade de reação` | **Velocidade de reação** | - | Tempo de resposta do usuário frente aos estímulos visuais, auditivos ou motores apresentados no jogo. | Monitorada em tempo real pelos registros de interação no software de avaliação. | Q1 | Legado (não classificado) | - | - |
-
-### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas
-
-| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |
-| :--- | :--- | :--- |
-| **Respostas corretas, Erros, Tempo gasto, Índice de precisão, Velocidade de reação** | Análise de Perfis Latentes (Latent Profile Analysis - LPA) e comparação de percentis com base populacional | Geração automática de relatórios em tempo real e gráficos de barras comparativos exibindo as inteligências mais e menos desenvolvidas (perfil cognitivo individualizado) para feedback ao usuário e adaptação de estilos de aprendizagem. |
-
-### 3.3 Melhores Adaptações / Resultados Identificados no Artigo
-
-- **Integração da Teoria das Inteligências Múltiplas em ambientes de jogos sérios (Cutie Cuis) com feedback em tempo real e perfis latentes**: A ferramenta permitiu identificar perfis cognitivos plurais (4 classes distintas no jogo e 6 no questionário), superando as limitações de testes tradicionais de inteligência unitária e fornecendo uma avaliação dinâmica, engajadora e automatizada.
-
-### 3.4 Q3 — Síntese Pedagógica e Técnica (Reportada pelo Artigo)
-
-* **Benefícios Reportados pelos Autores:** Os principais benefícios reportados incluem a alta motivação intrínseca dos usuários proporcionada pelo formato de jogos sérios, a capacidade de registrar dados quantitativos em tempo real sem viés, a facilidade de acessar amostras amplas e diversificadas, e o suporte a práticas educacionais mais inclusivas e individualizadas que valorizam tanto pontos fortes quanto o desenvolvimento de áreas mais fracas.
-* **Desafios e Limitações Reconhecidos pelos Autores:** Como limitações, os autores destacam o tamanho da amostra (sugerindo estudos futuros com amostras maiores e mais representativas), a presença de classes residuais pequenas (menos de 5% da amostra), a necessidade de coletar feedback contínuo da comunidade educacional, e a dificuldade de alcançar uma classificação unívoca devido à correlação positiva entre diferentes tarefas no jogo.
-
-### 3.5 Avaliação Crítica do Avaliador (Problemas e Limitações Percebidos no Artigo)
-
-_Nenhum problema verificável adicional identificado pelo avaliador._
-
-### 3.6 Q4 — Neurodivergência e Acessibilidade Cognitiva
-
-O artigo discute implicações profundas para a intervenção em dificuldades de aprendizagem baseadas em estimulação cognitiva e neuroplasticidade (citando estudos prévios sobre melhorias na atenção em alunos com dificuldades de aprendizagem através de jogos da plataforma Cutie Cuis), embora o foco principal do estudo empírico atual tenha sido a validação de perfis cognitivos em adultos.
