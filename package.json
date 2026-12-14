@@ -26,6 +26,7 @@
     "limpar": "node scripts/limparResultados.ts",
     "limpar:gemini": "node scripts/limparResultados.ts --gemini",
     "limpar:anthropic": "node scripts/limparResultados.ts --anthropic",
+    "limpar:extracao-legada": "node scripts/limparExtracaoLegada.ts",
     "resetar": "node scripts/limparResultados.ts",
     "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
     "sincronizar": "node leitorArtigo.ts --sincronizar",
