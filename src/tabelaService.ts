@@ -123,7 +123,8 @@ export class TabelaService {
       let adaptacaoStr = '-';
       if (d.extracao?.processo_adaptacao && d.extracao.processo_adaptacao.length > 0) {
         const p = d.extracao.processo_adaptacao[0];
-        adaptacaoStr = `Técnica: ${p.tecnica_computacional} // Mecanismo: ${p.mecanismo_adaptacao}`;
+        const alvo = p.alvo_adaptacao ? `[${p.alvo_adaptacao}] ` : '';
+        adaptacaoStr = `Técnica: ${p.tecnica_computacional} // Adaptação: ${alvo}${p.mecanismo_adaptacao}`;
       }
 
       // Melhores Adaptações
@@ -176,9 +177,9 @@ export class TabelaService {
    */
   public static atualizarTabelaMetricasTim(caminhoMd: string, caminhoCsv: string, dossies: DossieArtigo[]): void {
     const cabecalho =
-      '| ID Artigo | Título Artigo | Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Uso Prático / Instrumento | RQs | Relação TIM Explícita? | Inteligências Múltiplas (TIM) | Como se Relaciona com a TIM | Evidência no Artigo |';
+      '| ID Artigo | Título Artigo | Nome Original (Artigo) | Nome (PT) | Tipo | Distância do Dado Bruto | Derivação do Dado Bruto | Descrição | Uso Prático / Instrumento | RQs | Relação TIM Explícita? | Inteligências Múltiplas (TIM) | Como se Relaciona com a TIM | Evidência no Artigo |';
     const separador =
-      '|---|---|---|---|---|---|---|---|---|---|---|---|';
+      '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|';
 
     const linhasDados: string[] = [];
 
@@ -193,6 +194,8 @@ export class TabelaService {
         const nomeOriginal = this.limparTexto(m.nome_original_artigo);
         const nomePt = this.limparTexto(m.nome_pt);
         const tipo = this.limparTexto(m.tipo_metrica || '-');
+        const distancia = this.limparTexto(m.distancia_dado_bruto || '-');
+        const derivacao = this.limparTexto(m.derivacao_dado_bruto || '-');
         const desc = this.limparTexto(m.descricao);
         const uso = this.limparTexto(m.como_foi_utilizada);
         const rqs = this.limparTexto(this.formatarLista(m.questoes_pesquisa));
@@ -201,7 +204,7 @@ export class TabelaService {
         const como = this.limparTexto(m.relacao_tim.como_se_relaciona);
         const evidencia = this.limparTexto(m.relacao_tim.evidencia_artigo || '-');
 
-        const linha = `| ${id} | ${titulo} | ${nomeOriginal} | ${nomePt} | ${tipo} | ${desc} | ${uso} | ${rqs} | ${origem} | ${tims} | ${como} | ${evidencia} |`;
+        const linha = `| ${id} | ${titulo} | ${nomeOriginal} | ${nomePt} | ${tipo} | ${distancia} | ${derivacao} | ${desc} | ${uso} | ${rqs} | ${origem} | ${tims} | ${como} | ${evidencia} |`;
         linhasDados.push(linha);
       }
     }
@@ -303,26 +306,29 @@ export class TabelaService {
       md += `## 3. Passada 3: Extração de Dados Aprofundada\n\n`;
 
       // 3.1 Tabela Unificada Q1: Métricas, Uso Prático e Relação Explícita com a TIM
-      md += `### 3.1 Tabela Unificada (Q1): Métricas, Uso Prático e Relação Explícita com a TIM\n\n`;
-      md += `| Nome Original (Artigo) | Nome (PT) | Tipo | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |\n`;
-      md += `| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |\n`;
+      md += `### 3.1 Tabela Unificada (Q1): Métricas, Distância do Dado Bruto e Relação Explícita com a TIM\n\n`;
+      md += `| Nome Original (Artigo) | Nome (PT) | Tipo | Distância do Dado Bruto | Descrição | Como foi Utilizada | RQs | Relação TIM Explícita? | Inteligências TIM | Como se Relaciona & Evidência |\n`;
+      md += `| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: | :--- | :--- |\n`;
       for (const m of metricas) {
         const origem = formatarOrigemRelacaoTim(m.relacao_tim.origem_relacao);
         const tims = this.formatarLista(m.relacao_tim.inteligencias_relacionadas);
+        const distanciaTexto = m.distancia_dado_bruto
+          ? (m.derivacao_dado_bruto ? `${this.limparTexto(m.distancia_dado_bruto)} (${this.limparTexto(m.derivacao_dado_bruto)})` : this.limparTexto(m.distancia_dado_bruto))
+          : '-';
         const relacaoTexto = m.relacao_tim.evidencia_artigo
           ? `${this.limparTexto(m.relacao_tim.como_se_relaciona)} *(Evidência: ${this.limparTexto(m.relacao_tim.evidencia_artigo)})*`
           : this.limparTexto(m.relacao_tim.como_se_relaciona);
-        md += `| \`${this.limparTexto(m.nome_original_artigo)}\` | **${this.limparTexto(m.nome_pt)}** | ${this.limparTexto(m.tipo_metrica || '-')} | ${this.limparTexto(m.descricao)} | ${this.limparTexto(m.como_foi_utilizada)} | ${this.limparTexto(this.formatarLista(m.questoes_pesquisa))} | ${this.limparTexto(origem)} | ${this.limparTexto(tims)} | ${relacaoTexto} |\n`;
+        md += `| \`${this.limparTexto(m.nome_original_artigo)}\` | **${this.limparTexto(m.nome_pt)}** | ${this.limparTexto(m.tipo_metrica || '-')} | ${distanciaTexto} | ${this.limparTexto(m.descricao)} | ${this.limparTexto(m.como_foi_utilizada)} | ${this.limparTexto(this.formatarLista(m.questoes_pesquisa))} | ${this.limparTexto(origem)} | ${this.limparTexto(tims)} | ${relacaoTexto} |\n`;
       }
       md += `\n`;
 
       // 3.2 Tabela Q2: Processo de Adaptação
       md += `### 3.2 Tabela Q2: Processo de Adaptação Orientado a Métricas\n\n`;
-      md += `| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | Mecanismo de Adaptação no Ambiente |\n`;
-      md += `| :--- | :--- | :--- |\n`;
+      md += `| Métrica(s) de Entrada (Nome Original) | Técnica Computacional / IA | O que Muda (Alvo) | Mecanismo de Adaptação (Direto) |\n`;
+      md += `| :--- | :--- | :--- | :--- |\n`;
       for (const a of ext.processo_adaptacao || []) {
         const listaMetricas = (a as any).metricas_usadas || (a as any).metrics_used;
-        md += `| **${this.limparTexto(this.formatarLista(listaMetricas))}** | ${this.limparTexto(a.tecnica_computacional)} | ${this.limparTexto(a.mecanismo_adaptacao)} |\n`;
+        md += `| **${this.limparTexto(this.formatarLista(listaMetricas))}** | ${this.limparTexto(a.tecnica_computacional)} | ${this.limparTexto(a.alvo_adaptacao || '-')} | ${this.limparTexto(a.mecanismo_adaptacao)} |\n`;
       }
       md += `\n`;
 

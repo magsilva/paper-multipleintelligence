@@ -242,9 +242,11 @@ ID: ${artigo.id}
 Nome do Arquivo: ${artigo.nomeArquivo}
 
 Lembre-se:
-- Retorne versao_schema: 2 com a lista unificada "metricas" contendo "nome_original_artigo" (sem traduzir) e "nome_pt".
+- Retorne versao_schema: 2 com a lista unificada "metricas" contendo "nome_original_artigo" (sem traduzir), "nome_pt", "distancia_dado_bruto" ("Nível 0 - Dado Bruto", "Nível 1 - Derivada/Agregada" ou "Nível 2 - Construto/Perfil Inferido") e "derivacao_dado_bruto".
+- Só extraia métricas de avaliação de ML (Recall, F1-Score, Accuracy) se forem usadas pelo sistema para personalizar o estudo do aluno; ignore-as se forem apenas validação offline do artigo.
 - NÃO infira relação com a TIM por conta própria: use "Explicita_no_Artigo" apenas com evidência direta do texto/tabela; nos demais casos use "Nao_Relacionada_no_Artigo" com lista vazia [].
 - Use estritamente os nomes padronizados das 8 inteligências: Linguística, Lógico-Matemática, Espacial/Visual, Musical, Corporal-Cinestésica, Interpessoal, Intrapessoal, Naturalista.
+- Em Q2 ("processo_adaptacao"), preencha "alvo_adaptacao" e seja direto em "mecanismo_adaptacao" (1 frase curta dizendo exatamente o que muda para o aluno, sem rodeios).
 - Separe rigorosamente "sintese_artigo" (reportado pelos autores) de "avaliacao_critica_avaliador" (retorne null se não houver problemas concretos e verificáveis; não force críticas).
 - Seja conciso e objetivo em cada métrica para garantir que todas as seções finais sejam geradas integralmente.
 `;

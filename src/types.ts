@@ -79,10 +79,17 @@ export interface RelacaoTimMetrica {
   evidencia_artigo: string | null;
 }
 
+export type DistanciaDadoBruto =
+  | 'Nível 0 - Dado Bruto'
+  | 'Nível 1 - Derivada/Agregada'
+  | 'Nível 2 - Construto/Perfil Inferido';
+
 export interface MetricaExtracao {
   nome_original_artigo: string;
   nome_pt: string;
   tipo_metrica?: string;
+  distancia_dado_bruto?: DistanciaDadoBruto | string;
+  derivacao_dado_bruto?: string;
   descricao: string;
   como_foi_utilizada: string;
   questoes_pesquisa: string[];
@@ -116,6 +123,7 @@ export interface MetricaTimRelacao {
 export interface AdaptacaoProcesso {
   metricas_usadas: string[];
   tecnica_computacional: string;
+  alvo_adaptacao?: string;
   mecanismo_adaptacao: string;
 }
 

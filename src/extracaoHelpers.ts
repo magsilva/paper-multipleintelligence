@@ -6,6 +6,29 @@ import type {
 } from './types.ts';
 
 /**
+ * Normaliza a classificação de distância do dado bruto para um dos 3 níveis padronizados.
+ */
+export function normalizarDistanciaDadoBruto(valor?: string): string | undefined {
+  const limpo = String(valor || '').trim();
+  if (!limpo) return undefined;
+  const base = limpo
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+
+  if (base.includes('0') || base.includes('bruto') || base.includes('raw')) {
+    return 'Nível 0 - Dado Bruto';
+  }
+  if (base.includes('1') || base.includes('derivad') || base.includes('agregad')) {
+    return 'Nível 1 - Derivada/Agregada';
+  }
+  if (base.includes('2') || base.includes('construto') || base.includes('inferid') || base.includes('perfil')) {
+    return 'Nível 2 - Construto/Perfil Inferido';
+  }
+  return limpo;
+}
+
+/**
  * Normaliza variações de nomenclatura das 8 Inteligências Múltiplas de Gardner
  * para uma lista fechada e padronizada (evitando duplicidades em filtros/CSVs).
  */
@@ -146,6 +169,8 @@ export function normalizarMetricas(ext?: ExtracaoResultado | null): MetricaExtra
         nome_original_artigo: String(m?.nome_original_artigo || m?.nome_pt || m?.nome || '-').trim(),
         nome_pt: String(m?.nome_pt || m?.nome || m?.nome_original_artigo || '-').trim(),
         tipo_metrica: m?.tipo_metrica ? String(m.tipo_metrica).trim() : undefined,
+        distancia_dado_bruto: normalizarDistanciaDadoBruto(m?.distancia_dado_bruto),
+        derivacao_dado_bruto: m?.derivacao_dado_bruto ? String(m.derivacao_dado_bruto).trim() : undefined,
         descricao: String(m?.descricao || '-').trim(),
         como_foi_utilizada: String(m?.como_foi_utilizada || '-').trim(),
         questoes_pesquisa: questoes.length > 0 ? questoes : ['Q1'],
