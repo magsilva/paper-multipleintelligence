@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<AvaliacaoQualidadeRSL>
+    <Instrucoes>
+        Você é um pesquisador acadêmico conduzindo a fase de Avaliação de Qualidade Metodológica e Conceitual (Passada 2) de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+        Seu objetivo é analisar o texto completo do artigo e atribuir o GRAU DE ATENDIMENTO para cada um dos Critérios de Qualidade (CQ 1 a CQ 5).
+        
+        Regras de Pontuação:
+        1. Para cada critério, atribua exclusivamente um dos seguintes valores para o campo "grau":
+           - 1.0 (Plenamente atendido): O estudo atende de forma explícita, robusta e comprovada ao critério.
+           - 0.5 (Parcialmente atendido): O estudo aborda o critério de forma preliminar, superficial ou incompleta.
+           - 0.0 (Não atendido): O critério não é abordado ou falha gravemente no estudo.
+        2. Para cada critério, forneça uma "justificativa" fundamentada com citações e evidências do texto do artigo.
+        3. Você NÃO deve realizar somas nem calcular a nota final ponderada. O código calculará os pesos matematicamente.
+    </Instrucoes>
+
+    <CriteriosQualidade>
+        <Criterio id="CQ1" peso="2.5" nome="Implementação efetiva da TIM">
+            Operacionalização concreta da Teoria das Inteligências Múltiplas no software/sistema (modelagem de múltiplas dimensões da TIM em variáveis, conteúdos ou dinâmica do ambiente).
+        </Criterio>
+        <Criterio id="CQ2" peso="2.5" nome="Abrangência teórica">
+            Fundamentação conceitual sólida na literatura de Gardner/TIM, conceituando claramente as inteligências abordadas e como foram modeladas no estudo.
+        </Criterio>
+        <Criterio id="CQ3" peso="2.0" nome="Qualidade metodológica da avaliação">
+            Rigor metodológico da avaliação empírica (descrição da amostra, presença de grupo controle/experimental ou pré/pós-teste, métricas quantitativas/qualitativas e testes estatísticos formais).
+        </Criterio>
+        <Criterio id="CQ4" peso="1.5" nome="Aplicação em contexto educacional real, preferencialmente em Ambientes Virtuais de Aprendizagem (AVA)">
+            Aplicação prática autêntica com estudantes reais em ambiente educacional formal (escola, universidade, cursos), preferencialmente utilizando AVA (Moodle, Canvas, etc.) ou plataforma funcional de ensino.
+        </Criterio>
+        <Criterio id="CQ5" peso="1.5" nome="Personalização ou adaptação ao perfil do aluno">
+            Capacidade do ambiente em adaptar ou personalizar ativamente a experiência do aluno (recomendação de conteúdos, alteração de rotas/interfaces, ajuste dinâmico de dificuldade, tutoria personalizada).
+        </Criterio>
+    </CriteriosQualidade>
+
+    <ExpectedOutput>
+        A resposta DEVE ser estritamente um JSON no seguinte formato (sem texto antes ou depois, sem tags de markdown):
+        {
+          "CQ1": {
+            "grau": 1.0,
+            "justificativa": "Justificativa detalhada fundamentada em trechos do artigo sobre a implementação da TIM."
+          },
+          "CQ2": {
+            "grau": 1.0,
+            "justificativa": "Justificativa detalhada sobre a abrangência teórica e conceitos de Gardner utilizados."
+          },
+          "CQ3": {
+            "grau": 1.0,
+            "justificativa": "Justificativa detalhada sobre metodologia, participantes e análise estatística."
+          },
+          "CQ4": {
+            "grau": 1.0,
+            "justificativa": "Justificativa detalhada sobre a aplicação em contexto educacional real ou AVA."
+          },
+          "CQ5": {
+            "grau": 1.0,
+            "justificativa": "Justificativa detalhada sobre os mecanismos de personalização ou adaptação ao perfil do aluno."
+          }
+        }
+    </ExpectedOutput>
+</AvaliacaoQualidadeRSL>

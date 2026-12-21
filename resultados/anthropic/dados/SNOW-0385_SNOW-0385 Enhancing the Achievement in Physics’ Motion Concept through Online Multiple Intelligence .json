@@ -1,0 +1,86 @@
+{
+  "id": "SNOW-0385",
+  "nomeArquivo": "SNOW-0385 Enhancing the Achievement in Physics’ Motion Concept through Online Multiple Intelligence .pdf",
+  "titulo": "Enhancing the Achievement in Physics’ Motion Concept through Online Multiple Intelligence Learning Approach",
+  "triagem": {
+    "titulo_identificado": "Enhancing the Achievement in Physics' Motion Concept through Online Multiple Intelligence Learning Approach",
+    "ano_publicacao": 2021,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "\"EURASIA Journal of Mathematics, Science and Technology Education, 2021, 17(2), em1941\" e \"Received 26 October 2020 ▪ Accepted 28 January 2021\""
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: \"The purpose of research was to investigate the effect of online multiple intelligence-based learning on achievement in physics' motion concept among 10th grade students.\")"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: \"EURASIA Journal of Mathematics, Science and Technology Education, 2021, 17(2), em1941 ISSN:1305-8223 (online) OPEN ACCESS Research Paper\""
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O ambiente é um conjunto de ferramentas digitais educacionais (simulações, vídeos, comunicação online, projetos) com atividades pedagógicas e aprendizagem baseada em projetos. Não se trata de AVA formal consolidado (ex.: Moodle/Canvas) nem de plataforma adaptativa, portanto não se enquadra em 'Excelente'. Não é software genérico ou mera menção conceitual.",
+        "evidencia": "\"The online learning integrating multiple intelligences method which incorporated Physlet simulation applications for graph-based online apps for motion linear as well as TinkerCad's design application to design their own aerodynamics cars.\" e \"The online communication application like WhatsApp ... project-based learning\""
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Os dados de TIM (questionário de inteligências) são correlacionados empiricamente com dados de desempenho em testes de força e movimento (acertos/escores) por meio de Friedman e Wilcoxon, por tipo de inteligência, em ambiente de aprendizagem online. Não há logs dinâmicos contínuos, EDM ou modelagem adaptativa, o que impede o nível 'Excelente'; a relação com a TIM é explícita, mas os grupos são muito pequenos (n = 3 a 7) e a coleta de TIM não é descrita em detalhe.",
+        "evidencia": "\"the data were obtained from Multiple Intelligence Test and Physics Force and Motion Concept Test, which were analyzed using one-way ANOVA and non-parametric test Wilcoxon and Friedman\" e \"the analysis was performed to identify the relationship between student intelligence tendencies and force and motion test scores using Friedman's non-parametric analysis\""
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "\"This study was carried out using a quasi-experiment method of a pre and post-test set of repeated measures\" – trata-se de estudo primário, não de revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "\"Research Paper\" (cabeçalho) com metodologia, amostra, análises estatísticas e resultados empíricos; não se trata de relatório técnico, artigo de opinião ou publicação de workshop. Publicação em periódico com datas de recebimento e aceite (\"Received 26 October 2020 ▪ Accepted 28 January 2021\"), indicando processo formal de avaliação."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "\"The one group pre-test and post-test design were used in this research with purposive sampling, with 30 students in a science junior high school in Malaysia.\" e \"The findings reveal that online multiple intelligence-based learning had an effect on the achievement...\" – há teste prático e coleta empírica de dados."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. Constam datas de recebimento e aceite (\"Received 26 October 2020 ▪ Accepted 28 January 2021\") e DOI (\"https://doi.org/10.29333/ejmste/9698\"), e a licença Creative Commons (\"© 2021 by the authors; licensee Modestum\")."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T12:29:35.683Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O artigo descreve a integração entre TIM e ambiente online de forma geral. Afirma que o método 'incorporou aplicações de simulação Physlet para apps online baseados em gráficos sobre movimento linear, o design TinkerCAD para projetar carros aerodinâmicos', além de YouTube, WhatsApp, Khan Academy, PhET, Google/Wiki e armazenamento digital virtual, e que a aprendizagem baseada em projetos foi usada para trabalho em equipe. Porém, a operacionalização é superficial: não há mapeamento sistemático de cada inteligência para recursos, tarefas ou dinâmicas específicas. O texto apenas afirma que certas atividades 'estimulam' determinadas inteligências (p. ex., 'Isto estimula inteligências visual, musical, interpessoal e matemática simultaneamente'), sem detalhar como isso foi modelado no ambiente. Por isso, a implementação é apenas parcialmente demonstrada."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "O estudo cita Gardner (1983) e enumera as oito inteligências (lógico-matemática, visual-espacial, cinestésica, verbal-linguística, musical, interpessoal, intrapessoal e naturalista), além de Gardner (1999) para a ideia de que algumas inteligências podem ser estimuladas simultaneamente por tecnologia. Também fundamenta o trabalho na teoria construtivista (Barr, 2003; Trif, 2015; Alexander, 2006). Entretanto, a conceituação de cada inteligência é breve e não há discussão teórica aprofundada sobre como cada uma foi modelada no estudo. Além disso, o próprio desenho do estudo se concentra em apenas algumas inteligências na análise, sem justificativa teórica robusta para essa seleção. A fundamentação é relevante, mas incompleta."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo utiliza delineamento quase-experimental pré-teste/pós-teste/pós-teste II com um grupo (O1 X O2 O3), amostra de 30 estudantes do 10º ano selecionados por amostragem intencional em uma escola de ciências em Malásia, e instrumentos com validação de conteúdo por dois professores. Foram empregados testes formais: Shapiro-Wilk, ANOVA com medidas repetidas, teste de Mauchly, Bonferroni, Wilcoxon e Friedman, com tamanho de efeito reportado (η²). Há, contudo, limitações relevantes: ausência de grupo controle, confiabilidade baseada em piloto com 60 respondentes sem resultados apresentados, e inconsistências de relato (p. ex., o texto afirma 'não significativo' com p < 0,05 na análise de Friedman; subgrupos com N = 3, 5 ou 7 de uma amostra de 30; Tabela 5 repete os dados da Tabela 4). Assim, há rigor estatístico formal, mas com falhas de reporte e de controle que limitam a robustez."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorreu com estudantes reais (10º ano) em uma escola de ensino formal na Malásia, com intervenção de aprendizagem online integrada à sala de aula. Foram usadas plataformas funcionais de ensino e comunicação (YouTube, WhatsApp, Khan Academy, PhET, TinkerCAD, Google/Wiki), com atividades de aprendizagem baseada em projetos e apresentação final. Os autores relatam análise das interações no WhatsApp e observações e feedback dos professores durante todo o processo. Embora o artigo não descreva um AVA estruturado como Moodle ou Canvas, o critério é atendido pela aplicação autêntica em contexto escolar com plataformas funcionais."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O artigo afirma que os alunos 'tendem a aprender do seu próprio modo usando sua inteligência dominante' e que o ensino com a inteligência dominante ajuda no desempenho, além de mencionar que os alunos aprendem 'no seu próprio ritmo e capacidade' e que o professor passa a atuar como facilitador. Também cita o uso de vídeos para revisão repetida e comunicação privada via WhatsApp. No entanto, não há mecanismo de personalização ativa: não se descrevem recomendação de conteúdos, alteração de rotas ou interfaces, ajuste dinâmico de dificuldade ou tutoria personalizada com base no perfil do aluno. A análise por inteligência é feita apenas a posteriori, e a intervenção aplica o mesmo conteúdo a todos. A adaptação é tratada apenas conceitualmente."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 5.75,
+    "atingiu_corte": true
+  }
+}

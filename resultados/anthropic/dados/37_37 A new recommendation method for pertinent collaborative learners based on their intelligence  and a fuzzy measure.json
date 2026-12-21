@@ -1,0 +1,58 @@
+{
+  "id": "37",
+  "nomeArquivo": "37 A new recommendation method for pertinent collaborative learners based on their intelligence  and a fuzzy measure.pdf",
+  "titulo": "A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure",
+  "triagem": {
+    "titulo_identificado": "A new recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "\"Int. J. Technology Enhanced Learning, Vol. 11, No. 3, 2019\""
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "\"This paper considers learners' intelligence as an influencing factor for collaborative learning. We propose a novel recommendation approach for pertinent collaborative learners.\""
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "\"Int. J. Technology Enhanced Learning, Vol. 11, No. 3, 2019\" (cabeçalho da publicação, Inderscience Enterprises Ltd.)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo apresenta o protótipo IF4CL, uma plataforma de aprendizagem com espaços de aluno, instrutor, tutor e administrador, que oferece aprendizagem individual, cooperativa e colaborativa com questionário MIDAS e busca de colaboradores. Trata-se de ambiente virtual funcional com atividades pedagógicas, porém descrito como protótipo preliminar, sem implantação em contexto real de ensino, o que impede classificação como Excelente.",
+        "evidencia": "\"This section presents a prototype of the IF4CL framework. IF4CL is a learning platform that takes into account individual, cooperative, and collaborative learning based on the individual and collective learners' intelligences.\""
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo descreve o questionário MIDAS como instrumento para avaliar a TIM e apresenta uma matriz de exemplo (Tabela 3) e um exemplo numérico de cálculo (Tabelas 7 a 9). Porém, esses valores são ilustrativos, não há relato de coleta empírica com estudantes reais nem análise de dados de interação no ambiente digital relacionada às dimensões da TIM. A validação em contexto real é apresentada como trabalho futuro. Assim, não há extração ou análise empírica de dados de TIM, apenas menção conceitual e exemplos hipotéticos.",
+        "evidencia": "\"Future work will handle two other processes: ... develop experimentation in a real framework in order to demonstrate the effectiveness of our approach in recommending pertinent collaborators.\" (Tabela 3 apresenta \"A learner matrix sample (MIDAS scales scores)\")"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "\"We propose a recommendation method for pertinent collaborative learners based on their intelligence and a fuzzy measure.\" Trata-se de estudo primário que propõe método e protótipo, não revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação em periódico científico (Int. J. Technology Enhanced Learning), com proposta metodológica, exemplo e protótipo; não se caracteriza como relatório técnico, artigo de opinião ou trabalho de workshop. O texto não contém declaração explícita sobre processo de revisão por pares."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "\"Section 5 presents a preliminary prototype that illustrates its feasibility.\" e \"let us consider the example of the matrix 'Table 3' ... Learner 'L5' looks for collaborators.\" Não há coleta de dados de estudantes nem validação empírica; os valores numéricos são ilustrativos, e a efetividade é apenas proposta como trabalho futuro."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. O artigo consta como publicado no periódico Int. J. Technology Enhanced Learning, Vol. 11, No. 3, 2019, pp.279–303."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:25:20.065Z"
+}

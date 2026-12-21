@@ -1,0 +1,42 @@
+# Dossiê RSL: Artigo ID 7 - An adaptive e-learning system based on Gardner’s eight intelligence theory
+
+* **Arquivo:** `7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf`
+* **Título Oficial:** An adaptive e-learning system based on Gardner’s eight intelligence theory
+* **Autores:** -
+* **Ano:** 2014
+* **Data do Processamento:** 2026-12-11T14:29:10.645Z
+
+---
+
+## 1. Passada 1: Triagem de Inclusão e Exclusão
+
+* **Veredito da Triagem:** **Aprovado**
+
+### Critérios de Inclusão (I01 - I05)
+- **I01** (✅ Sim): 6th Conference on Information and Knowledge Technology (IKT 2014), May 28-30, 2014, Shahrood University of Technology, Tehran, Iran
+- **I02** (✅ Sim): Trabalho redigido em inglês.
+- **I03** (✅ Sim): 6th Conference on Information and Knowledge Technology (IKT 2014)
+- **I04** (✅ Sim) [Nível: **Excelente** - O estudo desenvolveu e implementou uma plataforma adaptativa baseada em um Sistema de Gerenciamento de Aprendizagem (LMS/Moodle) com múltiplos cenários de conteúdo educacional aplicado em contexto real de ensino.]: The experiment group students using a learning management system is presented in this paper and starting with their first priority of their intelligence and the students in control group using the Moodle system trained same learning subjects without specifying their intelligences.
+- **I05** (✅ Sim) [Nível: **Excelente** - O estudo realizou coleta de dados empíricos por meio de questionário de inteligências múltiplas, avaliações progressivas associadas a logs de interação/acertos no ambiente e análise estatística avançada (ANCOVA e MANCOVA) correlacionando o desempenho dos alunos com as dimensões da TIM.]: In order to analyze the survey data was used descriptive statistics indicators (frequency, mean and standard deviation and ...) and to test inferential hypotheses used of ANCOVA and MANCOVA analysis.
+
+### Critérios de Exclusão (E01 - E04)
+- **E01** (✅ Não): Trata-se de um estudo primário com intervenção empírica própria envolvendo 82 alunos divididos em grupo experimental e controle.
+- **E02** (✅ Não): Artigo publicado em anais de conferência internacional (IEEE) com processo formal de revisão por pares.
+- **E03** (✅ Não): O estudo apresenta validação empírica e testes práticos com 82 estudantes do ensino fundamental em grupos experimental e controle.
+- **E04** (✅ Não): Artigo publicado formalmente pelo IEEE sem qualquer aviso ou marca d'água de retratação.
+
+---
+
+## 2. Passada 2: Critérios de Qualidade (Score: 10.00 / 10.0)
+
+| Critério | Peso | Grau (0/0.5/1.0) | Nota Obtida | Justificativa e Evidência do Artigo |
+| :--- | :---: | :---: | :---: | :--- |
+| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 1 | 2.50 | O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) em um ambiente e-learning integrado ao Moodle. Foram desenvolvidos mais de 100 tipos de conteúdos específicos para as oito inteligências de Gardner (ex: arquivos de áudio para musical, animações para visual, jogos para lingual, arrastar e soltar para cinestésica, etc.) e cenários de aprendizagem distintos conforme descrito na seção III. |
+| **CQ 2 – Abrangência teórica** | 2,5 | 1 | 2.50 | A fundamentação teórica é sólida na literatura de Howard Gardner ('Frames of Mind' e 'Multiple Intelligences: The Theory in Practice'). O artigo conceitua claramente cada uma das oito inteligências (lingual, matemática, visual, cinestésica, musical, interpersonal, intrapessoal e naturalística) e detalha como foram mapeadas para modelagem no sistema. |
+| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 1 | 2.00 | A avaliação empírica apresenta alto rigor metodológico. O estudo utilizou 82 alunos do 5º ano divididos em grupo experimental (41) e grupo controle (41) por atribuição aleatória. Utilizou-se questionários de aproveitamento baseados nos domínios cognitivos de Bloom e análise estatística formal por meio de ANCOVA (análise de covariância) e MANCOVA, além de estatísticas descritivas (média e desvio padrão). |
+| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 1 | 1.50 | O estudo foi aplicado em um contexto educacional real e autêntico: alunos do 5º ano do ensino fundamental na Shafaat School em Teerã durante o ano letivo de 2013-2014. A intervenção utilizou o ambiente virtual de aprendizagem Moodle modificado com o sistema adaptativo proposto. |
+| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 1 | 1.50 | O ambiente possui forte capacidade de personalização e adaptação ativa. O sistema determina três prioridades de inteligência para cada usuário através de um questionário de 80 perguntas com pesos baseados em testes de QI, apresenta conteúdos adaptados à primeira prioridade, realiza avaliações progressivas de 10 questões e atualiza dinamicamente o modelo do aluno, redirecionando-o para novas rotas ou prioridades caso o limiar de sucesso não seja atingido. |
+| **TOTAL PONDERADO** | **10,0** | - | **10.00** | **Atingiu Corte: Sim** |
+
+---
+

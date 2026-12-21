@@ -1,0 +1,58 @@
+{
+  "id": "75",
+  "nomeArquivo": "75 Technique, Creation, Perception and Experience in the Learning of Electroacoustic Music Some practical proposals.pdf",
+  "titulo": "TECHNIQUE, CREATION, PERCEPTION AND EXPERIENCE IN THE LEARNING OF ELECTROACOUSTIC MUSIC: SOME PRACTICAL PROPOSALS",
+  "triagem": {
+    "titulo_identificado": "TECHNIQUE, CREATION, PERCEPTION AND EXPERIENCE IN THE LEARNING OF ELECTROACOUSTIC MUSIC: SOME PRACTICAL PROPOSALS",
+    "ano_publicacao": 2015,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico / Artigo Acadêmico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "O artigo discute propostas recentes e tecnologias, estando inserido no escopo temporal aceito (publicado após 2000, com referências recentes até 2014)."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Artigo acadêmico formal apresentando propostas pedagógicas e revisado por pares no contexto de conservatório/pesquisa."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo descreve um software educacional customizado (The Audio Game / TAG) e ambientes interativos voltados para o aprendizado prático.",
+        "evidencia": "A software program is described and realized in which the learner is stimulated by an interactive game format that can be played by the individual or in a group..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apenas cita a Teoria das Inteligências Múltiplas de Gardner conceitualmente como fundamentação pedagógica, sem realizar extração ou análise empírica de dados relacionados às inteligências dos estudantes.",
+        "evidencia": "Another useful theoretical formulation is Gardner's concept of multiple intelligences. Starting from the observation that intelligence is usually associated with logical-mathematical and linguistic capabilities, Gardner suggests that there are various other types of intelligence."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo que propõe metodologias e descreve o desenvolvimento de um software próprio (estudo primário)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo completo de proposta técnico-pedagógica com rigor acadêmico."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O artigo apresenta a concepção e o desenvolvimento prático de um ambiente digital educacional (The Audio Game)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Ausência de aviso de retratação; artigo formalmente publicado."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:13:05.546Z"
+}

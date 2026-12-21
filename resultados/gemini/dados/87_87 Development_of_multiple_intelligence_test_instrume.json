@@ -1,0 +1,58 @@
+{
+  "id": "87",
+  "nomeArquivo": "87 Development_of_multiple_intelligence_test_instrume.pdf",
+  "titulo": "Development of multiple intelligence test instrument for teen students in perspective of physics learning",
+  "triagem": {
+    "titulo_identificado": "Development of multiple intelligence test instrument for teen students in perspective of physics learning",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "IOP Conf. Series: Journal of Physics: Conf. Series 1157 (2019) 032060"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está redigido integralmente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Conference on Mathematics and Science Education (ICMScE 2018) / Journal of Physics: Conference Series"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo desenvolve e aplica um instrumento de teste impresso/psicométrico tradicional (Teen-MIDAS), sem qualquer envolvimento de ambiente digital educacional, AVA ou software.",
+        "evidencia": "The compound intelligence test instrument developed is a test instrument adapted from the standard Multiple Intelligences Developmental Assessment Scales (MIDAS) instrument for adolescents (15-19 years old)."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de inteligências múltiplas aplicando um questionário psicométrico (Teen-MIDAS) e triangula com avaliações de professores, sem dados dinâmicos de interação em ambiente digital.",
+        "evidencia": "The profiles of multiple intelligences result obtained: musical intelligence 9 students, kinesthetic intelligence 8 students, logical mathematic intelligence 8 students, spatial intelligence 3 students, 7 linguistic intelligence 7 students, interpersonal intelligence 7 students, intrapersonal intelligence 8 students, and naturalist intelligence 7 students."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "The purpose of this study is to develop multiple intelligence instruments for teen students (15-19 years old). The research method used mixed-method with asequential explanatory design."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Published under licence by IOP Publishing Ltd / International Conference on Mathematics and Science Education (ICMScE 2018)"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The subjects of the study were the students of class X and XI in one of the private vocational school in Bandung consisting of one class for each random sampling."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "PAPER • OPEN ACCESS - Published under licence by IOP Publishing Ltd com processo formal de conferência."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-02T22:43:19.081Z"
+}

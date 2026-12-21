@@ -1,0 +1,58 @@
+{
+  "id": "108",
+  "nomeArquivo": "108 Smart teaching The synergy of multiple intelligences and artificial intelligence in english as a foreign language instruction.pdf",
+  "titulo": "Smart Teaching: The Synergy of Multiple Intelligences and Artificial Intelligence in English as a Foreign Language Instruction",
+  "triagem": {
+    "titulo_identificado": "Smart Teaching: The Synergy of Multiple Intelligences and Artificial Intelligence in English as a Foreign Language Instruction",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published Online: 7 December 2024"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Forum for Linguistic Studies"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo discute o uso de ambientes digitais como plataformas colaborativas, realidade virtual (VR) e aplicativos educacionais focados em IA, mas com abordagem conceitual baseada em literatura.",
+        "evidencia": "For instance, AI tools like Sora.ai generate virtual environments where students can navigate and describe what they observe in English, improving both their spatial reasoning and language skills"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo adota uma abordagem estritamente conceitual baseada em revisão de literatura e síntese teórica, sem realizar coleta ou análise de dados empíricos sobre a TIM.",
+        "evidencia": "Although the research does not involve empirical data collection, the conceptual design is grounded in a rigorous analysis of current literature and existing educational practices"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Embora utilize revisão de literatura, o estudo propõe um framework pedagógico original (estudo primário de proposta conceitual e framework), não sendo uma Revisão Sistemática da Literatura (RSL) típica."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado como artigo em periódico científico revisado por pares ('Received: 15 September 2024 | Revised: 10 October 2024 | Accepted: 23 October 2024 | Published Online: 7 December 2024')."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This study adopts a conceptual research design, focusing on the theoretical integration of MI theory and AI tools in EFL instruction. The research is based on an extensive literature review... without direct empirical data collection"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico com processo de revisão por pares e sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:19:07.237Z"
+}

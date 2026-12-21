@@ -1,0 +1,58 @@
+{
+  "id": "45",
+  "nomeArquivo": "45 A study of the relationship between iranian efl learners’ level of spatial intelligence and their performance on analytical and perceptual.pdf",
+  "titulo": "A Study of the Relationship between Iranian EFL Learners’ Level of Spatial Intelligence and Their Performance on Analytical and Perceptual Cloze Tests",
+  "triagem": {
+    "titulo_identificado": "A Study of the Relationship between Iranian EFL Learners’ Level of Spatial Intelligence and Their Performance on Analytical and Perceptual Cloze Tests",
+    "ano_publicacao": 2012,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published: March 1, 2012"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "English Language Teaching"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo foi realizado com testes impressos tradicionais (cloze tests em papel e teste de inteligência espacial em questionário estático/site), sem envolver nenhum ambiente digital educacional, AVA, jogo educativo ou software assistivo.",
+        "evidencia": "A ausência de ambiente digital educacional é confirmada pela metodologia baseada em testes tradicionais de papel e caneta: 'four weeks later, cloze tests A and B were administered concomitantly with the usual midterm exam... Five weeks later, the final phase of the project (administering the spatial intelligence test) was conducted.'"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo analisa dados de testes tradicionais (cloze tests e questionário de inteligência espacial), mas não há utilização de ambiente digital educacional, coleta de logs digitais ou interações em software.",
+        "evidencia": "O estudo coleta dados exclusivamente através de testes em papel: 'After identifying these three sets of scores, the participants’ scores on the spatial intelligence test were first compared to their scores on cloze test A, and then correlated with scores on cloze test B.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos próprios (aplicação de testes em 41 participantes)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (English Language Teaching)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e coleta de dados com 41 participantes: 'A correlational study was conducted with 41 male Iranian EFL learners at Jihad Daneshgahi Language Center of Tehran University (Iran).'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico com datas de submissão, aceitação e publicação, sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:09:06.294Z"
+}

@@ -1,0 +1,86 @@
+{
+  "id": "38",
+  "nomeArquivo": "38 Comp Applic In Engineering - 2016 - Chikh - Towards a cooperative learning approach using intelligence based learners.pdf",
+  "titulo": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+  "triagem": {
+    "titulo_identificado": "Towards a Cooperative Learning Approach Using Intelligence Based Learners Grouping",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Comput Appl Eng Educ 24:639–650, 2016; Received 7 July 2015; accepted 21 March 2016"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integral redigido em inglês (ex.: 'Grouping learners in cooperative learning can help interaction and discussion among learners.')"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Comput Appl Eng Educ 24:639–650, 2016' (Wiley Periodicals, Inc.)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Há um framework web (IF4CL) com interface de Learner's Space, cadastro, questionário MIDAS e comunicação; porém o próprio artigo declara que apenas a 'first prototype' foi desenvolvida e que os processos de aprendizagem (learning) e pós-aprendizagem ainda são trabalhos futuros, sem fluxo de aprendizagem contínuo implementado em contexto real.",
+        "evidencia": "'A first prototype of the IF4CL framework has been developed.' e 'Future work will handle first the two remaining processes: learning and post-learning.'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Os dados de TIM são coletados por questionário psicométrico estático (MIDAS, 119 questões de múltipla escolha, autoaplicado), usado para classificar e agrupar aprendizes; não há logs ou dados dinâmicos de interação no software. As tabelas de dados são apresentadas como amostras ilustrativas, sem validação estatística reportada.",
+        "evidencia": "'the learners (engineering students from a computer science department) were asked to complete the MIDAS questionnaire proposed by Shearer [33] and recommended by Gardner [4]... It contains 119 multiple choice questions classified by type of intelligence.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário que propõe uma abordagem, um modelo conceitual e um protótipo: 'We propose in this paper a novel cooperative learning approach using multiple-intelligence based learners grouping.'"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação em periódico científico com processo de submissão e aceite formal ('Received 7 July 2015; accepted 21 March 2016'), não se tratando de relatório técnico, artigo de opinião ou trabalho de workshop."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Há coleta de dados e validação prática: 'the learners ... were asked to complete the MIDAS questionnaire' e 'A first prototype of the IF4CL framework has been developed... to demonstrate its feasibility.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED'. Publicação com revisão por pares e aceite formal: 'accepted 21 March 2016'."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:40:08.970Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O artigo operacionaliza a Teoria das Inteligências Múltiplas (TIM) como modelo de aprendiz em um diagrama de classes (Figura 1), no qual cada atividade de aprendizagem exige um estilo de inteligência, e a inteligência do aprendiz é avaliada por cada um dos tipos via questionário MIDAS (119 questões), normalizado em escala de 1 a 5 (Tabelas 2 e 3). Também há a Tabela 1, com verbos de ação associados a cada combinação de inteligência e objetivo de Bloom. Contudo, a operacionalização limita-se à fase de pré-aprendizagem e ao protótipo de interface (IF4CL), e o próprio texto afirma que os processos de aprendizagem e pós-aprendizagem ainda não foram implementados ('Future work will handle first the two remaining processes'). As inteligências não são transformadas em conteúdo ou dinâmica de ambiente durante a aprendizagem, o que caracteriza implementação preliminar."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo fundamenta a TIM explicitamente em Gardner (citações [4–7]), descrevendo a teoria como pluralista e apresentando as oito inteligências (linguística, lógico-matemática, musical, espacial/visual, cinestésica/corporal, interpessoal, intrapessoal e naturalista/ecológica), com definição de cada uma na seção 'Differentiated Pedagogy and Multiple-Intelligence Theory'. Também relaciona a TIM a Bloom e a trabalhos de operacionalização (DISCOVER, Nicholson-Nelson, Paquette), e modela as inteligências no diagrama conceitual da Figura 1."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "A avaliação empírica é restrita: menciona que os participantes eram estudantes de engenharia de um departamento de ciência da computação que responderam ao questionário MIDAS, mas não descreve tamanho amostral real, grupo controle, pré/pós-teste, nem apresenta testes estatísticos. As tabelas (2, 3, 5, 6, 7) são exemplos ilustrativos com 10 aprendizes, não resultados experimentais. O próprio artigo afirma que a avaliação dos resultados do agrupamento será feita em trabalhos futuros ('it will assess the results of the grouping methods'). Há apenas descrição metodológica do algoritmo (PL e AG) e um protótipo sem validação."
+    },
+    "CQ4": {
+      "grau": 0,
+      "justificativa": "Não há aplicação prática com estudantes reais em ambiente educacional formal utilizando AVA. O artigo apresenta um protótipo em desenvolvimento (interfaces 'Learner's Space', Figura 6, executadas em localhost) e afirma que 'a first prototype ... has been developed' e que a interface está sendo aprimorada. Os dados das tabelas são ilustrativos. Não há relato de uso em curso, turma ou plataforma funcional de ensino."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O artigo propõe mecanismos de agrupamento balanceado de aprendizes por inteligência (modelo de programação linear com restrições, seguido de algoritmo genético para balancear a inteligência entre grupos) e atribuição de papéis (coordenador e relator) com base em inteligências interpessoal e linguística. Essa é uma forma de adaptação ao perfil, porém restrita à formação de grupos na fase pré-aprendizagem. Não há recomendação de conteúdos, ajuste dinâmico de dificuldade, alteração de rotas ou tutoria personalizada durante a aprendizagem, que é descrita apenas como trabalho futuro."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0,
+    "cq5_nota": 0.75,
+    "score_total": 5.5,
+    "atingiu_corte": true
+  }
+}

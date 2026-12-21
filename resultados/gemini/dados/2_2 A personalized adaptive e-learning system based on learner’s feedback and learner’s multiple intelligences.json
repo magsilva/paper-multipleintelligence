@@ -1,0 +1,86 @@
+{
+  "id": "2",
+  "nomeArquivo": "2 A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences.pdf",
+  "titulo": "A personalized adaptive e-learning system based on learner’s feedback and learner’s multiple intelligences",
+  "triagem": {
+    "titulo_identificado": "A personalized adaptive e-learning system based on learner's feedback and learner's multiple intelligences",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on October 13,2026 at 13:31:51 UTC from IEEE Xplore. Restrictions apply."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "IEEE Xplore / IEEE Transactions or related journal format indicators present in header/footer."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve um sistema adaptativo de e-learning personalizado funcional que recomenda atividades com base na teoria da resposta ao item difusa e inteligências múltiplas.",
+        "evidencia": "Our paper seeks to contribute to this area by presenting AES based on the fuzzy Item Response Theory and learners’ multiple intelligences. Proposed AES estimates learner ability by gathering learner feedback responses after studying the recommended courseware."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo classifica os participantes em grupos de inteligências múltiplas e coleta dados através de questionários de feedback e testes pré/pós, mas sem mineração complexa de logs dinâmicos em tempo real.",
+        "evidencia": "In order to facilitate more precise personalized activities recommendation, learner must provide feedback responses by replying to three simple questions, i.e. the difficulty level, the comprehension percentage for the recommended activity and learners’ multiple intelligences, as shown in figure 2."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities, where the studied subject was 'algorithmic'."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo completo publicado em formato de periódico/conferência com processo formal de avaliação por pares (IEEE)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "There were 79 participants selected who were willing to join in testing this system. Pre- and post-tests were written to assess the learners’ ability..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-12-14T13:03:46.495Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo menciona a Teoria das Inteligências Múltiplas (TIM) e divide os alunos em três grupos com base nela (Analítico, Introspectivo e Interativo), além de incluir a coleta da TIM no feedback interface (Figura 2). No entanto, há pouca evidência de uma modelagem profunda ou operacionalização concreta das dimensões individuais da TIM no sistema adaptativo em si, focando a adaptação principalmente na Teoria de Resposta ao Item (IRT) fuzzy."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "O artigo cita Howard Gardner e lista as nove inteligências da TIM na seção II.A, dividindo-as em três grupos (Analítico, Introspectivo e Interativo). Contudo, a fundamentação conceitual permanece superficial em relação a como cada inteligência específica foi modelada ou utilizada pedagogicamente para além da categorização dos grupos no experimento."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta rigor metodológico robusto na avaliação empírica. Descreve claramente a amostra (79 participantes de universidades públicas argelinas), utiliza pré-testes e pós-testes com itens equivalentes (com alfas de Cronbach de 0.76 e 0.89, respectivamente), e emprega testes estatísticos formais adequados, como testes t pareados e análises de variância (ANOVA)."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "A aplicação ocorreu em um contexto educacional real com estudantes universitários cursando 'algoritmo'. Contudo, o texto não detalha o uso de um Ambiente Virtual de Aprendizagem (AVA) consolidado (como Moodle ou Canvas), referindo-se apenas de forma genérica ao 'sistema proposto'."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente demonstra alta capacidade de adaptação e personalização ao perfil do aluno. O sistema utiliza a Fuzzy Item Response Theory (FIRT) combinada com o feedback do aluno (incluindo nível de dificuldade e porcentagem de compreensão) para estimar a habilidade do aprendiz e recomendar atividades adequadas por meio de estratégias de informação máxima."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 6.75,
+    "atingiu_corte": true
+  }
+}

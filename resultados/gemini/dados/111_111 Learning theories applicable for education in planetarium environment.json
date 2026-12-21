@@ -1,0 +1,58 @@
+{
+  "id": "111",
+  "nomeArquivo": "111 Learning theories applicable for education in planetarium environment.pdf",
+  "titulo": "Astronomy: learning theories applicable for education in planetarium environment",
+  "triagem": {
+    "titulo_identificado": "Astronomy: learning theories applicable for education in planetarium environment",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "EPJ Web of Conferences 200, 01014 (2019)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "EPJ Web of Conferences"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo aborda o ambiente de planetário equipado com projeção fulldome e simulações, que funciona como um ambiente imersivo educacional.",
+        "evidencia": "The full dome projection system and amazing full dome movies allow visitors to be immersed in the Universe like space and time travellers"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo discute teoricamente como o planetário pode atender a diferentes inteligências, mas não realiza a extração, coleta ou análise empírica de dados relacionados à TIM.",
+        "evidencia": "It is discussed what a planetarium may offer to the audience with different types of intelligences, according to the Multiple Intelligences approach."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo de relato/discussão de aplicação prática e teórica em ambiente específico, não sendo uma revisão sistemática ou mapeamento da literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em anais de conferência revisados por pares (EPJ Web of Conferences)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "O estudo é puramente conceitual e descritivo sobre a aplicação de teorias de aprendizagem em um planetário, sem apresentar validação empírica formal, testes práticos com coleta de dados de usuários ou análise estatística."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:19:27.142Z"
+}

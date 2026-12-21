@@ -1,0 +1,58 @@
+{
+  "id": "55",
+  "nomeArquivo": "55 Chapter 21 Cybercartography for education The case of the cybercartographic atlas of antarctica.pdf",
+  "titulo": "Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica",
+  "triagem": {
+    "titulo_identificado": "Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica",
+    "ano_publicacao": 2005,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Capítulo de Livro / Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Dormann, C., J-P. Fiset, S. Caquard, B. Woods, A. Hadziomerovic, E. Whitworth, A. Hayes and R. Biddle (2005) Computer Games as Homework..."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Publicado em livro editado (Chapter 21, Cybercartography for Education: The Case of the Cybercartographic Atlas of Antarctica)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo descreve o design conceitual e protótipo de um atlas digital interativo e componente de jogo educacional voltado para o ensino de geografia e ciências.",
+        "evidencia": "This chapter describes a prototype learning module, based on climate change, and a prototype gaming component for the Atlas."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apresenta apenas uma discussão conceitual e de design de um protótipo de atlas educacional fundamentado na TIM, sem realizar coleta, extração ou análise de dados empíricos de inteligências dos estudantes.",
+        "evidencia": "This is an early discussion of preliminary conceptual and functional design of the Atlas. However, before building and testing of the Atlas occurs, it is essential that the UNA is reviewed and its findings taken into account."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo primário/capítulo de livro descrevendo o design e proposta de um projeto específico (Cybercartographic Atlas of Antarctica), não sendo uma revisão sistemática ou mapeamento da literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trabalho acadêmico publicado em livro com referências formais e processo editorial, e não um simples relatório técnico ou artigo de opinião de workshop."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "This is an early discussion of preliminary conceptual and functional design of the Atlas. However, before building and testing of the Atlas occurs, it is essential that the UNA is reviewed and its findings taken into account."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "O artigo não apresenta avisos de retratação ou marcas d'água indicando despublicação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-02T22:39:27.415Z"
+}

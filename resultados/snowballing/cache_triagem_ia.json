@@ -1,0 +1,2114 @@
+{
+  "DOI:10.1177/01655515211041333": {
+    "idCandidato": "SNOW-0013",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Automatic e-content sequencing system for personalised learning environments by using fuzzy AHP based on multiple intelligences",
+      "ano_publicacao": 2021,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2021 (entre 2000 e 2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma inglês identificado nos metadados"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no Journal of Information Science (artigo de periódico)"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Excelente",
+          "justificativa_nivel": "O estudo aborda o desenvolvimento e aplicação de um sistema adaptativo e personalizado (PLEs e ALEs) implementado em um caso real com estudantes.",
+          "evidencia": "The use of personalised learning environments (PLEs) and adaptive learning environments (ALEs)..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Excelente",
+          "justificativa_nivel": "Utiliza a Teoria das Inteligências Múltiplas combinada com Fuzzy AHP para modelar e sequenciar conteúdos educacionais personalizados, realizando análise estatística e estudo de caso com os alunos.",
+          "evidencia": "...based on multiple intelligences... fuzzy analytic hierarchy process (FAHP) was used to provide sequenced e-contents for PLE and ALE systems."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com proposta metodológica e estudo de caso empírico, não sendo revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico científico."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e estudo de caso com resultados estatísticos e avaliação de desempenho."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é altamente promissor para leitura integral por propor e avaliar empiricamente um sistema de e-learning adaptativo baseado nas Inteligências Múltiplas e Fuzzy AHP, atendendo plenamente a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é altamente promissor para leitura integral por propor e avaliar empiricamente um sistema de e-learning adaptativo baseado nas Inteligências Múltiplas e Fuzzy AHP, atendendo plenamente a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+    "avaliadoEm": "2026-11-16T23:46:33.887Z"
+  },
+  "DOI:10.7821/naer.2018.1.248": {
+    "idCandidato": "SNOW-0023",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Game-Based Learning: Increasing the Logical-Mathematical, Naturalistic, and Linguistic Learning Levels of Primary School Students",
+      "ano_publicacao": 2018,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2018 (entre 2000 e 2025)."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma: Inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Veículo: Journal of New Approaches in Educational Research (periódico científico)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo utiliza serious games e minijogos digitais em um projeto educacional voltado para estudantes do ensino fundamental.",
+          "evidencia": "promote the use of serious games and digital mini-games for the development of Multiple Intelligences"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo analisa a aplicação prática e o impacto de jogos digitais no desenvolvimento de múltiplas inteligências, avaliando alunos antes e depois da intervenção por meio de análises estatísticas.",
+          "evidencia": "development of Multiple Intelligences, but also to analyse whether this methodology results in increased learning. Teachers assessed the level achieved by primary education students (N=119) in each learning category, before and after participating in the project"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos e análise estatística, não sendo uma revisão sistemática ou mapeamento."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica com 119 alunos do ensino fundamental e análise estatística dos resultados."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica o uso de serious games e minijogos digitais (ambiente digital educacional) para o desenvolvimento e análise de inteligências múltiplas em estudantes, aplicando pré/pós-testes e análises estatísticas.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica o uso de serious games e minijogos digitais (ambiente digital educacional) para o desenvolvimento e análise de inteligências múltiplas em estudantes, aplicando pré/pós-testes e análises estatísticas.",
+    "avaliadoEm": "2026-11-16T23:46:43.345Z"
+  },
+  "DOI:10.5772/intechopen.68837": {
+    "idCandidato": "SNOW-0027",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Multiple Intelligences and Videogames: Intervention Proposal for Learning Disabilities",
+      "ano_publicacao": 2017,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Outro",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2017 está entre 2000 e 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": false,
+          "evidencia": "Publicado como book-chapter (InTech eBooks), não sendo periódico científico ou anais de conferência."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo aborda o uso de videogames educacionais e ferramentas digitais para intervenção.",
+          "evidencia": "the application of the conceptual framework of multiple intelligences to the design of educational video games is proposed"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Propõe a aplicação conceitual da teoria das inteligências múltiplas no design de jogos educativos e ferramentas de avaliação.",
+          "evidencia": "application of the conceptual framework of multiple intelligences to the design of educational video games is proposed to facilitate diagnosis"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Não é um estudo secundário (revisão de literatura)."
+        },
+        "E02": {
+          "atende": true,
+          "evidencia": "Trata-se de um capítulo de livro (book-chapter), o que viola o critério de exclusão E02 e o critério de inclusão I03."
+        },
+        "E03": {
+          "atende": true,
+          "evidencia": "O texto apresenta uma proposta de intervenção e um capítulo conceitual/propositivo, sem dados empíricos robustos de validação."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo foi Rejeitado porque, embora aborde inteligências múltiplas e jogos educacionais, trata-se de um capítulo de livro (book-chapter), violando o critério I03, além de apresentar uma proposta teórica/conceitual de intervenção sem validação empírica prática (violando E03).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I03; Violou critério exclusivo E02; Violou critério exclusivo E03"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I03; Violou critério exclusivo E02; Violou critério exclusivo E03 — O artigo foi Rejeitado porque, embora aborde inteligências múltiplas e jogos educacionais, trata-se de um capítulo de livro (book-chapter), violando o critério I03, além de apresentar uma proposta teórica/conceitual de intervenção sem validação empírica prática (violando E03).",
+    "avaliadoEm": "2026-11-16T23:46:46.609Z"
+  },
+  "DOI:10.1016/j.phpro.2012.05.280": {
+    "idCandidato": "SNOW-0034",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The Study on the Effect of Educational Games for the Development of Students’ Logic-Mathematics of Multiple Intelligence",
+      "ano_publicacao": 2012,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2012 está dentro do intervalo entre 2000 e 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Physics Procedia)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo aborda o uso de jogos educacionais e jogos de computador (computer games) como ambiente digital de aprendizagem.",
+          "evidencia": "Taking logic-mathematics intelligence for example. Also, we discuss the strategies of using educational games to improve students’ intelligence. In a word, we can use the computer games to develop the students’ multi-intelligence."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Aborda a Teoria das Inteligências Múltiplas de Gardner, focando na inteligência lógico-matemática e analisando a relação com jogos educacionais.",
+          "evidencia": "expound the theory of the educational games and multiple intelligence and analyze the relationship between them. Then, further, we elaborate educational games’ effect on the development of students’ multiple intelligence..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário focado na análise da relação entre jogos educacionais e inteligências múltiplas, e não de uma revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico revisado por pares (Physics Procedia)."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta discussão e elaboração sobre o efeito e estratégias de jogos educacionais no desenvolvimento da inteligência lógico-matemática."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga a relação entre jogos educacionais (ambiente digital) e a Teoria das Inteligências Múltiplas, atendendo aos critérios fundamentais da RSL.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga a relação entre jogos educacionais (ambiente digital) e a Teoria das Inteligências Múltiplas, atendendo aos critérios fundamentais da RSL.",
+    "avaliadoEm": "2026-11-16T23:46:49.896Z"
+  },
+  "TIT:the influence of multiple intelligence theory on web based learning": {
+    "idCandidato": "SNOW-0036",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The Influence of Multiple Intelligence Theory on Web-Based Learning",
+      "ano_publicacao": 2009,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação (2009) está dentro do intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado como artigo (article)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo aborda o aprendizado baseado na web e educação online (online education, web-based learning).",
+          "evidencia": "The Influence of Multiple Intelligence Theory on Web-Based Learning / online education"
+        },
+        "I05": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O artigo é uma revisão teórica sobre a teoria das inteligências múltiplas na educação online, sem apresentar coleta ou análise de dados empíricos.",
+          "evidencia": "This article will review the relationship between multiple intelligences and online education."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um artigo teórico de revisão de literatura/conceitual, mas não uma Revisão Sistemática da Literatura (RSL) formal."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em veículo científico."
+        },
+        "E03": {
+          "atende": true,
+          "evidencia": "O resumo indica que é um estudo puramente conceitual/teórico ('This article will review the relationship...') sem validação empírica ou coleta de dados primários."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal."
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado pois, embora relacione a Teoria das Inteligências Múltiplas a um ambiente digital de aprendizagem (web-based learning), trata-se de um estudo puramente teórico e de revisão conceitual que não apresenta validação empírica ou dados práticos (violando o critério E03).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03 — O artigo foi rejeitado pois, embora relacione a Teoria das Inteligências Múltiplas a um ambiente digital de aprendizagem (web-based learning), trata-se de um estudo puramente teórico e de revisão conceitual que não apresenta validação empírica ou dados práticos (violando o critério E03).",
+    "avaliadoEm": "2026-11-16T23:46:57.654Z"
+  },
+  "DOI:10.5944/eeii.45776": {
+    "idCandidato": "SNOW-0109",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Análisis del nivel de destrezas en servicio al cliente: aplicado a los estudiantes de la titulación de turismo.",
+      "ano_publicacao": 2025,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 está dentro da faixa de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado na REVISTA ESTUDIOS INSTITUCIONALES (periódico)."
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo menciona coleta de dados por instrumento em linha (online), mas não aborda um ambiente digital educacional interativo, AVA, jogo ou sistema tutor voltado para a aprendizagem da TIM.",
+          "evidencia": "El instrumento de recolección de datos es en línea..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo menciona fundamentar-se na teoria das inteligências múltiplas, mas o foco empírico recai estritamente sobre destrezas de atendimento ao cliente em turismo, sem análise aprofundada ou mapeamento das dimensões da TIM.",
+          "evidencia": "...se fundamenta en las teorías de inteligencias múltiples y de aprendizaje."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário empírico."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Possui validação empírica e coleta de dados com 258 estudantes."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, embora mencione a Teoria das Inteligências Múltiplas e utilize um questionário online, o estudo foca em avaliar destrezas de serviço ao cliente no turismo e não investiga o uso de um ambiente digital educacional para a aprendizagem baseada na TIM.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim) — O artigo foi rejeitado porque, embora mencione a Teoria das Inteligências Múltiplas e utilize um questionário online, o estudo foca em avaliar destrezas de serviço ao cliente no turismo e não investiga o uso de um ambiente digital educacional para a aprendizagem baseada na TIM.",
+    "avaliadoEm": "2026-11-16T23:47:01.372Z"
+  },
+  "DOI:10.22492/issn.2758-0962.2025.7": {
+    "idCandidato": "SNOW-0115",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Development of a Mobile Application for Assessing Multiple Intelligences in Primary School Students",
+      "ano_publicacao": 2025,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Anais de Conferência",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 está dentro do intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Trabalho redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em anais de conferência (conference-paper)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo desenvolveu e avaliou um aplicativo móvel educacional voltado para a avaliação de perfis.",
+          "evidencia": "development of an Android-based mobile application designed to assess multiple intelligences in primary school students"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Aplica diretamente a Teoria das Inteligências Múltiplas de Gardner em um estudo empírico com coleta de dados de professores e pais.",
+          "evidencia": "Grounded in Howard Gardner's theory of multiple intelligences, the application enables both teachers and parents to observe and rate children's behaviors across eight intelligence domains."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com desenvolvimento de ferramenta e coleta de dados empíricos, não uma revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em anais de conferência com revisão por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica, testes com participantes (145 professores e 77 pais) e análise psicométrica."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é altamente promissor para leitura integral por apresentar o desenvolvimento e validação empírica de um aplicativo móvel baseado explicitamente na Teoria das Inteligências Múltiplas de Howard Gardner em um contexto educacional.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é altamente promissor para leitura integral por apresentar o desenvolvimento e validação empírica de um aplicativo móvel baseado explicitamente na Teoria das Inteligências Múltiplas de Howard Gardner em um contexto educacional.",
+    "avaliadoEm": "2026-11-16T23:47:14.664Z"
+  },
+  "DOI:10.18273/revdu.v26n1-2025006": {
+    "idCandidato": "SNOW-0129",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Estudio cuasiexperimental del efecto de herramientas tecnológicas en la realización de actividades asociadas a inteligencias múltiples en dos establecimientos educativos en Chile",
+      "ano_publicacao": 2025,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 está dentro da faixa de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Revista Docencia Universitaria)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo integra ferramentas tecnológicas e TIC em atividades educacionais de inglês comparando contextos.",
+          "evidencia": "analizó el efecto del uso de herramientas tecnológicas en el desarrollo de actividades... con y sin TIC."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Utiliza o teste de Gardner para identificar inteligências predominantes e avalia o impacto com pré-teste e pós-teste.",
+          "evidencia": "Mediante la aplicación del test de Gardner se identificaron las inteligencias predominantes... análisis inferencial confirmó diferencias estadísticamente significativas."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com delineamento quase-experimental."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e quantitativa com pré-teste, pós-teste e análise inferencial."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, artigo não retraído."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por se tratar de um estudo quase-experimental primário publicado em 2025 que investiga o impacto de ferramentas tecnológicas na aprendizagem associada à Teoria das Inteligências Múltiplas de Gardner.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por se tratar de um estudo quase-experimental primário publicado em 2025 que investiga o impacto de ferramentas tecnológicas na aprendizagem associada à Teoria das Inteligências Múltiplas de Gardner.",
+    "avaliadoEm": "2026-11-16T23:47:17.903Z"
+  },
+  "DOI:10.37251/jee.v6i4.1917": {
+    "idCandidato": "SNOW-0138",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Innovative Assessment of Multiple Intelligences through Educational Games in Early Childhood Education",
+      "ano_publicacao": 2025,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 está dentro do intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Trabalho redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico Journal Evaluation in Education (JEE)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo investiga o uso de jogos educativos (edugames) integrados ao currículo na educação infantil.",
+          "evidencia": "This research aims to provide insights into how edugames can assess children's cognitive abilities... classroom observations of students using the games"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Realiza análise qualitativa e estudo de caso avaliando domínios de inteligência múltiplos de Gardner através de dados empíricos.",
+          "evidencia": "assess children’s cognitive abilities across various intelligence domains such as logical-mathematical, spatial, linguistic, interpersonal, and bodily-kinesthetic"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com desenho de pesquisa qualitativa e abordagem de estudo de caso."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica por meio de entrevistas, observações de sala de aula e análise documental."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica a aplicação de jogos educativos digitais na avaliação da Teoria das Inteligências Múltiplas na educação infantil, atendendo a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica a aplicação de jogos educativos digitais na avaliação da Teoria das Inteligências Múltiplas na educação infantil, atendendo a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+    "avaliadoEm": "2026-11-16T23:47:27.215Z"
+  },
+  "TIT:la tecnologia educativa en el desarrollo de las inteligencias multiples educational": {
+    "idCandidato": "SNOW-0142",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "LA TECNOLOGÍA EDUCATIVA EN EL DESARROLLO DE LAS INTELIGENCIAS MULTIPLES EDUCATIONAL",
+      "ano_publicacao": 2025,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 está dentro do intervalo 2000-2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado como artigo (article)"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O resumo menciona a tecnologia educativa de forma genérica e teórica, sem especificar a utilização de um ambiente digital educacional concreto.",
+          "evidencia": "entre los que se encuentra la tecnología educativa. La tecnología educativa aporta un conjunto de herramientas..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Aborda a Teoria das Inteligências Múltiplas de Gardner e propõe valorar sua importância, mas carece de dados empíricos detalhados no resumo.",
+          "evidencia": "la teoría de las inteligencias múltiples de Gardner aporta nuevas oportunidades al contexto educativo."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com objetivo de pesquisa próprio"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico"
+        },
+        "E03": {
+          "atende": true,
+          "evidencia": "O estudo possui caráter eminentemente teórico/reflexivo ('valorar la importancia de la tecnología educativa') sem descrever testes práticos ou coleta de dados empíricos no resumo."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal"
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado por possuir caráter puramente teórico e conceitual sem validação empírica clara (E03), além de não detalhar um ambiente digital educacional específico (I04).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Violou critério exclusivo E03"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Violou critério exclusivo E03 — O artigo foi rejeitado por possuir caráter puramente teórico e conceitual sem validação empírica clara (E03), além de não detalhar um ambiente digital educacional específico (I04).",
+    "avaliadoEm": "2026-11-16T23:47:30.611Z"
+  },
+  "DOI:10.15869/itobiad.1574248": {
+    "idCandidato": "SNOW-0163",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The Effect of Artificial Intelligence-Based E-Learning Environment on Students' Attitudes Towards Science Course",
+      "ano_publicacao": 2025,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2025 atende ao intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico 'İnsan ve Toplum Bilimleri Araştırmaları Dergisi'."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo utiliza um ambiente virtual de aprendizagem baseado em inteligência artificial e uma plataforma web interativa para o ensino.",
+          "evidencia": "The website created for the study first identified the dominant intelligence types of experimental group students. They then received training on the 'Matter and Change' unit in an e-learning environment tailored to their intelligence types."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Aplica a Teoria das Inteligências Múltiplas com identificação de perfis por IA e coleta dados quantitativos e qualitativos sobre a intervenção.",
+          "evidencia": "This study aims to examine the effects of e-learning environments prepared according to multiple intelligence fields determined by artificial intelligence in science teaching..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário empírico com método misto (experimental e controle)."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Estudo empírico com coleta de dados reais (quantitativos e qualitativos) com 130 estudantes."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a aplicação da Teoria das Inteligências Múltiplas integrada a um ambiente de e-learning baseado em inteligência artificial com alunos do ensino fundamental.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a aplicação da Teoria das Inteligências Múltiplas integrada a um ambiente de e-learning baseado em inteligência artificial com alunos do ensino fundamental.",
+    "avaliadoEm": "2026-11-16T23:47:33.921Z"
+  },
+  "DOI:10.31948/ru.v43i2.4370": {
+    "idCandidato": "SNOW-0172",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+      "ano_publicacao": 2025,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2025 (dentro do período 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma espanhol identificado nos metadados e no resumo"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado na Revista UNIMAR (periódico científico)"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo aborda o uso de tecnologias de informação e comunicação em ambientes de aprendizagem, embora a infraestrutura digital seja descrita como escassa.",
+          "evidencia": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en los ambientes de aprendizaje"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo investiga empiricamente a relação entre o uso de TIC e o desenvolvimento de inteligências múltiplas na formação docente através de uma abordagem qualitativa.",
+          "evidencia": "caracterizar el uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Estudo primário com pesquisa de campo empírica (investigação-ação com professores e estudantes)"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico científico revisado por pares"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica com coleta de dados (pesquisa qualitativa, aplicação de enquete e rejilla)"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração"
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por ser um estudo primário empírico que aborda a intersecção entre tecnologias da informação e a Teoria das Inteligências Múltiplas no contexto da formação docente.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por ser um estudo primário empírico que aborda a intersecção entre tecnologias da informação e a Teoria das Inteligências Múltiplas no contexto da formação docente.",
+    "avaliadoEm": "2026-11-16T23:47:54.613Z"
+  },
+  "DOI:10.22463/17948231.4703": {
+    "idCandidato": "SNOW-0210",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Explorando la Relación entre Inteligencias Múltiples y el Rendimiento Académico en Matemáticas: Un Estudio desde la Educación Integral",
+      "ano_publicacao": 2024,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2024 (dentro do período 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma espanhol"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Eco Matemático)"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo foi realizado em sala de aula tradicional (educação integral presencial), apenas sugerindo ao final o uso de tecnologias educativas, sem utilizar um ambiente digital educacional durante a pesquisa.",
+          "evidencia": "Igualmente se sugiere incorporar las tecnologías educativas que induzcan la inteligencia lógico-matemática y espacial..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Aplica questionário baseado nas oito inteligências múltiples de Howard Gardner e realiza análise quantitativa com 573 estudantes para correlacioná-las com o rendimento acadêmico.",
+          "evidencia": "se aplicó un cuestionario basado en las ocho inteligencias múltiples de Howard Gardner... revelo en los análisis de correspondencia múltiples y correlación bivariada"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Estudo primário com coleta de dados empíricos"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo de periódico científico"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e análise quantitativa com 573 estudantes"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal"
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, embora analise empiricamente a Teoria das Inteligências Múltiplas de Gardner (I05), o estudo foi conduzido em contexto de ensino tradicional/presencial sem a utilização efetiva de um ambiente digital educacional (I04), apenas citando tecnologias como recomendação futura.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim) — O artigo foi rejeitado porque, embora analise empiricamente a Teoria das Inteligências Múltiplas de Gardner (I05), o estudo foi conduzido em contexto de ensino tradicional/presencial sem a utilização efetiva de um ambiente digital educacional (I04), apenas citando tecnologias como recomendação futura.",
+    "avaliadoEm": "2026-11-16T23:47:58.133Z"
+  },
+  "DOI:10.24193/ed21.2022.23.14": {
+    "idCandidato": "SNOW-0349",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The parents' Opinions regarding the Usefulness of Establishing the Configuration of the Profile of Intelligence of the Pupils, Using a Digital Application based on the Content of the Theory of Multiple Intelligences",
+      "ano_publicacao": 2022,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2022 (dentro do intervalo 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma do texto: Inglês (en)"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico Educatia 21"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo utiliza um questionário online e uma aplicação digital voltada para a descoberta do perfil de inteligência.",
+          "evidencia": "Using a digital application based on the content of the Theory of Multiple Intelligences; online survey; online questionnaire"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Investiga empiricamente, por meio de pesquisa com 507 pais, a percepção e o uso da Teoria das Inteligências Múltiplas aplicada via ferramenta digital.",
+          "evidencia": "Digital application based on the content of the Theory of Multiple Intelligences, developed by Howard Gardner; 507 parents"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos (survey com 507 pais)."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico científico."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Estudo apresenta validação empírica e coleta de dados com questionário online."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga empiricamente a opinião dos pais sobre o uso de uma aplicação digital baseada na Teoria das Inteligências Múltiplas de Howard Gardner, atendendo a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga empiricamente a opinião dos pais sobre o uso de uma aplicação digital baseada na Teoria das Inteligências Múltiplas de Howard Gardner, atendendo a todos os critérios de inclusão sem incorrer em critérios de exclusão.",
+    "avaliadoEm": "2026-11-16T23:48:01.501Z"
+  },
+  "DOI:10.29333/ejmste/9698": {
+    "idCandidato": "SNOW-0385",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Enhancing the Achievement in Physics’ Motion Concept through Online Multiple Intelligence Learning Approach",
+      "ano_publicacao": 2021,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2021 está dentro do intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico Eurasia Journal of Mathematics Science and Technology Education."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo aborda um ambiente de aprendizagem online (online learning environment) para entrega de conceitos de física.",
+          "evidencia": "The complexity of physics concepts in online learning environment probably will only benefit certain group of students."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Utiliza abordagem baseada em inteligências múltiplas com aplicação de teste específico e análise estatística (ANOVA e testes não paramétricos) correlacionando desempenho em física com as dimensões da TIM.",
+          "evidencia": "The purposed of research was to investigate the effect of online multiple intelligence-based learning on achievement in physics’ motion concept... data were obtained from Multiple Intelligence Test and Physics Force and Motion Concept Test."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário empírico com pré-teste e pós-teste, e não de uma revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e coleta de dados com 30 estudantes."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a aplicação da Teoria das Inteligências Múltiplas em um ambiente de aprendizagem online de física, avaliando o desempenho dos estudantes com testes e análises estatísticas.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a aplicação da Teoria das Inteligências Múltiplas em um ambiente de aprendizagem online de física, avaliando o desempenho dos estudantes com testes e análises estatísticas.",
+    "avaliadoEm": "2026-11-16T23:48:10.217Z"
+  },
+  "DOI:10.1080/10494820.2020.1761835": {
+    "idCandidato": "SNOW-0430",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Collaborative activities recommendation based on students’ collaborative learning styles using ANN and WSM",
+      "ano_publicacao": 2020,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2020 está dentro do intervalo de 2000 a 2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico 'Interactive Learning Environments'"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo desenvolveu um sistema tutor inteligente ('intelligent tutoring system') para a linguagem de programação Java, configurando um ambiente digital educacional.",
+          "evidencia": "As a testbed for our research, we have developed an intelligent tutoring system for the programming language 'Java'."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo utiliza o modelo de Gardner e Korth para identificar dimensões de estilos de aprendizagem associadas à Teoria das Inteligências Múltiplas, aplicando técnicas de inteligência artificial (ANN e WSM) com avaliação empírica.",
+          "evidencia": "In our approach, the Gardner and Korth framework is employed to identify the dimensions of the learners’ collaborative learning styles... evaluated using an established framework and the statistical hypothesis test."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com desenvolvimento de sistema e avaliação empírica"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em periódico científico"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "O estudo apresenta implementação prática e avaliação estatística"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retração"
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois apresenta a implementação de um sistema tutor inteligente que integra dimensões baseadas na Teoria das Inteligências Múltiplas de Gardner por meio de redes neurais e avaliação empírica em ambiente digital.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois apresenta a implementação de um sistema tutor inteligente que integra dimensões baseadas na Teoria das Inteligências Múltiplas de Gardner por meio de redes neurais e avaliação empírica em ambiente digital.",
+    "avaliadoEm": "2026-11-16T23:48:13.175Z"
+  },
+  "DOI:10.3390/app10051796": {
+    "idCandidato": "SNOW-0442",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Emotional Training and Modification of Disruptive Behaviors through Computer-Game-Based Music Therapy in Secondary Education",
+      "ano_publicacao": 2020,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2020 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico Applied Sciences."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo utiliza um videogame musical educacional (Musichao) como intervenção.",
+          "evidencia": "music videogame Musichao"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo avalia e analisa dados empíricos de pré e pós-teste relacionados ao desenvolvimento de inteligências múltiplas e inteligência emocional.",
+          "evidencia": "development of multiple intelligences and in self-motivation, self-awareness..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com aplicação empírica e testes."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em periódico científico (Applied Sciences)."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e coleta de dados com estudantes."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a Teoria das Inteligências Múltiplas com o uso de um videogame educacional (Musichao) em ambiente escolar.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por investigar empiricamente a Teoria das Inteligências Múltiplas com o uso de um videogame educacional (Musichao) em ambiente escolar.",
+    "avaliadoEm": "2026-11-16T23:48:22.856Z"
+  },
+  "DOI:10.23857/dc.v6i3.1271": {
+    "idCandidato": "SNOW-0448",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Flipped classroom con PowToon para desarrollar inteligencias múltiples",
+      "ano_publicacao": 2020,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2020 atende ao intervalo entre 2000 e 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico 'Dominio de las Ciencias'."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Utiliza a ferramenta digital PowToon e a metodologia de sala de aula invertida (virtualización) para apoiar o processo educacional.",
+          "evidencia": "La herramienta Powtoon será el interfaz que permita potencializar la ilustración de diferentes escenarios... uso de la herramienta digital PowToon."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Aborda diretamente a Teoria das Inteligências Múltiplas de Howard Gardner aplicada ao contexto educacional com o uso de tecnologias.",
+          "evidencia": "Gracias a la teoría de las inteligencias múltiples de Howard Gardner... se abordan cada una de las inteligencias."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário abordando a aplicação prática e pedagógica de ferramentas digitais e a TIM."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta proposta de uso de ferramenta digital (PowToon) em ambiente educacional."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, artigo não retraído."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral, pois combina o uso de uma ferramenta digital e sala de aula invertida com a Teoria das Inteligências Múltiplas de Gardner em um contexto educacional.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral, pois combina o uso de uma ferramenta digital e sala de aula invertida com a Teoria das Inteligências Múltiplas de Gardner em um contexto educacional.",
+    "avaliadoEm": "2026-11-16T23:48:26.147Z"
+  },
+  "DOI:10.21608/jrciet.2020.67947": {
+    "idCandidato": "SNOW-0482",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The Effect of Using a Program Based on Multiple Intelligences Theory in Teaching Geometry on Developing Preparatory Stage Pupils’ Habits of Mind",
+      "ano_publicacao": 2020,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2020 (dentro do intervalo 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma inglês identificado nos metadados"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Journal of Research in Curriculum Instruction and Educational Technology)"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo utilizou um programa baseado em ensino tradicional com guias do professor e livros de atividades em sala de aula física, sem o uso de ambiente digital educacional.",
+          "evidencia": "The program included a teacher’s guide and a pupil’s activity book in a school classroom setting."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo investiga de forma empírica e experimental a Teoria das Inteligências Múltiplas no ensino de geometria com grupos controle e experimental.",
+          "evidencia": "The aim of this research was to identify the effect of using a program in teaching Geometry based on the theory of multiple intelligences..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos e grupos experimental/controle"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico científico"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica com amostra de 72 alunas e aplicação prática"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração"
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, embora aborde empiricamente a Teoria das Inteligências Múltiplas, o programa educacional aplicado ocorreu em ambiente presencial tradicional utilizando materiais impressos (guia do professor e livro de atividades), falhando no critério de utilização de ambiente digital educacional (I04).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim) — O artigo foi rejeitado porque, embora aborde empiricamente a Teoria das Inteligências Múltiplas, o programa educacional aplicado ocorreu em ambiente presencial tradicional utilizando materiais impressos (guia do professor e livro de atividades), falhando no critério de utilização de ambiente digital educacional (I04).",
+    "avaliadoEm": "2026-11-16T23:48:42.100Z"
+  },
+  "DOI:10.4018/978-1-7998-0249-5.ch008": {
+    "idCandidato": "SNOW-0514",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Geolocation for the Improvement of Spatial and Naturalist Intelligence in Primary Education",
+      "ano_publicacao": 2019,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Outro",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2019 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": false,
+          "evidencia": "Publicado como book-chapter (capítulo de livro), o que não se enquadra estritamente em periódicos científicos ou anais de conferências."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo avalia aplicativos móveis de geolocalização utilizados como tecnologia educacional digital.",
+          "evidencia": "this mobile technology offers new opportunities... an analysis of several geolocation applications (N=20) is carried out"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Analisa o potencial de aplicativos de geolocalização para desenvolver especificamente inteligências espaciais e naturalistas da TIM através de um instrumento de análise.",
+          "evidencia": "linked to multiple intelligences, in particular, to the spatial and naturalistic intelligences... analysis instrument is proposed consisting of 15 indicators grouped into three dimensions"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Estudo primário que conduz uma análise empírica com 20 aplicativos utilizando estudo de caso."
+        },
+        "E02": {
+          "atende": true,
+          "evidencia": "O tipo de publicação é book-chapter (capítulo de livro), o que atende ao critério de exclusão E02."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação prática por meio de estudo de caso com análise de 20 aplicativos."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo aborda o uso de tecnologias móveis e geolocalização alinhadas à Teoria das Inteligências Múltiplas, mas foi Rejeitado por se tratar de um capítulo de livro (book-chapter), violando o critério de inclusão de veículo (I03) e o critério de exclusão de tipo de publicação (E02).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I03; Violou critério exclusivo E02"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I03; Violou critério exclusivo E02 — O artigo aborda o uso de tecnologias móveis e geolocalização alinhadas à Teoria das Inteligências Múltiplas, mas foi Rejeitado por se tratar de um capítulo de livro (book-chapter), violando o critério de inclusão de veículo (I03) e o critério de exclusão de tipo de publicação (E02).",
+    "avaliadoEm": "2026-11-16T23:48:51.940Z"
+  },
+  "DOI:10.19044/ejes.v6no1a4": {
+    "idCandidato": "SNOW-0528",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Motivation in Learning English Language: a case Study at Vietnam National University, Hanoi",
+      "ano_publicacao": 2019,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2019"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma: inglês"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no European Journal of Educational Sciences (periódico científico)"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo investiga a motivação na aprendizagem de inglês em ambiente presencial universitário tradicional, sem menção a um ambiente digital educacional.",
+          "evidencia": "The participants in this study includes 371 first and second-year students of Vietnam National University, Hanoi -University of Engineering and Technology (VNU-UET)."
+        },
+        "I05": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O artigo faz uso do Attitude/Motivation Test Battery (AMTB) de Robert Gardner (estudos de motivação em línguas), e não da Teoria das Inteligências Múltiplas (TIM) de Howard Gardner.",
+          "evidencia": "The instrument of the study was adopted from Gardner's Attitude/Motivation Test Battery (AMTB)."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com coleta de dados empíricos."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta coleta e análise de dados empíricos (embora fora do escopo temático)."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal."
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque não aborda a Teoria das Inteligências Múltiplas de Howard Gardner (utiliza o modelo AMTB de Robert Gardner para motivação) e não se passa em um ambiente digital educacional, tratando de um estudo de caso presencial sobre motivação na aprendizagem de inglês.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim) — O artigo foi rejeitado porque não aborda a Teoria das Inteligências Múltiplas de Howard Gardner (utiliza o modelo AMTB de Robert Gardner para motivação) e não se passa em um ambiente digital educacional, tratando de um estudo de caso presencial sobre motivação na aprendizagem de inglês.",
+    "avaliadoEm": "2026-11-16T23:48:55.376Z"
+  },
+  "DOI:10.4314/jfas.v9i5s.69": {
+    "idCandidato": "SNOW-0591",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "The development of assistive courseware for young low vision learners based on multiple intelligence theory",
+      "ano_publicacao": 2018,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2018 (dentro do intervalo 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma: Inglês (en)"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Veículo: Journal of Fundamental and Applied Sciences (artigo de periódico)"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo desenvolve um software educacional interativo voltado para tecnologia assistiva (Assistive Courseware - AC4LV).",
+          "evidencia": "development of Assistive Courseware (AC) which specifically designed catering to the needs of low vision learners"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Utiliza a Teoria das Inteligências Múltiplas como diretriz para a concepção e desenvolvimento do curso assistivo digital.",
+          "evidencia": "The AC was developed by utilizing Multiple Intelligence (MI) theory as guidance."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário relatando o desenvolvimento de um software."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta a implementação prática de um curso assistivo digital baseado na TIM."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação: Normal (sem registro de retratação)."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois descreve o desenvolvimento de um ambiente digital educacional (courseware assistivo) fundamentado explicitamente na Teoria das Inteligências Múltiplas de Gardner.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois descreve o desenvolvimento de um ambiente digital educacional (courseware assistivo) fundamentado explicitamente na Teoria das Inteligências Múltiplas de Gardner.",
+    "avaliadoEm": "2026-11-16T23:48:58.684Z"
+  },
+  "DOI:10.5753/desafie.2016.9166": {
+    "idCandidato": "SNOW-0646",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Desafios na construção de um ambiente adaptativo baseado em Inteligências Múltiplas com apoio de gamificação",
+      "ano_publicacao": 2016,
+      "idioma": "Português",
+      "tipo_publicacao": "Anais de Conferência",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2016 está entre 2000 e 2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em português"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado como anais de conferência (conference-paper)"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Excelente",
+          "justificativa_nivel": "O estudo aborda o desenvolvimento de um ambiente virtual de aprendizagem adaptativo integrado com gamificação para Educação a Distância.",
+          "evidencia": "trabalho apresenta uma proposta de um ambiente baseado em Inteligências Múltiplas para a adaptação do conteúdo e formação do modelo do estudante. Um módulo de gamificação se faz necessário..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O artigo propõe a modelagem automática do estudante e adaptação de conteúdos com base na Teoria das Inteligências Múltiplas de Gardner.",
+          "evidencia": "ambiente baseado em Inteligências Múltiplas para a adaptação do conteúdo e formação do modelo do estudante"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário apresentando uma proposta de ambiente adaptativo"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em anais de conferência revisados por pares"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta proposta de arquitetura/sistema computacional educacional"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração"
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por propor um ambiente digital adaptativo de EAD baseado em Inteligências Múltiplas e gamificação, atendendo a todos os critérios de inclusão.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por propor um ambiente digital adaptativo de EAD baseado em Inteligências Múltiplas e gamificação, atendendo a todos os critérios de inclusão.",
+    "avaliadoEm": "2026-11-16T23:49:13.110Z"
+  },
+  "TIT:mediaciones pedagogicas para el desarrollo de las inteligencias multiples en educacion superior": {
+    "idCandidato": "SNOW-0657",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "MEDIACIONES PEDAGÓGICAS PARA EL DESARROLLO DE LAS INTELIGENCIAS MÚLTIPLES EN EDUCACIÓN SUPERIOR",
+      "ano_publicacao": 2016,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2016 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Revista Pertinencia Académica)."
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O resumo menciona o uso genérico de meios de comunicação e tecnologia, mas trata-se de uma discussão conceitual/pedagógica geral e não de um ambiente digital educacional específico implementado.",
+          "evidencia": "la utilización de diferentes medios de comunicación y tecnología, como soporte de los objetivos de formación"
+        },
+        "I05": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "Aborda a teoria das inteligências múltiplas de forma estritamente teórica e conceitual, sem apresentar coleta de dados empíricos, aplicação prática ou análise de dados relacionada à TIM.",
+          "evidencia": "favoreciendo el desarrollo de las inteligencias múltiples... Las mediaciones pedagógicas se sustentan en el concepto de acción mediada"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Não é um estudo secundário (revisão de literatura)."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico."
+        },
+        "E03": {
+          "atende": true,
+          "evidencia": "Estudo puramente teórico ou conceitual sobre mediações pedagógicas e inteligências múltiplas, sem validação empírica ou coleta de dados."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal."
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, apesar de abordar a Teoria das Inteligências Múltiplas, trata-se de um ensaio puramente teórico/conceitual sobre mediações pedagógicas, sem especificar um ambiente digital educacional (I04) e sem apresentar dados empíricos ou validação prática (I03/E03).",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03 — O artigo foi rejeitado porque, apesar de abordar a Teoria das Inteligências Múltiplas, trata-se de um ensaio puramente teórico/conceitual sobre mediações pedagógicas, sem especificar um ambiente digital educacional (I04) e sem apresentar dados empíricos ou validação prática (I03/E03).",
+    "avaliadoEm": "2026-11-16T23:49:39.885Z"
+  },
+  "DOI:10.7763/ijiee.2013.v3.391": {
+    "idCandidato": "SNOW-0751",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "A Conceptual Framework of Synthesize on an Adaptive e-Learning Guidance System Base on Multiple Intelligence",
+      "ano_publicacao": 2013,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2013 está dentro do intervalo de 2000 a 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico International Journal of Information and Electronics Engineering."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo propõe um sistema adaptativo de recomendação em e-learning e um modelo conceitual integrando um módulo LMS e módulo adaptativo.",
+          "evidencia": "The goal of this research is to synthesize an adaptive e-learning recommendation system based on Multiple Intelligence... The conceptual model consists of five modules... presentation of the LMS module. The fourth, presentation of the Adaptive module."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo aborda explicitamente a Teoria das Inteligências Múltiplas de Gardner combinada com análise de mineração de dados para perfis de aprendizado.",
+          "evidencia": "The goal of this research is to synthesize an adaptive e-learning recommendation system based on Multiple Intelligence and learner profiles using data mining analysis."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário propondo um novo framework conceitual e sistema, não sendo uma revisão de literatura."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Embora apresente um modelo conceitual, propõe uma arquitetura de sistema computacional aplicada a e-learning."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por propor um framework conceitual de sistema adaptativo de e-learning baseado nas Inteligências Múltiplas e mineração de dados.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por propor um framework conceitual de sistema adaptativo de e-learning baseado nas Inteligências Múltiplas e mineração de dados.",
+    "avaliadoEm": "2026-11-16T23:50:02.065Z"
+  },
+  "DOI:10.4018/ijitwe.2013070102": {
+    "idCandidato": "SNOW-0762",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Combining Expert Systems and Multiple Intelligences in an Adaptive and Intelligent Tutoring System",
+      "ano_publicacao": 2013,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2013 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico International Journal of Information Technology and Web Engineering."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo descreve um sistema tutor inteligente adaptativo (AITS) e hipermídia adaptativa voltados para o aprendizado.",
+          "evidencia": "This paper describes an adaptive and intelligent tutoring system (AITS) based on multiple intelligences and expert system."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Aborda explicitamente a Teoria das Inteligências Múltiplas e sua aplicação na adaptação do conteúdo para as habilidades intelectuais do aprendiz.",
+          "evidencia": "This paper describes an adaptive and intelligent tutoring system (AITS) based on multiple intelligences and expert system."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário propondo um sistema e arquitetura, não uma revisão secundária."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta proposta de sistema e modelagem computacional adaptativa baseada em inteligências múltiplas."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicações de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por propor um sistema tutor inteligente adaptativo baseado na Teoria das Inteligências Múltiplas de Gardner, atendendo plenamente aos critérios de inclusão.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por propor um sistema tutor inteligente adaptativo baseado na Teoria das Inteligências Múltiplas de Gardner, atendendo plenamente aos critérios de inclusão.",
+    "avaliadoEm": "2026-11-16T23:50:12.536Z"
+  },
+  "TIT:multiple intelligences theory and iranian textbooks an analysis": {
+    "idCandidato": "SNOW-0831",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Multiple Intelligences Theory and Iranian Textbooks: An Analysis.",
+      "ano_publicacao": 2012,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2012 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado no periódico Journal of Pan-Pacific Association of Applied Linguistics."
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo analisa livros didáticos impressos tradicionais (ELT textbooks), sem envolver nenhum ambiente digital educacional.",
+          "evidencia": "The purpose of this study is to investigate locally designed ELT textbooks in the light of multiple intelligences theory."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "Aplica uma lista de verificação (MI checklist) para analisar a presença de inteligências múltiplas nas atividades dos livros didáticos.",
+          "evidencia": "Three textbooks (grade 1.2.3) used in guidance school of Iranian educational system were analyzed using MI checklist developed by Botelho..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Estudo primário de análise de conteúdo de materiais didáticos."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico científico."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta análise empírica baseada em checklist de materiais didáticos."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem registro de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, embora analise a Teoria das Inteligências Múltiplas, ele foca em livros didáticos impressos tradicionais em vez de um ambiente digital educacional, falhando no critério I04.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim) — O artigo foi rejeitado porque, embora analise a Teoria das Inteligências Múltiplas, ele foca em livros didáticos impressos tradicionais em vez de um ambiente digital educacional, falhando no critério I04.",
+    "avaliadoEm": "2026-11-16T23:50:20.716Z"
+  },
+  "DOI:10.1109/iccsn.2011.6014048": {
+    "idCandidato": "SNOW-0881",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Study of the theory of multiple intelligences on fundamental computer education",
+      "ano_publicacao": 2011,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Anais de Conferência",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2011 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo escrito em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em anais de conferência (IEEE International Conference on Communication Software and Networks)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo aborda a educação fundamental em computação para cursos não focados em computação, aplicando novos modelos educacionais.",
+          "evidencia": "Teaching process of fundamental computer education in non-computer major in college"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Utiliza explicitamente a Teoria das Inteligências Múltiplas para propor novos modelos educacionais, comprovando sua eficácia por meio de resultados experimentais.",
+          "evidencia": "New models and ideas based on the theory of multiple intelligences are found... which are proved effective by the experimental results."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com resultados experimentais."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em anais de conferência revisada por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e resultados experimentais."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga a aplicação da Teoria das Inteligências Múltiplas no ensino de computação, apoiado por resultados experimentais comprovados.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga a aplicação da Teoria das Inteligências Múltiplas no ensino de computação, apoiado por resultados experimentais comprovados.",
+    "avaliadoEm": "2026-11-16T23:50:27.158Z"
+  },
+  "DOI:10.3200/ctch.56.2.78-84": {
+    "idCandidato": "SNOW-1007",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Tapping into Active Learning and Multiple Intelligences with Interactive Multimedia: A Low-Threshold Classroom Approach",
+      "ano_publicacao": 2008,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação de 2008 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (College Teaching)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O estudo aborda o uso de recursos audiovisuais/multimídia interativa básica e animações em Macromedia Flash criadas por instrutores.",
+          "evidencia": "Instructors... could just as easily learn to create simple pieces of interactive multimedia... Macromedia Flash animation projects can be used to increase student engagement"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O resumo menciona a aplicação da teoria das inteligências múltiplas no desenvolvimento de multimídia interativa para apelar aos perfis dos estudantes.",
+          "evidencia": "...that appeal to multiple intelligences and learning styles."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário propondo uma abordagem prática, não sendo uma revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em periódico revisado por pares (College Teaching)."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta uma proposta de abordagem em sala de aula com multimídia interativa."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para a leitura integral por discutir a integração da Teoria das Inteligências Múltiplas com recursos multimídia interativos em um contexto educacional.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para a leitura integral por discutir a integração da Teoria das Inteligências Múltiplas com recursos multimídia interativos em um contexto educacional.",
+    "avaliadoEm": "2026-11-16T23:50:33.182Z"
+  },
+  "DOI:10.28945/971": {
+    "idCandidato": "SNOW-1022",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "MILO – A Proposal of Multiple Intelligences Learning Objects",
+      "ano_publicacao": 2007,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2007 está entre 2000 e 2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Issues in Informing Science and Information Technology)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo aborda o desenvolvimento e proposta de objetos de aprendizagem adaptativos (learning objects) para o ensino do Teorema de Pitágoras.",
+          "evidencia": "This work presents an analysis of current instructional design and multiple intelligences theories in order to create learning objects that provide adaptive learning methods... a learning object about the Pythagorean Theorem."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Médio",
+          "justificativa_nivel": "O artigo integra a Teoria das Inteligências Múltiplas ao design instrucional de objetos de aprendizagem para criar métodos adaptativos.",
+          "evidencia": "This work presents an analysis of current instructional design and multiple intelligences theories in order to create learning objects that provide adaptive learning methods according to different students' characteristics."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário propondo uma nova abordagem e prova de conceito (proof of concept), não uma revisão sistemática."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo em periódico científico revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta implementação prática sob a forma de prova de conceito (proof of concept) de um objeto de aprendizagem."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral por propor objetos de aprendizagem baseados na Teoria das Inteligências Múltiplas com foco em adaptabilidade digital para o ensino de matemática.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral por propor objetos de aprendizagem baseados na Teoria das Inteligências Múltiplas com foco em adaptabilidade digital para o ensino de matemática.",
+    "avaliadoEm": "2026-11-16T23:50:45.107Z"
+  },
+  "TIT:dos decadas de inteligencias multiples implicaciones para la psicologia de la educacion": {
+    "idCandidato": "SNOW-1044",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Dos décadas de «inteligencias múltiples»: implicaciones para la psicología de la educación",
+      "ano_publicacao": 2006,
+      "idioma": "Espanhol",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação (2006) está entre 2000 e 2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em espanhol"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O resumo menciona brevemente aplicações genéricas à tecnologia, mas não descreve nenhum ambiente digital educacional específico (AVA, jogo, software tutor, etc.) implementado ou avaliado.",
+          "evidencia": "breve descripción de las aplicaciones de la teoría a la orientación, la tecnología y la educación especial"
+        },
+        "I05": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "Trata-se de um artigo de revisão teórica sobre os 20 anos da teoria de Gardner e suas implicações, sem apresentar extração ou análise de dados empíricos relacionados à TIM.",
+          "evidencia": "Se hace una revisión de la teoría de Gardner sobre las inteligencias múltiples cuando han pasado más de veinte años de su publicación"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": true,
+          "evidencia": "O resumo indica explicitamente que se trata de uma revisão teórica sobre a teoria ('Se hace una revisión de la teoría...')"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico"
+        },
+        "E03": {
+          "atende": true,
+          "evidencia": "Estudo puramente teórico ou conceitual de revisão, sem apresentação de validação empírica ou coleta de dados própria"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal"
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque é um estudo secundário de revisão teórica sobre os 20 anos da Teoria das Inteligências Múltiplas e não apresenta um estudo primário empírico em ambiente digital educacional.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E01; Violou critério exclusivo E03"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E01; Violou critério exclusivo E03 — O artigo foi rejeitado porque é um estudo secundário de revisão teórica sobre os 20 anos da Teoria das Inteligências Múltiplas e não apresenta um estudo primário empírico em ambiente digital educacional.",
+    "avaliadoEm": "2026-11-16T23:50:55.345Z"
+  },
+  "TIT:matching and mismatching learning characteristics with multiple intelligence based content": {
+    "idCandidato": "SNOW-1070",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+      "ano_publicacao": 2005,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação: 2005 (dentro do intervalo 2000-2025)"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Classificado como artigo (article)"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo utiliza o sistema adaptativo EDUCE, caracterizando um software educativo interativo e ambiente digital educacional.",
+          "evidencia": "EDUCE is one such system that addresses these challenges... This paper describes a research study, using EDUCE, that explores the effect of using different adaptive presentation strategies..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo analisa dados práticos de desempenho de aprendizagem correlacionando-os ao modelo de Inteligências Múltiplas de Gardner aplicado no sistema adaptativo.",
+          "evidencia": "...using Gardner's theory of Multiple Intelligences (MI) as the basis for dynamically modelling learning characteristics and for designing instructional material."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário empírico descrevendo uma pesquisa utilizando o sistema EDUCE."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e análise de desempenho de estudantes no uso do sistema."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indicação de retratação."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica o impacto do uso da Teoria das Inteligências Múltiplas de Gardner em um sistema educacional adaptativo digital (EDUCE), avaliando o desempenho dos alunos.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga de forma empírica o impacto do uso da Teoria das Inteligências Múltiplas de Gardner em um sistema educacional adaptativo digital (EDUCE), avaliando o desempenho dos alunos.",
+    "avaliadoEm": "2026-11-16T23:50:58.564Z"
+  },
+  "DOI:10.1007/978-3-540-30139-4_64": {
+    "idCandidato": "SNOW-1087",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+      "ano_publicacao": 2004,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Anais de Conferência",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2004 está dentro do intervalo 2000-2025."
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês."
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em Lecture notes in computer science (anais de conferência/capítulo de livro com revisão)."
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O título menciona explicitamente um Sistema Tutor Inteligente (Tutoring System) baseado em tecnologia.",
+          "evidencia": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O título indica predição e modelagem baseada na Teoria das Inteligências Múltiplas (Multiple Intelligence Based).",
+          "evidencia": "Multiple Intelligence Based Tutoring System"
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário de predição e sistema tutor, não uma revisão secundária."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado em anais de conferência/série acadêmica revisada por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "O título sugere implementação e predição em um sistema tutor (estudo empírico/computacional)."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois seu título indica claramente a aplicação da Teoria das Inteligências Múltiplas em um Sistema Tutor Inteligente com foco preditivo.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois seu título indica claramente a aplicação da Teoria das Inteligências Múltiplas em um Sistema Tutor Inteligente com foco preditivo.",
+    "avaliadoEm": "2026-11-16T23:51:06.269Z"
+  },
+  "DOI:10.2511/rpsd.27.4.227": {
+    "idCandidato": "SNOW-1111",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Instructional Strategies and Educational Outcomes for Students with Developmental Disabilities in Inclusive “Multiple Intelligences” and Typical Inclusive Classrooms",
+      "ano_publicacao": 2002,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano de publicação 2002 está dentro do intervalo 2000-2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Artigo redigido em inglês"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Publicado em periódico científico (Research and Practice for Persons with Severe Disabilities)"
+        },
+        "I04": {
+          "atende": false,
+          "nivel": "Ruim",
+          "justificativa_nivel": "O estudo foi realizado em salas de aula inclusivas presenciais tradicionais, utilizando software apenas como ferramenta de coleta/observação de dados (MS-CISSAR), e não como um ambiente digital educacional de aprendizagem para os alunos.",
+          "evidencia": "The purpose of this study was to examine the engaged behavior and social interactions of 10 students with developmental disabilities in two types of inclusive classrooms..."
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo analisa empiricamente a aplicação prática da Teoria das Inteligências Múltiplas (MI pedagogy) em salas de aula, coletando dados comportamentais e de interação.",
+          "evidencia": "Pedagogical practices based on Gardner's (1983) theory of multiple intelligences (MI) are often cited... The purpose of this study was to examine the engaged behavior and social interactions of 10 students..."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Estudo primário com coleta de dados observacionais"
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Artigo publicado em periódico revisado por pares"
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta validação empírica e coleta de dados observacionais"
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal"
+        }
+      },
+      "sintese_justificativa": "O artigo foi rejeitado porque, embora investigue empiricamente a Teoria das Inteligências Múltiplas, o contexto educacional é a sala de aula presencial tradicional (ensino físico), não constituindo um ambiente digital educacional de aprendizagem para os estudantes.",
+      "veredito": "Rejeitado",
+      "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+    },
+    "vereditoPreliminar": "Rejeitado",
+    "justificativa": "Não atendeu ao critério inclusivo I04 (Nível: Ruim) — O artigo foi rejeitado porque, embora investigue empiricamente a Teoria das Inteligências Múltiplas, o contexto educacional é a sala de aula presencial tradicional (ensino físico), não constituindo um ambiente digital educacional de aprendizagem para os estudantes.",
+    "avaliadoEm": "2026-11-16T23:51:10.507Z"
+  },
+  "TIT:applying multi intelligent adaptive hypermedia to online learning": {
+    "idCandidato": "SNOW-1204",
+    "metodoAvaliacao": "IA_LLM",
+    "provedorIa": "Gemini (gemini-3.5-flash-lite)",
+    "triagem": {
+      "titulo_identificado": "Applying Multi-Intelligent Adaptive Hypermedia to Online Learning",
+      "ano_publicacao": 2005,
+      "idioma": "Inglês",
+      "tipo_publicacao": "Periódico",
+      "criterios_inclusao": {
+        "I01": {
+          "atende": true,
+          "evidencia": "Ano estimado no intervalo entre 2000 e 2025"
+        },
+        "I02": {
+          "atende": true,
+          "evidencia": "Idioma inglês identificado no resumo e metadados"
+        },
+        "I03": {
+          "atende": true,
+          "evidencia": "Classificado como artigo de periódico"
+        },
+        "I04": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "O estudo desenvolve e avalia uma hipermídia adaptativa baseada na web para suporte ao aprendizado online.",
+          "evidencia": "combines adaptive hypermedia and asynchronous Web communication technologies... prototype adaptive hypermedia framework and learning modules"
+        },
+        "I05": {
+          "atende": true,
+          "nivel": "Bom",
+          "justificativa_nivel": "Aplica a Teoria das Inteligências Múltiplas para caracterizar alunos e personalizar a apresentação de conteúdos em ambiente online, com avaliação formativa envolvendo usuários.",
+          "evidencia": "combines... the cognitive Theory of Multiple Intelligences and educational methodologies to prototype and evaluate a novel approach to online learning through customized content presentation by characterizing learners in terms of their most developed intelligences."
+        }
+      },
+      "criterios_exclusao": {
+        "E01": {
+          "atende": false,
+          "evidencia": "Trata-se de um estudo primário com desenvolvimento de protótipo e avaliação empírica."
+        },
+        "E02": {
+          "atende": false,
+          "evidencia": "Publicado como artigo revisado por pares."
+        },
+        "E03": {
+          "atende": false,
+          "evidencia": "Apresenta desenvolvimento de protótipo e avaliação formativa com participantes."
+        },
+        "E04": {
+          "atende": false,
+          "evidencia": "Status de retratação normal, sem indícios de retração."
+        }
+      },
+      "sintese_justificativa": "O artigo é promissor para leitura integral pois investiga a aplicação da Teoria das Inteligências Múltiplas em um sistema de hipermídia adaptativa online, realizando prototipagem e avaliação com usuários.",
+      "veredito": "Aprovado"
+    },
+    "vereditoPreliminar": "Promissor",
+    "justificativa": "O artigo é promissor para leitura integral pois investiga a aplicação da Teoria das Inteligências Múltiplas em um sistema de hipermídia adaptativa online, realizando prototipagem e avaliação com usuários.",
+    "avaliadoEm": "2026-11-16T23:51:23.410Z"
+  }
+}

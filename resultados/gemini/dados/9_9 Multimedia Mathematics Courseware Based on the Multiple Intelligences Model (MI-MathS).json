@@ -1,0 +1,86 @@
+{
+  "id": "9",
+  "nomeArquivo": "9 Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS).pdf",
+  "titulo": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+  "triagem": {
+    "titulo_identificado": "Multimedia Mathematics Courseware Based on the Multiple Intelligences Model (MI-MathS)",
+    "ano_publicacao": 2008,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "978-1-4244-2328-6/08/$25.00 © 2008 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Publicado nos anais da IEEE (978-1-4244-2328-6/08/$25.00 © 2008 IEEE)."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "Trata-se de um software educacional customizado e completo (MI-MathS) implementado em contexto real de ensino com múltiplos módulos pedagógicos.",
+        "evidencia": "MI-MathS is a tutorial courseware that is designed to teach trigonometry for form 4, secondary school students. MI-MathS provides a learning environment where students are adapted to the learning material that matches to their preferred intelligences."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo analisa dados práticos de desempenho e ganho de aprendizagem (testes e pré/pós-testes) correlacionando-os empiricamente às dimensões da Teoria das Inteligências Múltiplas.",
+        "evidencia": "The study adopted a quasi-experimental design approach, involving 3 groups: VL, VS and LM. These groups were presented with instructional materials that either matched or mismatched their preferred intelligences, making up to six treatment groups."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O estudo apresenta uma pesquisa empírica primária com um experimento envolvendo 59 alunos divididos em grupos experimental e controle."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de pesquisa completo publicado em anais de conferência formal com processo de revisão por pares (IEEE)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos: 'The experimental group (n= 30) was exposed to multimedia instruction that matched their intelligences, while the control group (n= 29) was exposed to a multimedia instruction that did not match their intelligences.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado pela IEEE sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:34:06.576Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo descreve a operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) no software MI-MathS, que incorpora um sistema de diagnóstico (MIT) para determinar as inteligências preferidas dos alunos e adaptar o material de aprendizagem em três categorias: verbal-linguística (VL), lógico-matemática (LM) e visual-espacial (VS), conforme detalhado na Seção 2 e Seção 3."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta forte fundamentação conceitual na literatura de Howard Gardner (referenciando explicitamente 'Multiple Intelligences: The in practice' e 'Intelligence Reframed'), definindo claramente as inteligências e como foram integradas ao design instrucional e modeladas no estudo (Seção 1 e Seção 2)."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui rigor metodológico, adotando uma abordagem quase-experimental com grupos experimental (n=30) e de controle (n=29), utilizando pré-teste, pós-teste, métricas de ganho de aprendizagem e testes estatísticos formais (como o teste t, cujos resultados constam nas Tabelas 2 e 3, Seção 4.1)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu em um contexto educacional real, envolvendo 59 estudantes de uma escola secundária local em Selangor, Malásia, utilizando o courseware multimídia MI-MathS durante as aulas regulares de matemática (Seção 4)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema demonstra capacidade de adaptação ao perfil do aluno por meio de um teste de diagnóstico inicial (MIT) que direciona automaticamente o estudante para materiais de aprendizagem correspondentes à sua inteligência preferida, além de testes de prontidão e módulos de revisão/exploração customizados (Seção 2 e Seção 3)."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

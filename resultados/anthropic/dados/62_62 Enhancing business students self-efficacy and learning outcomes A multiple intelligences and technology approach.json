@@ -1,0 +1,86 @@
+{
+  "id": "62",
+  "nomeArquivo": "62 Enhancing business students self-efficacy and learning outcomes A multiple intelligences and technology approach.pdf",
+  "titulo": "Enhancing business students' self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+  "triagem": {
+    "titulo_identificado": "Enhancing business students' self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+    "ano_publicacao": 2023,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Contemporary Educational Technology, 2023, 15(4), ep470. Received: 28 Jun 2023; Accepted: 4 Aug 2023"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integralmente redigido em inglês (ex.: 'This research investigates the effect of multiple intelligences (MIs) teaching strategy with technology-enriched environments on business administration students' self-efficacy, confidence, and learning outcomes.')"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Contemporary Educational Technology, 2023, 15(4), ep470 ISSN: 1309-517X (Online)'; rodapé: 'Research Article'"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo descreve atividades pedagógicas em ambiente tecnológico estruturado ao longo de um curso de 9 tópicos, incluindo quizzes em plataformas interativas, tours virtuais em realidade virtual, tutoriais online e webinars. Não há menção a um AVA formal nomeado nem a plataforma adaptativa completa, o que impede a classificação como Excelente.",
+        "evidencia": "'Technology-enriched activity: Online quiz using interactive platforms (logical-mathematical Intelligence)'; 'Technology-enriched activity: Virtual tour of different cultural clusters using virtual reality (VR) technologies (visual-spatial intelligence)'; 'Technology-enriched activity: Online tutorials on various data analytics tools (visual-spatial intelligence)'; 'Students can use smartphones during the course implementation process.'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Os dados relacionados à TIM foram coletados por questionários auto-declarados (escala 'teaching with multiple intelligences approach scale', escala de autoeficácia e de confiança em aprendizagem), aplicados ao final do curso. Não há logs, tempo, acertos ou navegação no ambiente digital correlacionados às dimensões da TIM. Além disso, a escala de TIM mede a abordagem de ensino percebida e não o perfil de inteligências dos estudantes.",
+        "evidencia": "'At the end of the course, students are filled with the questionnaires of “teaching with multiple intelligences approach scale”, “self-efficacy scale”, and “learning confidence scale” for analyzing students’ changes in learning. 269 complete surveys were included in the study.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Estudo primário com coleta empírica: 'The study involved 276 participants from a university’s business administration department'; não se trata de revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação classificada como 'Research Article', com metodologia empírica (questionários, análise PLS-SEM, hipóteses H1 a H16). Não é relatório técnico, artigo de opinião nem publicação de workshop. O texto não contém declaração explícita sobre processo de revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "'Data Analyses: ... Partial least squares structural equation modeling (PLS-SEM) method was chosen ...'; 'Table 6. Path coefficients'; 'Hypotheses ... Accepted / Rejected' (Table 10). Há validação empírica e coleta de dados."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ('RETRACTED') nem marca de despublicação no PDF. Publicação formal com DOI 'https://doi.org/10.30935/cedtech/13647', identificação de periódico com ISSN e licença CC BY. O texto não traz explicitamente a descrição do processo de peer review."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-16T22:02:06.825Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo operacionaliza a TIM por meio da Tabela 1, que associa cada tópico do curso de Negócios Internacionais a atividades rotuladas por inteligência (ex.: 'interpersonal intelligence', 'logical-mathematical intelligence', 'bodily-kinesthetic intelligence', 'visual-spatial intelligence', 'verbal-linguistic intelligence', 'intrapersonal intelligence') e a atividades tecnológicas correspondentes (quiz online, apresentações digitais, tour em realidade virtual, simulações de negócios em VR, mapas digitais interativos, tutoriais de analytics). Entretanto, a implementação da TIM é tratada como estratégia didática e não como modelagem de múltiplas dimensões das inteligências em variáveis ou na dinâmica do ambiente. As três dimensões mensuradas (high expectations, change of viewpoint, return to subject) são princípios pedagógicos, e não os tipos de inteligência. Apenas algumas das nove inteligências são mobilizadas e nenhuma delas é avaliada individualmente. Além disso, as ferramentas tecnológicas não são especificadas, o que limita a demonstração de uma implementação efetiva no sistema."
+    },
+    "CQ2": {
+      "grau": 0.5,
+      "justificativa": "O artigo cita Gardner (1983) como origem da teoria e apresenta a ideia central de que indivíduos possuem diferentes tipos de inteligência. Há menção a um conjunto de nove inteligências ('linguistic, logical-mathematical, spatial, musical, bodily-kinesthetic, interpersonal, intrapersonal, naturalistic, and existential'), mas atribuído a Nguyen (2019), e não a Gardner diretamente, sem discussão conceitual aprofundada de cada inteligência. A fundamentação sobre TIM apoia-se em fontes periféricas (ex.: Nguyen (2019) sobre motivação no aprendizado de inglês; Luka (2019) sobre ansiedade em matemática; Hassan (2020) sobre geometria). As inteligências modeladas no estudo (Tabela 1) são citadas sem justificativa teórica explícita para a escolha. A fundamentação sobre autoeficácia (Bandura, 1977; Schunk, 1991) é sólida, mas não se articula de forma clara com a TIM."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "O estudo apresenta rigor psicométrico e estatístico relevante: validação de conteúdo por especialistas (I-CVI, 7 especialistas para a escala de TIM e 5 para a de confiança), análise fatorial exploratória (KMO, Bartlett), confiabilidade (Cronbach's alpha, rhoC, rhoA, AVE), validade discriminante (Fornell-Larcker e HTMT), análise de colinearidade (VIF) e modelagem PLS-SEM com bootstrap e intervalos de confiança. Contudo, o desenho é de grupo único, sem grupo controle, sem pré/pós-teste explícito (a coleta ocorreu ao final do curso) e sem comparação com condição de ensino tradicional, o que limita a inferência causal sobre o efeito da intervenção. A descrição da amostra é restrita (276 participantes, 269 questionários completos), sem informações sobre idade, gênero ou nível de experiência tecnológica. Há inconsistências entre o texto e as tabelas, como os valores de R² (texto: 50,9% e 50%; Tabela 8: .466 e .509), a afirmação de que a 'disclosure rate' de self-concept é 64,2% (Tabela 8: .647) e a diferença entre 276 e 269 participantes. Também há contradição entre as hipóteses e a Tabela 10 (H8 'parcialmente aceita')."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação ocorre com estudantes reais, matriculados regularmente no curso de Negócios Internacionais do departamento de Administração de Empresas de uma universidade (Taiwan), em ambiente educacional formal. O plano de ensino (Tabela 1) foi estruturado por uma equipe de três especialistas e aplicado ao longo de um semestre, com atividades presenciais e fora de sala. O ambiente tecnológico inclui smartphones, computadores dos alunos, computador e dispositivo de apresentação do instrutor e Wi-Fi gratuito, além de atividades com plataformas interativas, quizzes online, apresentações digitais, realidade virtual, mapas digitais, brainstorming em plataformas colaborativas e webinars. Embora nenhum AVA específico (Moodle, Canvas etc.) seja nomeado, há uso de plataformas funcionais de ensino em contexto formal real."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "A personalização é abordada de forma conceitual: o referencial de MIs enfatiza considerar as forças e fraquezas de cada aluno ('change of viewpoint: understand kids according to their strengths rather than their limitations'), e a discussão menciona que 'adaptive learning systems' e 'intelligent tutoring systems' podem personalizar a experiência. No entanto, o estudo não implementa nem descreve nenhum mecanismo de adaptação ativa do ambiente (recomendação de conteúdos, alteração de rotas ou interfaces, ajuste dinâmico de dificuldade ou tutoria personalizada). A afirmação de que 'data-driven adaptive learning platforms' tiveram impacto relevante não é sustentada por dados ou descrição metodológica, sendo, portanto, superficial e não comprovada."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 1.25,
+    "cq3_nota": 1,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 5.75,
+    "atingiu_corte": true
+  }
+}

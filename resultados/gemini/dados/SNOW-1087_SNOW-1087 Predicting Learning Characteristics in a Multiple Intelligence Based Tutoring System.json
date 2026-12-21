@@ -1,0 +1,86 @@
+{
+  "id": "SNOW-1087",
+  "nomeArquivo": "SNOW-1087 Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System.pdf",
+  "titulo": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+  "triagem": {
+    "titulo_identificado": "Predicting Learning Characteristics in a Multiple Intelligence Based Tutoring System",
+    "ano_publicacao": 2004,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "J.C. Lester et al. (Eds.): ITS 2004, LNCS 3220, pp. 678–688, 2004. © Springer-Verlag Berlin Heidelberg 2004"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "ITS 2004, LNCS 3220 (Conference proceedings / Lecture Notes in Computer Science)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "Trata-se de um Intelligent Tutoring System (EDUCE) funcional implementado com múltiplos recursos educacionais baseados na Teoria das Inteligências Múltiplas e testado em contexto real.",
+        "evidencia": "EDUCE is an Intelligent Tutoring System for which a set of learning resources has been developed using the principles of Multiple Intelligences. It can dynamically identify user learning characteristics and adaptively provide a customised learning material tailored to the learner."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Analisa dados práticos de desempenho e interação (logs, tempo, escolhas) no ambiente digital correlacionando-os empiricamente às dimensões da TIM por meio de um mecanismo preditivo baseado no algoritmo Naive Bayes.",
+        "evidencia": "Data involving 25 female students from a previous experimental research study was used to evaluate the accuracy of the predictive engine. Each student interacted with EDUCE for approximately 40 minutes giving a total of 3381 observations over the entire group. 840 of these interactions were selections for a particular type of resource."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper introduces the predictive engine used within EDUCE. It describes the input representation model and the learning mechanism employed."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional com processo formal de revisão por pares (ITS 2004)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Data involving 25 female students from a previous experimental research study was used to evaluate the accuracy of the predictive engine."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais oficiais de conferência (Springer LNCS) sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T12:11:04.798Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) no sistema EDUCE, que utiliza quatro inteligências (Verbal/Linguística, Visual/Espacial, Lógica/Matemática e Musical/Rítmica) para desenvolver quatro categorias de conteúdo e recursos educacionais variados."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há uma fundamentação conceitual sólida baseada no conceito de Gardner, conceituando claramente as inteligências abordadas e explicando como foram modeladas no sistema e na arquitetura pedagógica."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui rigor metodológico, detalhando a amostra (25 estudantes), o volume de dados coletados (3381 observações), abordagens de modelagem individual e métricas de acurácia baseadas em classificadores probabilísticos (Naïve Bayes)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O sistema foi aplicado em um contexto educacional real e em ambiente computacional interativo (EDUCE) com estudantes interagindo por sessões prolongadas (aproximadamente 40 minutos por aluno)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente possui alta capacidade de adaptação e personalização baseada em aprendizado de máquina, identificando dinamicamente as características de aprendizagem e prevendo preferências de recursos para customizar a trajetória do aluno."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

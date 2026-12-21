@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TriagemRSL>
+    <Instrucoes>
+        Você é um pesquisador acadêmico conduzindo a fase de Triagem (Passada 1) de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+        Seu objetivo é analisar o texto completo do artigo fornecido em anexo e extrair dados factuais objetivos e citações diretas para cada um dos Critérios de Inclusão (I) e Exclusão (E).
+        
+        Rigor Metodológico e Postura Cética (Anti-Viés de Confirmação):
+        1. Avalie cada critério com alto rigor cético: NÃO procure justificar um "true" a qualquer custo com evidências parciais.
+        2. Para critérios compostos que exigem múltiplos elementos (como o critério I05, que exige dados E que esses dados sejam relacionados à TIM), TODOS os elementos devem ser estritamente cumpridos no artigo para ser marcado como "atende": true.
+        3. Se o estudo apenas coleta dados genéricos (ex: usabilidade pura, contraste de tela, notas gerais ou testes técnicos) sem extrair, analisar ou relacionar dados específicos à Teoria das Inteligências Múltiplas (TIM), marque obrigatoriamente "atende": false e nível "Ruim".
+        4. No campo "evidencia", se o critério for atendido, cite o trecho literal que comprova; se o critério NÃO for atendido, registre com clareza a ausência ou cite o trecho que evidencia a não conformidade.
+        5. Você NÃO deve decidir o veredito final (Aprovado/Rejeitado). Apenas extraia com rigor os fatos, as evidências textuais e as classificações.
+
+        Categorização Qualitativa de I04 e I05:
+        Para os critérios I04 e I05, além de "atende" e "evidencia", classifique obrigatoriamente o campo "nivel" estritamente como "Ruim", "Médio", "Bom" ou "Excelente", e forneça a "justificativa_nivel":
+        - Critério I04 (Ambiente Digital Educacional):
+          * Ruim: Software genérico não educacional, ferramenta pura de escritório sem proposta pedagógica, ou menção meramente conceitual sem ambiente/software funcional. ("atende": false).
+          * Médio: Questionário web estático, teste online isolado, formulário ou simulador básico sem fluxo de aprendizagem contínuo. ("atende": true).
+          * Bom: Jogo educacional customizado, software assistivo interativo, ambiente virtual de tutoria ou AVA funcional com atividades pedagógicas. ("atende": true).
+          * Excelente: AVA formal consolidado (Moodle, Canvas, etc.) ou plataforma adaptativa completa implementada em contexto real de ensino. ("atende": true).
+        - Critério I05 (Extração/Análise de dados empíricos de TIM):
+          * Ruim: Apenas cita a TIM/Gardner conceitualmente sem coletar nem analisar dados de inteligências dos estudantes, ou coleta apenas métricas genéricas sem relação com a TIM. ("atende": false).
+          * Médio: Coleta dados de TIM exclusivamente através de questionário psicométrico estático/prévio auto-declarado (ex: escala Likert), sem dados dinâmicos de interação no software. ("atende": true).
+          * Bom: Analisa dados práticos de desempenho e interação (logs, tempo, acertos, navegação) no ambiente digital correlacionando-os empiricamente às dimensões da TIM. ("atende": true).
+          * Excelente: Mineração de dados educacionais (EDM), logs dinâmicos contínuos em tempo real ou algoritmos adaptativos modelados na TIM com validação estatística formal. ("atende": true).
+    </Instrucoes>
+
+    <Protocolo>
+        <CriteriosInclusao>
+            <Criterio id="I01">Publicações realizadas entre janeiro de 2000 e janeiro de 2025.</Criterio>
+            <Criterio id="I02">Trabalhos redigidos nos idiomas inglês, português ou espanhol.</Criterio>
+            <Criterio id="I03">Estudos publicados em periódicos científicos ou anais de conferências.</Criterio>
+            <Criterio id="I04">Estudos ambientados em ambientes digitais educacionais (AVAs, jogos educativos, softwares assistivos, etc.).</Criterio>
+            <Criterio id="I05">Estudos que realizem extração ou análise de dados (qualitativos ou quantitativos) relacionados à TIM, ou demonstrem sua aplicação prática com dados em ambientes digitais.</Criterio>
+        </CriteriosInclusao>
+        
+        <CriteriosExclusao>
+            <Criterio id="E01">Estudos secundários (como revisões sistemáticas, mapeamentos da literatura e levantamentos bibliográficos).</Criterio>
+            <Criterio id="E02">Relatórios técnicos, artigos de opinião e publicações oriundas de workshops.</Criterio>
+            <Criterio id="E03">Estudos puramente teóricos ou conceituais que não apresentem validação empírica, testes práticos ou coleta de dados.</Criterio>
+            <Criterio id="E04">Artigos retraídos ou não aceitos pelos pares (artigos despublicados, retratados ou sem processo formal de peer-review).</Criterio>
+        </CriteriosExclusao>
+    </Protocolo>
+
+    <ExpectedOutput>
+        A resposta DEVE ser estritamente um JSON no seguinte formato (sem texto antes ou depois, sem tags de markdown):
+        {
+          "titulo_identificado": "Título oficial e completo do artigo",
+          "ano_publicacao": 2022,
+          "idioma": "Inglês / Português / Espanhol",
+          "tipo_publicacao": "Periódico / Anais de Conferência / etc.",
+          "criterios_inclusao": {
+            "I01": { "atende": true, "evidencia": "Citação literal indicando o ano de publicação" },
+            "I02": { "atende": true, "evidencia": "Citação ou confirmação do idioma" },
+            "I03": { "atende": true, "evidencia": "Nome do periódico ou conferência citado no cabeçalho ou texto" },
+            "I04": { 
+              "atende": true, 
+              "nivel": "Bom",
+              "justificativa_nivel": "Descrição sucinta fundamentando o nível do ambiente digital",
+              "evidencia": "Trecho que cita o ambiente digital educacional utilizado" 
+            },
+            "I05": { 
+              "atende": true, 
+              "nivel": "Médio",
+              "justificativa_nivel": "Descrição sucinta fundamentando o nível dos dados e análise de TIM",
+              "evidencia": "Trecho que demonstra a análise de dados práticos sobre a TIM" 
+            }
+          },
+          "criterios_exclusao": {
+            "E01": { "atende": false, "evidencia": "Trecho demonstrando tratar-se de estudo primário" },
+            "E02": { "atende": false, "evidencia": "Evidência confirmando a natureza da publicação revisada por pares" },
+            "E03": { "atende": false, "evidencia": "Trecho descrevendo testes práticos, experimentos ou coleta empírica" },
+            "E04": { "atende": false, "evidencia": "Informação sobre revisão por pares e publicação formal e ausência de aviso ou marca d'água de retratação (se houver aviso de retratação ou 'RETRACTED', atende deve ser true com a citação do aviso)" }
+          }
+        }
+    </ExpectedOutput>
+</TriagemRSL>

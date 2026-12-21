@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-0591",
+  "nomeArquivo": "SNOW-0591 The development of assistive courseware for young low vision learners based on multiple in.pdf",
+  "titulo": "THE DEVELOPMENT OF ASSISTIVE COURSEWARE FOR YOUNG LOW VISION LEARNERS BASED ON MULTIPLE INTELLIGENCE THEORY",
+  "triagem": {
+    "titulo_identificado": "THE DEVELOPMENT OF ASSISTIVE COURSEWARE FOR YOUNG LOW VISION LEARNERS BASED ON MULTIPLE INTELLIGENCE THEORY",
+    "ano_publicacao": 2017,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published online: 17 October 2017"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal of Fundamental and Applied Sciences"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolveu um software assistivo interativo customizado (curso Educacional para Baixa Visão - AC4LV) baseado na Teoria das Inteligências Múltiplas.",
+        "evidencia": "Therefore, this study solves the problem by developing an assistive courseware (AC), which is named as AC for Low Vision Learners (AC4LV)."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo utiliza a TIM conceitualmente como diretriz de design para o desenvolvimento do protótipo do software (AC4LV), mas não realiza extração ou análise de dados empíricos de inteligências dos estudantes.",
+        "evidencia": "MI theory has been utilized as a reference and guidance in designing the content of the AC4LV based on the identified user needs."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This paper reports an ongoing study regarding the development of Assistive Courseware (AC)"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Journal of Fundamental and Applied Sciences / Research Article"
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "Estudo estritamente de design e desenvolvimento conceitual de protótipo baseado em diretrizes teóricas, sem testes empíricos de validação com os alunos neste artigo (os testes são citados como trabalhos futuros: 'Future works of this study is to test the experience of using AC4LV among the low vision learners in terms of it usefulness')."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico científico revisado por pares, sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-23T11:33:35.492Z"
+}

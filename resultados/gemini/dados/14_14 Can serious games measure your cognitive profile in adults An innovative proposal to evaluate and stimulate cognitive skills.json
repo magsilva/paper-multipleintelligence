@@ -1,0 +1,86 @@
+{
+  "id": "14",
+  "nomeArquivo": "14 Can serious games measure your cognitive profile in adults An innovative proposal to evaluate and stimulate cognitive skills.pdf",
+  "titulo": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+  "triagem": {
+    "titulo_identificado": "Can serious games measure your cognitive profile in adults? An innovative proposal to evaluate and stimulate cognitive skills",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published online: 8 October 2022; Universal Access in the Information Society (2024) 23:155–166"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Universal Access in the Information Society"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Utiliza um aplicativo de jogo sério customizado (Cutie Cuis / TOI Software) projetado com objetivos pedagógicos e baseado na Teoria das Inteligências Múltiplas.",
+        "evidencia": "TOI Software [34] is a digital tool designed based on the ideas of Gardner's Multiple Intelligence Theory [32] to analyse and develop cognitive skills in a playful and interactive way. It uses the serious game as an instrument..."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Analisa dados práticos de desempenho e interação obtidos através da execução dos jogos sérios correlacionando-os empiricamente às dimensões da Teoria das Inteligências Múltiplas por meio de Análise de Perfis Latentes (LPA).",
+        "evidencia": "Thanks to the serious game format and interactive ability, the TOI software provides real-time measures of the various performance indicators (correct responses, errors, time spent on the game, precision index and reaction speed)... Latent Profile Analysis (LPA) will be used to determine the classification accuracy of profiles produced by this serious game through analysis and comparison with profiles obtained using a self-report MI questionnaire."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This study aims to analyse the classificatory precision of cognitive profiles acquired from the use of a serious game based on multiple intelligences..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado como 'LONG PAPER' em periódico científico revisado por pares (Universal Access in the Information Society)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The sample consisted of 209 participants (22.5% men), aged between 19 and 59 years... The administration of the Cutie Cuis application and self-report questionnaire took 2 h..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Accepted: 26 September 2022 / Published online: 8 October 2022. Ausência de aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:35:20.360Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo implementa de forma concreta a Teoria das Inteligências Múltiplas (TIM) por meio do software 'TOI Software' (aplicação Cutie Cuis), que apresenta dez testes em formato de videogame cobrindo seis inteligências de Gardner: visual-spatial, logical-mathematical, musical-rhythmic, verbal-linguistic, naturalistic e bodily kinaesthetic, detalhadas na Tabela 1."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, baseada explicitamente nos conceitos de Howard Gardner e sua equipe (1980s), conceituando a inteligência como um potencial biopsicossocial para resolver problemas ou criar produtos de valor cultural, além de discutir a independência das inteligências múltiplas."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui alto rigor metodológico, descrevendo detalhadamente a amostra de 209 participantes, o uso de instrumentos validados (Cutie Cuis e questionário de autorrelato), estatística descritiva, matrizes de correlação, normalidade (assimetria e curtose) e Análise de Perfis Latentes (LPA) com índices de ajuste (AIC, BIC, SSA-BIC, LMRT e entropia)."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "O estudo foi realizado com uma amostra de 209 adultos de contextos educacionais (do ensino secundário ao superior e universidades), utilizando os próprios smartphones dos participantes para rodar o software de jogo sério em ambiente controlado, embora não tenha ocorrido em sala de aula tradicional ou integrado a um AVA formal (como Moodle)."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O software fornece feedback em tempo real e relatórios detalhados com percentis e gráficos de barras mostrando as inteligências mais e menos desenvolvidas dos usuários, permitindo que educadores adaptem os métodos de ensino aos estilos de aprendizagem, embora o sistema em si gere o perfil estático pós-jogo sem realizar adaptações dinâmicas ativas e automáticas de rota durante a própria experiência."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 0.75,
+    "score_total": 8.5,
+    "atingiu_corte": true
+  }
+}

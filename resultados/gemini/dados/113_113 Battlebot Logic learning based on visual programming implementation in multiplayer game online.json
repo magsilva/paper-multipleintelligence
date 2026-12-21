@@ -1,0 +1,58 @@
+{
+  "id": "113",
+  "nomeArquivo": "113 Battlebot Logic learning based on visual programming implementation in multiplayer game online.pdf",
+  "titulo": "Battlebot : Logic Learning Based on Visual Programming Implementation in Multiplayer Game Online",
+  "triagem": {
+    "titulo_identificado": "Battlebot : Logic Learning Based on Visual Programming Implementation in Multiplayer Game Online",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2019 International Electronics Symposium (IES)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2019 International Electronics Symposium (IES)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve um jogo educacional customizado/plataforma baseada em blocos visuais para simulação de IA em tanques, funcionando como ambiente de apoio à aprendizagem de lógica.",
+        "evidencia": "This research will build a visual programming game that is expected to help provide a simplification method in understanding the basic logic of programming by using some icons in it [4]."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apenas cita superficialmente a Teoria das Inteligências Múltiplas na introdução (referenciando Howard Gardner e lógica como inteligência), mas não coleta, extrai ou analisa dados empíricos relacionados às inteligências dos estudantes.",
+        "evidencia": "Logic is one of the multiple intelligence expressed by howard gardener."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando o desenvolvimento e teste de uma plataforma própria de programação visual."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de simpósio internacional revisado por pares (IEEE)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta testes práticos e experimentos com a plataforma desenvolvida ('In this section a test will be carried out to test the features on the battlebot platform')."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais do IEEE sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:19:34.318Z"
+}

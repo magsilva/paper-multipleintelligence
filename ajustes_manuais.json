@@ -1,0 +1,11 @@
+[
+  {
+    "artigo_id": "2",
+    "overrides": {
+      "criterios_inclusao": {
+        "I01": true
+      },
+      "nota_manual": "Artigo 2 foi baixado depois, mas a data de publicação é posterior à data limite."
+    }
+  }
+]

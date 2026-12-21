@@ -1,0 +1,58 @@
+{
+  "id": "10",
+  "nomeArquivo": "10 Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences.pdf",
+  "titulo": "Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences",
+  "triagem": {
+    "titulo_identificado": "Design of a Hierarchical Intelligence Architecture Based on Multiple Intelligences",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2016 International Conference on Advanced Robotics and Mechatronics (ICARM)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2016 International Conference on Advanced Robotics and Mechatronics (ICARM)"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O ambiente utilizado (SIGVerse) é uma plataforma de simulação robótica e não um ambiente digital educacional com proposta pedagógica.",
+        "evidencia": "Our experiments were carried out in a simulated experiment platform called SIGVerse. SIGVerse is a virtual simulation platform that develops intelligent robot system imitating the mechanism of intelligence in human beings environment."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo utiliza o termo 'multiple intelligences' no contexto de arquitetura de controle de robôs baseada em inteligências biológica, espacial e de robô, sem qualquer relação com a Teoria das Inteligências Múltiplas (TIM) de Howard Gardner.",
+        "evidencia": "In this paper, we proposed a hierarchical multiple intelligences architecture consisting of three intelligences: biology intelligence, space intelligence and robot intelligence."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário apresentando uma proposta de arquitetura e experimentos simulados."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional com processo de revisão por pares (IEEE)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica em plataforma simulada com testes práticos com sujeitos humanos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente pelo IEEE sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-02T22:34:45.994Z"
+}

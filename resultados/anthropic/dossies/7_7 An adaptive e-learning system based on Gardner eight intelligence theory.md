@@ -1,0 +1,42 @@
+# Dossiê RSL: Artigo ID 7 - An adaptive e-learning system based on Gardner's eight intelligence theory
+
+* **Arquivo:** `7 An adaptive e-learning system based on Gardner eight intelligence theory.pdf`
+* **Título Oficial:** An adaptive e-learning system based on Gardner's eight intelligence theory
+* **Autores:** -
+* **Ano:** 2014
+* **Data do Processamento:** 2026-12-14T13:02:10.130Z
+
+---
+
+## 1. Passada 1: Triagem de Inclusão e Exclusão
+
+* **Veredito da Triagem:** **Aprovado**
+
+### Critérios de Inclusão (I01 - I05)
+- **I01** (✅ Sim): '6th Conference on Information and Knowledge Technology (IKT 2014), May 28-30, 2014, Shahrood University of Technology, Tehran, Iran' e '978-1-4799-5660-9/14/$31.00 ©2014 IEEE'
+- **I02** (✅ Sim): O artigo está redigido em inglês, por exemplo: 'An adaptive e-learning system based on Gardner's eight intelligence theory' e 'Gardner's Theory of Multiple Intelligences identifies eight intelligences into the form as follows'
+- **I03** (✅ Sim): '6th Conference on Information and Knowledge Technology (IKT 2014), May 28-30, 2014, Shahrood University of Technology, Tehran, Iran' (cabeçalho do artigo, publicação em anais de conferência)
+- **I04** (✅ Sim) [Nível: **Excelente** - Utiliza o AVA Moodle (plataforma formal consolidada) em contexto real de ensino com alunos do quinto ano do ensino fundamental, com conteúdos adaptativos por inteligência, testes e feedback. Enquadra-se como AVA formal consolidado implementado em contexto real.]: 'using features like chat and the forum in the learning Moodle system in order to share ideas of the community who have this type of Intelligence' e 'The experiment group students using a learning management system is presented in this paper' e 'the students in control group using the Moodle system trained same learning subjects'
+- **I05** (✅ Sim) [Nível: **Bom** - Os dados de desempenho dinâmico no ambiente (pontuações dos testes por seção, escolha de prioridades de inteligência e taxas de sucesso por prioridade) são analisados e relacionados às prioridades de inteligência da TIM. A TIM não é, porém, validada por algoritmo com validação estatística formal específica, e as análises estatísticas (ANCOVA/MANCOVA) concentram-se no aproveitamento escolar em ciências.]: 'Table 1 shows the result of identifying the last intelligence of users after passing all the education plan in our adaptive system. The result shows that 46% of users succeeded in their first priority and MIT test found their intelligence correctly, 24% of users succeeded in their second priority however the MIT test didn't say the same, 21% of users succeeded in their third priority'
+
+### Critérios de Exclusão (E01 - E04)
+- **E01** (✅ Não): Não se trata de estudo secundário: o artigo apresenta um sistema proposto, um experimento com 82 alunos e análise dos resultados ('The nature of the study is applicable and in terms of the methodology is virtual and electronic learning').
+- **E02** (✅ Não): Não há indicação de relatório técnico, artigo de opinião ou workshop. A publicação é um artigo completo em anais de conferência ('6th Conference on Information and Knowledge Technology (IKT 2014)'). O texto não menciona explicitamente o processo de revisão por pares.
+- **E03** (✅ Não): O estudo apresenta validação empírica com coleta de dados: 'in total, 82 students in two different classes in the fifth grade participated in this work and of these 41 were in the experimental group and 41 were in the control group'.
+- **E04** (✅ Não): Não há aviso de retratação ou marca 'RETRACTED' no documento. Publicação formal identificada pelo IEEE ('978-1-4799-5660-9/14/$31.00 ©2014 IEEE'), embora a revisão por pares não esteja descrita explicitamente no texto.
+
+---
+
+## 2. Passada 2: Critérios de Qualidade (Score: 7.75 / 10.0)
+
+| Critério | Peso | Grau (0/0.5/1.0) | Nota Obtida | Justificativa e Evidência do Artigo |
+| :--- | :---: | :---: | :---: | :--- |
+| **CQ 1 – Implementação efetiva da TIM** | 2,5 | 1 | 2.50 | A TIM é operacionalizada de forma concreta no sistema. O artigo define oito inteligências (lingüística, matemática, visual, cinestésica, musical, interpessoal, intrapessoal e naturalista) e as associa a conteúdos específicos do curso de ciências: 'Musical intelligence: a variety of audio files and learning through music and songs'; 'Visual Intelligence: The content provided through animation and cartoon show'; 'Kinetic Intelligence: provide content in which ask the user to drag and drop an object'; 'Mathematical intelligence: learning by comparing a few things together and holding a contest'; 'Interpersonal intelligence: using features like chat and the forum'; 'Lingual intelligence: using games, crossword table and synonymous words'. Há também um questionário de 80 itens (10 por inteligência, escala Likert de cinco opções) com pesos atribuídos às opções, que define três prioridades de inteligência por usuário e atualiza o modelo do aluno. A dinâmica do ambiente (Figura 1) incorpora essas dimensões em um fluxo de sucesso/insucesso por prioridade. |
+| **CQ 2 – Abrangência teórica** | 2,5 | 0.5 | 1.25 | O artigo apresenta as oito inteligências de Gardner com definições claras e curtas (Introdução, itens 1 a 8, citando [4] e [19]) e explica como foram modeladas em conteúdos e tarefas. Entretanto, a fundamentação teórica é superficial: a seção de Background é breve, os trabalhos citados (ex.: [3], [8], [2]) são usados mais como exemplos de aplicação do que como discussão conceitual, e a obra central de Gardner ([1], [19]) não é discutida em profundidade. Há ainda repetição de referências (por exemplo, [9] e [17] são o mesmo artigo de Matijević; [13] e [16] são o mesmo capítulo de Denny), o que indica fragilidade na revisão da literatura. A conceituação é clara, mas a base teórica é incompleta. |
+| **CQ 3 – Qualidade metodológica da avaliação** | 2,0 | 0.5 | 1.00 | O desenho experimental é descrito: 82 alunos do quinto ano da Escola Shafaat (Tehran), divididos em grupo experimental (41) e controle (41) por atribuição aleatória; há pré-teste (média de 30 questões em três testes de 10 questões) e pós-teste de 30 questões baseado na taxonomia de Bloom; a análise cita ANCOVA e MANCOVA. Porém, o rigor é prejudicado pela ausência de resultados estatísticos formais: não são reportados valores de F, p, tamanho de efeito ou intervalos de confiança, e a Tabela II não traz os resultados dos testes. Além disso, o texto afirma que o pós-teste foi aplicado a 81 alunos, o que diverge dos 82 da amostra, e a Tabela 1 apresenta percentuais inconsistentes (46% + 24% + 21% + 0,04% + 0,02% não fecham com a descrição). A avaliação é parcialmente robusta, com lacunas de transparência estatística. |
+| **CQ 4 – Aplicação em contexto educacional real (AVA)** | 1,5 | 1 | 1.50 | A aplicação ocorre em contexto educacional formal e real, com alunos do quinto ano do ensino fundamental da Escola Shafaat, no distrito 3 de Educação de Tehran, no ano letivo 2013-2014: 'The statistical community of study has been fifth grade elementary school students in Shafaat School'. O ambiente é um Ambiente Virtual de Aprendizagem baseado em Moodle: 'the students in control group using the Moodle system trained same learning subjects', e o sistema proposto é apresentado como um sistema de gestão de aprendizagem com funcionalidades de chat e fórum do Moodle. A disciplina avaliada é Ciências, com conteúdo curricular real. |
+| **CQ 5 – Personalização ou adaptação ao aluno** | 1,5 | 1 | 1.50 | O sistema realiza adaptação ativa ao perfil do aluno. Após o questionário inicial, são identificadas três prioridades de inteligência e o conteúdo é selecionado conforme a primeira prioridade: 'Learning content will be selected and presented according to the first learner's priorities intelligence'. Há avaliação progressiva (três seções com testes de 10 questões, de fácil a difícil) e, em caso de insucesso, o sistema passa para a segunda e depois a terceira prioridade ('the learner model is updated and his intelligence change to his next priority'). Se nenhuma for bem-sucedida, o sistema seleciona a maior pontuação entre as três, exibe novo conteúdo da inteligência escolhida e, se necessário, registra 'report to parents' no perfil. O feedback é fornecido após cada teste, e o modelo do aluno é atualizado continuamente (Figura 1 e seção Proposed Method). |
+| **TOTAL PONDERADO** | **10,0** | - | **7.75** | **Atingiu Corte: Sim** |
+
+---
+

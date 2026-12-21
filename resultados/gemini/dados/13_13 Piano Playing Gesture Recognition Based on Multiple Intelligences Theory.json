@@ -1,0 +1,58 @@
+{
+  "id": "13",
+  "nomeArquivo": "13 Piano Playing Gesture Recognition Based on Multiple Intelligences Theory.pdf",
+  "titulo": "Piano Playing Gesture Recognition Based on Multiple Intelligences Theory",
+  "triagem": {
+    "titulo_identificado": "Piano Playing Gesture Recognition Based on Multiple Intelligences Theory",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences, 9(1) (2024) 1-16"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo foca no reconhecimento de gestos para tocar piano usando sensores inerciais, Kinect e óculos HoloLens (sistema de HCI técnico/reconhecimento de padrões), sem configurar um ambiente digital educacional ou AVA com proposta pedagógica voltada à Teoria das Inteligências Múltiplas.",
+        "evidencia": "Combined with the migration learning-based piano playing gesture recognition model in the previous chapter, a piano virtual playing scheme via hybrid display technology is proposed to support users to play virtual piano interactively with gestures."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "A menção à Teoria das Inteligências Múltiplas ocorre apenas de forma superficial na introdução (como justificativa conceitual genérica para treinamento de imagens e redes neurais), sem realizar nenhuma coleta, extração ou análise empírica de dados relacionados às inteligências dos estudantes.",
+        "evidencia": "With the rapid development of society as well as the progress of science and technology, the theory of multiple intelligences has also been advanced, through which the theory of multiple intelligences can realize the training of visual images and also improve the recognition rate of image targets."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "In this paper, firstly, in order to solve the piano playing recognition problem in the field of artificial intelligence... experimental research program of piano playing recognition is proposed"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Communicated by Z. Sabir Received January 24, 2023 Accepted June 5, 2023 Available online November 25, 2023 (Artigo de periódico científico com revisão por pares)"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "In this paper, the inertial sensor gloves and infrared detection rods are used to collect playing data and through the form of simulation experiments, respectively..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "This work is licensed under the Creative Commons Attribution alone 4.0 License. (Sem avisos de retratação)"
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:13:07.924Z"
+}

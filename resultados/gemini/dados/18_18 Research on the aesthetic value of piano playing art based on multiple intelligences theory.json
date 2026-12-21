@@ -1,0 +1,58 @@
+{
+  "id": "18",
+  "nomeArquivo": "18 Research on the aesthetic value of piano playing art based on multiple intelligences theory.pdf",
+  "titulo": "Research on the Aesthetic Value of Piano Playing Art Based on Multiple Intelligences Theory",
+  "triagem": {
+    "titulo_identificado": "Research on the Aesthetic Value of Piano Playing Art Based on Multiple Intelligences Theory",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences, 9(1) (2024) 1-16"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Applied Mathematics and Nonlinear Sciences"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo investiga respostas neurocientíficas e eletroencefalográficas (EEG/ERP) a apresentações de piano em laboratório, sem utilizar um ambiente digital educacional, AVA, jogo educativo ou software assistivo de aprendizagem.",
+        "evidencia": "In the experiment, EEG data were recorded from the beginning of the presentation of the textual material..."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Apesar de citar conceitualmente a Teoria das Inteligências Múltiplas, o estudo não coleta nem analisa dados referentes às inteligências dos estudantes, focando exclusivamente em sinais de EEG, ressonância/ativação cerebral e processamento de ERP.",
+        "evidencia": "Multiple Intelligences Theory requires that piano performance emphasizes the development of the player's stage adaptability..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário com experimentos e coleta de dados próprios em eletroencefalografia."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico formal submetido a revisão por pares (Received March 5, 2023, Accepted July 5, 2023)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica com experimentos de laboratório envolvendo medição de sinais de EEG em sujeitos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico com processo de peer-review, sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:15:28.251Z"
+}

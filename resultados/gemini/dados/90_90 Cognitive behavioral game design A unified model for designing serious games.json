@@ -1,0 +1,58 @@
+{
+  "id": "90",
+  "nomeArquivo": "90 Cognitive behavioral game design A unified model for designing serious games.pdf",
+  "titulo": "Cognitive behavioral game design: a unified model for designing serious games",
+  "triagem": {
+    "titulo_identificado": "Cognitive behavioral game design: a unified model for designing serious games",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "published: 03 February 2014"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Frontiers in Psychology"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apresenta um modelo teórico/framework de design de jogos (Cognitive Behavioral Game Design - CBGD) e analisa exemplificadamente um jogo comercial existente (The Journeyman Project 3) através da lente do modelo, sem constituir um estudo conduzido em um ambiente digital educacional implementado para ensino.",
+        "evidencia": "Cognitive behavioral game design is a new framework that incorporates SCT and MI with game design principles to create a game design blueprint for serious games."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é puramente teórico/propositivo sobre um modelo conceitual combinando Teoria Social Cognitiva e Inteligências Múltiplas para o design de jogos, sem realizar coleta, extração ou análise de dados empíricos de TIM.",
+        "evidencia": "Cognitive behavioral game design is a new framework that incorporates SCT, the theory of MIs, and game design elements into a unified model that guides designers through a process to create games for learning and behavioral change."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo original de proposta teórica e modelo (Hypothesis and Theory Article), não sendo uma revisão sistemática ou mapeamento da literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Frontiers in Psychology)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "Estudo puramente teórico ou conceitual que propõe um novo framework (CBGD) sem apresentar validação empírica própria, testes práticos ou coleta de dados original."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado e revisado por pares, sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:15:56.609Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "32",
+  "nomeArquivo": "32 Types of creativity—Fostering multiple intelligences in design.pdf",
+  "titulo": "Types of creativity—Fostering multiple intelligences in design convergence talents",
+  "triagem": {
+    "titulo_identificado": "Types of creativity—Fostering multiple intelligences in design convergence talents",
+    "ano_publicacao": 2017,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Thinking Skills and Creativity 23 (2017) 101–111 / Available online 7 December 2016"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Thinking Skills and Creativity (Elsevier)"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo avalia participantes humanos (adultos com diferentes formações e profissões) utilizando testes psicológicos e psicométricos (SAM e LAD), sem qualquer ambientação ou intervenção em ambiente digital educacional (AVAs, softwares assistivos ou jogos educativos).",
+        "evidencia": "The subjects were divided into groups based on their college majors (single or multiple) and possession of a degree in design... Individual creative disposition was measured using the SAM... Multiple intelligences were measured using the Latent Ability Detection (LAD) test"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo coleta dados empíricos sobre a Teoria das Inteligências Múltiplas e criatividade, porém utilizando testes psicométricos/questionários estáticos aplicados aos sujeitos (Latent Ability Detection - LAD test), sem logs de interação em ambiente digital.",
+        "evidencia": "Multiple intelligences were measured using the Latent Ability Detection (LAD) test developed by Moon (2009)... Items are rated on a five-point Likert-type scale"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo empírico primário que conduziu pesquisa própria com 196 sujeitos divididos em grupos experimentais."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Thinking Skills and Creativity, Elsevier)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta coleta de dados empírica com 196 participantes e análises estatísticas (ANOVA, regressão multivariada)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico com processo de revisão por pares, sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:22:05.776Z"
+}

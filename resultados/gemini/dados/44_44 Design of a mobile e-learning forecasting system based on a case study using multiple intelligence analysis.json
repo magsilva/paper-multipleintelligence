@@ -1,0 +1,86 @@
+{
+  "id": "44",
+  "nomeArquivo": "44 Design of a mobile e-learning forecasting system based on a case study using multiple intelligence analysis.pdf",
+  "titulo": "DESIGN OF A MOBILE E-LEARNING FORECASTING SYSTEM BASED ON A CASE STUDY USING MULTIPLE INTELLIGENCE ANALYSIS",
+  "triagem": {
+    "titulo_identificado": "Design of a mobile e-learning forecasting system based on a case study using multiple intelligence analysis",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International Journal of Electronic Commerce Studies Vol. 7, No. 2, pp. 189-200, 2016"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Electronic Commerce Studies"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolveu e implementou um sistema adaptativo de e-learning em ambiente móvel com módulos específicos de tutoria, portal de aprendizagem e adaptação pedagógica baseada em casos.",
+        "evidencia": "This research aimed to design a mobile e-Learning forecasting system based on case studies using Multiple Intelligence analysis."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo utilizou mineração de dados educacionais (algoritmos J48, ID3 e Naïve Bayes) para criar uma base de padrões baseada na Teoria das Inteligências Múltiplas e avaliou empiricamente o desempenho de estudantes por meio de testes e análise estatística (t-test).",
+        "evidencia": "We compared three algorithms: 1) J48 algorithm, 2) ID3 algorithm, and the 3) Naïve Bayes algorithm. The J48 algorithm had the highest value at 88.286%."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário que desenvolveu uma plataforma e conduziu experimento prático com estudantes."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado como artigo em periódico científico revisado por pares (International Journal of Electronic Commerce Studies)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com 150 estudantes divididos em grupos experimentais."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico acadêmico, sem avisos de retração."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:38:58.316Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas (TIM) por meio de um framework de seis módulos (Pattern-based, Mapping, Forecasting, Learning portal, Adaptive e Learning content based on case study). O sistema categoriza as inteligências em três grupos principais (Analytical, Introspective, Interactive) e utiliza mineração de dados para classificar os perfis dos alunos e recomendar conteúdos de estudo de caso adequados."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, baseada na teoria de Gardner e na divisão dos nove tipos de inteligência em três grandes grupos de aptidões cognitivas (Analytical, Introspective e Interactive), conforme discutido na seção 3.1 e ilustrado na Figura 1."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação empírica é bem descrito. O estudo envolveu uma amostra de 150 estudantes divididos em três grupos para comparar o desempenho entre o e-learning normal e o sistema proposto, utilizando testes estatísticos formais (teste t pareado) e avaliando a precisão de algoritmos de predição (J48, ID3, Naïve Bayes)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "Houve aplicação prática com estudantes reais (2.000 alunos na pesquisa de levantamento para o padrão e 150 alunos na avaliação experimental) em ambiente educacional formal (Thai Nichi Institute of Technology), utilizando um sistema móvel de e-learning estruturado."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente possui capacidade explícita de adaptação através do Módulo Adaptativo (Adaptive Module), que ajusta dinamicamente a rota de aprendizagem com base no desempenho do aluno (encurtando o caminho para notas mais altas ou fornecendo conteúdo adicional para pontuações mais baixas), além de recomendar conteúdos específicos baseados no perfil de inteligências múltiplas."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ExtracaoRSL versao="2">
+    <Instrucoes>
+        Você é um pesquisador acadêmico conduzindo a fase de Extração de Dados Profunda (Passada 3) de uma Revisão Sistemática da Literatura (RSL) sobre a Teoria das Inteligências Múltiplas (TIM) em ambientes digitais de aprendizagem.
+        Seu objetivo é analisar minuciosamente o texto completo do artigo fornecido e responder com alto rigor factual às quatro questões de pesquisa (Q1 a Q4), evitando respostas genéricas, prolixas ou inferências não respaldadas pelo texto.
+
+        REGRAS CRÍTICAS DE RIGOR E FIDELIDADE:
+        1. O QUE É UMA MÉTRICA DE INTERESSE NESTA RSL (FILTRO DE Q1):
+           - Considere "métrica" qualquer variável, log de interação, escore de teste, resposta psicométrica ou indicador **capturado do aluno/ambiente e utilizado pelo sistema para modelar o estudante, personalizar/adaptar o estudo ou avaliar o impacto pedagógico direto no aluno**.
+           - **REGRA PARA MÉTRICAS DE AVALIAÇÃO DE ML (Accuracy, Precision, Recall, F1-Score, AUC, RMSE, p-value):**
+             * **EXTRAIA** em "metricas" **SOMENTE SE** a medida for efetivamente utilizada **pelo sistema para personalizar ou ajustar o estudo do aluno** (ex.: critério em tempo de execução para trocar estratégia de ensino, selecionar trilha ou disparar intervenção).
+             * **NÃO EXTRAIA** se ela for usada **apenas pelos autores** no artigo para validar offline a acurácia do classificador ou a significância estatística do experimento.
+        2. DISTÂNCIA DO DADO BRUTO (OBRIGATÓRIO EM CADA MÉTRICA):
+           Para cada métrica extraída, classifique o quão distante ela está do dado bruto em "distancia_dado_bruto" usando EXCLUSIVAMENTE uma das 3 categorias:
+           - "Nível 0 - Dado Bruto": registro direto do sistema, sensor ou resposta individual sem transformação (ex.: tempo bruto no recurso `Att01_t`, contagem de acessos `Att01_n`, clique, resposta bruta a um item).
+           - "Nível 1 - Derivada/Agregada": cálculo matemático simples, soma, média, taxa, diferença ou razão sobre dados brutos (ex.: taxa de acerto %, ganho relativo de aprendizagem `(pós - pré)/pré`, nível de atividade baixo/médio/alto).
+           - "Nível 2 - Construto/Perfil Inferido": variável latente, escore psicométrico composto ou saída inferida por modelo/IA (ex.: inteligência dominante inferida por Naïve Bayes/SVM, traço latente `θ` na TRI, escore do inventário MIDAS).
+           E preencha "derivacao_dado_bruto" com uma frase curta explicando como é obtida a partir do dado bruto (ou "Coletado diretamente sem transformação." para Nível 0).
+        3. NOME ORIGINAL SEM TRADUÇÃO E CONCISÃO:
+           - Registre em "nome_original_artigo" o termo, código, sigla ou símbolo EXATAMENTE como aparece no artigo (ex.: "Att01_T", "Relative learning gain", "MIDAS", "θ", "Spend time"), sem traduzir. Use "nome_pt" para a denominação clara em português.
+           - Mantenha uma lista ÚNICA e consistente de métricas. Não agrupe arbitrariamente métricas distintas que o artigo nomeia individualmente. Seja direto e objetivo (1 frase concisa por campo) para garantir que todas as seções do JSON caibam integralmente.
+           - Em "processo_adaptacao.metricas_usadas", referencie os MESMOS "nome_original_artigo" listados em "metricas" que entram no algoritmo/regra de adaptação.
+        4. PROIBIDO INFERIR RELAÇÃO COM A TIM:
+           - Use EXCLUSIVAMENTE os 8 nomes padronizados em "inteligencias_relacionadas": "Linguística", "Lógico-Matemática", "Espacial/Visual", "Musical", "Corporal-Cinestésica", "Interpessoal", "Intrapessoal", "Naturalista". (Nunca use variantes como "Verbal-Linguística" ou "Visual-Espacial".)
+           - Marque "origem_relacao": "Explicita_no_Artigo" SOMENTE quando o próprio artigo declarar ou mapear diretamente a métrica a uma ou mais inteligências (em texto, tabela, figura ou definição do instrumento), e preencha OBRIGATORIAMENTE "evidencia_artigo" com a referência/citação exata e concisa (ex.: "Tabela I (Seção III.B)").
+           - Quando o artigo NÃO estabelecer relação explícita entre a métrica e a TIM, marque "origem_relacao": "Nao_Relacionada_no_Artigo", deixe "inteligencias_relacionadas": [], "evidencia_artigo": null e explique em "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo."
+        5. Q2 DIRETO AO PONTO (O QUE MUDA PARA O ALUNO):
+           - Em "processo_adaptacao", NÃO escreva parágrafos longos explicando arquitetura, teoria de Gardner ou repetindo o algoritmo já citado em "tecnica_computacional".
+           - Em "alvo_adaptacao", indique o objeto concreto alterado (ex.: "Conteúdo", "Navegação/Sequência", "Dificuldade", "Interface", "Feedback", "Recomendação", ou "Nenhuma (apenas detecção)").
+           - Em "mecanismo_adaptacao", escreva **NO MÁXIMO 1 FRASE CURTA (até ~20 palavras)** começando diretamente pelo verbo/ação do que muda para o estudante.
+             * Exemplo RUIM (prolixo): "O sistema EDUCE usa um motor preditivo com arquitetura Java servlet que analisa o perfil do estudante e, baseado em Gardner, apresenta variantes de página e oculta links..."
+             * Exemplo BOM (direto): "Seleciona a variante do conteúdo (texto, lógica, visual ou áudio) e oculta links de recursos menos preferidos."
+           - Se o artigo apenas classifica/detecta o perfil do aluno mas NÃO implementa adaptação real no ambiente, diga isso explicitamente em "alvo_adaptacao": "Nenhuma (apenas detecção)" e "mecanismo_adaptacao": "Não há adaptação no ambiente; limita-se à detecção/classificação do perfil do aluno."
+        6. SEPARAÇÃO ESTRITA ENTRE ARTIGO E AVALIADOR (Q3):
+           - Em "sintese_artigo", registre EXCLUSIVAMENTE benefícios, desafios e limitações identificados/reportados pelos próprios autores do artigo.
+           - Em "avaliacao_critica_avaliador", registre problemas objetivos percebidos por você como avaliador (ex.: erros numéricos, tabelas incompletas, referências erradas, afirmações sem evidência). Se não houver problemas objetivos, verificáveis e relevantes, retorne exatamente null.
+    </Instrucoes>
+
+    <QuestoesPesquisa>
+        <Metadados>
+            Identifique o título oficial e completo do artigo exatamente como aparece na primeira página, os autores e o ano de publicação.
+        </Metadados>
+
+        <Questao id="Q1">
+            Métricas, Distância do Dado Bruto e Relação Explícita com a TIM:
+            Liste de forma unificada todas as métricas, variáveis, logs de interação, instrumentos psicométricos e testes mensurados para modelar o aluno, personalizar o estudo ou avaliar o impacto pedagógico no aluno. (Ignore métricas de avaliação offline de ML como Accuracy/Recall/F1-Score, EXCETO se forem usadas pelo sistema para personalizar o estudo do aluno.)
+            Para cada métrica, explicite:
+            - nome_original_artigo (exatamente como no PDF, sem traduzir);
+            - nome_pt (nome claro em português);
+            - tipo_metrica (ex.: "Log de interação", "Questionário psicométrico", "Teste de conhecimento", "Sensor", "Métrica de avaliação usada na personalização", "Questionário de percepção/satisfação", "Outro");
+            - distancia_dado_bruto ("Nível 0 - Dado Bruto", "Nível 1 - Derivada/Agregada" ou "Nível 2 - Construto/Perfil Inferido");
+            - derivacao_dado_bruto (como é calculada/derivada a partir do dado bruto, ou "Coletado diretamente sem transformação.");
+            - descricao (conceito objetivo do que mede);
+            - como_foi_utilizada (instrumento/fonte de coleta e papel prático no experimento ou sistema);
+            - questoes_pesquisa (lista das RQs às quais a métrica se associa diretamente, ex.: ["Q1"], ["Q1", "Q2"]);
+            - relacao_tim: informe se a relação com a TIM é explícita no artigo ("Explicita_no_Artigo" com evidência literal/seção/tabela) ou não ("Nao_Relacionada_no_Artigo" com lista vazia []). NÃO infira relações por conta própria.
+        </Questao>
+
+        <Questao id="Q2">
+            Processo de Adaptação Orientado a Métricas e Melhores Adaptações:
+            Mapeie de forma direta e objetiva como o sistema usa as métricas para adaptar o estudo:
+            [metricas_usadas (mesmos nome_original_artigo de Q1)] -> [tecnica_computacional (algoritmo, IA, regras)] -> [alvo_adaptacao (o que muda: Conteúdo, Navegação/Sequência, Dificuldade, Interface, Feedback, Recomendação ou Nenhuma)] -> [mecanismo_adaptacao (1 frase curta e direta, sem rodeios, explicando o que foi alterado para o aluno)].
+            Em "melhores_adaptacoes", indique quais adaptações ou configurações trouxeram os maiores ganhos comprovados de aprendizagem, engajamento ou desempenho segundo os autores (com números e evidências; caso não haja adaptação pedagógica validada, informe os melhores resultados técnicos e explicite a ausência de validação pedagógica).
+        </Questao>
+
+        <Questao id="Q3">
+            Benefícios, Desafios e Limitações (Artigo vs. Avaliador):
+            1) sintese_artigo: resuma separadamente os benefícios pedagógicos/técnicos reportados pelos autores e os desafios/limitações explicitamente reconhecidos pelos próprios autores no artigo.
+            2) avaliacao_critica_avaliador (OPCIONAL - retorne null se não houver problemas concretos): liste apenas erros, omissões, inconsistências numéricas, tabelas incompletas, referências erradas ou lacunas metodológicas verificáveis no texto e não reconhecidas pelos autores, sempre com localização/evidência.
+        </Questao>
+
+        <Questao id="Q4">
+            Neurodivergência e Acessibilidade Cognitiva:
+            Descreva se e como o artigo aborda estudantes neurodivergentes ou acessibilidade cognitiva (TEA, TDAH, Dislexia, etc.), ou informe explicitamente "Não abordado" (citando brevemente o perfil da amostra se relevante).
+        </Questao>
+    </QuestoesPesquisa>
+
+    <ExpectedOutput>
+        A resposta DEVE ser estritamente um JSON válido no formato abaixo (sem texto antes ou depois, sem tags markdown):
+        {
+          "versao_schema": 2,
+          "titulo_artigo": "Título oficial e completo do artigo",
+          "autores": ["Autor 1", "Autor 2"],
+          "ano": 2024,
+          "metricas": [
+            {
+              "nome_original_artigo": "Time on resource",
+              "nome_pt": "Tempo no recurso",
+              "tipo_metrica": "Log de interação",
+              "distancia_dado_bruto": "Nível 0 - Dado Bruto",
+              "derivacao_dado_bruto": "Coletado diretamente sem transformação (segundos gastos no recurso).",
+              "descricao": "Tempo despendido pelo aluno em um recurso educacional específico.",
+              "como_foi_utilizada": "Registrado via logs do servidor e usado como entrada do classificador Naive Bayes.",
+              "questoes_pesquisa": ["Q1", "Q2"],
+              "relacao_tim": {
+                "origem_relacao": "Explicita_no_Artigo",
+                "inteligencias_relacionadas": ["Lógico-Matemática", "Linguística"],
+                "como_se_relaciona": "Mede o engajamento do aluno em recursos projetados para cada inteligência.",
+                "evidencia_artigo": "Seção 3.2: recursos agrupados por TIM têm tempo monitorado individualmente."
+              }
+            },
+            {
+              "nome_original_artigo": "Relative learning gain",
+              "nome_pt": "Ganho relativo de aprendizagem",
+              "tipo_metrica": "Teste de conhecimento",
+              "distancia_dado_bruto": "Nível 1 - Derivada/Agregada",
+              "derivacao_dado_bruto": "Calculado pela fórmula (pós-teste - pré-teste) / pré-teste.",
+              "descricao": "Evolução proporcional do desempenho entre o pré-teste e o pós-teste.",
+              "como_foi_utilizada": "Aplicado para comparar a eficácia pedagógica entre estratégias adaptativas.",
+              "questoes_pesquisa": ["Q1", "Q3"],
+              "relacao_tim": {
+                "origem_relacao": "Nao_Relacionada_no_Artigo",
+                "inteligencias_relacionadas": [],
+                "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+                "evidencia_artigo": null
+              }
+            }
+          ],
+          "processo_adaptacao": [
+            {
+              "metricas_usadas": ["Time on resource"],
+              "tecnica_computacional": "Classificador Naive Bayes online",
+              "alvo_adaptacao": "Conteúdo e Navegação",
+              "mecanismo_adaptacao": "Seleciona a variante do conteúdo (texto, lógica, visual ou áudio) e oculta links de recursos menos preferidos."
+            }
+          ],
+          "melhores_adaptacoes": [
+            {
+              "adaptacao": "Identificação da melhor adaptação ou configuração avaliada",
+              "evidencia_ou_resultado": "Ganhos empíricos ou métricas numéricas reportadas pelos autores"
+            }
+          ],
+          "sintese_artigo": {
+            "beneficios_reportados": "Benefícios pedagógicos e técnicos explicitamente reportados pelos autores",
+            "desafios_limitacoes_reportados": "Desafios e limitações explicitamente reconhecidos pelos próprios autores no texto"
+          },
+          "avaliacao_critica_avaliador": null,
+          "neurodivergencia_acessibilidade": "Abordagem sobre neurodivergência ou 'Não abordado'"
+        }
+
+        Observação sobre "avaliacao_critica_avaliador":
+        - Se NÃO houver problemas verificáveis relevantes percebidos no artigo, retorne exatamente null.
+        - Se HOUVER problemas objetivos e verificáveis, retorne uma lista de objetos neste formato:
+          [
+            {
+              "categoria": "Erro_Numerico_ou_Inconsistencia | Tabela_ou_Dado_Incompleto | Referencia_Errada_ou_Inconsistente | Lacuna_Metodologica | Afirmacao_Sem_Evidencia | Outro",
+              "descricao": "Descrição objetiva do problema percebido",
+              "evidencia_localizacao": "Seção, tabela, página ou trecho exato do artigo"
+            }
+          ]
+    </ExpectedOutput>
+</ExtracaoRSL>

@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-0172",
+  "nomeArquivo": "SNOW-0172 Uso de las tecnologías de la información y la comunicación para el desarrollo de las intel.pdf",
+  "titulo": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+  "triagem": {
+    "titulo_identificado": "Uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples en la formación docente",
+    "ano_publicacao": 2025,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": false,
+        "evidencia": "'Revista UNIMAR, 43(2), 143-163' e 'Julio-diciembre 2025'; datas: 'Fecha de recepción: 6 de septiembre de 2024', 'Fecha de aprobación: 4 de junio de 2025'. A publicação é de 2025, posterior a janeiro de 2025, portanto fora do intervalo do critério."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto principal redigido em espanhol (ex.: 'La investigación tuvo como objetivo caracterizar el uso de las tecnologías de la información y la comunicación'). O artigo também apresenta resumos em inglês e português."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Revista Unimar Julio-diciembre 2025 e-ISSN: 2216-0116 ISSN: 0120-4327 Rev. Unimar Vol. 43 No. 2 pp. 143-163'."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é uma pesquisa-ação com levantamento por questionário sobre o uso geral de recursos de TIC em sala de aula (computador, tablet, celular, televisor, YouTube, PowerPoint, páginas web, juegos virtuales). Não há ambiente digital educacional específico implantado ou analisado pelos autores (sem AVA, jogo educacional customizado ou software assistivo descrito). A menção a LMS aparece apenas como item de checklist na Figura 2, sem descrição de uso.",
+        "evidencia": "'Para quienes cuentan con ellas, se presenta un mayor uso de videos de YouTube, juegos virtuales, páginas web, y PowerPoint.' e 'Se aplicó una encuesta a cada docente, con el fin de identificar los contextos en los que se implementan las secuencias didácticas con uso de las TIC'."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Os autores coletam dados por questionário com perguntas abertas e fechadas e os analisam por conteúdo, relacionando as contribuições das TIC às dimensões da TIM (linguística, lógico-matemática, espacial/psicomotora, musical, naturalista, intrapessoal e interpessoal). Os dados são autodeclarados por docentes, sem logs, medições de desempenho ou interação dinâmica no ambiente digital, e não medem inteligências dos estudantes.",
+        "evidencia": "'Mediante el análisis del discurso de la pregunta abierta, se logró reconocer los aportes específicos orientados a cada inteligencia. En el caso de las habilidades lingüísticas, se señala incremento en el vocabulario...' e 'Para la inteligencia intrapersonal (desarrollo de identidad y autonomía personal), se estimula la seguridad, la autoexpresión, la personalización...'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário com coleta empírica: 'Para el desarrollo y la recolección de información, se aplicó una encuesta a cada docente' e 'Se incluyó a 10 estudiantes que realizaron la práctica pedagógica'. Não é revisão sistemática nem mapeamento."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de resultado de pesquisa: 'Artículo resultado de la investigación: El uso de las tecnologías de la información y la comunicación para el desarrollo de las inteligencias múltiples...'. Não é relatório técnico, artigo de opinião nem publicação de workshop. Há registros editoriais de 'Fecha de revisión: 14 de marzo de 2025' e 'Fecha de aprobación: 4 de junio de 2025', mas sem menção explícita a peer review."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "'Se aplicó una encuesta a cada docente' e 'Resultados: A continuación, se presenta la sistematización de los resultados del instrumento utilizado.' Há coleta de dados empíricos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação nem marca 'RETRACTED' no documento. Constam datas de recepção, revisão e aprovação ('Fecha de aprobación: 4 de junio de 2025'), indicando processo editorial formal."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I01; Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-23T12:28:55.486Z"
+}

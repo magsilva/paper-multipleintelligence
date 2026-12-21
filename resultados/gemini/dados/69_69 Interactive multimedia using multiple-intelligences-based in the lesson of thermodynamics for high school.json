@@ -1,0 +1,86 @@
+{
+  "id": "69",
+  "nomeArquivo": "69 Interactive multimedia using multiple-intelligences-based in the lesson of thermodynamics for high school.pdf",
+  "titulo": "Interactive multimedia using multiple-intelligences-based in the lesson of thermodynamics for high school",
+  "triagem": {
+    "titulo_identificado": "Interactive multimedia using multiple-intelligences-based in the lesson of thermodynamics for high school",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "IOP Conf. Series: Journal of Physics: Conf. Series 1166 (2019) 012014"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "The 3rd Sriwijaya University Learning and Education International Conference / Journal of Physics: Conference Series"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve uma multimídia interativa customizada baseada em inteligências múltiplas para o ensino de termodinâmica em nível médio, funcionando como um software educacional interativo.",
+        "evidencia": "This research aims to develop interactive multimedia using multiple intelligences-based on in the lesson of thermodynamics which is valid, practical, and effective."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo realiza testes de múltiplas inteligências e avalia o desempenho dos estudantes através de testes de aprendizagem correlacionando os ganhos de aprendizagem (N-gain) com as dimensões da TIM.",
+        "evidencia": "Based on students' learning outcome from normalized preliminary test score and final test score, the highest N-gain score is students with dominant logical-mathematical intelligence group with medium N-Gain categorized by mean of 0.49."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research aims to develop interactive multimedia using multiple intelligences-based on in the lesson of thermodynamics which is valid, practical, and effective."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência com processo formal de revisão por pares (IOP Conference Series)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The research results that the product is very valid categorized by 93.11% while practicality is assessed through one-to-one and small group, with 98.46%, and 86.36% respectively."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Published under licence by IOP Publishing Ltd. Ausência de aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:12:09.106Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) ao selecionar três dimensões dominantes identificadas em testes com os alunos (visual-spatial, verbal-linguistic e logical-mathematical) e integrá-las no desenvolvimento do multimídio interativo de termodinâmica, conforme descrito na seção de planejamento e desenvolvimento ('multimedia is developed and presented by considering the diversity of intelligence based on the teaching material and student characteristics')."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "Há uma fundamentação conceitual sólida baseada em Howard Gardner e na literatura de inteligências múltiplas, conceituando claramente as oito inteligências e justificando a escolha de focar nas três mais prevalentes no contexto da turma analisada para a modelagem do conteúdo de física ('According to Howard Gardner’s in his theory regarding multiple intelligences, every human has eight types of intelligence...')."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta um rigor metodológico robusto de avaliação empírica utilizando o modelo Rowntree e avaliação formativa de Tessmer (incluindo teste preliminar e final, cálculo de N-gain, validação de especialistas e questionários de praticidade com grupos de teste e turmas reais)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática foi realizada em um contexto educacional real e formal, envolvendo estudantes da 11ª série do ensino médio ('Grade 11 Natural Science 1 Class of Indralaya Utara 1 State Center of Excellence Senior High School') em sala de aula real durante testes de campo e avaliações formativas."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "Embora o sistema ofereça materiais variados alinhados a diferentes inteligências e permita ritmos individualizados de autoaprendizagem ('self-paced'), o estudo carece de mecanismos automatizados e dinâmicos de adaptação em tempo real ou recomendação algorítmica ativa baseada no perfil contínuo do aluno, focando mais na disponibilização de conteúdos diversificados pré-planejados."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  }
+}

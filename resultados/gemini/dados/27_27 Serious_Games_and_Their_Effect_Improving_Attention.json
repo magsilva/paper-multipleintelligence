@@ -1,0 +1,86 @@
+{
+  "id": "27",
+  "nomeArquivo": "27 Serious_Games_and_Their_Effect_Improving_Attention.pdf",
+  "titulo": "Serious Games and Their Effect Improving Attention in Students with Learning Disabilities",
+  "triagem": {
+    "titulo_identificado": "Serious Games and Their Effect Improving Attention in Students with Learning Disabilities",
+    "ano_publicacao": 2019,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Published: 11 July 2019"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Environmental Research and Public Health"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utiliza jogos educacionais customizados (serious games - 'Boogies Academy' e 'Cuibrain') implementados por meio de tablets em contexto de intervenção prática.",
+        "evidencia": "The tools used were “Boogies Academy” and “Cuibrain,” depending on the age of the participant. For students aged between 6 and 10, “Boogies Academy” was used, while participants aged between 11 and 16 played “Cuibrain.”"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Analisa dados práticos de desempenho e atenção (medidas do teste d2) correlacionando-os à intervenção baseada na Teoria das Inteligências Múltiplas por meio de jogos sérios.",
+        "evidencia": "This study analyzes the effects on attention of a serious game based on multiple intelligences in a sample of 44 students... attentional variables were recorded using two types of measures: Performance measures (D2 Attention Test)"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo empírico primário com coleta de dados e intervenção experimental."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (International Journal of Environmental Research and Public Health)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos com um grupo experimental e um grupo controle."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado e submetido a processo de revisão por pares, sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-02T22:37:14.767Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) por meio de ferramentas digitais baseadas no método 'Tree of Intelligences' (ToI). Conforme descrito, 'Both games have a total of 10 sub-games, covering at least one key ability from each of the 8 intelligences recognized by Gardner's theory (musical, bodily-kinaesthetic, logical-mathematical, linguistic, spatial, interpersonal and intrapersonal, and naturalistic intelligence).'"
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, ancorada na literatura de Howard Gardner. O artigo discute a TIM detalhadamente, afirmando que 'MIT was initially posed by Gardner [29,30], who defines intelligence as a potential which is present in the individual and can be changed through experience. The author originally identified seven intelligences... although he later added naturalistic intelligence to his theory.'"
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação é alto, utilizando um estudo quase-experimental com grupo experimental (n=24) e controle (n=20). Foram aplicadas medidas de desempenho (D2 Attention Test) e de observação (escala EDAH), com controle de covariáveis por meio de ANCOVAs e cálculo do tamanho do efeito (Eta squared): 'Separate Analyses of the Covariance (ANCOVAs) were performed, controlling for the effect of the pretest and age...'"
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "A aplicação ocorreu com estudantes reais recrutados de um serviço de psicologia educacional, utilizando tablets em sessões estruturadas, mas o ambiente não consistiu em um Ambiente Virtual de Aprendizagem (AVA) tradicional, mas sim em softwares de jogos sérios específicos ('Boogies Academy' e 'Cuibrain') aplicados individualmente em um centro psicológico."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema possui capacidade de adaptação e medição em tempo real. O texto destaca que 'The result is an algorithm which allows the real-time measurement of a player's achievement, providing information about their profile of intelligences, as well as advice for improving strong areas and compensating for weaker areas.'"
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 1.5,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  }
+}

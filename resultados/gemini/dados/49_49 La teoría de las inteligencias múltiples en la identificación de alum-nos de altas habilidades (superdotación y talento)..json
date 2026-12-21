@@ -1,0 +1,58 @@
+{
+  "id": "49",
+  "nomeArquivo": "49 La teoría de las inteligencias múltiples en la identificación de alum-nos de altas habilidades (superdotación y talento)..pdf",
+  "titulo": "La teoría de las inteligencias múltiples en la identificación de alumnos de altas habilidades (superdotación y talento)",
+  "triagem": {
+    "titulo_identificado": "La teoría de las inteligencias múltiples en la identificación de alumnos de altas habilidades (superdotación y talento)",
+    "ano_publicacao": 2014,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "anales de psicología, 2014, vol. 30, nº 1 (enero), 192-200"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em espanhol (resumo e texto principal)"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Anales de Psicología"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo utiliza escalas impressas de avaliação (SSEMI) aplicadas a alunos, pais e professores, não havendo menção a nenhum ambiente digital educacional, software, AVA ou ferramenta tecnológica.",
+        "evidencia": "The Screening Scales for the Evaluation of Multiple Intelligences (SSEMI; Llor et al., 2012) were used to assess teachers, parents and students perceptions of students’ MI."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo coleta dados de Inteligências Múltiplas por meio de escalas psicométricas (questionários preenchidos por alunos, pais e professores), sem dados dinâmicos de interação em ambiente digital.",
+        "evidencia": "For ello se analizó la estructura interna de tres escalas para la evaluación de las IM destinadas a alumnos, padres y profesores en una muestra de 566 alumnos nominados con altas habilidades"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo empírico original com coleta de dados primários em uma amostra de 566 alunos."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico com processo formal de revisão por pares (Article received: 05-03-2012; reviewed: 03-04-2012; accepted: 27-02-2013)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta coleta de dados empíricos e análise estatística com uma amostra de 566 estudantes, 536 pais e 443 professores."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico científico, sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:09:40.296Z"
+}

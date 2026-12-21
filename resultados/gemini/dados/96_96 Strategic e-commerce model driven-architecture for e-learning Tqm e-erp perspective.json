@@ -1,0 +1,58 @@
+{
+  "id": "96",
+  "nomeArquivo": "96 Strategic e-commerce model driven-architecture for e-learning Tqm e-erp perspective.pdf",
+  "titulo": "Strategic e-Commerce Model Driven-Architecture for e-Learning: TQM & e-ERP Perspective",
+  "triagem": {
+    "titulo_identificado": "Strategic e-Commerce Model Driven-Architecture for e-Learning: TQM & e-ERP Perspective",
+    "ano_publicacao": 2011,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "978-1-890843-23-6/11/$26.00 ©2011 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Publicado nos anais da IEEE (978-1-890843-23-6/11/$26.00 ©2011 IEEE)."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo aborda a proposta conceitual de uma arquitetura baseada em E-commerce e ERP (eERP) para e-learning, sem descrever um ambiente digital educacional funcional implementado ou testado para uso direto no aprendizado.",
+        "evidencia": "This paper proposes a “conceptual-strategic-planning-framework” for diffusion of innovative in a distance learning program (Course-Technovation)."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apresenta uma pesquisa focada em framework estratégico e visitas de campo qualitativas/SWOT, sem realizar coleta ou análise empírica de dados relacionados à Teoria das Inteligências Múltiplas (TIM).",
+        "evidencia": "The course-innovation-methodology of universities in Pakistan, Turkey & China were analyzed to benchmark the status of DL-program. The project domain was comprised of field visits of various departments..."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo primário propondo um novo framework conceitual e estratégico baseado em visitas de campo e revisão própria."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo revisado por pares publicado em anais de conferência IEEE (2011)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "O estudo é puramente conceitual e estratégico, propondo um framework baseado em literatura e visitas de campo qualitativas (focus-group/SWOT), sem validação empírica de testes práticos de software ou coleta de dados quantitativos de aprendizagem."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado pela IEEE sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:16:59.637Z"
+}

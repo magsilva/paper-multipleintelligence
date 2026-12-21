@@ -1,0 +1,86 @@
+{
+  "id": "30",
+  "nomeArquivo": "30 When Preschoolers Use Tablets The Effect of Educational Serious Games on Children’s Attention Development.pdf",
+  "titulo": "When Preschoolers Use Tablets: The Effect of Educational Serious Games on Children’s Attention Development",
+  "triagem": {
+    "titulo_identificado": "When Preschoolers Use Tablets: The Effect of Educational Serious Games on Children’s Attention Development",
+    "ano_publicacao": 2021,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "INTERNATIONAL JOURNAL OF HUMAN–COMPUTER INTERACTION 2021, VOL. 37, NO. 3, 234–248"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Human–Computer Interaction"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utilizou um aplicativo de tablet educacional customizado ('YouJiaoXueTang') contendo 27 jogos sérios baseados em atividades pedagógicas implementadas em contexto real de pré-escola.",
+        "evidencia": "Recently, an educational app entitled “YouJiaoXueTang” (Preschoolers’ classroom) has been developed by psychologists, educationists, and a professional software company for studying the effect of using an educational tablet app on young children’s attention."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo coletou dados empíricos de rastreamento ocular (eye-tracking) medindo durações de fixação e tempos de orientação em pré-escolares, utilizando atividades estruturadas baseadas na Teoria das Inteligências Múltiples.",
+        "evidencia": "This quasi-experimental study investigated the effect of an educational tablet app based on the Theory of Multiple Intelligences with game mechanics and multiple-media features on young children’s attention. [...] Gaze duration [...] and first fixation latency [...] were analyzed before and after the training."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This quasi-experimental study investigated the effect of an educational tablet app..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (International Journal of Human–Computer Interaction)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Participants (N = 128) aged between 3 and 4 years from a preschool in a northeastern city of China were divided into the experimental and the control groups..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:21:41.856Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza a Teoria das Inteligências Múltiplas (TIM) por meio do aplicativo educacional 'YouJiaoXueTang', que gamifica 27 atividades de ensino documentadas no Manual de Instrução para Crianças de Três a Seis Anos em Aprendizagem e Desenvolvimento. O aplicativo engloba cinco áreas de desenvolvimento alinhadas à TIM: saúde física, desenvolvimento social, desenvolvimento cognitivo (STEMN), desenvolvimento da linguagem e desenvolvimento artístico (música e artes), contemplando múltiplos domínios de inteligência definidos por Gardner."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta uma fundamentação sólida baseada na literatura de Howard Gardner (1999, 2003), conceituando a inteligência como a capacidade de resolver e criar problemas em domínios como lógico-matemático, linguístico, espacial, interpersonal, intrapersonal, musical, corporal-kinestésico e naturalista. O texto discute a premissa de que cada criança é única, possui diferentes aptidões e perfis de aprendizado, e como o aplicativo modela essas dimensões em atividades interativas."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação empírica é elevado. O estudo utilizou um delineamento quase-experimental com grupo experimental (n = 65) e grupo controle (n = 63), totalizando 128 crianças após critérios de exclusão. Foram empregadas medidas quantitativas precisas por meio de rastreamento ocular (eye-tracker TobiiX 120) para coletar dados de duração do olhar e tempo de fixação inicial (W-TFT, W-FFT, P-TFT, P-FFT). A análise estatística utilizou ANOVA mista repetida (GLM) com ajuste de Bonferroni no SPSS 20.0."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu em um ambiente educacional real: um jardim de infância/escola pública urbana em Dalian, China. O estudo envolveu 128 crianças reais de 3 a 4 anos divididas em salas de aula regulares, onde o grupo experimental utilizou os jogos sérios em tablets duas vezes por semana durante 12 semanas (sessões de 15 minutos) inseridas na rotina pré-almoço da escola, mantendo excelente validade ecológica."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O ambiente oferece elementos de gamificação, múltiplos níveis de dificuldade (de 1 a 6) que aumentam progressivamente os desafios, e caminhos interativos baseados em escolha e feedback imediato por meio de personagens de desenhos animados. No entanto, o estudo não detalha mecanismos avançados de personalização algorítmica ativa ou adaptação dinâmica automatizada e individualizada em tempo real ao perfil específico de cada aluno, limitando-se a trilhas de níveis progressivos estruturados no app."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  }
+}

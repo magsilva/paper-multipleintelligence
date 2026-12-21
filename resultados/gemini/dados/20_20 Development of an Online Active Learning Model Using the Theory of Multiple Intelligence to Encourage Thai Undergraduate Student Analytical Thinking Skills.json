@@ -1,0 +1,86 @@
+{
+  "id": "20",
+  "nomeArquivo": "20 Development of an Online Active Learning Model Using the Theory of Multiple Intelligence to Encourage Thai Undergraduate Student Analytical Thinking Skills.pdf",
+  "titulo": "Development of an Online Active Learning Model Using the Theory of Multiple Intelligence to Encourage Thai Undergraduate Student Analytical Thinking Skills",
+  "triagem": {
+    "titulo_identificado": "Development of an Online Active Learning Model Using the Theory of Multiple Intelligence to Encourage Thai Undergraduate Student Analytical Thinking Skills",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Journal of Higher Education Theory and Practice Vol. 22(12) 2022"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal of Higher Education Theory and Practice"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve um modelo de aprendizagem ativa online (PPICE) que integra ferramentas e ambientes digitais educacionais como LMS (Google Classroom) e ferramentas colaborativas para a aplicação prática.",
+        "evidencia": "Internet cloud tools used for all steps included: Collaboration tools: Google Drive, Google Docs, Google Slides and Google Calendar; Learning management tools: Google Classroom."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo propõe e avalia a aplicação teórica da Teoria das Inteligências Múltiplas (MIT) dentro de um modelo educacional validado por especialistas através de questionários, sem realizar mineração de dados dinâmicos de interação no software.",
+        "evidencia": "This research aim was to create an online active learning (OAL) model using Multiple Intelligence Theory (MIT) to promote Thai undergraduate analytical thinking skills (ATS). Eight experts assisted with their expertise in the model’s development and five for the model’s final assessment."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research aim was to create an online active learning (OAL) model using Multiple Intelligence Theory (MIT) to promote Thai undergraduate analytical thinking skills (ATS)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Journal of Higher Education Theory and Practice)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica do modelo proposto através de avaliação por especialistas (experts' assessment)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico acadêmico, sem avisos de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:16:24.966Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo propõe conceitualmente o modelo PPICE combinando a Teoria das Inteligências Múltiplas (TIM) em um ambiente online ativo (OAL), mencionando no Passo 3 que se utilizam 'basic concepts from Gardner’s MIT, this step allows students to develop the best ways and methods they understand'. No entanto, trata-se de um artigo de desenvolvimento e validação teórica de modelo por especialistas, sem uma implementação prática efetiva ou modelagem computacional detalhada das variáveis da TIM em um software funcional."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta uma fundamentação conceitual sólida baseada na literatura de Howard Gardner, referenciando explicitamente as múltiplas inteligências e a teoria do individualismo (Gardner, 2011; Gardner & Hatch, 1989; Armstrong, 2009). A Figura 2 ilustra claramente os tipos de inteligência, e o texto discute como as diferenças individuais devem moldar a aprendizagem e a avaliação."
+    },
+    "CQ3": {
+      "grau": 0.5,
+      "justificativa": "A avaliação metodológica descrita refere-se à validação do modelo proposto por dois grupos de especialistas (totalizando 8 para desenvolvimento e 5 para avaliação final). Utilizou-se um formulário de avaliação com escala de cinco níveis e análise estatística descritiva básica (média e desvio padrão). Contudo, o estudo carece de uma avaliação empírica com estudantes reais em sala de aula (grupo controle/experimental ou pré/pós-teste de desempenho)."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "O modelo proposto é voltado para o contexto educacional de estudantes universitários tailandeses e sugere o uso de ferramentas baseadas em nuvem e LMS (como Google Classroom e Moodle). No entanto, o artigo descreve apenas a criação conceitual do modelo e sua validação por especialistas, sem relatar uma aplicação prática real com turmas de estudantes em um AVA."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O estudo não aborda mecanismos automatizados de personalização ou adaptação dinâmica do ambiente ao perfil do aluno (como recomendação algorítmica de conteúdos ou ajuste dinâmico de rotas de aprendizagem). Embora mencione a individualização promovida pela TIM, o modelo PPICE não implementa recursos tecnológicos de adaptação ativa baseados no perfil de inteligências."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 2.5,
+    "cq3_nota": 1,
+    "cq4_nota": 0.75,
+    "cq5_nota": 0,
+    "score_total": 5.5,
+    "atingiu_corte": true
+  }
+}

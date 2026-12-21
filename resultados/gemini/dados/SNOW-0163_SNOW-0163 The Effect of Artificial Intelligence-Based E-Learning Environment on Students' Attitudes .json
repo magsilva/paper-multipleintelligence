@@ -1,0 +1,86 @@
+{
+  "id": "SNOW-0163",
+  "nomeArquivo": "SNOW-0163 The Effect of Artificial Intelligence-Based E-Learning Environment on Students' Attitudes .pdf",
+  "titulo": "The Effect of Artificial Intelligence-Based E-Learning Environment on Students' Attitudes Towards Science Course",
+  "triagem": {
+    "titulo_identificado": "The Effect of Artificial Intelligence-Based E-Learning Environment on Students' Attitudes Towards Science Course",
+    "ano_publicacao": 2025,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Date of Publication 30.09.2025 / 2025, 14 (3), 1253-1274"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Journal of the Human and Social Science Researches"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utilizou uma plataforma web customizada (www.eduwithai.com) com vídeos e atividades pedagógicas interativas para o ensino de ciências.",
+        "evidencia": "The experimental group received science instruction through the website www.eduwithai.com, which was specifically designed for this research"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo coletou dados empíricos de desempenho/atitude e utilizou um modelo de inteligência artificial/machine learning integrado à plataforma para identificar tipos de inteligência múltipla e direcionar o ambiente de aprendizagem.",
+        "evidencia": "Using a machine learning model integrated into the website, each student’s dominant intelligence type was identified, and students were directed to an e-learning environment tailored to their specific intelligence type."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário com coleta de dados quantitativos e qualitativos próprios (130 estudantes, testes e entrevistas)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado como 'Research Article' em periódico científico revisado por pares ('Double anonymized - Two External')."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica envolvendo 130 alunos divididos em grupos experimental e de controle, testes estatísticos ANOVA e entrevistas qualitativas."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado e submetido a processo de revisão por pares, sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:31:04.914Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma concreta a Teoria das Inteligências Múltiplas (TIM) por meio de um ambiente web dedicado (www.eduwithai.com) que integra um modelo de aprendizado de máquina para identificar o tipo de inteligência dominante dos alunos e direcioná-los a conteúdos e vídeos específicos para oito tipos diferentes de inteligência na unidade 'Mat matéria e Transformação'."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica baseia-se solidamente na literatura de Howard Gardner sobre a Teoria das Inteligências Múltiplas, conceituando explicitamente as diferentes dimensões (verbal-linguística, lógico-matemática, corporal-sensorial, visual-spatial, musical-rítmica, social-interpessoal, introvertida e naturalista) e detalhando como foram modeladas no estudo."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta rigor metodológico robusto através de um design de métodos mistos sequencial explicativo, envolvendo uma amostra de 130 alunos distribuídos em um grupo experimental e três grupos de controle, com aplicação de pré-teste e pós-teste utilizando a 'Science Course Attitude Scale' e análise estatística formal via ANOVA de uma via."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa foi conduzida em um contexto educacional real, englobando 130 alunos do 5º ano de uma escola secundária pública em Elâzığ durante o ano letivo, utilizando um ambiente virtual de aprendizagem funcional desenvolvido especificamente para a intervenção (www.eduwithai.com)."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente demonstra capacidade de personalização ativa ao utilizar algoritmos de aprendizado de máquina para identificar a inteligência dominante de cada aluno a partir de dados de entrada e direcionar dinamicamente o percurso educacional para o ambiente de e-learning correspondente ao seu perfil específico."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-1070",
+  "nomeArquivo": "SNOW-1070 Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content.pdf",
+  "titulo": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+  "triagem": {
+    "titulo_identificado": "Matching and Mismatching Learning Characteristics with Multiple Intelligence Based Content",
+    "ano_publicacao": null,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Não identificado no texto",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": false,
+        "evidencia": "Nenhum ano de publicação consta explicitamente no PDF. A referência mais recente é de 2004 (\"Proceedings of the Seventh International on ITSs, ITS2004\"; \"AH'2004\"), o que sugere publicação posterior a 2004, mas não há citação literal do ano de publicação do artigo."
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O texto está integralmente em inglês, por exemplo: \"Educational research tells us 'one size does not fit all' [15]. It informs us that learning characteristics differ...\""
+      },
+      "I03": {
+        "atende": false,
+        "evidencia": "Não há no cabeçalho ou no texto o nome de periódico ou conferência em que o artigo foi publicado. Somente as referências citam anais de conferências (ex.: ITS2002, EDMedia'03, AH'2004), o que não identifica o veículo deste trabalho."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo utiliza o EDUCE, descrito como \"an adaptive intelligent educational system\", com tutoriais de Ciências, predictive engine (Naïve Bayes) e versões adaptativas, aplicado em contexto real de ensino com 47 alunos durante a aula regular. Enquadra-se como plataforma adaptativa completa implementada em contexto real de ensino.",
+        "evidencia": "\"EDUCE [6] is an adaptive intelligent educational system that addresses these challenges by using Gardner's theory of Multiple Intelligences (MI)...\"; \"The study was conducted as part of normal class time and integrated into the daily school curriculum.\""
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "A TIM é medida por inventário MIDAS (questionário prévio) e complementada por um modelo dinâmico baseado em navegação, tempo por unidade e escolhas de recursos. A análise correlaciona atividade de navegação (percentual de recursos usados) e ganho de aprendizagem às preferências de MI (recursos preferidos e menos preferidos). Não há, porém, validação estatística formal do preditor de MI nem mineração de dados detalhada reportada neste artigo, o que impede classificação como Excelente.",
+        "evidencia": "\"EDUCE also builds a dynamic model of the student's MI profile by observing, analysing and recording the student's choice of MI differentiated material.\" ; \"Learning activity is determined by the navigation profile. It is a measure of the different panels visited, the number of different resources used...\" ; \"The results suggest that students with low levels of learning activity have the most to benefit from adaptive presentation strategies.\""
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo é um estudo primário, com experimento próprio: \"This paper describes the results of an empirical study...\" e \"47 boys from one mixed ability school participated in the study.\""
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Não se trata de relatório técnico, artigo de opinião ou publicação de workshop. O texto descreve pesquisa empírica (\"This paper describes a research study, using EDUCE...\"). Não há no PDF informação explícita sobre revisão por pares ou sobre o veículo de publicação."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Trecho descrevendo experimento e coleta empírica: \"The experiment was designed in such a manner...\"; \"The experiment was conducted over three days.\"; \"A mixed between-within ANOVA was conducted.\""
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação, marca 'RETRACTED' ou indicação de despublicação no PDF. Também não há no texto informação explícita sobre processo de revisão por pares ou aceitação formal; a ausência desta informação não permite confirmar a condição de publicação formal."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I01; Não atendeu ao critério inclusivo I03"
+  },
+  "processadoEm": "2026-11-23T12:33:10.818Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "103",
+  "nomeArquivo": "103 A multiple fuzzy evaluation model of physical education in general colleges and universities for knowledge engineering.pdf",
+  "titulo": "A Multiple Fuzzy Evaluation Model of Physical Education in General Colleges and Universities for Knowledge Engineering",
+  "triagem": {
+    "titulo_identificado": "A Multiple Fuzzy Evaluation Model of Physical Education in General Colleges and Universities for Knowledge Engineering",
+    "ano_publicacao": 2015,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "VOL. 46, 2015"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Chemical Engineering Transactions"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo propõe um modelo matemático de avaliação baseado em lógica fuzzy para educação física tradicional, sem utilizar ou descrever um ambiente digital educacional.",
+        "evidencia": "In response to the fact that the physical education evaluation is unitary in evaluation content... this paper constructs a multiple fuzzy evaluation model to evaluate physical education in general colleges and universities."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora cite as dimensões da Teoria das Inteligências Múltiplas para estruturar indicadores de avaliação de educação física, o estudo não coleta nem analisa dados empíricos de inteligências dos estudantes de forma real ou dinâmica, focando apenas em um modelo fuzzy conceitual e estatístico genérico.",
+        "evidencia": "This paper analyzes eight dimensions of the multiple intelligence theory and specifies the evaluation indicator according to influential factors of physical education in colleges and universities."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário propondo um novo modelo de avaliação e estudo de caso."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico (Chemical Engineering Transactions) com revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação prática através de um estudo de caso aplicado a uma província: 'a phase assessment on physical education in general colleges and universities of a province is practiced and taken as an example.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico revisado por pares, sem nenhum aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:17:50.860Z"
+}

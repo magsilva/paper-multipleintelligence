@@ -1,0 +1,86 @@
+{
+  "id": "4",
+  "nomeArquivo": "4 Boosting_Performance_Classification_of_Multiple_Intelligence_Learning_Styles_in_Learning_Management_System_Using_Feature_Extraction_Technique.pdf",
+  "titulo": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+  "triagem": {
+    "titulo_identificado": "Boosting performance classification of Multiple Intelligence Learning Styles in Learning Management System using Feature Extraction Technique",
+    "ano_publicacao": 2024,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "979-8-3503-8965-4/24/$31.00 © 2024 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2024 International Conference on ICT for Smart Society (ICISS)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo utiliza um ambiente virtual de aprendizagem formal (LMS baseado em Moodle) implementado em contexto real de ensino com estudantes.",
+        "evidencia": "The Learning Management System (LMS) is the part that collects student interaction data in this study. The LMS is used by students of the Professional Teacher Education Study Programme (PPG) at Musamus University in Merauke, Papua."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo extrai e analisa dados práticos de interação e desempenho (logs do LMS, tempo gasto, número de acessos) correlacionando-os empiricamente às dimensões da Teoria das Inteligências Múltiplas.",
+        "evidencia": "The first step was to create a multiple intelligence dataset based on identifying students' activities in e-learning (activity log files in Moodle), labeling intelligence classes based on Multiple Intelligence Inventory (MII) results."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário que conduz coleta de dados empíricos, pré-processamento, aplicação de técnicas de extração de características e classificação por aprendizado de máquina."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em anais de conferência internacional revisada por pares com DOI oficial (10.1109/ICISS62896.2024.10751454)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e testes práticos utilizando dados reais de estudantes em um ambiente LMS, além de avaliação de modelos de machine learning."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado e licenciado pela IEEE sem nenhum aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-12-11T14:28:42.478Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma concreta a Teoria das Inteligências Múltiplas (TIM) mapeando interações em um LMS (Moodle) para cinco categorias de inteligência (logical-mathematical, verbal-linguistic, visual-spatial, interpersonal e intrapersonal) através de 22 atributos específicos de tempo e acesso (Tabelas I)."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica baseia-se explicitamente em Howard Gardner e Walter Mckenzie, definindo as tipologias das inteligências múltiplas e estruturando os estilos de aprendizagem associados para a modelagem no ambiente digital."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor metodológico da avaliação é alto, descrevendo detalhadamente a amostra, o tratamento de desbalanceamento por SMOTE-Tomek, técnicas de extração de características (ICA e SVD), validação cruzada de 10-fold e testes estatísticos formais (Wilcoxon signed-rank e post-hoc com correção de Bonferroni)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu com estudantes reais de um contexto educacional formal (estudantes do Professional Teacher Education Study Programme da Musamus University) utilizando dados reais de interação em um Learning Management System (LMS Moodle) durante três meses."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "O estudo foca na detecção e classificação preditiva dos estilos de aprendizagem baseados na TIM utilizando machine learning e técnicas de redução de dimensionalidade, mas não implementa ou avalia ativamente mecanismos de adaptação em tempo real ou personalização de rotas para o aluno dentro do AVA."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  }
+}

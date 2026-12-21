@@ -1,0 +1,86 @@
+{
+  "id": "21",
+  "nomeArquivo": "21 Study of predominant multiple intelligences in bilingual didactic audiovisual media.pdf",
+  "titulo": "Estudio de las inteligencias múltiples predominantes en medios audiovisuales didácticos bilingües",
+  "triagem": {
+    "titulo_identificado": "ESTUDIO DE LAS INTELIGENCIAS MÚLTIPLES PREDOMINANTES EN MEDIOS AUDIOVISUALES DIDÁCTICOS BILINGÜES",
+    "ano_publicacao": 2022,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "TECHNO REVIEW | 2022 | ISSN 2695-9933"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Artigo redigido no idioma espanhol."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "TECHNO REVIEW / Revista Internacional de Tecnología Ciencia y Sociedad"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo analisa uma plataforma digital educacional contendo recursos audiovisuais e vídeos voltados para o ensino bilingüe na educação infantil e primária.",
+        "evidencia": "Esta empresa contiene entre otros recursos una web que proporciona vídeos en lengua inglesa a numerosos centros educativos bilingües y está provista de vídeos con contenidos audiovisuales para alumnos de Educación Infantil y el Primer Ciclo de Educación Primaria."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo analisa dados práticos de frequência e presença das dimensões da TIM em uma amostra de vídeos educacionais, aplicando testes estatísticos como Cochran e McNemar.",
+        "evidencia": "Con el fin de realizar este estudio se han seleccionado aleatoriamente un conjunto de 100 vídeos de la plataforma... se ha comprobado la existencia o no de las siguientes inteligencias: lingüística, lógico-matemática, visual-espacial, musical, cenestésica, naturalista, intrapersonal y, por último, interpersonal."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "El presente estudio es producto de un trabajo realizado en el proyecto de investigación I+D+i... estudio empírico original basado en una muestra de 100 vídeos."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em periódico científico com processo formal de avaliação por pares (Recibido: 07/07/2022, Aceptado: 17/09/2022)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "La metodología seguida ha consistido en la selección aleatoria de un conjunto de 100 vídeos de la plataforma... análisis comparativo exhaustivo de las frecuencias de ocurrencia."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico científico revisado por pares, sem qualquer aviso de retração."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:17:21.019Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza concretamente a Teoria das Inteligências Múltiplas analisando a presença ou ausência de 8 dimensões da TIM (lingüística, lógico-matemática, visual-espacial, musical, cinestésica, naturalista, intrapersonal e interpersonal) em uma amostra de 98 vídeos didáticos digitais de uma plataforma com 6000 recursos."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta sólida fundamentação conceitual baseada na literatura clássica e contemporânea de Howard Gardner (1983, 1999, 2004, 2011), conceituando detalhadamente cada uma das inteligências e como elas foram consideradas e catalogadas no material audiovisual analisado."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação metodológica demonstra rigor estatístico formal utilizando SPSS v.28. O estudo descreve a amostragem aleatória (N=98 após depuração), e aplica testes formais adequados como a prova Q de Cochran para amostras relacionadas, a prova de McNemar com correção de Bonferroni para comparações múltiplas e análise de clúster jerárquico."
+    },
+    "CQ4": {
+      "grau": 0.5,
+      "justificativa": "O estudo analisa recursos digitais e vídeos de uma plataforma comercial voltada para centros educativos bilingües de Educação Infantil e Primaria, configurando um contexto educacional real e repositorio de plataforma de ensino, embora não avalie diretamente a intervenção pedagógica com estudantes em sala de aula, focando na análise documental/audiovisual dos conteúdos."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O artigo não aborda mecanismos de personalização ou adaptação dinâmica da experiência de aprendizagem pelo ambiente digital para o perfil individual do aluno; o escopo limita-se à catalogação e análise estatística da incidência das inteligências múltiplas nos vídeos pré-existentes da plataforma."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0.75,
+    "cq5_nota": 0,
+    "score_total": 7.75,
+    "atingiu_corte": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "3",
+  "nomeArquivo": "3 The research and application of education game design model in teaching Chinese as a Foreign Language.pdf",
+  "titulo": "The Research and Application of Education Game Design Model in Teaching Chinese as a Foreign Language",
+  "triagem": {
+    "titulo_identificado": "The Research and Application of Education Game Design Model in Teaching Chinese as a Foreign Language",
+    "ano_publicacao": 2010,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "978-1-4244-6789-1/10/$26.00 ©2010 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Publicado nos anais da IEEE (978-1-4244-6789-1/10/$26.00 ©2010 IEEE)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolveu um jogo educacional customizado e rede de jogo educacional ('East Learning') voltado para o ensino de língua.",
+        "evidencia": "Based on effective learning environment and multiple intelligence theory, this paper brought a design model for TCFL game and developed an online game called East Learning"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo menciona a Teoria das Inteligências Múltiplas apenas na fundamentação conceitual do design do jogo, mas não realiza extração, análise ou medição empírica de dados específicos das inteligências dos estudantes na avaliação.",
+        "evidencia": "After the development of East Learning was completed, in order to evaluate its effect, we took some foreign students from a Chinese university and divided them into two experimental groups with each group having 20 students. Group 1 learned Chinese using traditional teaching methods, while group 2 learned Chinese using traditional teaching methods combined with the network education game."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo relata o desenvolvimento de um modelo próprio e um experimento prático com grupos experimentais, caracterizando um estudo primário."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo revisado por pares publicado em conferência IEEE."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta o desenvolvimento prático do jogo 'East Learning' e um experimento de avaliação com 40 estudantes divididos em dois grupos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente pela IEEE sem nenhum aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:05:18.709Z"
+}

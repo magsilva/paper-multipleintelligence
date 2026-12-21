@@ -1,0 +1,58 @@
+{
+  "id": "78",
+  "nomeArquivo": "78  A software system for online learning applied in the field of computer science.pdf",
+  "titulo": "A Software System for Online Learning Applied in the Field of Computer Science",
+  "triagem": {
+    "titulo_identificado": "A Software System for Online Learning Applied in the Field of Computer Science",
+    "ano_publicacao": 2007,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International Journal of Computers, Communications & Control Vol. II (2007), No. 1, pp. 84-93. Copyright © 2006-2007 by CCC Publications. Received: November 11, 2006"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O artigo está integralmente redigido em inglês (ex.: 'A flexible software system in computer assisted learning must be based on the intelligent agents' technology.')"
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'International Journal of Computers, Communications & Control', com a nota 'Selected paper from ICVL 2006'."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O sistema iLearning é um ambiente de ensino online funcional, com interface web personalizada, agente tutor, agente de avaliação, agente de comunicação e recursos pedagógicos, aplicado a um curso real (Teoria dos Grafos). Não se trata de AVA formal consolidado (ex.: Moodle) nem de plataforma adaptativa comprovadamente implementada em contexto real de ensino de larga escala, situando-se em nível de AVA funcional com atividades pedagógicas.",
+        "evidencia": "'The system is composed by six functional components: Instructional Manage System, Communication System, Informational System, Evaluation System, Tutoring system, Pedagogical System.' e 'The system has been experimented on the Graph Theory Course, taught at postuniversitary computer science courses'. Figura 1 cita 'Personalized Web Interface'."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo cita as Inteligências Múltiplas de Gardner como fundamento conceitual, mas os dados empíricos coletados e analisados referem-se a estilos de aprendizagem (visual, auditivo, cinestésico) e faixas etárias, e a métrica analisada é a pontuação q do algoritmo de recompensa (Q-learning). Não há coleta nem análise de dados relacionados às dimensões das Inteligências Múltiplas, e portanto o critério conjunto de dados empíricos relacionados à TIM não é cumprido.",
+        "evidencia": "Resumo: 'to any person is associated a learning profile (the idea is based on the existence of multiple intelligences, defined by Gardner [3])'. Seção 4: 'there were selected students with different learning style (visual style, auditory style, kinesthetic style) and different ages'. Tabelas 1 e 3 apresentam apenas 'Age', 'Learning style', 'No. node', 'No. of pedagogical resource' e 'q'."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário que propõe e testa um sistema ('The system has been experimented on the Graph Theory Course'; 'To test the system there were selected students...'), não sendo revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Não é relatório técnico nem artigo de opinião. Trata-se de artigo de periódico ('International Journal of Computers, Communications & Control', com 'Received: November 11, 2006' e 'Selected paper from ICVL 2006'). O texto não afirma explicitamente revisão por pares, embora a publicação em periódico científico sugira tal processo."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "'To test the system there were selected students with different learning style'; seção '4 The Experimental Results' com Tabelas 1, 2, 3 e 4 e a afirmação 'The teachers validate the results'."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ('RETRACTED') nem marca d'água de retratação no documento. Publicação formal em periódico com copyright 'Copyright © 2006-2007 by CCC Publications'."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:35:20.845Z"
+}

@@ -1,0 +1,58 @@
+{
+  "id": "93",
+  "nomeArquivo": "93 Evidence-based mapping between the theory of multiple intelligences and game mechanics for the purpose of playercentered serious game design.pdf",
+  "titulo": "Evidence-Based Mapping Between the Theory of Multiple Intelligences and Game Mechanics for the Purpose of Player-Centered Serious Game Design",
+  "triagem": {
+    "titulo_identificado": "Evidence-Based Mapping Between the Theory of Multiple Intelligences and Game Mechanics for the Purpose of Player-Centered Serious Game Design",
+    "ano_publicacao": 2016,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "978-1-5090-2722-4/16/$31.00 ©2016 IEEE"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "IEEE Xplore / Conference proceedings"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo analisa jogos de entretenimento comercial existentes e desenvolve uma ferramenta de recomendação conceitual baseada em levantamento, sem estar ambientado em um ambiente digital educacional.",
+        "evidencia": "A last limitation concerns the fact that we used a population of gamers and entertainment games in our study, while we were in the first place interested in learners in general and serious games in particular."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de TIM através de questionário psicométrico (MIPQ) aplicado a 308 participantes e analisa correlações com preferências de jogos e mecânicas, sem dados dinâmicos de interação em tempo real.",
+        "evidencia": "A survey study with 308 participants was conducted to measure the participants' intelligence dimensions (according to the MI Theory), their preferences for games, and the correlations between the two."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Through a comprehensive study, we have investigated the relationship between gamers' intelligences, their preference for games, and game mechanics."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Authorized licensed use limited to: Universidade Tecnologica Federal do Parana. Downloaded on November 09,2026 at 13:48:02 UTC from IEEE Xplore. Restrictions apply."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "A survey study with 308 participants was conducted to measure the participants' intelligence dimensions (according to the MI Theory), their preferences for games..."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente pela IEEE sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:16:35.686Z"
+}

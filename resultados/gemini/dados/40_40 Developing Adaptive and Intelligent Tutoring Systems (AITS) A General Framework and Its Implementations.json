@@ -1,0 +1,86 @@
+{
+  "id": "40",
+  "nomeArquivo": "40 Developing Adaptive and Intelligent Tutoring Systems (AITS) A General Framework and Its Implementations.pdf",
+  "titulo": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+  "triagem": {
+    "titulo_identificado": "Developing Adaptive and Intelligent Tutoring Systems (AITS): A General Framework and Its Implementations",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International Journal of Information and Communication Technology Education, 10(4), 70-85, October-December 2014"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Information and Communication Technology Education"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo desenvolveu e implementou um Ambiente Virtual de Aprendizagem adaptativo e inteligente (AITS/P-AITS) testado em contexto real de ensino universitário.",
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities, where the studied subject was 'algorithmic'."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Coleta dados de inteligências múltiplas através de questionário psicométrico (escala Likert) e realiza análises estatísticas relacionando-as aos grupos e domínios de estudo.",
+        "evidencia": "This study adopted a descriptive survey method where a set of questionnaire was used for the purpose of data collection. [...] Part B of the questionnaire determines the Intelligence profile of the respondents. All items are assessed using the 5-point likert-scale"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities... Among 80 university learners, 40 learners were served as the control group... while the rest, 40 learners, were served as the experimental group"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (International Journal of Information and Communication Technology Education)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities... Among 80 university learners, 40 learners were served as the control group... while the rest, 40 learners, were served as the experimental group"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Copyright © 2014, IGI Global. Copying or distributing in print or electronic forms without written permission of IGI Global is prohibited. Ausência de aviso de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-16T21:45:56.623Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza explicitamente a Teoria das Inteligências Múltiplas (TIM) no sistema P-AITS, definindo que 'These activities have been developed using the principles of Multiple Intelligences. Each activity uses dominantly the one intelligence and is used to explain or introduce several concepts in a different way'."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo apresenta fundamentação conceitual sólida na literatura de Gardner e da TIM, conceituando claramente as oito inteligências reconhecidas ('linguistic intelligence, logic-mathematic intelligence, spatial-visual intelligence, musical intelligence, bodily kinesthetic intelligence, interpersonal intelligence, intrapersonal intelligence and existential intelligent') e integrando-as no modelo do aprendiz."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica possui alto rigor metodológico, descrevendo detalhadamente a amostra (80 universitários divididos igualmente entre grupo controle e experimental), aplicação de pré-teste e pós-teste com confiabilidade aceitável (alfa de Cronbach de 0.76 e 0.89), além de testes estatísticos formais (independent t-tests via Matlab)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A aplicação prática ocorreu em contexto educacional real e formal ('An experimental study was focused on the bachelor degree program that is offered in all Algerian public universities'), onde os estudantes utilizaram o sistema funcional através da rede intranet da universidade."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O ambiente demonstra capacidade avançada de adaptação e personalização ativa do aluno, gerando rotas de aprendizagem personalizadas ('personalized remedial learning path') com base no perfil de inteligências múltiplas, nível de habilidade pré-avaliado e no desempenho contínuo durante o processo de aprendizagem."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

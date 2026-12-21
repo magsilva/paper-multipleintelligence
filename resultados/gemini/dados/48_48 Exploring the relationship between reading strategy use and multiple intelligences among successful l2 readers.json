@@ -1,0 +1,58 @@
+{
+  "id": "48",
+  "nomeArquivo": "48 Exploring the relationship between reading strategy use and multiple intelligences among successful l2 readers.pdf",
+  "titulo": "Exploring the relationship between reading strategy use and multiple intelligences among successful L2 readers",
+  "triagem": {
+    "titulo_identificado": "Exploring the relationship between reading strategy use and multiple intelligences among successful L2 readers",
+    "ano_publicacao": 2014,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Azizullah Mirzaei, Masoud Rahimi Domakani & Najmeh Heidari (2014) Exploring the relationship between reading strategy use and multiple intelligences among successful L2 readers, Educational Psychology: An International Journal of Experimental Educational Psychology, 34:2, 208-230"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em língua inglesa."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Educational Psychology: An International Journal of Experimental Educational Psychology"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo investiga estudantes universitários usando testes e questionários impressos/estáticos tradicionais, sem qualquer ambiente digital educacional (como AVA, jogos educativos ou softwares assistivos) envolvido na intervenção ou coleta de dados.",
+        "evidencia": "To this end, a TOEFL reading comprehension test was administered to a cohort of 135 English as a foreign language students... Then, they answered an MI questionnaire originally developed by Armstrong and a reading strategies inventory adapted by Singhal."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo coleta dados de inteligências múltiplas através de um questionário psicométrico estático (MI Inventory for Adults) e analisa a correlação com estratégias de leitura e pontuações em testes, sem dados dinâmicos de interação em software.",
+        "evidencia": "Then, they answered an MI questionnaire originally developed by Armstrong and a reading strategies inventory adapted by Singhal. The data were quantitatively analysed using correlations and multiple regressions."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário com coleta de dados própria com 135 estudantes."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Educational Psychology)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta validação empírica e coleta de dados com 135 participantes, aplicando testes e questionários."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo formalmente publicado em periódico acadêmico sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:09:29.636Z"
+}

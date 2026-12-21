@@ -1,0 +1,582 @@
+{
+  "id": "16",
+  "extracao": {
+    "versao_schema": 2,
+    "titulo_artigo": "Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory",
+    "autores": [
+      "Tao Sun"
+    ],
+    "ano": 2024,
+    "metricas": [
+      {
+        "nome_original_artigo": "θ",
+        "nome_pt": "Perfil de habilidade latente de ordem superior do aluno",
+        "tipo_metrica": "Outro",
+        "descricao": "Nível latente de conhecimento e habilidade do aluno i, camada superior do modelo Fuzzy-CDF (Eq. 1).",
+        "como_foi_utilizada": "Entra na função logística da Eq. 1 para estimar o domínio de cada ponto de conhecimento. O artigo não relata valores estimados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "α",
+        "nome_pt": "Nível de domínio do ponto de conhecimento (grau de pertinência fuzzy)",
+        "tipo_metrica": "Outro",
+        "descricao": "Grau de pertinência do aluno j ao conjunto fuzzy do ponto de conhecimento k, calculado por modelo logístico da Teoria de Resposta ao Item (Eq. 1; parâmetros λ1k de discriminação e λ0k de dificuldade).",
+        "como_foi_utilizada": "Quantifica o nível cognitivo por ponto de conhecimento. Os valores abaixo do limiar μ definem os pontos não dominados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "η",
+        "nome_pt": "Domínio do aluno sobre a questão do teste",
+        "tipo_metrica": "Outro",
+        "descricao": "Mínimo das pertinências fuzzy dos N pontos de conhecimento avaliados na questão i (Eq. 2).",
+        "como_foi_utilizada": "Insumo da Eq. 3 para predizer o acerto da questão.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "R (R_ji)",
+        "nome_pt": "Resultado de resposta do aluno à questão",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Resultado binário do aluno j na questão i, modelado por Bernoulli com fatores de descuido (s_i) e de chute (g_i) (Eq. 3).",
+        "como_foi_utilizada": "Entrada do Fuzzy-CDF, vinda das respostas dos alunos na plataforma de informação. O artigo não detalha o banco de questões nem os dados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "S_i (carelessness) e g_i (guessing)",
+        "nome_pt": "Fatores de descuido e de chute da questão",
+        "tipo_metrica": "Outro",
+        "descricao": "Parâmetros de erro por descuido e de acerto por chute da questão i no modelo de predição de acerto.",
+        "como_foi_utilizada": "Parâmetros da Eq. 3. O artigo não informa como foram estimados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "μ (threshold value)",
+        "nome_pt": "Limiar de nível cognitivo para ponto não dominado",
+        "tipo_metrica": "Outro",
+        "descricao": "Valor de corte: pontos de conhecimento com nível cognitivo abaixo dele entram no conjunto ng de pontos não dominados (Eq. 4).",
+        "como_foi_utilizada": "Define o conjunto de pontos não dominados que alimenta o Apriori. O artigo não informa o valor adotado.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "R(v) / similarity_uv",
+        "nome_pt": "Relevância do ponto de conhecimento e similaridade entre pontos",
+        "tipo_metrica": "Outro",
+        "descricao": "Relevância de um ponto de conhecimento no grafo de conhecimento (Eq. 5, com coeficiente θ e similaridade entre u e v).",
+        "como_foi_utilizada": "Escolhe o ponto de maior relevância durante a busca do ponto atual até o ponto-alvo, gerando a sequência de conhecimento.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "fit / avg_r",
+        "nome_pt": "Aptidão da partícula e distância média ao centro da população (BPSO)",
+        "tipo_metrica": "Outro",
+        "descricao": "Valor de fitness das partículas e distância média ao centro da população (Eqs. 7–13), usados nas estratégias de pior partícula e de perturbação do ótimo global.",
+        "como_foi_utilizada": "Controla a otimização da recomendação de recursos pelo BPSO. A função de fitness não é definida no artigo.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Keyboard harmony (A)",
+        "nome_pt": "Harmonia ao teclado",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste em harmonia ao teclado (Fig. 4).",
+        "como_foi_utilizada": "Comparação pós-experimento entre turma experimental (96,42) e controle (85,37).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Song arrangement (B)",
+        "nome_pt": "Arranjo de canções",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste em arranjo de canções (Fig. 4).",
+        "como_foi_utilizada": "Experimental 92,15 vs controle 82,41 (+9,74).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Combination of playing and singing (C)",
+        "nome_pt": "Combinação de execução e canto",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste de execução instrumental combinada com canto (Fig. 4).",
+        "como_foi_utilizada": "Experimental 87,63 vs controle 76,53 (+11,10).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Music theory knowledge (D)",
+        "nome_pt": "Conhecimento de teoria musical",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste de teoria musical (Fig. 4).",
+        "como_foi_utilizada": "Experimental 89,51 vs controle 81,64.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Listening ability (E)",
+        "nome_pt": "Capacidade auditiva",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste de percepção auditiva (Fig. 4). O texto também a chama de \"auditory discrimination\".",
+        "como_foi_utilizada": "Experimental 91,46 vs controle 83,75 (+9,21%, o menor ganho).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Rhythmic memory (F)",
+        "nome_pt": "Memória rítmica",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste de memória rítmica (Fig. 4).",
+        "como_foi_utilizada": "Experimental 93,74 vs controle 84,82.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Melodic memory (G)",
+        "nome_pt": "Memória melódica",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Pontuação de teste de memória melódica (Fig. 4).",
+        "como_foi_utilizada": "Experimental 95,37 vs controle 80,29 (+18,78%, o maior ganho).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Post-test / Pre-test (note recognition)",
+        "nome_pt": "Número de notas reconhecidas (pós/pré-teste)",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Contagem de notas reconhecidas em 20 trechos do manual Piano Sight-reading and Rhythm Training Tutorial (andamento 55, sem visualização prévia, execução única).",
+        "como_foi_utilizada": "Aplicada a 10 alunos de cada turma (Tabela 1). As médias foram 7,7 (Post-test) e 16,1 (Pre-test) na experimental, e 7,3 e 9,9 no controle.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "D-value",
+        "nome_pt": "Diferença entre os testes de reconhecimento de notas",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Diferença entre as colunas Pre-test e Post-test por aluno (Tabela 1).",
+        "como_foi_utilizada": "Média de 8,4 (experimental) vs 2,6 (controle); diferença de 5,8 pontos, citada no resumo.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "questionnaire / reliability coefficient 0.902",
+        "nome_pt": "Questionário de níveis de habilidade pianística e coeficiente de confiabilidade",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Questionário aplicado antes e depois do experimento a 120 alunos, com coeficiente de confiabilidade 0,902 obtido por pesquisa de retorno.",
+        "como_foi_utilizada": "Coleta de dados sobre as mudanças nos níveis de habilidade. O tipo de coeficiente e os itens do questionário não são descritos.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Linguistic intelligence (A)",
+        "nome_pt": "Inteligência linguística (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável A da Tabela 2: t=4,095, Sig.=0,001, média 0,737, erro-padrão 0,1143, IC95% [0,349; 0,713].",
+        "como_foi_utilizada": "Teste t de amostras independentes (Seção 5.3.1). O instrumento de medição e os grupos comparados não são descritos.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "O artigo lista a variável A como inteligência linguística.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: eight intelligences, A = linguistic intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Musical intelligence (B)",
+        "nome_pt": "Inteligência musical (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável B da Tabela 2: t=5,426, Sig.=0,000, média 0,784, erro-padrão 0,1299, IC95% [0,351; 0,654]. É o maior t da tabela.",
+        "como_foi_utilizada": "Os autores a interpretam como aumento de sensibilidade a altura, melodia e ritmo.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Musical"
+          ],
+          "como_se_relaciona": "O artigo lista a variável B como inteligência musical.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: B = musical intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Logical-mathematical intelligence (C)",
+        "nome_pt": "Inteligência lógico-matemática (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável C da Tabela 2: t=5,147, Sig.=0,005, média 0,672, erro-padrão 0,1255, IC95% [0,294; 0,729].",
+        "como_foi_utilizada": "Teste t de amostras independentes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "O artigo lista a variável C como inteligência lógico-matemática.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: C = logical-mathematical intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Spatial intelligence (D)",
+        "nome_pt": "Inteligência espacial (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável D da Tabela 2: t=5,041, Sig.=0,006, média 0,518, erro-padrão 0,1257, IC95% [0,317; 0,718].",
+        "como_foi_utilizada": "Teste t de amostras independentes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "O artigo lista a variável D como inteligência espacial.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: D = spatial intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Physical-kinesthetic intelligence (E)",
+        "nome_pt": "Inteligência corporal-cinestésica (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável E da Tabela 2: t=5,185, Sig.=0,002, média 0,576, erro-padrão 0,1222, IC95% [0,359; 0,877].",
+        "como_foi_utilizada": "Teste t de amostras independentes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Corporal-Cinestésica"
+          ],
+          "como_se_relaciona": "O artigo lista a variável E como inteligência físico-cinestésica.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: E = physical-kinesthetic intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Self-awareness intelligence (F)",
+        "nome_pt": "Inteligência intrapessoal/autoconsciência (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável F da Tabela 2: t=5,319, Sig.=0,001, média 0,529, erro-padrão 0,1126, IC95% [0,248; 0,867].",
+        "como_foi_utilizada": "Os autores a interpretam como integração das emoções do aluno à música.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "O artigo lista a variável F como inteligência de autoconsciência (self-cognitive na Fig. 1).",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: F = self-awareness intelligence; Fig. 1: intrapersonal"
+        }
+      },
+      {
+        "nome_original_artigo": "Interpersonal intelligence (G)",
+        "nome_pt": "Inteligência interpessoal (teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável G da Tabela 2: t=4,623, Sig.=0,003, média 0,631, erro-padrão 0,1107, IC95% [0,394; 0,664].",
+        "como_foi_utilizada": "Teste t de amostras independentes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "O artigo lista a variável G como inteligência interpessoal.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2: G = interpersonal intelligence"
+        }
+      },
+      {
+        "nome_original_artigo": "Museological intelligence (H)",
+        "nome_pt": "Inteligência naturalista (rotulada \"museológica\" no texto; teste t, Tabela 2)",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Variável H da Tabela 2: t=3,458, Sig.=0,000, média 0,625, erro-padrão 0,1204, IC95% [0,425; 0,882].",
+        "como_foi_utilizada": "Teste t de amostras independentes. O rótulo \"museological\" é provavelmente erro de tradução de naturalista (a Fig. 1 usa \"Naturalist\").",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Naturalista"
+          ],
+          "como_se_relaciona": "A variável H é a oitava inteligência da TIM; o texto a chama de museológica/museumist e a Fig. 1 de Naturalist.",
+          "evidencia_artigo": "Seção 5.3.1, Tabela 2 e Fig. 1: H = museological (Naturalist Intelligence)"
+        }
+      },
+      {
+        "nome_original_artigo": "Teaching knowledge / Teaching skill / Teaching process / Teaching method / Emotional attitude",
+        "nome_pt": "Dimensões do efeito de aprendizagem personalizada (Tabela 3)",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Cinco dimensões com médias e desvios-padrão por turma. EC e CC: Teaching knowledge 3,613/3,407; Teaching skill 3,596/3,212; Teaching process 3,978/3,309; Teaching method 3,887/3,608; Emotional attitude 3,501/3,318.",
+        "como_foi_utilizada": "Teste t entre turma experimental (EC) e controle (CC), com Sig. de 0,000 a 0,002. A escala e os itens não são descritos.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Knowledge difficulty / Knowledge breadth / Knowledge depth / Learning activities",
+        "nome_pt": "Dimensões de necessidades de conteúdo do aluno e correlação de Pearson (Tabela 4)",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Necessidades de conteúdo correlacionadas, por Pearson, com as cinco dimensões da Tabela 3. As correlações variam de 0,711 a 0,902.",
+        "como_foi_utilizada": "Análise de correlação entre necessidades de conteúdo e objetivos de aprendizagem personalizados.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q3"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "R (R_ji)",
+          "θ",
+          "α",
+          "η",
+          "S_i (carelessness) e g_i (guessing)"
+        ],
+        "tecnica_computacional": "Modelo de diagnóstico cognitivo Fuzzy-CDF de quatro camadas (θ → α → η → R). Usa modelo logístico da TRI (Eq. 1), mínimo fuzzy (Eq. 2) e Bernoulli com descuido e chute (Eq. 3).",
+        "mecanismo_adaptacao": "Apenas diagnóstico do nível cognitivo por ponto de conhecimento. O artigo não mostra a implementação nem resultados do diagnóstico."
+      },
+      {
+        "metricas_usadas": [
+          "α",
+          "μ (threshold value)",
+          "R(v) / similarity_uv"
+        ],
+        "tecnica_computacional": "Limiar μ para obter os pontos não dominados, mineração de itemsets frequentes e regras de associação com Apriori (A⇒B) e busca no grafo de conhecimento pela maior relevância (Eq. 5).",
+        "mecanismo_adaptacao": "Geração de uma sequência de pontos de conhecimento personalizada até o ponto-alvo do aluno. Descrita só conceitualmente, sem parâmetros nem validação."
+      },
+      {
+        "metricas_usadas": [
+          "fit / avg_r"
+        ],
+        "tecnica_computacional": "Algoritmo binário de enxame de partículas, citado como NFSBPSO. Usa inicialização caótica por mapa logístico (μ=4), atualização da pior partícula e perturbação do melhor global (Eqs. 6–13).",
+        "mecanismo_adaptacao": "Recomendação de recursos de conhecimento de piano ainda não aprendidos, a partir da sequência de pontos e do nível cognitivo. A recomendação não é implementada nem avaliada separadamente no experimento."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Modelo híbrido múltiplo completo (inteligências múltiplas + sala de aula invertida + plataforma + recomendação personalizada), avaliado como pacote. Nenhuma adaptação individual foi isolada.",
+        "evidencia_ou_resultado": "Média da turma experimental de 92,33 vs 82,12 do controle (+10,21 pontos). Melhor ganho na memória melódica (+18,78%), com +9,74 em arranjo e +11,10 em execução e canto. Reconhecimento de notas: diferença média de 8,4 vs 2,6. Inteligência musical: t=5,426, IC95% [0,351; 0,654]. Não há validação pedagógica do componente de recomendação isoladamente."
+      }
+    ],
+    "sintese_artigo": {
+      "beneficios_reportados": "Os autores reportam melhor desempenho da turma experimental em todos os sete itens de teste, com média de 92,33 vs 82,12. Reportam maior ganho em reconhecimento de notas (8,4 vs 2,6) e diferenças significativas a 1% nas oito inteligências, com destaque para a musical (t=5,426) e a intrapessoal (t=5,319). Na aprendizagem personalizada, as médias das cinco dimensões foram cerca de 10,21% maiores no grupo experimental, com correlações positivas de 0,71 a 0,90 entre necessidades de conteúdo e objetivos. Atribuem os ganhos a recursos diversificados, vídeos, interação professor-aluno, discussão em grupo e tarefas adequadas ao nível do aluno.",
+      "desafios_limitacoes_reportados": "Os autores não apresentam seção de limitações nem trabalhos futuros. Reconhecem apenas, de forma geral, que a sala de aula invertida tende a separar o ensino do professor e a aprendizagem do aluno."
+    },
+    "avaliacao_critica_avaliador": [
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "O desenho é quase-experimental, com duas turmas de 60 alunos, sem randomização. A equivalência inicial é afirmada sem dados. Não há teste inferencial para as pontuações da Fig. 4. O reconhecimento de notas usa apenas 10 alunos por turma, sem critério de seleção nem teste estatístico.",
+        "evidencia_localizacao": "Seção 5.1; Seção 5.2.1, Fig. 4; Seção 5.2.2, Tabela 1"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "Fuzzy-CDF, Apriori e BPSO são descritos teoricamente, mas o experimento não mostra que foram implementados e usados na turma experimental. Faltam valores de μ e θ, a função de fitness e os parâmetros do BPSO. A recomendação não é avaliada separadamente, e o artigo não descreve como a TIM foi operacionalizada na adaptação.",
+        "evidencia_localizacao": "Seções 4.1–4.3; Seção 5"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "As oito inteligências da Tabela 2 são analisadas com teste t sem descrever o instrumento, os grupos comparados nem os graus de liberdade. O coeficiente 0,902 é descrito de forma vaga (\"return survey\"), sem informar o tipo de confiabilidade.",
+        "evidencia_localizacao": "Seção 5.1; Seção 5.3.1, Tabela 2"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "As colunas da Tabela 1 parecem trocadas. O Post-test é menor que o Pre-test (7,7 vs 16,1), e a D-value é Pre menos Post, embora o texto apresente a diferença como ganho.",
+        "evidencia_localizacao": "Tabela 1"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "A Tabela 2 é inconsistente. As médias de A e B (0,737 e 0,784) ficam fora dos próprios IC95% ([0,349; 0,713] e [0,351; 0,654]). Média/erro-padrão não reproduz o t (A: 0,737/0,1143≈6,45 vs 4,095). Os valores Sig. não seguem a ordem dos t (t=3,458 com Sig.=0,000; t=5,147 com Sig.=0,005).",
+        "evidencia_localizacao": "Tabela 2"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Na Tabela 3, os \"T value\" (0,027–0,096) são incompatíveis com significância a 0,01 e com as diferenças de médias (por exemplo, 3,613 vs 3,407). Parecem outro tipo de estatística. Na Tabela 4, as Sig. não acompanham o tamanho de r (r=0,902 com Sig.=0,001; r=0,711 com Sig.=0,005; r=0,735 com Sig.=0,001; r=0,721 com Sig.=0,001), e com n≈60 todas deveriam ser p<0,001.",
+        "evidencia_localizacao": "Tabela 3; Tabela 4; Seção 5.3.2"
+      },
+      {
+        "categoria": "Referencia_Errada_ou_Inconsistente",
+        "descricao": "A referência [20] (controle por modos deslizantes para sistemas fuzzy singulares) é citada como fonte do modelo Fuzzy-CDF, sem relação com diagnóstico cognitivo. [4] (gestos de professores) é citada para necessidades de aprendizagem de alunos. O texto também confunde nomes: \"museumist/museological intelligence\" por naturalista, \"imperialism\" nas seis artes e \"NFSBPSO\" sem definição.",
+        "evidencia_localizacao": "Seção 4.1 [20]; Seção 1 [4–5]; Seção 3.1; Seção 4.3; Seção 5.3.1"
+      }
+    ],
+    "neurodivergencia_acessibilidade": "Não abordado. A amostra são 120 calouros de música, 60 por turma, sem menção a TEA, TDAH, dislexia ou acessibilidade cognitiva. O autoo cita apenas, na revisão de literatura, um estudo de terceiros com crianças autistas [12]."
+  }
+}

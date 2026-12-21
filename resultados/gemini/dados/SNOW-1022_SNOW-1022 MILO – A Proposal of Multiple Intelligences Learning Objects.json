@@ -1,0 +1,58 @@
+{
+  "id": "SNOW-1022",
+  "nomeArquivo": "SNOW-1022 MILO – A Proposal of Multiple Intelligences Learning Objects.pdf",
+  "titulo": "MILO – A Proposal of Multiple Intelligences Learning Objects",
+  "triagem": {
+    "titulo_identificado": "MILO – A Proposal of Multiple Intelligences Learning Objects",
+    "ano_publicacao": 2007,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Issues in Informing Science and Information Technology Volume 4, 2007"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Issues in Informing Science and Information Technology"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve um objeto de aprendizagem interativo customizado (MILO) que funciona como uma aplicação rica da internet (RIA) para o ensino do Teorema de Pitágoras com suporte a diferentes mídias e atividades pedagógicas.",
+        "evidencia": "According to the architecture here presented, which will be called MILO (Multiple Intelligences Learning Objects), a learning object was developed as a proof of concept."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apresenta uma proposta arquitetural e conceitual de desenvolvimento de objeto de aprendizagem baseada em inteligências múltiplas (prova de conceito), mas não realiza coleta ou análise empírica de dados de inteligências dos estudantes.",
+        "evidencia": "As a future work, it is intended to apply tests to verify the degree of effectiveness and usability of the developed learning object."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This work presents an analysis of current instructional design and multiple intelligences theories in order to create learning objects that provide adaptive learning methods according to different students' characteristics."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado no periódico acadêmico 'Issues in Informing Science and Information Technology', indicando processo formal de revisão por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Using technologies that allow such dynamic approaches, it was created – as a proof of concept – a learning object about the Pythagorean Theorem."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico científico, sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-23T11:34:28.316Z"
+}

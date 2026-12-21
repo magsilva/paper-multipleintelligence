@@ -1,0 +1,58 @@
+{
+  "id": "79",
+  "nomeArquivo": "79 Production and use of educational technologies in nursing postgraduation.pdf",
+  "titulo": "Produção e uso de tecnologias educacionais na pós-graduação em Enfermagem",
+  "triagem": {
+    "titulo_identificado": "Produção e uso de tecnologias educacionais na pós-graduação em Enfermagem",
+    "ano_publicacao": 2022,
+    "idioma": "Português",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Rev Bras Enferm. 2022;75(5):e20210510. Submissão: 04-08-2021 Aprovação: 03-10-2021"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integral redigido em português (ex.: \"Os pós-graduandos participaram do processo educacional de forma criativa\"), com resumos em português, inglês e espanhol."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: \"Rev Bras Enferm. 2022;75(5):e20210510\" (Revista Brasileira de Enfermagem – REBEn, periódico científico); seção \"RELATO DE EXPERIÊNCIA\"."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "Os discentes utilizaram ambiente virtual de aprendizagem (Google Classroom) com atividades pedagógicas funcionais no ensino remoto, além de quiz interativo, nuvem de palavras, vídeos e encenações virtuais. Não há descrição de AVA institucional formal consolidado com implementação detalhada, portanto não se enquadra como Excelente.",
+        "evidencia": "\"Foram utilizados: Google Classroom, Google Meet, sites e aplicativos. Nesse cenário, as habilidades foram desenvolvidas no processo pedagógico on-line com base na TIM.\" e \"jogos de perguntas e respostas, em forma de quiz interativo, sobre a epidemiologia da hipertensão arterial\""
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Cita a TIM de Gardner conceitualmente e descreve atividades, mas não coleta nem analisa dados de inteligências dos estudantes. As avaliações citadas referem-se a aspectos gerais de apresentação (postura, tom de voz, tempo, domínio do conteúdo), sem relação empírica com as dimensões da TIM.",
+        "evidencia": "\"As avaliações, quantitativas e qualitativas, abordavam os recursos utilizados na apresentação, a postura, o tom de voz, o cumprimento do tempo, o domínio do conteúdo, entre outros aspectos.\" Ausência de dados empíricos de inteligências dos discentes: a TIM aparece como referencial teórico (\"Essa tecnologia está em consonância com a TIM\")."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "\"Trata-se de um relato de experiência de discentes sobre a produção e uso de tecnologias educacionais\" – estudo primário, não é revisão sistemática, mapeamento ou levantamento bibliográfico."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação em periódico científico com datas de submissão (04-08-2021) e aprovação (03-10-2021), indicando processo editorial formal; não se trata de relatório técnico, artigo de opinião ou publicação de workshop, embora seja um relato de experiência."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "\"Coleta e organização dos dados: ... consultaram-se: discentes, planos das disciplinas e registros escritos e fotográficos realizados nas aulas.\" Há aplicação prática das tecnologias em sala e nas aulas remotas (ex.: \"Evidências disso foram as diferentes tecnologias educacionais produzidas e utilizadas durantes as aulas\")."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado após submissão e aprovação formais (04-08-2021 / 03-10-2021); não há aviso de retratação nem marca 'RETRACTED' no documento."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:35:35.659Z"
+}

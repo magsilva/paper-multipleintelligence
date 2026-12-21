@@ -1,10 +1,51 @@
 {
+  "name": "leitor-artigo",
+  "version": "2.0.0",
   "type": "module",
+  "scripts": {
+    "start": "node leitorArtigo.ts",
+    "analisar": "node leitorArtigo.ts",
+    "analisar:gemini": "node leitorArtigo.ts --provedor=gemini",
+    "analisar:anthropic": "node leitorArtigo.ts --provedor=anthropic",
+    "comparar": "node scripts/compararGabarito.ts",
+    "comparar:gabarito": "node scripts/compararGabarito.ts",
+    "comparar:gemini": "node scripts/compararGabarito.ts --gemini",
+    "comparar:anthropic": "node scripts/compararGabarito.ts --anthropic",
+    "comparar:ias": "node scripts/compararIas.ts",
+    "comparar:extracao": "node scripts/compararExtracao.ts",
+    "validar:extracao": "node scripts/compararExtracao.ts --juiz",
+    "extrair:final": "node scripts/extrairPosVeredito.ts",
+    "extrair:final:v2": "node scripts/extrairPosVeredito.ts --v2 --forcar",
+    "extrair:final:simular": "node scripts/extrairPosVeredito.ts --dry-run",
+    "reextrair:gemini": "node leitorArtigo.ts --provedor=gemini --forcar-extracao",
+    "reextrair:anthropic": "node leitorArtigo.ts --provedor=anthropic --forcar-extracao",
+    "veredito": "node scripts/juizVeredito.ts",
+    "arbitrar": "node scripts/juizVeredito.ts",
+    "exportar:sheets": "node scripts/gerarPlanilhaGabaritoIa.ts",
+    "validar": "node scripts/compararGabarito.ts",
+    "limpar": "node scripts/limparResultados.ts",
+    "limpar:gemini": "node scripts/limparResultados.ts --gemini",
+    "limpar:anthropic": "node scripts/limparResultados.ts --anthropic",
+    "limpar:extracao-legada": "node scripts/limparExtracaoLegada.ts",
+    "resetar": "node scripts/limparResultados.ts",
+    "reiniciar": "node scripts/limparResultados.ts && node leitorArtigo.ts",
+    "sincronizar": "node leitorArtigo.ts --sincronizar",
+    "reprocessar": "node leitorArtigo.ts --sincronizar",
+    "reanalisar": "node leitorArtigo.ts --forcar",
+    "reanalisar:gemini": "node leitorArtigo.ts --provedor=gemini --forcar",
+    "forcar": "node leitorArtigo.ts --forcar",
+    "balanco": "node scripts/verificarBalancoArtigos.js",
+    "snowballing": "node scripts/snowballing.ts",
+    "snowballing:coletar": "node scripts/snowballing.ts --apenas-coleta",
+    "snowballing:triar": "node scripts/snowballing.ts --apenas-triagem",
+    "snowballing:pdfs": "node scripts/snowballing.ts --baixar-pdfs"
+  },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.4.0",
     "@google/generative-ai": "^0.24.1",
     "dotenv": "^17.4.2"
   },
   "devDependencies": {
-    "@types/node": "^25.6.0"
+    "@types/node": "^25.9.9"
   }
 }

@@ -1,0 +1,58 @@
+{
+  "id": "12",
+  "nomeArquivo": "12 Research_on_the_Application_of_Knowledge_Graph_in_the_Integrated_Course_STEAM.pdf",
+  "titulo": "Research on the Application of Knowledge Graph in the Integrated Course STEAM",
+  "triagem": {
+    "titulo_identificado": "Research on the Application of Knowledge Graph in the Integrated Course STEAM",
+    "ano_publicacao": 2021,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "2021 International Symposium on Computer Technology and Information Science (ISCTIS)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido inteiramente em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "2021 International Symposium on Computer Technology and Information Science (ISCTIS)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Excelente",
+        "justificativa_nivel": "O estudo é ambientado em uma plataforma Moodle formal utilizada como AVA para o projeto STEAM 'Wisdom Pastoral', servindo como ambiente digital educacional completo.",
+        "evidencia": "The Moodle site serves as a platform for teachers to assign tasks, upload resources... and at the same time as a student group upload course data and activity records Platform."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora o texto mencione superficialmente a expressão 'multiple intelligences' em citação teórica genérica, o artigo não realiza extração, coleta ou análise empírica de dados relacionados à Teoria das Inteligências Múltiplas (TIM) de Gardner, focando exclusivamente em Knowledge Graphs e STEAM.",
+        "evidencia": "In the STEAM learning of integrated courses, multiple intelligences need to be cultivated, and the learner’s thinking should undoubtedly be lateral thinking."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "O artigo apresenta propostas de aplicação e discussão conceitual/estrutural de arquitetura (projeto 'Wisdom Pastoral'), não se configurando como uma revisão sistemática da literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado nos anais de simpósio internacional revisado por pares (ISCTIS 2021, IEEE)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "O estudo é essencialmente teórico e de proposta conceitual/arquitetural de integração entre Knowledge Graphs e plataformas educacionais, sem apresentar testes práticos formais, validação estatística ou coleta de dados experimentais com alunos."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais do IEEE sem qualquer aviso ou marca d'água de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-06T21:12:54.270Z"
+}

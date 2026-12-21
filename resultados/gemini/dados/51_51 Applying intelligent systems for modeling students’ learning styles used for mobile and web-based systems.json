@@ -1,0 +1,58 @@
+{
+  "id": "51",
+  "nomeArquivo": "51 Applying intelligent systems for modeling students’ learning styles used for mobile and web-based systems.pdf",
+  "titulo": "Applying Intelligent Systems for Modeling Students’ Learning Styles Used for Mobile and Web-Based Systems",
+  "triagem": {
+    "titulo_identificado": "Applying Intelligent Systems for Modeling Students’ Learning Styles Used for Mobile and Web-Based Systems",
+    "ano_publicacao": 2010,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "springerlink.com © Springer-Verlag Berlin Heidelberg 2010"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Soft Computing for Intell. Control and Mob. Robot., SCI 318, pp. 3–22."
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolve ferramentas autorais (MLTutor e EDUCA) para criação de ambientes educacionais adaptativos e tutores inteligentes que rodam em plataformas web e dispositivos móveis.",
+        "evidencia": "The three approaches are used by an author tool for building Intelligent Tutoring Systems running under a Web 2.0 collaborative learning platform."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Embora o resumo mencione o modelo de Gardner na primeira abordagem, toda a implementação prática, testes, questionários e coleta de dados do artigo focam exclusivamente no modelo de Felder-Silverman, não havendo extração ou análise de dados empíricos relacionados à Teoria das Inteligências Múltiplas (TIM).",
+        "evidencia": "The learning styles are based on Gardner’s Pedagogical Model of Multiple Intelligences [8]. [...] In order to get their best learning style we applied Felder-Silverman Index of Learning Style Questionnaire to every student."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research work presents a set of three different approaches applying intelligent systems for automatic identification of learning styles..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em livro de anais/série de conferência/periódico da Springer revisado por pares."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "We conducted a test of our tool by working with a group of different kinds of users (authors), mainly university professors, and college students."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "O artigo passou pelo processo formal de publicação acadêmica sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:09:49.361Z"
+}

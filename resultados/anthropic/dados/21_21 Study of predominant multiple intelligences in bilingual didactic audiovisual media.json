@@ -1,0 +1,86 @@
+{
+  "id": "21",
+  "nomeArquivo": "21 Study of predominant multiple intelligences in bilingual didactic audiovisual media.pdf",
+  "titulo": "Estudio de las inteligencias múltiples predominantes en medios audiovisuales didácticos bilingües",
+  "triagem": {
+    "titulo_identificado": "ESTUDIO DE LAS INTELIGENCIAS MÚLTIPLES PREDOMINANTES EN MEDIOS AUDIOVISUALES DIDÁCTICOS BILINGÜES (Study of predominant multiple intelligences in bilingual didactic audiovisual media)",
+    "ano_publicacao": 2022,
+    "idioma": "Espanhol",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "TECHNO REVIEW | 2022 | ISSN 2695-9933"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Texto integral redigido em espanhol (ex.: 'Introducción', 'Metodología', 'Resultados'), com resumo também em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "TECHNO REVIEW | 2022 | ISSN 2695-9933 | International Technology Science and Society Review / Revista Internacional de Tecnología Ciencia y Sociedad"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O ambiente é uma web/plataforma com cerca de 6.000 vídeos didácticos em inglês para centros bilíngues. O texto não descreve atividades pedagógicas, fluxo de aprendizagem contínuo nem funcionalidades de AVA, o que o aproxima de um repositório de recursos audiovisuais estático, classificado como Médio.",
+        "evidencia": "'Esta empresa contiene entre otros recursos una web que proporciona vídeos en lengua inglesa a numerosos centros educativos bilingües y está provista de vídeos con contenidos audiovisuales para alumnos de Educación Infantil y el Primer Ciclo de Educación Primaria.'"
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "Há extração e análise estatística (Q de Cochran, McNemar com Bonferroni, clusterização) da presença ou ausência de oito inteligências múltiplas em 98 vídeos. Os dados são codificados sobre o conteúdo dos recursos, sem coleta de desempenho, logs ou interação dos estudantes no ambiente digital, por isso classificado como Médio.",
+        "evidencia": "'En cada uno de los vídeos analizados se ha comprobado la existencia o no de las siguientes inteligencias: lingüística, lógico-matemática, visual-espacial, musical, cenestésica, naturalista, intrapersonal y, por último, interpersonal.' e 'Los resultados mostrados en la tabla 2 indican que la primera hipótesis es cierta, es decir que no todas las inteligencias múltiples se trabajan de igual forma dentro de los vídeos contenidos en la plataforma.'"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário: 'Con el fin de realizar este estudio se han seleccionado aleatoriamente un conjunto de 100 vídeos de la plataforma' e análise própria dos dados, não revisão de literatura."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo de pesquisa com metodologia, hipóteses e resultados estatísticos, não relatório técnico, artigo de opinião ou publicação de workshop. Consta 'Recibido: 07/ 07 / 2022' e 'Aceptado: 17/ 09 / 2022', indicando processo editorial formal."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Trecho descrevendo testes empíricos: 'Para poder validar la primera hipótesis se ha realizado un contraste global sobre la igualdad de todas las proporciones por medio de la prueba Q de Cochran para muestras relacionadas'; 'Todos los resultados estadísticos se han obtenido con el paquete estadístico Spss v.28.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Não há aviso de retratação ou marca 'RETRACTED' no documento. Informação de processo editorial: 'Recibido: 07/ 07 / 2022 Aceptado: 17/ 09 / 2022'. A revisão por pares não é explicitamente descrita no texto; a ausência de retratação é a base para atende false."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-06T21:35:14.111Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 0.5,
+      "justificativa": "O estudo operacionaliza a TIM como variáveis de conteúdo. Cada um dos 98 vídeos foi codificado quanto à presença ou ausência de oito inteligências (linguística, lógico-matemática, visual-espacial, musical, cinestésica, naturalista, intrapessoal e interpessoal), conforme a Tabela 1 e a seção 3 (Metodologia). Entretanto, não há implementação da TIM em software, sistema ou dinâmica do ambiente de aprendizagem. A análise é de conteúdo já produzido pela plataforma, e o texto não descreve critérios explícitos de codificação de cada inteligência, o que limita a robustez da modelagem."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação conceitual é ampla e explícita. A seção 1.1 apresenta a TIM de Gardner (1983, 1999, 2011), define cada inteligência considerada (por exemplo, a inteligência lingüística como uso da linguagem oral e escrita, e a intrapessoal como conhecimento e aceitação de si mesmo, citando Gardner, 1999, p. 63) e relaciona a teoria à educação bilíngue e ao AICLE. A seção 2 (Objetivos) declara quais inteligências são analisadas. Há imprecisões de citação (por exemplo, Gardner 1984 citado no texto, mas não na lista de referências), mas a conceituação é clara e consistente com a literatura de Gardner."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "O rigor estatístico é bem documentado. A amostra foi selecionada aleatoriamente (100 de 6.000 vídeos, resultando em 98 após depuração de dados incompletos). São descritas hipóteses explícitas e os testes utilizados: Q de Cochran para muestras relacionadas (Tabela 2, Q = 260,714, gl = 7, p = 0,000), comparações múltiplas de McNemar com correção de Bonferroni (Tabela 3) e análise de conglomerados hierárquico com dendrograma (Figura 2 e Tabela 4), todos realizados no SPSS v.28. Existem limitações: a descrição da seleção aleatória é breve, não há justificativa do tamanho amostral, a referência a Dunn (1961) para Bonferroni é pouco precisa e há inconsistências nos percentuais da Tabela 1 (total de 99%). Ainda assim, há métricas quantitativas e testes estatísticos formais."
+    },
+    "CQ4": {
+      "grau": 0,
+      "justificativa": "O estudo não envolve aplicação prática com estudantes reais, nem avaliação em AVA ou plataforma de ensino em funcionamento. A pesquisa analisa o conteúdo de vídeos de uma plataforma comercial destinada a centros bilíngues (seção 1 e seção 2), mas não há intervenção, uso pelos alunos, coleta de dados de aprendizagem nem avaliação do ambiente em contexto formal. O contexto educacional é mencionado apenas como público-alvo do material analisado."
+    },
+    "CQ5": {
+      "grau": 0,
+      "justificativa": "O artigo não aborda nenhum mecanismo de personalização ou adaptação ao perfil do aluno, como recomendação de conteúdos, ajuste dinâmico de dificuldade, alteração de rotas ou tutoria personalizada. O estudo descreve a distribuição das inteligências nos vídeos de forma agregada (seção 3 e seção 4), sem relacioná-la a perfis individuais de estudantes ou a adaptações da experiência de aprendizagem."
+    },
+    "cq1_nota": 1.25,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 0,
+    "cq5_nota": 0,
+    "score_total": 5.75,
+    "atingiu_corte": true
+  }
+}

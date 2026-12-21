@@ -1,0 +1,58 @@
+{
+  "id": "76",
+  "nomeArquivo": "76 The Effect of Object-Free and Object-Related Intelligences on Hands-On Making Self-Efficacy and Attitude Toward Quality Improvement.pdf",
+  "titulo": "The Effect of Object-Free and Object-Related Intelligences on Hands-On Making Self-Efficacy and Attitude Toward Quality Improvement",
+  "triagem": {
+    "titulo_identificado": "The Effect of Object-Free and Object-Related Intelligences on Hands-On Making Self-Efficacy and Attitude Toward Quality Improvement",
+    "ano_publicacao": 2021,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "International Journal of Science and Mathematics Education (2021) 19:863–879"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "International Journal of Science and Mathematics Education"
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O estudo é ambientado em um concurso prático presencial de fabricação de modelos (PowerTech Contest) com ferramentas manuais e materiais físicos, e não em um ambiente digital educacional.",
+        "evidencia": "The hands-on making contest named PowerTech requires students to make three miniature models (i.e. Dragon Bus, Ant Soldiers, and King of Animals) in the morning and compete against other teams’ models in relay races and tug-of-war contests in the afternoon."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo coleta dados relacionados à Teoria das Inteligências Múltiplas exclusivamente através de questionário psicométrico com escala Likert respondido pelos estudantes.",
+        "evidencia": "Data were collected from 330 junior high school students on the day of the STEAM competition and were subjected to confirmatory factor analysis with structural equation modeling... Finally, the items were assessed on a 7-point Likert scale (1 = disagree strongly … 7 = agree strongly)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "The present research involved the design of a STEAM contest... Data were collected from 330 junior high school students on the day of the STEAM competition and were subjected to confirmatory factor analysis with structural equation modeling."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (International Journal of Science and Mathematics Education)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Data were collected from 330 junior high school students on the day of the STEAM competition and were subjected to confirmatory factor analysis with structural equation modeling."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received: 22 August 2019 / Accepted: 13 April 2020 / Published online: 22 May 2020. Sem avisos de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:13:15.080Z"
+}

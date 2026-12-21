@@ -1,0 +1,86 @@
+{
+  "id": "SNOW-0115",
+  "nomeArquivo": "SNOW-0115 Development of a Mobile Application for Assessing Multiple Intelligences in Primary School.pdf",
+  "titulo": "Development of a Mobile Application for Assessing Multiple Intelligences in Primary School Students",
+  "triagem": {
+    "titulo_identificado": "Development of a Mobile Application for Assessing Multiple Intelligences in Primary School Students",
+    "ano_publicacao": 2025,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "The Paris Conference on Education 2025 Official Conference Proceedings"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "The Paris Conference on Education 2025 Official Conference Proceedings"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo desenvolveu um aplicativo móvel baseado em Android estruturado especificamente como uma ferramenta de avaliação educacional e planejamento pedagógico para múltiplas inteligências.",
+        "evidencia": "This study focuses on the development of an Android-based mobile application designed to assess multiple intelligences in primary school students, specifically in grades 4–6."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo utilizou escalas de avaliação comportamental baseadas em questionários (escala Likert) aplicadas por professores e pais para avaliar as inteligências múltiplas, além de validação estatística e testes de usabilidade.",
+        "evidencia": "The assessment tool consists of four rating scales with 64 behavior-based items... Each item is rated using a five-point Likert scale to capture the frequency of observed behaviors"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This study focuses on the development of an Android-based mobile application designed to assess multiple intelligences in primary school students..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Trabalho publicado em anais de conferência oficial com processo de avaliação por pares (Official Conference Proceedings)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "A pilot study was conducted before its wider implementation... A total of 145 teachers and 77 parents from 19 schools participated in the study"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente nos anais da conferência, sem avisos de retratação."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-23T11:29:33.335Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo apresenta uma operacionalização concreta da Teoria das Inteligências Múltiplas por meio de um aplicativo móvel Android que avalia 64 itens comportamentais distribuídos em oito domínios de inteligência (oito itens por domínio). O sistema traduz as observações dos usuários em perfis e pontuações por meio de escalas Likert de cinco pontos e um framework interpretativo de três níveis."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "O artigo possui sólida fundamentação teórica baseada explicitamente na obra de Howard Gardner (1999) sobre a Teoria das Inteligências Múltiplas. O texto conceitua detalhadamente a natureza multidimensional da inteligência e modela os domínios específicos no instrumento de avaliação comportamental."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação metodológica apresenta rigor estatístico e empírico robusto. O estudo descreve detalhadamente a amostra (145 professores e 77 pais de 19 escolas), validação de conteúdo por cinco especialistas com cálculo do índice IOC (Item-Objective Congruence), análise de consistência interna via alfa de Cronbach (valores entre 0,83 e 0,90) e confiabilidade teste-reteste com coeficiente de correlação de Pearson (0,79)."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "O aplicativo móvel foi aplicado de forma prática em contextos educacionais reais com estudantes do ensino fundamental (grados 4-6) em 19 escolas públicas e privadas na Tailândia. A ferramenta foi integrada às atividades diárias de sala de aula e de casa por meio de professores e pais durante um período de teste de uma a duas semanas."
+    },
+    "CQ5": {
+      "grau": 1,
+      "justificativa": "O sistema oferece personalização ativa ao gerar automaticamente recomendações adaptadas ao perfil de inteligência do aluno. O aplicativo fornece sugestões direcionadas de estratégias de sala de aula, adaptações de lições e atividades baseadas em pontos fortes para professores, bem como atividades baseadas em casa para pais, acompanhadas de recursos visuais como gráficos de radar para comparação de perspectivas."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 1.5,
+    "score_total": 10,
+    "atingiu_corte": true
+  }
+}

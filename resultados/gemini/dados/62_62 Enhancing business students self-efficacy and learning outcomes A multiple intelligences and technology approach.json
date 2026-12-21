@@ -1,0 +1,86 @@
+{
+  "id": "62",
+  "nomeArquivo": "62 Enhancing business students self-efficacy and learning outcomes A multiple intelligences and technology approach.pdf",
+  "titulo": "Enhancing business students’ self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+  "triagem": {
+    "titulo_identificado": "Enhancing business students' self-efficacy and learning outcomes: A multiple intelligences and technology approach",
+    "ano_publicacao": 2023,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Contemporary Educational Technology, 2023, 15(4), ep470"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Contemporary Educational Technology"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo utilizou atividades em ambiente digital enriquecido, incluindo simulações de realidade virtual, plataformas colaborativas online, tutoriais e questionários interativos aplicados em um curso universitário.",
+        "evidencia": "A range of technology-based activities incorporating MI strategies was employed... demonstrating how digital tools like virtual reality, interactive platforms, and online tutorials can enhance learning experiences."
+      },
+      "I05": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O estudo coletou dados empíricos de 276 estudantes utilizando escalas validadas e aplicou modelagem de equações estruturais (PLS-SEM) para analisar as relações entre a estratégia de ensino de inteligências múltiplas em ambientes tecnológicos e os resultados de aprendizagem.",
+        "evidencia": "At the end of the course, students are filled with the questionnaires of 'teaching with multiple intelligences approach scale', 'self-efficacy scale', and 'learning confidence scale' for analyzing students' changes in learning. 269 complete surveys were included in the study."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "This research investigates the effect of multiple intelligences (MIs) teaching strategy with technology-enriched environments on business administration students' self-efficacy..."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Research Article - Contemporary Educational Technology (Peer-reviewed journal)"
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "The study involved 276 participants from a university's business administration department, undergoing an international business course."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Received: 28 Jun 2023; Accepted: 4 Aug 2023. Open Access research article with no retraction notice."
+      }
+    },
+    "veredito": "Aprovado"
+  },
+  "processadoEm": "2026-11-09T21:11:14.844Z",
+  "qualidade": {
+    "CQ1": {
+      "grau": 1,
+      "justificativa": "O estudo operacionaliza de forma concreta a Teoria das Inteligências Múltiplas (TIM) combinada com tecnologias no curso de negócios internacionais, definindo dimensões como 'High expectations', 'Change of viewpoint' e 'Return subject', e mapeando atividades específicas baseadas em inteligências (como lógico-matemática, espacial, interpessoal, cinestésico-corporal) em conjunto com ferramentas tecnológicas (como realidade virtual, plataformas interativas e simulações) detalhadas na Tabela 1."
+    },
+    "CQ2": {
+      "grau": 1,
+      "justificativa": "A fundamentação teórica é sólida, ancorada explicitamente nos trabalhos de Howard Gardner (1983) e na literatura sobre a TIM (ex: Nguyen, 2019; Armstrong, 2009), conceituando as capacidades de inteligência e explicando como foram modeladas e integradas ao design instrucional do estudo."
+    },
+    "CQ3": {
+      "grau": 1,
+      "justificativa": "A avaliação empírica apresenta alto rigor metodológico, incluindo validação por especialistas (I-CVI), análise fatorial exploratória (KMO e teste de Bartlett), e modelagem de equações estruturais baseada em mínimos quadrados parciais (PLS-SEM) utilizando softwares como R, avaliando cargas fatoriais, fidedignidade, AVE, HTMT e coeficientes de caminho com testes estatísticos formais."
+    },
+    "CQ4": {
+      "grau": 1,
+      "justificativa": "A pesquisa foi aplicada em um contexto educacional real com estudantes universitários reais (276 participantes matriculados em um curso de negócios internacionais em uma universidade), utilizando ambientes e recursos tecnológicos integrados em sala de aula (smartphones, computadores, Wi-Fi, plataformas interativas, VR e simulações)."
+    },
+    "CQ5": {
+      "grau": 0.5,
+      "justificativa": "Embora o estudo discuta teoricamente a personalização do aprendizado e a adaptação baseada nas forças e fraquezas dos alunos de acordo com as inteligências múltiplas (mencionando sistemas de tutoria inteligente e plataformas de aprendizagem adaptativa baseadas em dados), a implementação prática descrita nas atividades do curso foca em estratégias pedagógicas diversificadas para a turma como um todo, sem evidenciar um sistema automatizado ativo de adaptação individual em tempo real."
+    },
+    "cq1_nota": 2.5,
+    "cq2_nota": 2.5,
+    "cq3_nota": 2,
+    "cq4_nota": 1.5,
+    "cq5_nota": 0.75,
+    "score_total": 9.25,
+    "atingiu_corte": true
+  }
+}

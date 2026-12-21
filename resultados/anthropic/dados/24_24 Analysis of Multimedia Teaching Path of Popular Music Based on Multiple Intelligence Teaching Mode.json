@@ -1,0 +1,58 @@
+{
+  "id": "24",
+  "nomeArquivo": "24 Analysis of Multimedia Teaching Path of Popular Music Based on Multiple Intelligence Teaching Mode.pdf",
+  "titulo": "Analysis of Multimedia Teaching Path of Popular Music Based on Multiple Intelligence Teaching Mode",
+  "triagem": {
+    "titulo_identificado": "Analysis of Multimedia Teaching Path of Popular Music Based on Multiple Intelligence Teaching Mode",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Received 18 November 2021; Revised 15 December 2021; Accepted 24 December 2021; Published 28 January 2022"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "O texto está integralmente redigido em inglês (ex.: 'Pop music multimedia is one of the popular digital pop music types. Based on the multiple intelligences teaching model...')."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Cabeçalho: 'Hindawi Advances in Multimedia Volume 2022, Article ID 7166569, 10 pages' e 'Research Article'."
+      },
+      "I04": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Não há ambiente digital educacional (AVA, jogo, software assistivo ou plataforma) implementado e utilizado em contexto de ensino. O estudo descreve modelos computacionais (RBM, Deep Belief Network, HMM, PCA, Softmax, SVM) e um experimento de agrupamento de 200 faixas musicais, sem fluxo de aprendizagem com estudantes. A expressão 'multiple intelligence teaching model' é usada para designar algoritmos de aprendizado de máquina, sem vínculo com ambiente pedagógico funcional.",
+        "evidencia": "'The multiple intelligence teaching model is a new tool to solve the quality evaluation of popular music multimedia teaching by means of optimization methods' (ausência de ambiente educacional funcional; o texto trata de modelos computacionais e não de software ou AVA utilizado com estudantes)."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "Não há coleta ou análise de dados de inteligências múltiplas dos estudantes. Os dados analisados são características acústicas de faixas musicais (energia, envelope espectral, MFCC) e agrupamento por estilo musical (sentimental, passionate, quiet, lonely). A TIM aparece apenas conceitualmente ou como rótulo de algoritmos, sem correlação empírica com dimensões da TIM.",
+        "evidencia": "'26 songs and 5 kinds of popular music are selected in different styles on popular music websites, and a total of 200 pieces of popular music are provided for this paper.' (dados de música, não de inteligências dos estudantes)."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de estudo primário: 'In this paper, the multiple intelligences teaching model is introduced into the process of pop music multimedia teaching path... Experiment and Result Analysis.'"
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicação identificada como 'Research Article' em periódico (Advances in Multimedia), com seções de método, experimento e resultados; não se trata de relatório técnico, artigo de opinião ou publicação de workshop."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "Há validação empírica: 'Perform preprocessing, feature extraction, multiple intelligence calculations, and angle cosine cluster analysis for the abovementioned popular music' e 'Table 1: Multi-intelligence clustering result.'"
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Informação sobre publicação formal: 'Received 18 November 2021; Revised 15 December 2021; Accepted 24 December 2021; Published 28 January 2022' e 'Copyright © 2022 Dongfang Wang'. Não há aviso de retratação ou marca 'RETRACTED' no documento; a única marca presente é o selo 'Check for updates'."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I04 (Nível: Ruim); Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-06T21:36:50.157Z"
+}

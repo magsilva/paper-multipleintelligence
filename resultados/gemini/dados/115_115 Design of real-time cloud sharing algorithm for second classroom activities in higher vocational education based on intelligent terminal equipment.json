@@ -1,0 +1,58 @@
+{
+  "id": "115",
+  "nomeArquivo": "115 Design of real-time cloud sharing algorithm for second classroom activities in higher vocational education based on intelligent terminal equipment.pdf",
+  "titulo": "Design of Real-Time Cloud Sharing Algorithm for Second Classroom Activities in Higher Vocational Education based on Intelligent Terminal Equipment",
+  "triagem": {
+    "titulo_identificado": "Design of Real-Time Cloud Sharing Algorithm for Second Classroom Activities in Higher Vocational Education based on Intelligent Terminal Equipment",
+    "ano_publicacao": 2022,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Anais de Conferência",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "©2022 IEEE / Proceedings of the International Conference on Inventive Research in Computing Applications (ICIRCA 2022)"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Proceedings of the International Conference on Inventive Research in Computing Applications (ICIRCA)"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Médio",
+        "justificativa_nivel": "O estudo menciona o uso de uma plataforma móvel e aplicativo de gerenciamento de classe (blue ink cloud class), mas sem uma implementação pedagógica estruturada de AVA formal ou ambiente adaptativo completo.",
+        "evidencia": "the mobile learning terminal based on the blue ink cloud class is applied on the platform of the college foreign language association to promote the second class of higher vocational English listening"
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apenas menciona de forma conceitual e superficial a teoria das inteligências múltiplas, sem realizar qualquer coleta, extração ou análise empírica de dados relacionados às inteligências dos estudantes.",
+        "evidencia": "Using the theory of multiple intelligences to set up second classroom activities can stimulate students' self-confidence, tap students' potential, and improve students' personality."
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um artigo de pesquisa original com proposta metodológica e algoritmo próprio."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Publicado em anais de conferência internacional com revisão por pares formal (IEEE Xplore)."
+      },
+      "E03": {
+        "atende": true,
+        "evidencia": "O artigo possui caráter puramente teórico e de proposta de design de algoritmo, sem apresentar validação empírica, testes práticos com alunos ou coleta de dados experimentais."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente pela IEEE sem aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim); Violou critério exclusivo E03"
+  },
+  "processadoEm": "2026-11-09T21:19:50.835Z"
+}

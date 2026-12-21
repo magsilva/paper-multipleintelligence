@@ -1,0 +1,590 @@
+{
+  "id": "16",
+  "extracao": {
+    "versao_schema": 2,
+    "titulo_artigo": "Practical Teaching of Music Curriculum in Colleges and Universities Based on Multiple Intelligences Theory",
+    "autores": [
+      "Tao Sun"
+    ],
+    "ano": 2024,
+    "metricas": [
+      {
+        "nome_original_artigo": "R_ji",
+        "nome_pt": "Pontuação de resposta do aluno na questão",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Resultado da resposta do estudante j à questão de teste i modelado via distribuição de Bernoulli com fatores de descuido (s_i) e adivinhação (g_i).",
+        "como_foi_utilizada": "Coletada na plataforma informacional e inserida no modelo Fuzzy-CDF (Equação 3) para diagnosticar o nível cognitivo dos aprendizes.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "θ_i",
+        "nome_pt": "Perfil de habilidade latente de ordem superior",
+        "tipo_metrica": "Outro",
+        "descricao": "Nível potencial de conhecimento e habilidade de ordem superior do aprendiz i no topo da estrutura de quatro camadas do modelo Fuzzy-CDF.",
+        "como_foi_utilizada": "Parâmetro de entrada no modelo logístico de Steele (Equação 1) para estimar o nível de conhecimento nos pontos de conteúdo.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "α_ij",
+        "nome_pt": "Nível cognitivo nos pontos de conhecimento",
+        "tipo_metrica": "Outro",
+        "descricao": "Grau de afiliação do estudante ao conjunto fuzzy correspondente ao ponto de conhecimento k, compondo o conjunto cognitivo cg.",
+        "como_foi_utilizada": "Calculada pelo modelo Fuzzy-CDF (Equação 1) e utilizada como base para identificar pontos não dominados e gerar recomendações personalizadas.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "η_ji",
+        "nome_pt": "Nível de domínio nas questões de teste",
+        "tipo_metrica": "Outro",
+        "descricao": "Grau de domínio do estudante j sobre a questão i, definido pelo valor mínimo das afiliações fuzzy nos N pontos de conhecimento avaliados.",
+        "como_foi_utilizada": "Calculada pela Equação 2 do modelo Fuzzy-CDF para prever o desempenho de resposta R_ji do aluno.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "ng",
+        "nome_pt": "Conjunto de pontos de conhecimento não dominados",
+        "tipo_metrica": "Outro",
+        "descricao": "Subconjunto dos pontos de conhecimento da biblioteca de recursos cujo nível cognitivo estimado está abaixo de um limiar μ.",
+        "como_foi_utilizada": "Extraído a partir de cg (Equação 4) e minerado pelo algoritmo Apriori para planejar a sequência personalizada de pontos de conhecimento.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "keyboard harmony (A)",
+        "nome_pt": "Harmonia ao teclado",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Desempenho dos estudantes na execução de harmonia ao teclado em escala de 0 a 100 pontos.",
+        "como_foi_utilizada": "Avaliada após o experimento semestral para comparar a turma experimental (96,42) e a turma de controle (85,37) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "song arrangement (B)",
+        "nome_pt": "Arranjo de canções",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Capacidade dos estudantes em realizar arranjos musicais ao piano após o período letivo.",
+        "como_foi_utilizada": "Avaliada ao final do experimento para comparar a turma experimental (92,15) e a de controle (82,41) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "combination of playing and singing (C)",
+        "nome_pt": "Combinação de tocar e cantar",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Habilidade combinada de execução pianística simultânea ao canto avaliada ao término do curso.",
+        "como_foi_utilizada": "Utilizada para comparar o efeito do ensino híbrido entre a turma experimental (87,63) e a de controle (76,53) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "music theory knowledge (D)",
+        "nome_pt": "Conhecimento de teoria musical",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Domínio conceitual dos fundamentos de teoria musical aplicados ao curso de piano.",
+        "como_foi_utilizada": "Mensurada ao final do semestre para comparar a turma experimental (89,51) e a de controle (81,64) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "listening ability (E)",
+        "nome_pt": "Habilidade de escuta e discriminação auditiva",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Capacidade de escuta e discriminação auditiva musical dos estudantes (também referida no texto como auditory discrimination).",
+        "como_foi_utilizada": "Comparada entre a turma experimental (91,46) e a de controle (83,75; ganho relativo de 9,21%) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "rhythmic memory (F)",
+        "nome_pt": "Memória rítmica",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Capacidade de memorização e reprodução de padrões rítmicos musicais.",
+        "como_foi_utilizada": "Avaliada no teste comparativo final entre a turma experimental (93,74) e a de controle (84,82) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "melodic memory (G)",
+        "nome_pt": "Memória melódica",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Capacidade de memorização e reprodução de sequências melódicas ao piano.",
+        "como_foi_utilizada": "Avaliada no teste comparativo final entre a turma experimental (95,37) e a de controle (80,29; maior ganho relativo de 18,78%) na Figura 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "note recognition ability",
+        "nome_pt": "Habilidade de reconhecimento de notas",
+        "tipo_metrica": "Teste de conhecimento",
+        "descricao": "Número de acertos no reconhecimento de notas musicais em 20 peças aleatórias do Piano Sight-reading and Rhythm Training Tutorial executadas uma única vez a tempo 55 sem leitura prévia.",
+        "como_foi_utilizada": "Aplicada antes e após o experimento em subamostras de 10 alunos por turma, calculando a diferença (D-value) na Tabela 1.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "linguistic intelligence (A)",
+        "nome_pt": "Inteligência Linguística",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM avaliada no teste de aprimoramento de competências múltiplas dos estudantes no ensino híbrido de piano.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 4,095; p = 0,001).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Linguística"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência linguística da Teoria das Inteligências Múltiplas avaliada pelo teste t de competências múltiplas.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'linguistic intelligence (A)'"
+        }
+      },
+      {
+        "nome_original_artigo": "musical intelligence (B)",
+        "nome_pt": "Inteligência Musical",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM referente à sensibilidade a altura, melodia e ritmo musicais dos estudantes.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 5,426; p = 0,000; IC 95% [0,351, 0,654]).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Musical"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência musical da Teoria das Inteligências Múltiplas e apontada como a de maior valor t no teste.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'musical intelligence (B)'"
+        }
+      },
+      {
+        "nome_original_artigo": "logical-mathematical intelligence (C)",
+        "nome_pt": "Inteligência Lógico-Matemática",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM referente ao raciocínio lógico-matemático avaliada no contexto da aprendizagem personalizada de piano.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 5,147; p = 0,005).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Lógico-Matemática"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência lógico-matemática da Teoria das Inteligências Múltiplas avaliada na Tabela 2.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'logical-mathematical intelligence (C)'"
+        }
+      },
+      {
+        "nome_original_artigo": "spatial intelligence (D)",
+        "nome_pt": "Inteligência Espacial/Visual",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM referente à percepção espacial avaliada no ensino híbrido de piano.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 5,041; p = 0,006).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Espacial/Visual"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência espacial da Teoria das Inteligências Múltiplas avaliada na Tabela 2.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'spatial intelligence (D)'"
+        }
+      },
+      {
+        "nome_original_artigo": "physical-kinesthetic intelligence (E)",
+        "nome_pt": "Inteligência Corporal-Cinestésica",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM associada à coordenação físico-cinestésica no contexto da aprendizagem de piano.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 5,185; p = 0,002).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Corporal-Cinestésica"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência físico-cinestésica (Bodily Kinesthetic Intelligence na Figura 1) avaliada na Tabela 2.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'physical-kinesthetic intelligence (E)'"
+        }
+      },
+      {
+        "nome_original_artigo": "self-awareness intelligence (F)",
+        "nome_pt": "Inteligência Intrapessoal",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM referente à autoconsciência e autopercepção emocional aplicada à internalização e expressão musical.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 5,319; p = 0,001; IC 95% [0,248, 0,867]).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Intrapessoal"
+          ],
+          "como_se_relaciona": "Corresponde explicitamente à inteligência intrapessoal (denominada 'Intrapersonal Intelligence' na Figura 1 e 'self-cognitive/self-awareness intelligence' na Seção 5.3.1).",
+          "evidencia_artigo": "Figura 1 (p. 4) e Seção 5.3.1 / Tabela 2 (p. 13-14): 'self-awareness intelligence (F)'"
+        }
+      },
+      {
+        "nome_original_artigo": "interpersonal intelligence (G)",
+        "nome_pt": "Inteligência Interpessoal",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Dimensão da TIM referente à interação e cooperação interpessoal no ambiente de aprendizagem musical.",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 4,623; p = 0,003).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Interpessoal"
+          ],
+          "como_se_relaciona": "Definida diretamente como a inteligência interpessoal da Teoria das Inteligências Múltiplas avaliada na Tabela 2.",
+          "evidencia_artigo": "Seção 5.3.1 e Tabela 2 (p. 13-14): 'interpersonal intelligence (G)'"
+        }
+      },
+      {
+        "nome_original_artigo": "museological intelligence (H)",
+        "nome_pt": "Inteligência Naturalista",
+        "tipo_metrica": "Questionário psicométrico",
+        "descricao": "Oitava dimensão da TIM avaliada no estudo (denominada 'Naturalist Intelligence' na Figura 1 e traduzida como 'museological/museumist intelligence' no texto).",
+        "como_foi_utilizada": "Analisada por teste t para amostras independentes na Seção 5.3.1 (t = 3,458; p = 0,000).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Explicita_no_Artigo",
+          "inteligencias_relacionadas": [
+            "Naturalista"
+          ],
+          "como_se_relaciona": "Corresponde explicitamente à oitava inteligência da estrutura de Gardner apresentada na Figura 1 como 'Naturalist Intelligence'.",
+          "evidencia_artigo": "Figura 1 (p. 4) e Seção 5.3.1 / Tabela 2 (p. 13-14): 'museological intelligence (H)'"
+        }
+      },
+      {
+        "nome_original_artigo": "Teaching knowledge",
+        "nome_pt": "Conhecimento de ensino",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão de efeito de aprendizagem personalizada referente à assimilação de conhecimento didático-musical pelos alunos.",
+        "como_foi_utilizada": "Coletada via questionário (N=120, confiabilidade 0,902) para comparar as turmas EC e CC (Tabela 3) e correlacionar com necessidades de aprendizagem (Tabela 4).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Teaching skill",
+        "nome_pt": "Habilidade de ensino e prática",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão de efeito de aprendizagem personalizada referente ao desenvolvimento de habilidades práticas no curso de piano.",
+        "como_foi_utilizada": "Comparada entre EC e CC (Tabela 3) e correlacionada via Pearson com dimensões de necessidades de conteúdo (Tabela 4).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Teaching process",
+        "nome_pt": "Processo de ensino",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão de efeito de aprendizagem personalizada referente à percepção e efetividade do processo pedagógico.",
+        "como_foi_utilizada": "Comparada entre EC e CC (Tabela 3) e correlacionada com necessidades de conteúdo (Tabela 4).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Teaching method",
+        "nome_pt": "Método de ensino",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão de efeito de aprendizagem personalizada referente à adequação dos métodos de ensino adotados.",
+        "como_foi_utilizada": "Comparada entre EC e CC (Tabela 3) e correlacionada com necessidades de conteúdo (Tabela 4).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Emotional attitude",
+        "nome_pt": "Atitude emocional",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão afetiva do efeito de aprendizagem personalizada referente à participação emocional e atitude positiva dos alunos.",
+        "como_foi_utilizada": "Comparada entre EC e CC (Tabela 3) e correlacionada com necessidades de conteúdo (Tabela 4).",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Knowledge difficulty",
+        "nome_pt": "Dificuldade do conhecimento",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão das necessidades de conteúdo dos alunos referente ao nível de dificuldade dos materiais de música para piano.",
+        "como_foi_utilizada": "Correlacionada por coeficiente de Pearson (r de 0,717 a 0,902) com os objetivos de aprendizagem personalizada na Tabela 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Knowledge breadth",
+        "nome_pt": "Amplitude do conhecimento",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão das necessidades de conteúdo referente à abrangência e variedade de tópicos musicais necessários ao aluno.",
+        "como_foi_utilizada": "Correlacionada por coeficiente de Pearson (r de 0,721 a 0,849) com os objetivos de aprendizagem personalizada na Tabela 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Knowledge depth",
+        "nome_pt": "Profundidade do conhecimento",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão das necessidades de conteúdo referente ao grau de aprofundamento nos tópicos de música para piano.",
+        "como_foi_utilizada": "Correlacionada por coeficiente de Pearson (r de 0,729 a 0,863) com os objetivos de aprendizagem personalizada na Tabela 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      },
+      {
+        "nome_original_artigo": "Learning activities",
+        "nome_pt": "Atividades de aprendizagem",
+        "tipo_metrica": "Questionário de percepção/satisfação",
+        "descricao": "Dimensão das necessidades de conteúdo referente aos formatos de atividades de aprendizagem de piano na plataforma híbrida.",
+        "como_foi_utilizada": "Correlacionada por coeficiente de Pearson (r de 0,711 a 0,887) com os objetivos de aprendizagem personalizada na Tabela 4.",
+        "questoes_pesquisa": [
+          "Q1",
+          "Q2"
+        ],
+        "relacao_tim": {
+          "origem_relacao": "Nao_Relacionada_no_Artigo",
+          "inteligencias_relacionadas": [],
+          "como_se_relaciona": "Não relacionada explicitamente à TIM pelo artigo.",
+          "evidencia_artigo": null
+        }
+      }
+    ],
+    "processo_adaptacao": [
+      {
+        "metricas_usadas": [
+          "R_ji",
+          "θ_i",
+          "α_ij",
+          "η_ji",
+          "ng"
+        ],
+        "tecnica_computacional": "Pipeline em três etapas: (1) modelo de diagnóstico cognitivo Fuzzy-CDF (equações logísticas de Steele/TRI, operador min para domínio de questão e distribuição de Bernoulli com parâmetros de descuido e adivinhação) para inferir o nível cognitivo (α_ij / cg) e filtrar pontos não dominados (ng < μ); (2) algoritmo Apriori combinado a um grafo de conhecimento ponderado por similaridade/relevância para minerar conjuntos frequentes e planejar a sequência de pontos de conhecimento até o ponto-alvo; (3) algoritmo binário de enxame de partículas NFSBPSO com inicialização caótica por mapa logístico (μ=4), estratégia de atualização da pior partícula e perturbação exponencial da melhor partícula global segundo o grau de agregação.",
+        "mecanismo_adaptacao": "Recomendação personalizada de recursos de aprendizagem de piano na plataforma informacional, combinada ao modelo híbrido de sala de aula invertida (etapas pré-aula, em aula e pós-aula com estratificação de alunos e tarefas de casa em camadas). Obs.: embora o artigo formule o recomendador na Seção 4 e o integre conceitualmente ao modelo experimental, não apresenta avaliação técnica isolada do algoritmo recomendador nem detalha como perfis individuais da TIM parametrizam diretamente os pesos do modelo."
+      }
+    ],
+    "melhores_adaptacoes": [
+      {
+        "adaptacao": "Modelo híbrido múltiplo de ensino de piano baseado na TIM, sala de aula invertida e recomendação personalizada de recursos (Turma Experimental vs. Turma de Controle)",
+        "evidencia_ou_resultado": "Na comparação pós-experimento (n=60 por turma, H Conservatory of Music), a turma experimental atingiu média geral de 92,33 pontos contra 82,12 da turma de controle (+10,21 pontos), com ganhos de +18,78% em memória melódica (95,37 vs. 80,29), +11,10 pontos em tocar e cantar (87,63 vs. 76,53), +9,74 pontos em arranjo de canções (92,15 vs. 82,41) e +9,21% em discriminação auditiva (91,46 vs. 83,75). Em reconhecimento de notas (n=10 por turma), o ganho médio (D-value) foi de 8,4 contra 2,6 no controle (diferença de 5,8 pontos). O efeito de aprendizagem personalizada foi 10,21% superior na média das cinco dimensões da Tabela 3 (p <= 0,002) e significativo a 1% nas oito inteligências da Tabela 2, destacando-se inteligência musical (t=5,426; IC 95% [0,351, 0,654]) e intrapessoal (t=5,319; IC 95% [0,248, 0,867])."
+      }
+    ],
+    "sintese_artigo": {
+      "beneficios_reportados": "Os autores reportam que o modelo híbrido guiado pela TIM e apoiado por plataforma informacional melhora significativamente as habilidades práticas e teóricas de piano (média geral 92,33 vs. 82,12), amplia a capacidade de reconhecimento de notas e escuta musical (D-value de 8,4 vs. 2,6), promove o desenvolvimento das oito inteligências múltiplas (especialmente sensibilidade a timbre, altura, ritmo e expressão emocional), aumenta a eficácia da aprendizagem personalizada (+10,21% nas dimensões da Tabela 3) e alinha necessidades de conteúdo com objetivos personalizados (correlações de Pearson entre 0,711 e 0,902), elevando autoeficácia, confiança e interesse dos estudantes.",
+      "desafios_limitacoes_reportados": "Os autores não reportam explicitamente desafios ou limitações do modelo proposto ou do estudo experimental realizado; apenas apontam limitações de abordagens prévias nas Seções 1 e 3.2 (métodos tradicionais únicos que não atendem às demandas sociais atuais e descompasso entre ensinar e aprender na sala de aula invertida isolada)."
+    },
+    "avaliacao_critica_avaliador": [
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Os cabeçalhos das colunas 'Post-test' e 'Pre-test' estão invertidos (ou os valores diminuíram em todos os 20 participantes) e o D-value representa a diferença positiva entre a coluna 'Pre-test' e a 'Post-test' (ex.: E1 tem Post-test=8, Pre-test=18, D-value=10; médias 7,7 e 16,1 com D-value=8,4).",
+        "evidencia_localizacao": "Seção 5.2.2, Tabela 1 (p. 13)"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Inconsistências matemáticas graves entre médias, erros padrão, valores t e intervalos de confiança de 95%: para a variável A (Means=0,737; CI 95%=[0,349, 0,713]) e a variável B (Means=0,784; CI 95%=[0,351, 0,654]), a própria média está fora do intervalo de confiança reportado; além disso, a razão Mean/SE não corresponde aos valores t apresentados (ex.: 0,737/0,1143 = 6,448, mas t = 4,095).",
+        "evidencia_localizacao": "Seção 5.3.1, Tabela 2 (p. 14)"
+      },
+      {
+        "categoria": "Erro_Numerico_ou_Inconsistencia",
+        "descricao": "Os valores de estatística t reportados (0,027 a 0,096) são matematicamente incompatíveis com os níveis de significância relatados (Sig. entre 0,000 e 0,002, marcados com '***'), pois valores |t| < 0,1 produzem p > 0,92 para qualquer tamanho amostral.",
+        "evidencia_localizacao": "Seção 5.3.2, Tabela 3 (p. 15)"
+      },
+      {
+        "categoria": "Lacuna_Metodologica",
+        "descricao": "Embora a Seção 4 apresente formalmente o modelo Fuzzy-CDF, o algoritmo Apriori e o otimizador NFSBPSO para recomendação personalizada, a Seção 5 não reporta qualquer métrica de avaliação desses algoritmos (como acurácia diagnóstica, precisão/revocação das recomendações, convergência ou comparação com baselines), nem explica como os escores das inteligências múltiplas foram integrados na recomendação durante o experimento.",
+        "evidencia_localizacao": "Seções 4 e 5 (p. 7-16)"
+      },
+      {
+        "categoria": "Referencia_Errada_ou_Inconsistente",
+        "descricao": "A referência [20], citada na Seção 4.1 para fundamentar o modelo diagnóstico cognitivo Fuzzy-CDF, corresponde a um artigo de controle de modos deslizantes em sistemas singulares fuzzy sem relação com diagnóstico cognitivo educacional.",
+        "evidencia_localizacao": "Seção 4.1 (p. 7) e Referências [20] (p. 17)"
+      }
+    ],
+    "neurodivergencia_acessibilidade": "Não abordado no modelo proposto nem na amostra experimental (composta por 120 estudantes do primeiro ano de conservatório de música); o artigo apenas menciona brevemente na revisão de literatura (Seção 2) um estudo prévio [12] envolvendo quatro crianças com transtorno do espectro autista."
+  }
+}

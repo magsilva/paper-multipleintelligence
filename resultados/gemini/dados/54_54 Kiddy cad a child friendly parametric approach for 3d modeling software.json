@@ -1,0 +1,58 @@
+{
+  "id": "54",
+  "nomeArquivo": "54 Kiddy cad a child friendly parametric approach for 3d modeling software.pdf",
+  "titulo": "Kiddy CAD: A Child Friendly Parametric Approach for 3D Modeling Software",
+  "triagem": {
+    "titulo_identificado": "Kiddy CAD: A Child Friendly Parametric Approach for 3D Modeling Software",
+    "ano_publicacao": 2007,
+    "idioma": "Inglês",
+    "tipo_publicacao": "Periódico",
+    "criterios_inclusao": {
+      "I01": {
+        "atende": true,
+        "evidencia": "Computer-Aided Design & Applications, Vol. 4, Nos. 1-4, 2007, pp 415-425"
+      },
+      "I02": {
+        "atende": true,
+        "evidencia": "Trabalho redigido em inglês."
+      },
+      "I03": {
+        "atende": true,
+        "evidencia": "Computer-Aided Design & Applications"
+      },
+      "I04": {
+        "atende": true,
+        "nivel": "Bom",
+        "justificativa_nivel": "O software 'Church Builder' é uma ferramenta CAD customizada, interativa e projetada especificamente para uso educacional por crianças.",
+        "evidencia": "This paper describes the development of a CAD tool, Church Builder, designed for use by children, which is fast, fun and easy to learn and has minimal system requirements."
+      },
+      "I05": {
+        "atende": false,
+        "nivel": "Ruim",
+        "justificativa_nivel": "O artigo apenas cita conceitualmente a relação entre TIC e múltiplas inteligências na introdução, mas não realiza nenhuma extração ou análise de dados empíricos relacionados à Teoria das Inteligências Múltiplas.",
+        "evidencia": "The harnessing of ICT in the classroom to express and create ideas is recognized as beneficial in developing multiple intelligences in learners [13], [10]"
+      }
+    },
+    "criterios_exclusao": {
+      "E01": {
+        "atende": false,
+        "evidencia": "Trata-se de um estudo primário descrevendo o desenvolvimento de uma ferramenta de software específica (Church Builder)."
+      },
+      "E02": {
+        "atende": false,
+        "evidencia": "Artigo publicado em periódico científico revisado por pares (Computer-Aided Design & Applications)."
+      },
+      "E03": {
+        "atende": false,
+        "evidencia": "O estudo apresenta o desenvolvimento e testes práticos da ferramenta de software (Church Builder)."
+      },
+      "E04": {
+        "atende": false,
+        "evidencia": "Artigo publicado formalmente em periódico científico, sem qualquer aviso de retratação."
+      }
+    },
+    "veredito": "Rejeitado",
+    "motivo_rejeicao": "Não atendeu ao critério inclusivo I05 (Nível: Ruim)"
+  },
+  "processadoEm": "2026-11-09T21:10:08.985Z"
+}
